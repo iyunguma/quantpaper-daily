@@ -1,0 +1,327 @@
+{
+  "date": "2026-11-29",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2603.26620",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "理論推導運彩凱利策略，與實際交易無直接關聯"
+    },
+    {
+      "arxiv_id": "2603.26291",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "提出Mean-CVaR最佳化數值積分法，僅有跳躍擴散模擬"
+    },
+    {
+      "arxiv_id": "2603.18440",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 0,
+      "value": 4,
+      "reason": "探討混合辦公的地理與行為變遷，與交易策略無關"
+    },
+    {
+      "arxiv_id": "2603.15839",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 5,
+      "reason": "車險駕駛風險指數，偏向保險精算應用"
+    },
+    {
+      "arxiv_id": "2603.15369",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 5,
+      "reason": "評估網路攻擊對企業與保險組合的影響，與交易無關"
+    },
+    {
+      "arxiv_id": "2603.14793",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 5,
+      "reason": "結合模糊推理與GARCH進行多步預測，實證完整但創新有限"
+    },
+    {
+      "arxiv_id": "2603.13998",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "評估表格機器學習中圖特徵的穩定性，對因子建構有參考價值"
+    },
+    {
+      "arxiv_id": "2603.11046",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "推導粗糙波動度模型下的Merton最佳化，具一定理論深度"
+    },
+    {
+      "arxiv_id": "2603.10272",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出希爾伯特空間的算子級ARCH模型，高頻資料實證嚴謹"
+    },
+    {
+      "arxiv_id": "2603.09966",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 0,
+      "value": 3,
+      "reason": "探討金融不可逆性的幾何學，純理論推導無交易應用"
+    },
+    {
+      "arxiv_id": "2603.08552",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "研究模糊趨避下的非凹投組選擇，偏理論推導"
+    },
+    {
+      "arxiv_id": "2603.03671",
+      "topic": "造市與微結構",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 4,
+      "reason": "用代理人模型探討跟單對利潤的影響，僅有模擬資料"
+    },
+    {
+      "arxiv_id": "2603.01298",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "提出目標波動度控制策略，但僅進行模擬驗證"
+    },
+    {
+      "arxiv_id": "2603.01232",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "研究風險度量的次模性，有美國股市實證支持"
+    },
+    {
+      "arxiv_id": "2603.01157",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出線上學習的調窗方法以預測風險，實證與模擬完整"
+    },
+    {
+      "arxiv_id": "2603.00422",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 1,
+      "value": 4,
+      "reason": "探討共享住宿市場的供需預測與審查問題，與金融交易無關"
+    },
+    {
+      "arxiv_id": "2602.21173",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "貝氏參數投組策略進行因子計時，實證扎實且績效具體"
+    },
+    {
+      "arxiv_id": "2602.20415",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "探討市場競爭與計算複雜度的理論關係，無具體交易應用"
+    },
+    {
+      "arxiv_id": "2602.19287",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "發展極差多重冪變異漸近理論，有TAQ高頻資料實證"
+    },
+    {
+      "arxiv_id": "2602.18157",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "推導一般效用函數下的時間一致性投組策略，純理論"
+    },
+    {
+      "arxiv_id": "2602.18062",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "提出熵正規化美式選擇權的機率框架，數值實驗簡單"
+    },
+    {
+      "arxiv_id": "2602.17895",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 3,
+      "reason": "宣稱AI稽核可恢復巨額福利且防禦率極高，有誇大嫌疑"
+    },
+    {
+      "arxiv_id": "2602.17851",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "用因果森林機器學習評估財報情緒對獲利影響，實證完整"
+    },
+    {
+      "arxiv_id": "2602.16539",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 1,
+      "value": 3,
+      "reason": "從熱力學公理探討套利幾何學，純理論推導"
+    },
+    {
+      "arxiv_id": "2602.14378",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "提出金融結構的計算框架，偏合約與資產結構形式化"
+    },
+    {
+      "arxiv_id": "2602.12770",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出金融網路中公司債的高效蒙地卡羅評價法，有模擬驗證"
+    },
+    {
+      "arxiv_id": "2602.09950",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "探討對偶鞅如何降低原始最佳停止問題的變異數，數值範例簡單"
+    },
+    {
+      "arxiv_id": "2602.06424",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出多維短缺風險的傅立葉RQMC估計法，數學推導嚴謹但僅模擬驗證"
+    },
+    {
+      "arxiv_id": "2602.00201",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 4,
+      "reason": "實施時間分數階Black-Scholes模型的數值模擬，方法傳統"
+    },
+    {
+      "arxiv_id": "2602.00097",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 4,
+      "reason": "作者主動撤回稿件以進行大幅修訂，暫不予高評價"
+    },
+    {
+      "arxiv_id": "2601.09927",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "比較重要性抽樣與動差匹配的VaR估計，實證與模擬扎實"
+    },
+    {
+      "arxiv_id": "2601.09074",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "擴展傅立葉脈絡下的即時波動度與跳躍估計，理論與開源程式碼俱全"
+    },
+    {
+      "arxiv_id": "2601.07588",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出信用風險評估的時間對齊元學習框架，實證完整"
+    },
+    {
+      "arxiv_id": "2601.03175",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "提出動態投組選擇的投影求解法，但僅透過模擬驗證"
+    },
+    {
+      "arxiv_id": "2601.01216",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出多變量時間序列的階數約束頻譜因果性，方法嚴謹"
+    },
+    {
+      "arxiv_id": "2601.00568",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出基於尾部中央矩的資本配置法，能捕捉股權損失尾部特徵"
+    },
+    {
+      "arxiv_id": "2601.03278",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出量子Markowitz投組模型，已刊登於期刊，具創新性"
+    },
+    {
+      "arxiv_id": "2601.06074",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "澄清長期投資與定期定額的風險與不確定性，概念分析清晰"
+    },
+    {
+      "arxiv_id": "2512.23386",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "結合Arbitrum ELA拍賣紀錄與以太坊高頻價格，實證紮實"
+    },
+    {
+      "arxiv_id": "2512.22858",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "分析伊斯蘭合規篩選規則的分類動態，美國市場樣本龐大"
+    }
+  ]
+}

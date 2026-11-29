@@ -1,0 +1,517 @@
+{
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T11:47:07+08:00",
+  "scanned": 2500,
+  "eligible": 2078,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2602.21173",
+      "title": "Bayesian Parametric Portfolio Policies",
+      "authors": [
+        "Miguel C. Herculano"
+      ],
+      "abstract": "Parametric portfolio policies map predictors into portfolio weights without modelling returns, making them a natural tool for factor timing. With many predictors, if the policy has more coefficients than observations the data cannot pin it down. We develop Bayesian Parametric Portfolio Policies (BPPP), which discipline the policy with a prior, update it with realised utility, and average the weights over the posterior. We contribute to the factor-timing literature by estimating timing as a portfolio rule rather than from return forecasts. With 242 predictors and five factors, BPPP earns 2.08 percentage points a year from timing, mostly from aggregate anomaly returns. Under a leverage limit, averaging sizes each position by its uncertainty and comes close, without a separate scale choice, to the size that maximises timing with hindsight. A turnover penalty preserves significant gross timing at lower turnover.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-02-24T18:18:26Z",
+      "updated": "2026-10-26T13:54:50Z",
+      "abs_url": "https://arxiv.org/abs/2602.21173",
+      "pdf_url": "https://arxiv.org/pdf/2602.21173v2",
+      "comment": "53 pages. Revised version: reframed around factor timing with five factors and 242 predictors",
+      "journal_ref": "",
+      "keyword_score": 7,
+      "matched_keywords": [],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "貝氏參數投組策略進行因子計時，實證扎實且績效具體",
+      "summary": {
+        "title_zh": "貝氏參數化資產配置策略",
+        "verdict": "提出貝氏參數化資產配置策略 (BPPP)，以貝氏先驗與實現效用進行因子計時，每年可獲 2.08 個百分點的超額報酬。",
+        "problem": "在面對大量預測變數時，若參數化資產配置策略的係數多於觀測值，資料將無法精確估計參數。",
+        "method": "使用貝氏參數化資產配置策略 (BPPP) 結合先驗與實現效用並對後驗權重進行平均，應用於 242 個預測變數與 5 個因子的市場資料。",
+        "findings": "BPPP 透過計時每年可獲得 2.08 個百分點的報酬，主要來自總體異常報酬。在槓桿限制下，透過權重平均能將部位大小依不確定性調整，且 turnover 懲罰能在較低週轉率下保持顯著的總計時報酬。",
+        "implication": "可用於因子計時與資產配置，透過貝氏後驗平均自然控制部位規模，減少額外調整參數的需求。",
+        "caveats": "實際交易中的交易成本與動態調整細節仍需考量週轉率懲罰後的淨報酬表現。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "貝氏統計",
+          "因子計時",
+          "Alpha"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2512.23386",
+      "title": "Impact of Volatility on Time-Based Transaction Ordering Policies",
+      "authors": [
+        "Sunghun Ko",
+        "Jinsuk Park"
+      ],
+      "abstract": "We study Arbitrum's Express Lane Auction (ELA), an ahead-of-time second-price auction that grants the winner an exclusive latency advantage for one minute. Building on a single-round model with risk-averse bidders, we propose a hypothesis that the value of priority access is discounted relative to risk-neutral valuation due to the difficulty of forecasting short-horizon volatility and bidders' risk aversion. We test these predictions using ELA bid records matched to high-frequency ETH prices and find that the result is consistent with the model.",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "econ.EM",
+        "q-fin.TR"
+      ],
+      "published": "2025-12-29T11:24:08Z",
+      "updated": "2025-12-29T11:24:08Z",
+      "abs_url": "https://arxiv.org/abs/2512.23386",
+      "pdf_url": "https://arxiv.org/pdf/2512.23386v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 7,
+      "matched_keywords": [
+        "high-frequency"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合Arbitrum ELA拍賣紀錄與以太坊高頻價格，實證紮實",
+      "summary": {
+        "title_zh": "波動度對時間序列交易排序機制的影響",
+        "verdict": "分析 Arbitrum 的 ELA 機制，發現短線波動度預測困難與風險趨避會導致優先權價值折價。",
+        "problem": "探討在風險趨避投標者的假設下，短天期波動度如何影響時間序列交易排序機制中優先存取權的價值。",
+        "method": "建構包含風險趨避投標者的單輪賽局模型，並使用 Arbitrum 的 Express Lane Auction (ELA) 投標紀錄與高頻以太幣 (ETH) 價格資料進行實證檢定。",
+        "findings": "實證結果與模型預測一致，顯示由於短天期波動度預測不易及投標者的風險趨避特性，優先存取權的價值相較於風險中立估值有所折價。論文未報告具體績效數字。",
+        "implication": "在設計區塊鏈優先權拍賣或低延遲交易機制時，必須將市場波動度與參與者的風險趨避納入投標策略與定價模型中。",
+        "caveats": "模型建構於單輪拍賣與風險趨避假設上，可能無法完全捕捉動態重複賽局中的複雜投標行為。",
+        "practicality": 3,
+        "tags": [
+          "市場微結構",
+          "高頻交易",
+          "波動度",
+          "區塊鏈",
+          "賽局理論"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.30564",
+      "title": "When News Gets Old: Portfolio Allocation with Reinforcement Learning and Large Language Models",
+      "authors": [
+        "Bolin Song",
+        "Surui Xiang"
+      ],
+      "abstract": "Financial news can influence investment decisions long after publication. Timely news may reach an investor before prices fully adjust, whereas older news may already be reflected in prices. We examine two ways to handle aging signals: retain them and give a portfolio policy timing information, or filter them out before portfolio selection. A fixed large language model (LLM) extracts signals from public SEC disclosures. We compare these treatments in reinforcement learning (RL) policies and LLMs that choose portfolios directly. We evaluate returns after trading costs in historical tests over 2023-2025. RL choices respond to timing information in a controlled test, but historical returns show no consistent benefit from adding it. For the LLM, filtering old news produced the highest average net return, reaching 18.43% per year when news delivery was delayed by four weeks. This exceeded the returns of all RL strategies that used news.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.PM"
+      ],
+      "published": "2026-10-22T00:44:03Z",
+      "updated": "2026-10-22T00:44:03Z",
+      "abs_url": "https://arxiv.org/abs/2610.30564",
+      "pdf_url": "https://arxiv.org/pdf/2610.30564v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 35,
+      "matched_keywords": [
+        "reinforcement learning",
+        "portfolio selection",
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討新聞時效性對機器學習與大語言模型投組分配的影響，實證完整。",
+      "summary": {
+        "title_zh": "當新聞變舊：結合強化學習與大型語言模型的資產配置",
+        "verdict": "探討如何處理老舊新聞訊號，發現過濾舊新聞能帶來最高淨報酬，超越使用新聞的強化學習策略。",
+        "problem": "金融新聞在發布後很長一段時間內仍可能影響投資決策，投資人面臨該保留並提供時間資訊給策略，還是先過濾掉舊新聞的抉擇。",
+        "method": "利用固定的大型語言模型從公開 SEC 揭露中萃取訊號，並比較強化學習與直接選擇投資組合的 LLM 策略。使用 2023至2025 年的歷史資料進行扣除交易成本後的報酬評估。",
+        "findings": "過濾舊新聞產生最高的平均淨報酬，當新聞傳遞延遲四周時年化報酬率達到 18.43%，超越所有使用新聞的強化學習策略。強化學習在控制測試中對時間資訊有反應，但歷史報酬顯示加入時間資訊並無一致性的好處。",
+        "implication": "在處理低頻基本面或新聞文字訊號時，過濾掉過時資訊比讓模型學習時間衰減更為有效，可直接應用於文字導向的投資組合配置。",
+        "caveats": "歷史測試期間僅涵蓋 2023 至 2025 年，樣本期間相對較短。",
+        "practicality": 4,
+        "tags": [
+          "強化學習",
+          "大型語言模型",
+          "資產配置",
+          "自然語言處理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.28359",
+      "title": "From Knowing to Doing: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets",
+      "authors": [
+        "Taojie Zhu",
+        "Wentao Zhao",
+        "Rui Sun",
+        "Beidi Luan",
+        "Jiacheng Lu",
+        "Sinuo Wang",
+        "Jing Li",
+        "Daxin Jiang",
+        "Yonghong He",
+        "Zuo Bai"
+      ],
+      "abstract": "Evaluating whether large language model (LLM) agents can profit in capital markets is increasingly framed as end-to-end trading: place an agent in a historical market, let it trade, and measure portfolio returns. This setup is vulnerable to two evaluation failures. First, long backtests often overlap with the knowledge cutoffs of frontier LLMs, allowing memorized tickers, dates, prices, and market narratives to substitute for investment reasoning. Second, raw returns are a noisy proxy for stock-selection ability, since positive performance may come from market beta, style exposure, or favorable regimes rather than genuine alpha. We introduce KTD-Fin (Knowing-To-Doing Financial Benchmark), an end-to-end stock-market trading benchmark that addresses both issues. KTD-Fin uses a data-side masking protocol to anonymize key identifiers and calendar information consistently across prompts and tools, separating historical market memory from investment decision-making. It also incorporates a Barra-style performance attribution framework that decomposes portfolio returns into market, style, and stock-selection alpha components. Across ten frontier LLM agents evaluated on the Chinese CSI300 over a 2024--2026 window, masking substantially changes agent rationales, pushing them towards anonymized factor-based reasoning. Attribution analysis further shows that LLM agents' cumulative returns under leakage-controlled evaluation are largely explained by passive market and style exposure, with limited evidence of persistent stock-selection alpha. These findings suggest that financial LLM benchmarks should evaluate not only whether an agent makes money, but also whether the source of returns reflects transferable investment skill. We release KTD-Fin as a reproducible template for leakage-controlled and attribution-aware evaluation of LLM trading agents.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-fin.TR"
+      ],
+      "published": "2026-05-27T11:57:10Z",
+      "updated": "2026-05-27T11:57:10Z",
+      "abs_url": "https://arxiv.org/abs/2605.28359",
+      "pdf_url": "https://arxiv.org/pdf/2605.28359v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 34,
+      "matched_keywords": [
+        "backtest",
+        "llm",
+        "large language model",
+        "regime",
+        "stock",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "針對 LLM 交易代理人提出防資料洩漏基準測試，並進行 Barra 風險歸因分析，方法嚴謹。",
+      "summary": {
+        "title_zh": "從知到行：股票市場中LLM交易代理的記憶控制基準",
+        "verdict": "透過遮蔽資訊與歸因分析，發現LLM交易代理的報酬多來自市場與風格貝塔，缺乏真正的Alpha。",
+        "problem": "LLM交易代理的端到端回測常受模型記憶影響（資料截止點重疊），且原始報酬容易混淆市場貝塔與選股能力。",
+        "method": "提出KTD-Fin基準，使用資料端遮蔽協定匿名化識別碼與行事曆資訊，並結合Barra風格報酬歸因框架；評估十個前沿LLM代理在中國滬深300指數（2024至2026年窗口）的表現。",
+        "findings": "資訊遮蔽顯著改變了代理的決策理由，促使其轉向基於因子的推理。歸因分析顯示，控制資料洩漏後的累積報酬主要由被動市場與風格暴露所解釋，缺乏持久選股Alpha的證據。",
+        "implication": "評估金融LLM時必須控制歷史記憶洩漏並進行報酬歸因，不能僅看賺錢與否。此基準可作為可重複使用的評估範本。",
+        "caveats": "實證僅針對中國滬深300指數與特定前沿LLM進行評估。",
+        "practicality": 4,
+        "tags": [
+          "LLM",
+          "Alpha因子挖掘",
+          "績效歸因",
+          "交易代理",
+          "回測基準"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2512.23021",
+      "title": "Squeezed Covariance Matrix Estimation: Analytic Eigenvalue Control",
+      "authors": [
+        "Layla Abu Khalaf",
+        "William Smyth"
+      ],
+      "abstract": "We revisit Gerber's Informational Quality (IQ) framework, a data-driven approach for constructing correlation matrices from co-movement evidence, and address two obstacles that limit its use in portfolio optimization: guaranteeing positive semidefinite ness (PSD) and controlling spectral conditioning. We introduce a squeezing identity that represents IQ estimators as a convex-like combination of structured channel matrices, and propose an atomic-IQ parameterization in which each channel-class matrix is built from PSD atoms with a single class-level normalization. This yields constructive PSD guarantees over an explicit feasibility region, avoiding reliance on ex-post projection. To regulate conditioning, we develop an analytic eigen floor that targets either a minimum eigenvalue or a desired condition number and, when necessary, repairs PSD violations in closed form while remaining compatible with the squeezing identity. In long-only tangency back tests with transaction costs, atomic-IQ improves out-of-sample Sharpe ratios and delivers a more stable risk profile relative to a broad set of standard covariance estimators.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2025-12-28T17:44:50Z",
+      "updated": "2025-12-28T17:44:50Z",
+      "abs_url": "https://arxiv.org/abs/2512.23021",
+      "pdf_url": "https://arxiv.org/pdf/2512.23021v1",
+      "comment": "46 pages, 1 figure",
+      "journal_ref": "",
+      "keyword_score": 33,
+      "matched_keywords": [
+        "sharpe ratio",
+        "portfolio optimization",
+        "transaction cost",
+        "out-of-sample"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "改進共變異數矩陣估計以確保半正定並控制頻譜條件，在長期回测中改善夏普值。",
+      "summary": {
+        "title_zh": "擠壓共變異數矩陣估計：解析特徵值控制",
+        "verdict": "提出解析特徵值控制與擠壓共變異數估計，在計入交易成本的回測中提升樣本外夏普值。",
+        "problem": "Gerber 的資訊品質框架在應用於投組最佳化時，面臨缺乏正半定性保證與頻譜條件數難以控制的兩大障礙。",
+        "method": "提出擠壓恆等式與原子化參數化以確保正半定性，並開發解析特徵值下限來調控條件數。應用於考量交易成本的長期多頭切線投組進行回測。",
+        "findings": "未報告具體績效數字，但實證顯示 atomic-IQ 能提升樣本外夏普值，並提供更穩健的風險輪廓。",
+        "implication": "可用於改善共變異數矩陣估計，其封閉解設計能免除事後投影，適合直接整合至投組最佳化流程。",
+        "caveats": "論文未提供具體的實證樣本期間與詳細績效數字。",
+        "practicality": 4,
+        "tags": [
+          "共變異數矩陣",
+          "投組最佳化",
+          "量化金融",
+          "資產配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.02866",
+      "title": "TensorLOB: Structure-Preserving Tensor Learning for Limit Order Book Forecasting",
+      "authors": [
+        "Yuxuan Gu",
+        "Danilo Mandic"
+      ],
+      "abstract": "The limit order book (LOB) records outstanding buy and sell orders across multiple price levels. Its state evolves over time across market side, price level, and order attribute, naturally forming a multiway structure. However, existing LOB models typically flatten these dimensions into a matrix model, thus obscuring the existing structural relationships. Starting from first principles and the market-microstructure intuition of the LOB, we design TensorLOB to operate entirely in the tensor domain. TensorLOB uses mode-wise tensor contractions for feature extraction and directly contracts the learned representation with low-rank class-weight tensors for prediction, retaining the distinct roles of time, side, level, and attribute modes. Experiments on the FI-2010 benchmark show that TensorLOB achieves the highest accuracy, recall, and F1 score across all four evaluated horizons. This proof of concept highlights the potential of high-dimensional modelling of multi-way latent information intrinsic to financial markets, which has so far been largely overlooked.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.ST"
+      ],
+      "published": "2026-11-02T10:03:43Z",
+      "updated": "2026-11-02T10:03:43Z",
+      "abs_url": "https://arxiv.org/abs/2611.02866",
+      "pdf_url": "https://arxiv.org/pdf/2611.02866v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 32,
+      "matched_keywords": [
+        "limit order book",
+        "order book"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出張量模型預測訂單簿，在基準資料集上有扎實實證。",
+      "summary": {
+        "title_zh": "TensorLOB：保留結構的張量學習於限價單簿預測",
+        "verdict": "提出 TensorLOB 於張量域預測限價單簿，在 FI-2010 基準測試中取得最佳分類表現。",
+        "problem": "現有模型將限價單簿的多維結構扁平化為矩陣，因而掩蓋了時間、市場方向、價格層級與訂單屬性間的結構關係。",
+        "method": "設計 TensorLOB 在張量域運作，利用模態張量收縮萃取特徵，並直接與低秩類別權重張量進行預測；採用 FI-2010 基準資料集。",
+        "findings": "在 FI-2010 基準資料集的四個評估時間範疇中，TensorLOB 皆達到最高的準確率、召回率與 F1 分數，但摘要中未報告具體的績效數字。",
+        "implication": "此方法能有效保留限價單簿的多維潛在資訊，適合應用於高頻限價單簿的動態預測。",
+        "caveats": "目前僅在標準基準資料集上進行概念驗證，尚未包含真實交易成本與實際執行模擬。",
+        "practicality": 3,
+        "tags": [
+          "張量學習",
+          "限價單簿",
+          "機器學習",
+          "高頻交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.28252",
+      "title": "Regime-Aware Portfolio Management via Retrieval-Augmented LLM-Guided Expert Switching",
+      "authors": [
+        "Ahmad Asadi",
+        "Reza Safabakhsh"
+      ],
+      "abstract": "Financial markets are inherently non-stationary, making the effectiveness of individual portfolio-management strategies highly dependent on changing market conditions. This work proposes a retrieval-augmented expert-switching framework that dynamically selects portfolio management experts based on their historical performance under similar market situations. A dual-stream variational autoencoder represents asset-level and market-wide information, while a retrieval-based knowledge base stores historical situations and expert performance. During inference, an instruction-tuned LLM reasons over the retrieved evidence to identify the most appropriate expert rather than directly generating portfolio actions. We further establish a monotonicity property showing that adding a locally superior expert cannot degrade the switching mechanism's performance. Experiments across cryptocurrency, stock, and foreign-exchange markets show that the proposed selector achieves the highest cumulative return and Sharpe ratio among the evaluated selection strategies in all three markets. In the stock market, for example, cumulative return increases from 26% for the best fixed expert to 34%, while the Sharpe ratio improves from 0.74 to 0.96. Ablation results confirm the importance of both retrieval and LLM reasoning, while experiments with different expert-pool sizes demonstrate the value of complementary expertise. Overall, the findings support retrieval-grounded expert switching as an effective approach to adaptive portfolio management in non-stationary financial environments.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-08-28T12:15:54Z",
+      "updated": "2026-08-28T12:15:54Z",
+      "abs_url": "https://arxiv.org/abs/2608.28252",
+      "pdf_url": "https://arxiv.org/pdf/2608.28252v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 32,
+      "matched_keywords": [
+        "sharpe ratio",
+        "llm",
+        "regime",
+        "cryptocurrency",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出基於檢索增強 LLM 引導的專家切換投資組合管理框架，跨市場實證表現良好。",
+      "summary": {
+        "title_zh": "透過檢索增強大型語言模型導引專家切換的體制感知投資組合管理",
+        "verdict": "結合檢索系統與大型語言模型動態切換投資組合專家策略，在加密貨幣、股票及外匯市場皆提升了夏普值與累積報酬。",
+        "problem": "金融市場具有非平穩性，單一投資組合管理策略在多變的市場環境下表現不穩定，難以持續適應各種體制。",
+        "method": "使用雙串流變分自編碼器表示資產與市場層級資訊，搭配檢索式知識庫儲存歷史情境與專家表現，並由指令微調的大型語言模型在推論時推理並選出最適專家。實驗涵蓋加密貨幣、股票與外匯市場。",
+        "findings": "在股票市場中，累積報酬率由最佳固定專家的 26% 提升至 34%，夏普值從 0.74 改善至 0.96。消融實驗證實了檢索與大型語言模型推理的重要性，且在所有評估的市場中皆達到最高的累積報酬與夏普值。",
+        "implication": "此方法可應用於動態資產配置與多策略整合，透過歷史情境檢索與語言模型推理來克服單一策略失效的問題。",
+        "caveats": "模型表現高度依賴專家池的品質以及檢索知識庫的歷史覆蓋度。",
+        "practicality": 4,
+        "tags": [
+          "投資組合管理",
+          "大型語言模型",
+          "動態切換",
+          "變分自編碼器",
+          "體制感知"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.16450",
+      "title": "Portfolio Optimization under Heavy Tails and Asymmetric Volatility: Evidence from Taiwan-Exposed ETFs",
+      "authors": [
+        "Ting-Jung Lee",
+        "Abootaleb Shirvani",
+        "Farzana Afroz",
+        "Svetlozar T. Rachev",
+        "Frank J. Fabozzi"
+      ],
+      "abstract": "Taiwan's central role in global semiconductor manufacturing exposes Taiwan-related ETFs to technology concentration, geopolitical uncertainty, and supply-chain disruptions, resulting in return distributions characterized by heavy tails, volatility clustering, and asymmetric responses to negative shocks. This paper analyzes thirty U.S.-listed ETFs with Taiwan exposure from February 2015 to February 2025 using tail-risk diagnostics, asymmetric volatility modeling, and portfolio optimization under mean--variance and conditional value-at-risk (CVaR) criteria. Hill tail-index estimates document heavy-tailed behavior across the ETF universe. Although the ETFs exhibit broadly similar asymptotic tail-decay behavior, semiconductor-focused ETFs produce substantially larger VaR and CVaR estimates than diversified benchmarks, indicating that cross-sectional differences in extreme downside risk are driven primarily by differences in return scale rather than tail-index estimates. GJR-GARCH estimates reveal persistent, asymmetric volatility, and the apparent long memory in squared returns is largely attributable to conditional heteroskedasticity rather than genuine fractional integration. CVaR optimization produces substantially more concentrated allocations than mean--variance optimization, with the CVaR tangent portfolio allocating a large weight to SMH during the post-COVID AI-driven expansion. Portfolio rankings depend on the performance measure: the Sharpe ratio and STARR measure favor the equally weighted portfolio, whereas the Rachev ratio favors CVaR-based portfolios. Overall, the results suggest that variance-based frameworks alone provide an incomplete characterization of risk in technology-concentrated investment environments and that variance-based and tail-sensitive performance measures may favor different portfolios over the same sample period.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-07-17T18:48:58Z",
+      "updated": "2026-07-17T18:48:58Z",
+      "abs_url": "https://arxiv.org/abs/2607.16450",
+      "pdf_url": "https://arxiv.org/pdf/2607.16450v1",
+      "comment": "46 pages, 19 figures, 4 tables. Submitted to Journal of Risk and Financial Management (JRFM)",
+      "journal_ref": "",
+      "keyword_score": 32,
+      "matched_keywords": [
+        "sharpe ratio",
+        "portfolio optimization",
+        "cross-sectional"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "分析台灣相關 ETF 的重尾與非對稱波動率，並進行 CVaR 與均異最佳化，實證扎實。",
+      "summary": {
+        "title_zh": "重尾與非對稱波動下的投資組合最佳化：來自具台灣曝險 ETF 的實證",
+        "verdict": "探討台灣曝險 ETF 的尾部風險與非對稱波動，發現尾部敏感指標更適合重尾環境。",
+        "problem": "台灣相關 ETF 因半導體產業集中與地緣政治而不確定性高，報酬分配具重尾、波動群聚與非對稱反應等特徵。傳統以變異數為基礎的架構在此環境下無法完整衡量風險。",
+        "method": "使用 30 檔美國掛牌的台灣曝險 ETF，資料期間為 2015 年 2 月至 2025 年 2 月。採用尾部風險診斷、GJR-GARCH 非對稱波動模型，並以均異變異與 CVaR 準則進行投資組合最佳化。",
+        "findings": "半導體專注型 ETF 產生較大的 VaR 與 CVaR，且 GJR-GARCH 顯示具持續性的非對稱波動，長期記憶性主要來自條件異質變異。論文未報告具體績效數字，但指出夏普值與 STARR 偏好等權重投資組合，Rachev 比率則偏好 CVaR 投資組合。",
+        "implication": "在科技高度集中的環境中，實務操作不能僅依賴變異數框架，應結合 CVaR 與尾部敏感指標來建構投資組合。這需要對極端風險有良好的估計能力才能落地應用。",
+        "caveats": "投資組合的優劣排名高度取決於所選用的績效衡量指標。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "尾部風險",
+          "非對稱波動",
+          "CVaR",
+          "ETF"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.24285",
+      "title": "Memory, Roughness, and Information Persistence in Financial Markets: A Structural Approach to Volatility Forecasting",
+      "authors": [
+        "Akash Deep",
+        "Nicholas Appiah",
+        "Svetlozar T. Rachev"
+      ],
+      "abstract": "This paper studies the joint role of long-memory dynamics,rough-volatility behavior, and persistence-based forecasting features in equity volatility modeling. We combine semiparametric long-memory estimation, rough-volatility diagnostics, and structured forecasting regressions to examine whether persistence measures contain economically meaningful forecasting information beyond conventional volatility predictors. Using a panel of 115 S&P500 constituents from November 2001 through April 2026, we document that volatility proxies exhibit substantial long-memory behavior and locally rough dynamics. The cross-sectional mean Geweke-Porter-Hudak estimate of the memory parameter is $\\hat{d} = 0.226$, while the corresponding local-Whittle estimate is $\\hat{d} = 0.440$, with statistical significance observed across nearly the entire panel. Rolling estimates of persistence rise substantially during the global financial crisis and the COVID period and display a positive contemporaneous association with the VIX. We then examine whether persistence-related features improve out-of-sample volatility forecasts beyond standard HAR and HAR-X benchmarks. Incorporating cross-sectional persistence aggregates, sectoral persistence measures, and persistence-by-stress interaction terms produces moderate but statistically significant forecasting improvements, particularly at longer horizons and during stress regimes. Forecast gains are strongest during periods of elevated market volatility and in volatility-managed portfolio applications. The results suggest that persistence measures may serve as useful reduced-form indicators of the duration and propagation of uncertainty in financial markets, although the paper does not claim structural identification of the economic mechanisms generating persistence.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "published": "2026-05-22T23:34:00Z",
+      "updated": "2026-05-22T23:34:00Z",
+      "abs_url": "https://arxiv.org/abs/2605.24285",
+      "pdf_url": "https://arxiv.org/pdf/2605.24285v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 32,
+      "matched_keywords": [
+        "volatility forecasting",
+        "out-of-sample",
+        "regime",
+        "cross-sectional"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合長期記憶性與粗糙波動率進行波動率預測，實證顯示在壓力期間有顯著預測提升。",
+      "summary": {
+        "title_zh": "金融市場的記憶、粗糙度與資訊持續性：波動率預測的結構化方法",
+        "verdict": "結合長記憶性與粗糙波動率特徵建構預測迴歸，在壓力時期與長天期能顯著提升波動率預測表現。",
+        "problem": "傳統波動率預測模型未能充分捕捉資產報酬的長記憶動態與局部粗糙波動行為，且未結合持續性指標。",
+        "method": "結合半參數長記憶估計、粗糙波動率診斷與結構化預測迴歸，使用 115 檔 SPX 成分股，資料頻率為日資料，樣本期間自 2001 年 11 月至 2026 年 4 月。",
+        "findings": "Geweke-Porter-Hudak 估計的記憶參數平均為 $\\hat{d} = 0.226$，區域 Whittle 估計為 $\\hat{d} = 0.440$。納入橫截面持續性聚合與壓力互動項後，在長天期與波動率攀升期間帶來中等但具統計顯著性的預測改善。",
+        "implication": "持續性指標可作為衡量市場不確定性持續時間與傳遞的簡化形式指標，適用於波動率管理投資組合。",
+        "caveats": "本論文並未對產生持續性的經濟機制進行結構性識別。",
+        "practicality": 4,
+        "tags": [
+          "波動率預測",
+          "長記憶",
+          "粗糙波動率",
+          "SPX"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.02743",
+      "title": "On options-driven realized volatility forecasting: Information gains via rough volatility model",
+      "authors": [
+        "Zheqi Fan",
+        "Meng Melody Wang",
+        "Yifan Ye"
+      ],
+      "abstract": "We examine whether model-based spot volatility estimators extracted from traded options data enhance the predictive power of the Heterogeneous Autoregressive (HAR) model for realized volatility. Specifically, we infer spot volatility under the rough stochastic volatility model via an iterative two-step approach following Andersen et al. (2015a) and adopt a deep learning surrogate to accelerate model estimation from large-scale options panels. Benchmarked against traditional stochastic volatility models (Heston, Bates, SVCJ) and the VIX index, our results demonstrate that the augmented HAR-RV-RHeston model improves daily realized volatility forecasting accuracy and sustains superior performance across horizons up to one month.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.PR"
+      ],
+      "published": "2026-04-03T05:31:00Z",
+      "updated": "2026-04-10T17:35:59Z",
+      "abs_url": "https://arxiv.org/abs/2604.02743",
+      "pdf_url": "https://arxiv.org/pdf/2604.02743v3",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 31,
+      "matched_keywords": [
+        "volatility forecasting",
+        "realized volatility",
+        "deep learning"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用選擇權資料與粗糙波動度模型增強已實現波動率預測，實證扎實。",
+      "summary": {
+        "title_zh": "基於選擇權驅動的已實現波動度預測：透過粗糙波動度模型獲得的資訊增益",
+        "verdict": "將粗糙隨機波動度模型結合選擇權資料與深層學習代理模型，能有效提升 HAR 模型對已實現波動度的預測能力。",
+        "problem": "傳統已實現波動度預測模型往往未能充分利用大規模選擇權市場所隱含的預測資訊。此外，從高頻選擇權面板估計複雜的隨機波動度模型在計算上極具挑戰。",
+        "method": "使用基於 rough stochastic volatility model（粗糙隨機波動度模型）的迭代兩步驟方法，並採用深層學習代理模型加速大規模選擇權面板的估計，資料頻率為選擇權與已實現波動度資料，並以傳統 Heston、Bates、SVCJ 模型及 VIX 指數作為基準。",
+        "findings": "擴充後的 HAR-RV-RHeston 模型顯著改善了每日已實現波動度的預測準確度，且優異表現可持續長達一個月的預測期。未報告具體績效數字。",
+        "implication": "交易員可將基於粗糙波動度模型從選擇權提取的隱含斑點波動度納入 HAR 模型中，以提升跨期波動度預測的準確度。前提是需要建立能處理大規模選擇權面板的深層學習代理模型以解決運算瓶頸。",
+        "caveats": "模型依賴複雜的深層學習代理模型與粗糙隨機波動度假設，實際建置時的運算與校準成本較高。",
+        "practicality": 3,
+        "tags": [
+          "已實現波動度",
+          "選擇權",
+          "粗糙波動度",
+          "深層學習",
+          "波動度預測"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
