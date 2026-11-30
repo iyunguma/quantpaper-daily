@@ -1,0 +1,500 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:17:04+08:00",
+  "scanned": 2502,
+  "eligible": 2070,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2512.22109",
+      "title": "Low-Turnover Rebalancing for Sparse Index Tracking",
+      "authors": [
+        "Dimitrios Roxanas"
+      ],
+      "abstract": "Sparse index tracking is often evaluated through rolling reconstruction: a sparse portfolio is fitted on an in-sample window, held over the next period, and rebuilt when the window rolls forward. This can achieve low realised tracking error, but it treats rebalancing primarily as repeated construction and can generate large turnover and frequent substitutions in the selected constituents. We propose a new workflow that separates sparse-tracker construction from sparse-tracker maintenance. A hybrid optimisation-plus-sampling framework provides the metrics operating at the decision level for both layers. The initial tracker is built from a calibrated shrinkage model and uncertainty-aware posterior support screening. Subsequent rebalance dates are handled in the self-financing change variable $Δw$. The default action is to preserve the existing tracker; local repairs are implemented only when realised tracking deterioration and posterior directional evidence jointly suggest intervention. In a 2020-2025 S&P 500-style case study, we show that the proposed tracker occupies a distinct low-turnover operating region. Moreover, we demonstrate that the proposed $Δw$ maintenance layer can be attached to externally constructed trackers, where it gives consistent improvements over simply holding the initial tracker. Additional diagnostics, sensitivity experiments, and computational details are reported in the companion Supplementary Material. Replication code and logs of several experiments are available at \\href{https://github.com/droxanas/Low-Turnover-Rebalancing-for-Sparse-Index-Tracking/}{https://github.com/droxanas/Low-Turnover-Rebalancing-for-Sparse-Index-Tracking/}.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "math.OC",
+        "q-fin.PM",
+        "stat.AP",
+        "stat.CO"
+      ],
+      "published": "2025-12-26T18:46:06Z",
+      "updated": "2026-07-08T16:33:21Z",
+      "abs_url": "https://arxiv.org/abs/2512.22109",
+      "pdf_url": "https://arxiv.org/pdf/2512.22109v2",
+      "comment": "Rewritten in the language of generalised Bayesian inference and with the main focus on rebalancing and turnover. New case study and protocol",
+      "journal_ref": "",
+      "keyword_score": 7,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出低換手率的稀疏指數追蹤工作流程，有2020-2025年實證與開源程式碼。",
+      "summary": {
+        "title_zh": "稀疏指數追蹤的低周轉率再平衡",
+        "verdict": "透過分離建構與維護層並引入自籌資變數，大幅降低稀疏指數追蹤的周轉率。",
+        "problem": "傳統滾動式稀疏指數追蹤將再平衡視為重複建構，導致成份股頻繁替換與過高的周轉率。",
+        "method": "提出結合最佳化與抽樣的混合框架，利用校準收縮模型與後驗支援篩選進行初始建構，並以自籌資變化變數 $\\Delta w$ 進行區域修復；應用於 2020 至 2025 年 S&P 500 風格的案例研究。",
+        "findings": "實證顯示該追蹤器佔據了顯著的低周轉率營運區間，且將 $\\Delta w$ 維護層附加至外部建構的追蹤器時能帶來一致的改善，但論文未報告具體的績效數字。",
+        "implication": "可用於實際的指數追蹤與投資組合維護，有效降低交易成本，且此維護層可外掛至既有模型。",
+        "caveats": "區域修復的介入高度依賴追蹤誤差劣化與後驗方向性證據的聯合判斷。",
+        "practicality": 5,
+        "tags": [
+          "指數追蹤",
+          "投資組合最佳化",
+          "周轉率",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2512.11913",
+      "title": "Return-Decay Residuals and Tail-Risk Forecasting: Timing Artifacts, Conditional Inference, and Cross-Market Evidence",
+      "authors": [
+        "Chorok Lee"
+      ],
+      "abstract": "Can residuals from fitted return-decay curves predict future factor tail losses, and do they measure crowding? We distinguish economic edge, overlapping performance statistics, and predictive evidence. A Gaussian counterexample produces a same-month crash-risk ratio of 1.61 without predictable future returns. An eight-factor US reconstruction finds no robust advantage under the original specification. A geographic extension tests six factors in Europe, Japan, and Asia Pacific excluding Japan, with matched baselines and separate 2015-2024 and 2025-August 2026 evaluations. For 2015-2024, pooled regional log loss increases by 0.00704 with frozen augmentation and 0.00233 with annual refitting, although Brier rankings differ and a matched-history US comparison favors the residual. Controlled diagnostics link ranking reversals to feature histories and validation-selected penalties. Holding reference penalties fixed largely removes the reversal, while attribution to history and reselection depends on decomposition order. Sparse validation events do not necessarily imply sensitivity to individual validation months. An equivalent-basis experiment isolates regularization effects: large gaps between representations often reflect poor component forecasts rather than substantial gains over a simple Sharpe baseline. Established sequential bounds allow dependent, nonstationary forecast comparisons under a disclosed research filtration; all 48 intervals include zero and permit nontrivial benefits. These findings establish sensitivity to representation, target definition, and scoring rule, without identifying crowding or establishing prospective forecasting value. Forecasts, unfavorable findings, configurations, and provenance are retained.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2025-12-11T07:40:50Z",
+      "updated": "2026-09-26T15:45:17Z",
+      "abs_url": "https://arxiv.org/abs/2512.11913",
+      "pdf_url": "https://arxiv.org/pdf/2512.11913v3",
+      "comment": "32 pages, 3 figures. Substantially revised version with corrected theoretical analysis, expanded empirical validation, and reproducibility materials",
+      "journal_ref": "",
+      "keyword_score": 7,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "跨市場檢驗報酬衰減殘差對尾部風險的預測能力，控制嚴謹且考慮樣本外表現。",
+      "summary": {
+        "title_zh": "報酬衰減殘差與尾部風險預測：時間人工痕跡、條件推論與跨市場證據",
+        "verdict": "報酬衰減殘差無法有效預測未來因子尾部損失或衡量擁擠度，績效多反映表現統計的重疊。",
+        "problem": "探討擬合報酬衰減曲線的殘差是否能預測未來因子尾部損失，並作為衡量擁擠度的指標。",
+        "method": "採用高斯反例、八因子美國市場重建，以及歐洲、日本與亞太（不含日本）的六因子跨地域擴展測試，評估期間涵蓋 2015 至 2024 年及 2025 至 2026 年 8 月。",
+        "findings": "在美國市場原規格下無顯著穩健優勢，2015至2024年期間合併區域對數損失在凍結擴增下增加 0.00704，在年度重新擬合下增加 0.00233，且所有 48 個序列檢定區間均包含零。",
+        "implication": "實務上不建議直接使用此殘差進行尾部風險預測或因子擁擠度衡量，其表現高度受模型表示法與評分規則敏感性影響。",
+        "caveats": "研究未能識別出擁擠度或建立具前瞻性的預測價值。",
+        "practicality": 2,
+        "tags": [
+          "尾部風險",
+          "因子投資",
+          "模型評估",
+          "殘差分析"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2512.06620",
+      "title": "Unveiling Hedge Funds: Topic Modeling and Sentiment Correlation with Fund Performance",
+      "authors": [
+        "Chang Liu"
+      ],
+      "abstract": "The hedge fund industry presents significant challenges for investors due to its opacity and limited disclosure requirements. This pioneering study introduces two major innovations in financial text analysis. First, we apply topic modeling to hedge fund documents-an unexplored domain for automated text analysis-using a unique dataset of over 35,000 documents from 1,125 hedge fund managers. We compared three state-of-the-art methods: Latent Dirichlet Allocation (LDA), Top2Vec, and BERTopic. Our findings reveal that LDA with 20 topics produces the most interpretable results for human users and demonstrates higher robustness in topic assignments when the number of topics varies, while Top2Vec shows superior classification performance. Second, we establish a novel quantitative framework linking document sentiment to fund performance, transforming qualitative information traditionally requiring expert interpretation into systematic investment signals. In sentiment analysis, contrary to expectations, the general-purpose DistilBERT outperforms the finance-specific FinBERT in generating sentiment scores, demonstrating superior adaptability to diverse linguistic patterns found in hedge fund documents that extend beyond specialized financial news text. Furthermore, sentiment scores derived using DistilBERT in combination with Top2Vec show stronger correlations with subsequent fund performance compared to other model combinations. These results demonstrate that automated topic modeling and sentiment analysis can effectively process hedge fund documents, providing investors with new data-driven decision support tools.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP"
+      ],
+      "published": "2025-12-07T01:52:51Z",
+      "updated": "2025-12-07T01:52:51Z",
+      "abs_url": "https://arxiv.org/abs/2512.06620",
+      "pdf_url": "https://arxiv.org/pdf/2512.06620v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 7,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "避險基金主題建模與情感分析，使用超過三萬份真實文檔建立量化信號。",
+      "summary": {
+        "title_zh": "解密避險基金：主題模型與情緒分析對基金績效的關聯",
+        "verdict": "透過主題模型與情緒分析處理避險基金文件，建構出與後續績效具相關性的量化投資訊號。",
+        "problem": "避險基金產業高度不透明且資訊揭露要求有限，投資人難以將質性文件轉換為系統化投資訊號。",
+        "method": "比較 LDA、Top2Vec 與 BERTopic 三種主題模型，並結合 DistilBERT 與 FinBERT 進行情緒分析。資料涵蓋 1,125 位避險基金經理人的超過 35,000 筆文件。",
+        "findings": "LDA 在可解釋性與穩健性上表現較佳，而 Top2Vec 具備較佳的分類效能。在情緒分析中，通用型 DistilBERT 的表現優於金融專用型 FinBERT，且結合 DistilBERT 與 Top2Vec 的情緒分數與後續基金績效展現最強的相關性。",
+        "implication": "可將非結構化的避險基金文件轉化為可行的資料驅動投資決策工具，提升另類資料的利用效率。",
+        "caveats": "未報告具體的超額報酬、夏普值或回測淨值等量化績效數字。",
+        "practicality": 3,
+        "tags": [
+          "避險基金",
+          "主題模型",
+          "情緒分析",
+          "自然語言處理",
+          "另類資料"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.27978",
+      "title": "A Methodologically Rigorous Benchmark of Linear Regression,RNN, and LSTM for S&P 500 Forecasting:Identifying Sources of Performance Inflation in Financial DeepLearning",
+      "authors": [
+        "Hari Sitaula",
+        "Joseph Opitz"
+      ],
+      "abstract": "This study examines one-day-ahead forecasting of the S&P 500 closing level using a 2006-2025 dataset that includes fundamental price data, macroeconomic indicators, and engineered technical features. We benchmark three model families, namely linear regression, vanilla recurrent neural networks (RNN), and long short-term memory networks (LSTM), within a unified preprocessing and chronological evaluation pipeline. A central contribution of this work is a methodological audit of common practices in the deep-learning-for-stock-prediction literature. We identify three sources of result inflation that frequently appear in published methodologies: wavelet-denoised evaluation targets, the absence of a naive persistence baseline, and best-of-N replicate reporting. We then re-evaluate all model families under a corrected protocol that controls for each. Performance is reported using root mean squared error, mean absolute percentage error, and the Pearson correlation coefficient, averaged across N = 30 independent replicates per configuration. We compare models on accuracy, stability across replicates, and architectural depth sensitivity, using the naive persistence forecast (predicting today's close as tomorrow's close) as a primary baseline against which all candidate models must demonstrate improvement.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-11-20T18:57:15Z",
+      "updated": "2026-11-20T18:57:15Z",
+      "abs_url": "https://arxiv.org/abs/2611.27978",
+      "pdf_url": "https://arxiv.org/pdf/2611.27978v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "stock",
+        "neural network"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "嚴格審視金融深度學習文獻中的效能膨脹來源，提出修正後的基準評測協議。",
+      "summary": {
+        "title_zh": "線性迴歸、RNN與LSTM預測SPX的嚴謹基準測試：識別金融深度學習中績效膨脹的來源",
+        "verdict": "本文審視 SPX 預測的深度學習文獻，指出三大績效膨脹來源，並在修正後的協議下重新評估線性迴歸、RNN 與 LSTM。",
+        "problem": "金融深度學習文獻中常見績效膨脹，需探討小波去噪目標、缺乏單純持續性基準以及最佳化重複報告等問題對預測結果的影響。",
+        "method": "使用 2006 至 2025 年包含基本面、總經與技術指標的 SPX 資料集，在統一的預處理與按時間劃分的評估管道中，基準測試線性迴歸、RNN 與 LSTM，並以 30 次獨立重複的平均結果進行評估。",
+        "findings": "未報告具體績效數字，主要結論為在控制了小波去噪、持續性基準與重複報告偏誤的修正協議下，重新審視了各模型族的準確度、跨重複的穩定性以及對架構深度的敏感度。",
+        "implication": "提醒量化研究員在建立預測模型時，必須加入單純持續性基準並避免不當的資料處理與模型選擇偏誤，以防高估策略 Alpha。",
+        "caveats": "論文未提供具體的財務績效數字（如夏普值或超額報酬），僅提供統計誤差指標。",
+        "practicality": 3,
+        "tags": [
+          "機器學習",
+          "深度學習",
+          "SPX",
+          "時間序列預測",
+          "模型評估"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.19849",
+      "title": "NoLBERT-Calls: Reading Earnings Calls Without Hindsight",
+      "authors": [
+        "Kevin Foley",
+        "Jonathan Hartadi",
+        "Shivesh Prakash",
+        "Hino Wirachapong Suwanphibun",
+        "Swapnil Vatsal"
+      ],
+      "abstract": "Language models are now a standard tool for measuring what managers say on earnings calls, but the encoders behind these measures were usually pretrained on text from the same years a backtest covers. Holding out a test period does not remove that hindsight, because it sits in the features. We adapt NoLBERT, an encoder pretrained only on text published between 1976 and 1995, to earnings calls without letting it read anything dated after 31 December 2023. The calls supply the training signal themselves: every analyst question is followed by management's answer, and the model learns to pick that answer out from the other answers of the same call. We test on every US call from January 2025 to October 2026 (20,323 calls, 254,575 questions) and make every modeling choice on calls from 2024. The adapted model, NoLBERT-Calls-2023, ranks the true answer first for 78.0% of questions (95% interval 77.8-78.2; chance 8.0%), against 26.3% before adaptation. It is 1.0 point ahead of a call-adapted ChronoBERT, 3.4 points ahead of a call-adapted FinBERT, and 18.7 and 19.8 points ahead of the best off-the-shelf retriever and BM25. A year-by-year test over 2013-2026 finds no look-ahead premium: relative to a model adapted only through 2012, the released model does no better on the years it was trained on than on years it never saw. The price of the cutoff is compute: under one shared 150-minute recipe NoLBERT adapts least well of four encoders, and its lead comes from a longer, staged adaptation of about 13 GPU-hours.",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "cs.LG",
+        "q-fin.GN"
+      ],
+      "published": "2026-11-15T07:19:37Z",
+      "updated": "2026-11-15T07:19:37Z",
+      "abs_url": "https://arxiv.org/abs/2611.19849",
+      "pdf_url": "https://arxiv.org/pdf/2611.19849v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "backtest"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出無後見之明的財報電話會議語言模型編碼器，回測嚴謹且資料時間控制完善。",
+      "summary": {
+        "title_zh": "NoLBERT-Calls：在無後見之明下解讀財報電話會議",
+        "verdict": "透過嚴格時間切分的編碼器解讀財報會議問答，消除後見之明偏誤並達到 78.0% 檢索準確率。",
+        "problem": "語言模型的編碼器常因預訓練資料涵蓋回測期間而帶有後見之明偏誤，單純保留測試期並無法消除特徵中的未來資訊。",
+        "method": "採用預訓練資料僅至 1995 年且切分點為 2023 年底的 NoLBERT，透過分析師提問與管理層回答進行微調。測試 2025 年 1 月至 2026 年 10 月的 20,323 場美國財報電話會議。",
+        "findings": "NoLBERT-Calls-2023 將正確答案排在首位的準確率達 78.0%（隨機為 8.0%），超越 FinBERT 與基準檢索模型，跨年度測試未發現超前預知溢價。",
+        "implication": "可安全應用於無資料外洩疑慮的財報文字分析與訊號萃取，前提是必須負擔對應的運算資源。",
+        "caveats": "模型適應過程需要較長的階梯式微調，耗費約 13 小時的 GPU 運算時間。",
+        "practicality": 4,
+        "tags": [
+          "自然語言處理",
+          "財報電話會議",
+          "機器學習",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2512.01565",
+      "title": "Deep FlexQP: Accelerated Nonlinear Programming via Deep Unfolding",
+      "authors": [
+        "Alex Oshin",
+        "Rahul Vodeb Ghosh",
+        "Augustinos D. Saravanos",
+        "Evangelos A. Theodorou"
+      ],
+      "abstract": "We propose FlexQP, an always-feasible convex quadratic programming (QP) solver based on an $\\ell_1$ elastic relaxation of the QP constraints. If the original constraints are feasible, FlexQP provably recovers the optimal solution. If the constraints are infeasible, FlexQP identifies a solution that minimizes the constraint violation while keeping the number of violated constraints sparse. Such infeasibilities arise naturally in sequential quadratic programming (SQP) subproblems due to the linearization of the constraints. We prove the convergence of FlexQP under mild coercivity assumptions, making it robust to both feasible and infeasible QPs. We then apply deep unfolding to learn LSTM-based, dimension-agnostic feedback policies for the algorithm parameters, yielding an accelerated Deep FlexQP. To preserve the exactness guarantees of the relaxation, we propose a normalized training loss that incorporates the Lagrange multipliers. We additionally design a log-scaled loss for PAC-Bayes generalization bounds that yields substantially tighter performance certificates, which we use to construct an accelerated SQP solver with guaranteed QP subproblem performance. Deep FlexQP outperforms state-of-the-art learned QP solvers on a suite of benchmarks including portfolio optimization, classification, and regression problems, and scales to dense QPs with over 10k variables and constraints via fine-tuning. When deployed within SQP, our approach solves nonlinear trajectory optimization problems 4-16x faster than SQP with OSQP while substantially improving success rates. On predictive safety filter problems, Deep FlexQP reduces safety violations by over 70\\% and increases task completion by 43\\% compared to existing methods.",
+      "primary_category": "math.OC",
+      "categories": [
+        "math.OC",
+        "cs.AI"
+      ],
+      "published": "2025-12-01T11:38:45Z",
+      "updated": "2026-03-05T18:54:48Z",
+      "abs_url": "https://arxiv.org/abs/2512.01565",
+      "pdf_url": "https://arxiv.org/pdf/2512.01565v2",
+      "comment": "Accepted to ICLR 2026",
+      "journal_ref": "",
+      "keyword_score": 7,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "獲ICLR 2026接受，提出深度展開加速非線性規劃求解器，在投資組合等任務表現優異。",
+      "summary": {
+        "title_zh": "Deep FlexQP：透過深度展開加速非線性規劃",
+        "verdict": "提出 Deep FlexQP 求解器，結合彈性鬆弛與 LSTM 深度展開，在投資組合等任務中實現加速並提高成功率。",
+        "problem": "傳統二次規劃（QP）求解器在面對不可行約束時會失效，且在序列二次規劃（SQP）的非線性約束線性化過程中經常產生不可行子問題。",
+        "method": "基於 $\\ell_1$ 彈性鬆弛提出 FlexQP，並利用深度展開學習基於 LSTM 的參數回饋策略，適用於投資組合最佳化、分類與迴歸等基準任務。",
+        "findings": "Deep FlexQP 在 SQP 中求解非線性軌跡最佳化問題的速度比使用 OSQP 的 SQP 快 4 到 16 倍，同時顯著提高成功率；在預測安全濾波器問題中，安全違規減少超過 70%，任務完成率提升 43%。",
+        "implication": "可直接應用於需要處理大規模且可能不可行約束的投資組合最佳化或動態控制問題，提升求解速度與穩健性。",
+        "caveats": "雖然能處理超過一萬個變數與約束的密集 QP，但部分大規模應用仍需進行模型微調。",
+        "practicality": 4,
+        "tags": [
+          "二次規劃",
+          "深度展開",
+          "投資組合最佳化",
+          "非線性規劃",
+          "最佳化演算法"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.32638",
+      "title": "Semivariance and Semivolatility in Portfolio Selection: A Unified Framework for Downside-Risk Portfolio Models",
+      "authors": [
+        "Francesco Cesarone",
+        "Massimiliano Corradini",
+        "Nicolò Giunta"
+      ],
+      "abstract": "In this paper, we study downside risk in portfolio selection beyond minimum-risk models, where semivariance and its square root, semivolatility, yield the same portfolio. Downside-risk models are often presented as direct extensions of their variance-based counterparts, although different classes of portfolio problems require different properties of the risk measure. We classify these models by the degree of positive homogeneity of the risk measure in the weights: degree one makes risk contributions add up to the portfolio risk and keeps diversification and reward-to-risk ratios scale invariant. For three thresholds, the portfolio mean, zero and a market-index return, we state a non-degeneracy condition on long-only downside risk under which the risk-parity, most-diversified and Sortino-ratio problems are well posed. Under this condition, the two ratio problems reduce to convex programs, and the differentiability of semivolatility ensures that the risk-budgeting formulation attains the prescribed budgets. We also characterize when below-mean semivolatility is additive. Finally, we provide an out-of-sample analysis on two real-world datasets of total returns, the current constituents of the Dow Jones and Nasdaq-100 indexes. We compare seventeen long-only strategies, covering the minimum-risk, reward-to-risk, risk-parity and most-diversified families, in a rolling-window backtest, and test the differences within each family by block-bootstrap inference.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-11-24T14:00:14Z",
+      "updated": "2026-11-24T14:00:14Z",
+      "abs_url": "https://arxiv.org/abs/2611.32638",
+      "pdf_url": "https://arxiv.org/pdf/2611.32638v1",
+      "comment": "60 pages",
+      "journal_ref": "",
+      "keyword_score": 31,
+      "matched_keywords": [
+        "portfolio selection",
+        "out-of-sample",
+        "backtest"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "下行風險投組模型實證完整，採滾動視窗與拔靴檢定。",
+      "summary": {
+        "title_zh": "投資組合配置中的半變異數與半波動度：下檔風險投資組合模型的統一框架",
+        "verdict": "研究下檔風險投資組合模型並統一框架，證明特定條件下可轉為凸最佳化問題，實測十七種策略。",
+        "problem": "下檔風險模型常被視為變異數模型的直接延伸，但不同類型的投資組合問題需要風險衡量指標具備不同的數學性質。",
+        "method": "研究半變異數與半波動度在投資組合配置中的應用，分析其齊性、凸性與可微性。使用道瓊斯與納斯達克100指數的真實資料進行滾動視窗回測，比較十七種長多策略。",
+        "findings": "推導出長多下檔風險在三種門檻下的非退化條件，使風險平價、最大分散與 Sortino 比率問題轉化為凸程式。實證部分透過區塊拔靴推論比較不同策略，但摘要中未報告具體的報酬與績效數字。",
+        "implication": "此統一框架有助於實務界安全地將下檔風險指標應用於風險平價與最佳化模型，轉為凸最佳化後能確保求解效率。前提是需要確保滿足文中提出的非退化條件。",
+        "caveats": "論文主要聚焦於理論框架與性質分類，回測部分未在內文中直接給出具體的超額報酬或夏普值等量化績效改善幅度。",
+        "practicality": 4,
+        "tags": [
+          "投資組合配置",
+          "下檔風險",
+          "半變異數",
+          "風險平價",
+          "最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.29552",
+      "title": "Gated Payoff-Weighted Net Profit Maximization For Online Portfolio Selection With Transaction Costs",
+      "authors": [
+        "Grace Chengrong Xie",
+        "Alvey Qianli Lin",
+        "Wai Ki Ching"
+      ],
+      "abstract": "In this paper, we study online portfolio selection (OLPS) problems. The net profit maximization (NPM) acting upon Adaptive Online Moving Average (AOLMA), namely the AOLNPM strategy in portfolio selection, trades when forecast gain exceeds the transaction cost. In essence, this method relies heavily on calibrated forecasts. Indeed, we show that AOLMA forecasts overstate the realized relative returns. We therefore design a gate that adjusts how strongly an AOLMA forecast is used; for each asset, it learns the recent mixture proportion assigned to AOLMA from predictive likelihoods against a neutral forecast (no change). The proportion therefore estimates the extent to which the forecast is realized. We then feed the resulting forecast into the NPM portfolio rule, where the gate acts as an asset-specific cost threshold. A payoff-weighted fund combines gated NPM experts with fixed decay factors in proportion to their wealth and needs no learning rate. On nine datasets with a transaction cost rate of 0.1%, our method produces 5.9 times the wealth of AOLNPM in geometric mean and sits above AOLNPM on every dataset, with its preponderance growing with the cost rate.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "published": "2026-11-22T15:30:01Z",
+      "updated": "2026-11-22T15:30:01Z",
+      "abs_url": "https://arxiv.org/abs/2611.29552",
+      "pdf_url": "https://arxiv.org/pdf/2611.29552v1",
+      "comment": "16 pages, 1 figure, 7 tables",
+      "journal_ref": "",
+      "keyword_score": 31,
+      "matched_keywords": [
+        "transaction cost",
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出具備成本閘門的線上投資組合選擇策略，多資料集實證完整。",
+      "summary": {
+        "title_zh": "考慮交易成本的線上投資組合選擇之閘控報酬加權淨利最大化",
+        "verdict": "提出結合預測校準與閘控機制的線上投資組合策略，在九個資料集上顯著超越傳統淨利最大化方法。",
+        "problem": "傳統的適應性線上移動平均淨利最大化策略過度高估實際相對報酬，且高度依賴校準良好的預測。因此需要在考慮交易成本的情況下，動態調整預測強度的使用。",
+        "method": "設計一組閘控機制來調整預測強度，透過預測概似函數與中立預測比較來學習資產的混合比例，並輸入至淨利最大化規則中。使用九個資料集進行實證，交易成本率設定為0.1%。",
+        "findings": "在九個資料集中，本方法產生的幾何平均財富達到 AOLNPM 策略的 5.9 倍，在每一個資料集上都表現較佳，且其優勢隨著交易成本率的提高而增加。",
+        "implication": "此方法能有效降低交易成本對線上投資組合選擇的負面影響，適合直接應用於高交易成本的資產配置環境。",
+        "caveats": "策略表現依賴於閘控機制對預測實現程度的準確估計，若市場結構劇烈突變可能影響預測混合比例的穩定性。",
+        "practicality": 4,
+        "tags": [
+          "線上投資組合",
+          "交易成本",
+          "資產配置",
+          "報酬加權"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.21330",
+      "title": "FinRL-X: An AI-Native Modular Infrastructure for Quantitative Trading",
+      "authors": [
+        "Hongyang Yang",
+        "Boyu Zhang",
+        "Yang She",
+        "Xinyu Liao",
+        "Xiaoli Zhang"
+      ],
+      "abstract": "We present FinRL-X, a modular and deployment-consistent trading architecture that unifies data processing, strategy construction, backtesting, and broker execution under a weight-centric interface. While existing open-source platforms are often backtesting- or model-centric, they rarely provide system-level consistency between research evaluation and live deployment. FinRL-X addresses this gap through a composable strategy pipeline that integrates stock selection, portfolio allocation, timing, and portfolio-level risk overlays within a unified protocol. The framework supports both rule-based and AI-driven components, including reinforcement learning allocators and LLM-based sentiment signals, without altering downstream execution semantics. FinRL-X provides an extensible foundation for reproducible, end-to-end quantitative trading research and deployment. The official FinRL-X implementation is available at https://github.com/AI4Finance-Foundation/FinRL-Trading.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG",
+        "q-fin.CP"
+      ],
+      "published": "2026-03-22T17:13:10Z",
+      "updated": "2026-03-22T17:13:10Z",
+      "abs_url": "https://arxiv.org/abs/2603.21330",
+      "pdf_url": "https://arxiv.org/pdf/2603.21330v1",
+      "comment": "Accepted at the DMO-FinTech Workshop (PAKDD 2026)",
+      "journal_ref": "",
+      "keyword_score": 31,
+      "matched_keywords": [
+        "reinforcement learning",
+        "backtesting",
+        "llm",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance_reason": "提出結合研究評估與實盤部署的模組化量化交易基礎架構，具備工程價值。",
+      "summary": {
+        "title_zh": "FinRL-X：用於量化交易的 AI 原生模組化基礎設施",
+        "verdict": "提出名為 FinRL-X 的模組化架構，統一研究評估與實盤執行的系統一致性。",
+        "problem": "現有開源平台多以回測或模型為中心，缺乏研究評估與實盤部署之間系統層級的一致性。",
+        "method": "採用以權重為中心的介面，透過可組合的策略管線整合資料處理、選股、資產配置、時機掌握與風險覆蓋，支援強化學習與 LLM 情感訊號。資料頻率未明，樣本期間未報告。",
+        "findings": "未報告具體績效數字。成功建立一個支援規則式與 AI 驅動組件、且不改變下游執行語意的端對端量化交易架構。",
+        "implication": "有助於減少回測與實盤之間的差距，適合需要快速將研究模型部署至真實交易環境的團隊。",
+        "caveats": "論文僅提出系統架構與設計理念，未提供真實資料的績效實證。",
+        "practicality": 3,
+        "tags": [
+          "量化交易",
+          "基礎設施",
+          "強化學習",
+          "LLM",
+          "回測系統"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.24031",
+      "title": "Volatility Surface Reconstruction using Deep Learning under No-Arbitrage Constraints",
+      "authors": [
+        "Pablo Rodriguez Manzi"
+      ],
+      "abstract": "We study the reconstruction of implied volatility surfaces from sparse and noisy option quotes using deep learning models under no-arbitrage constraints. We compare multiple neural architectures, including multilayer perceptrons, convolutional networks, U-Nets, variational autoencoders, and Transformer-based models against classical SVI parameterizations on option market data. Results show that Transformer and U-Net architectures achieve strong reconstruction accuracy, particularly under sparse observation regimes, while soft arbitrage penalties significantly reduce arbitrage violations with moderate impact on reconstruction error. We further analyze the trade-off between accuracy and arbitrage consistency across architectures and regularization strengths.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "cs.LG"
+      ],
+      "published": "2026-05-20T18:39:20Z",
+      "updated": "2026-05-20T18:39:20Z",
+      "abs_url": "https://arxiv.org/abs/2605.24031",
+      "pdf_url": "https://arxiv.org/pdf/2605.24031v1",
+      "comment": "MSc thesis, Universidad de Buenos Aires, 2026. 94 pages, 27 figures",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "transformer",
+        "deep learning",
+        "regime",
+        "implied volatility"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "無套利限制下的隱含波動度表面重建，實證完整。",
+      "summary": {
+        "title_zh": "在無套利約束下使用深度學習進行波動率曲面重建",
+        "verdict": "利用 Transformer 與 U-Net 結合無套利懲罰項重建隱含波動率曲面，能在稀疏資料下維持高精度。",
+        "problem": "如何從稀疏且帶有雜訊的選擇權報價中重建隱含波動率曲面，同時避免違反無套利條件。",
+        "method": "比較多層感知機、卷積神經網路、U-Net、變分自編碼器以及 Transformer 等模型對比傳統 SVI 參數化方法，使用選擇權市場資料。",
+        "findings": "Transformer 與 U-Net 架構在稀疏觀測下達到極佳的重建準確度，而軟性套利懲罰能顯著減少套利違規，且對重建誤差的影響有限。具體績效數字未在摘要中報告。",
+        "implication": "可用於選擇權定價與風險管理的波動率曲面建模，加入懲罰項能確保產出的曲面符合無套利原則。",
+        "caveats": "模型在準確度與無套利一致性之間的取捨仍受正規化強度的影響。",
+        "practicality": 4,
+        "tags": [
+          "深度學習",
+          "選擇權",
+          "波動率曲面",
+          "無套利"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
