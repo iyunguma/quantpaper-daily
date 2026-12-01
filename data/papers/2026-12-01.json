@@ -1,0 +1,508 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:53:58+08:00",
+  "scanned": 2529,
+  "eligible": 2088,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2611.41622",
+      "title": "The Pairing Bias: Pricing and Liquidity Distortions in Graph-Structured Markets",
+      "authors": [
+        "Weilin Li",
+        "Jiahua Xu"
+      ],
+      "abstract": "Unlike stock markets, where every asset is quoted in the local currency, on-chain AMM markets are graph-structured. A token can be paired with any other token, and its USD price is derived through intermediate tokens (its hubs, such as ETH). Market-data platforms and traders still rely on standard metrics such as market cap, which ignore how tokens are paired and thus distort measured value and risk. We call this distortion the pairing bias, which takes three forms. (1) Risk import: a token imports its hub's volatility. (2) Exit sharing: tokens that share a hub compete for its liquidity when sold. (3) Value backflow: buying a token raises its hub's price. Issuers and platforms, who choose the pairings, can exploit these biases. We quantify the pairing bias on Ethereum, Base and BSC. On Ethereum, 76.3% of float market cap outside ETH, BTC and stablecoins is priced through a non-USD hub, and ETH's price accounts for 77.1% of the daily variation in the market cap of ETH-paired tokens. When a hub's holders sell alongside its paired tokens, shared exits cut the tokens' proceeds by up to a further 44.3%. On two platform hubs priced on chain, purchases of their paired tokens came with rises in the hubs' prices. We propose topology-aware valuation, which bounds realizable value and reports hub exposures.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "q-fin.PR"
+      ],
+      "published": "2026-11-30T16:55:52Z",
+      "updated": "2026-11-30T16:55:52Z",
+      "abs_url": "https://arxiv.org/abs/2611.41622",
+      "pdf_url": "https://arxiv.org/pdf/2611.41622v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 27,
+      "matched_keywords": [
+        "liquidity",
+        "stock"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "量化 AMM 圖形結構市場的定價與流動性扭曲，實證扎實。",
+      "summary": {
+        "title_zh": "配對偏誤：圖結構市場中的定價與流動性扭曲",
+        "verdict": "揭露鏈上AMM圖結構市場的配對偏誤，證明網路拓撲會扭曲資產定價與流動性風險。",
+        "problem": "鏈上AMM市場呈圖結構，代幣透過中介樞紐定價，傳統指標忽略配對方式導致價值與風險被嚴重扭曲。",
+        "method": "量化分析Ethereum、Base與BSC鏈上市場，探討風險輸入、流動性共用與價值回流三種配對偏誤。",
+        "findings": "在Ethereum上，扣除主流幣後76.3%的流通市值透過非USD樞紐定價，且ETH價格解釋了77.1%配對代幣市值的日變異；共享出口使代幣變現金額額外減少高達44.3%。",
+        "implication": "鏈上交易者與發行方必須採用具備網路拓撲意識的估值模型，精確評估真實可實現價值與樞紐曝險。",
+        "caveats": "本文主要量化並揭示市場結構偏誤，尚未提出完整的套利或避險實戰策略。",
+        "practicality": 3,
+        "tags": [
+          "自動造市商",
+          "流動性風險",
+          "圖結構市場",
+          "鏈上資料",
+          "DeFi定價"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.41189",
+      "title": "Anchored Identification of Market Regimes for Dynamic Asset Allocation",
+      "authors": [
+        "Antoine Allain",
+        "Florian Kogelbauer"
+      ],
+      "abstract": "A portfolio manager who allocates assets depending on market regimes needs the regimes to retain their economic meaning when the underlying model is re-estimated. We develop a semi-supervised procedure that uses economic templates and fourteen historical months selected as clear examples of crisis, inflation, expansion, or fragile market conditions to guide the identification of these regimes. Using twelve monthly macro-financial indicators from 1971 to 2026, we evaluate the procedure in Gaussian and Student-$t$ mixture models and hidden Markov models, with Hungarian matching and constrained expectation-maximization as benchmarks. From January 1990 through April 2026, the same three-asset allocation rule applied to the Student-$t$ hidden Markov model produced annualized sample Sharpe ratios of 1.19 under anchored identification, 0.98 under Hungarian matching, and 0.83 under constrained EM. The anchored strategy compounded at 9.16\\% per year with a maximum drawdown of 17.08\\%, compared with 7.01\\% growth and a 33.15\\% drawdown for equal weighting of the same three assets. Buy-and-hold US equities earned more, at 11.07\\% per year, and experienced a maximum drawdown of 50.95\\%.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-11-30T13:42:57Z",
+      "updated": "2026-11-30T13:42:57Z",
+      "abs_url": "https://arxiv.org/abs/2611.41189",
+      "pdf_url": "https://arxiv.org/pdf/2611.41189v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 33,
+      "matched_keywords": [
+        "sharpe ratio",
+        "drawdown",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "36年樣本外、完整總體經濟指標實證，績效與回撤清楚。",
+      "summary": {
+        "title_zh": "利用錨定識別市場體制以進行動態資產配置",
+        "verdict": "提出半監督式體制識別方法，確保動態配置時經濟意義穩定，顯著提升夏普值並降低最大回檔。",
+        "problem": "資產管理者在依市場體制進行資產配置時，模型重新估計常導致體制失去原本的經濟意義。本研究旨在解決此體制不穩定問題。",
+        "method": "使用經濟模板與 14 個歷史月份作為危機、通膨、擴張或脆弱市場的範例，結合 1971 至 2026 年的 12 個月度總體金融指標，於高斯與 Student-t 混合模型及隱藏馬可夫模型進行評估。",
+        "findings": "在 1990 年 1 月至 2026 年 4 月期間，應用於 Student-t 隱藏馬可夫模型的錨定識別策略實現了 1.19 的年化樣本夏普值，複利年化報酬率為 9.16%，最大回檔為 17.08%，優於基準表現。",
+        "implication": "此方法能維持體制的經濟直覺，適合用於動態資產配置以改善風險調整後報酬。實施前需定義清楚的歷史經濟模板。",
+        "caveats": "歷史樣本與經濟模板的選擇可能帶入主觀偏差。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "體制轉換",
+          "隱藏馬可夫模型",
+          "總體經濟指標"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.41626",
+      "title": "A Portfolio Underwriting AMM for Tail Liquidity in Rare-Event Prediction Markets",
+      "authors": [
+        "Weilin Li",
+        "Stefanos Chaliasos",
+        "Jiahua Xu"
+      ],
+      "abstract": "Prediction market prices are read as probability forecasts, but for rare events they are expensive to back: selling a claim on a low-probability outcome locks nearly its full payout as collateral, so block-sized depth is scarce. Pooling the capital alone does not solve this: a price-bounded, never-default provider serves at most $O(K)$ claims per reserve $K$. To lift this ceiling, we introduce puAMM, an AMM that sells rare-event claims on $n$ markets and underwrites their aggregate liability with one shared reserve, given a joint distribution of outcomes. Two CVaR protections define the mechanism: premiums must cover the average payout over the worst $σ_2$-fraction of outcomes, and premiums plus reserve must cover it over the rarer $σ_1$-fraction, while traders bear a proportional haircut with probability at most $σ_1$. It is provably the frontier of the two protections, and it certifies $Ω(\\sqrt{n})K$ notional per reserve $K$ across $n$ independent rare-event markets, with markup vanishing as $n$ grows. Numerical experiments show that at $(n,p)=(100,0.02)$ one reserve dollar backs 55.34 dollars of claims, 54.2 times the full-collateral ceiling, and that leverage tracks how rarely rare events coincide, not merely how rare they are. On Polymarket order books outside the most liquid quartile, where 10K shares cost 6.6 times the mid, puAMM is the cheaper or only venue in 64% of markets at 10K shares and in nearly every market at 100K. A replay on 907 rare-event markets is consistent with independence and shows no insolvency.",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "cs.CR",
+        "q-fin.RM",
+        "q-fin.TR"
+      ],
+      "published": "2026-11-30T16:57:59Z",
+      "updated": "2026-11-30T16:57:59Z",
+      "abs_url": "https://arxiv.org/abs/2611.41626",
+      "pdf_url": "https://arxiv.org/pdf/2611.41626v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "order book",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出罕見事件預測市場的 AMM 機制，結合理論與真實市場回放。",
+      "summary": {
+        "title_zh": "針對罕見事件預測市場尾部流動性的組合承保自動造市商",
+        "verdict": "提出 puAMM 透過共用準備金與 CVaR 機制，大幅提升罕見事件預測市場的資本效率。",
+        "problem": "罕見事件預測市場因需全額抵押低機率索賠導致流動性稀缺，單一準備金的資金效率受限。",
+        "method": "提出 puAMM 自動造市商，結合多個市場的聯合分佈與兩道 CVaR 防護進行共同承保，並使用 Polymarket 的 907 個罕見事件市場進行歷史回測。",
+        "findings": "在參數 (n,p)=(100,0.02) 下，一美元準備金可支撐 55.34 美元的索賠，為全額抵押上限的 54.2 倍；回測 907 個罕見事件市場顯示無破產情形。",
+        "implication": "能有效提升去中心化預測市場中低機率事件的造市流動性與資本效率，適合協議開發與建構。",
+        "caveats": "機制高度依賴罕見事件的獨立性假設，若事件發生相關性被低估將影響風險承受能力。",
+        "practicality": 4,
+        "tags": [
+          "自動造市商",
+          "預測市場",
+          "尾部風險",
+          "資本效率",
+          "CVaR"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.39297",
+      "title": "QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks",
+      "authors": [
+        "Jimmy Chan",
+        "Kevin Lee"
+      ],
+      "abstract": "Portfolio backtests turn model decisions into returns through assumptions about trading, cash income, and costs. We examine how these assumptions shape model comparisons while using the same prices and portfolio decisions in each accounting comparison. QuantCortex separates portfolio construction from execution and valuation. Under baseline accounting, new holdings begin earning returns after execution. We study a fund rotation strategy and compare gradient boosting with simple trading rules across sector and country funds. Both studies revisit market histories available during development. Crediting a new allocation with returns from before execution can improve or worsen apparent performance and reverse strategy rankings. Cash income, trading costs, and the model seed also influence the comparisons. The rotation strategy's arithmetic decomposition traces its shortfall in mean return relative to cash to allocation and trading costs that outweigh positive contributions from passive exposure and exposure timing. Resampling consecutive dates together gives pointwise intervals for accounting effects, conditional on each study's models, portfolio decisions, and seeds. Interpreting a model's performance begins with the rules that translate its decisions into holdings and returns.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.PM",
+        "q-fin.ST"
+      ],
+      "published": "2026-11-29T03:55:56Z",
+      "updated": "2026-11-29T03:55:56Z",
+      "abs_url": "https://arxiv.org/abs/2611.39297",
+      "pdf_url": "https://arxiv.org/pdf/2611.39297v1",
+      "comment": "Accepted at NeurIPS 2026 TAE (Trust-AI-Eval): Can We Trust AI Evaluation? Workshop. Available at: https://github.com/magnaprog/quantcortex",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "backtest",
+        "gradient boosting"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討會計假設對模型比較的影響，已獲 NeurIPS 接受，極具參考價值。",
+      "summary": {
+        "title_zh": "QuantCortex：以評估合約與可執行檢查稽核金融機器學習回測",
+        "verdict": "回測會計假設會逆轉策略排名，QuantCortex 分離投資組合與執行以稽核回測。",
+        "problem": "投資組合回測中的交易、現金收入與成本假設會嚴重影響模型比較結果。本研究探討這些會計假設如何扭曲模型表現與策略排名。",
+        "method": "利用 QuantCortex 分離投資組合建構、執行與評價，研究基金輪動策略，並在產業與國家基金中比較梯度提升樹與簡單交易規則。",
+        "findings": "未報告具體績效數字。研究發現提前將新配置計入執行前回報會扭曲甚至逆轉策略排名，現金收入、交易成本與模型亂數種子亦會影響比較。",
+        "implication": "實際交易前必須嚴格檢驗將模型決策轉換為持倉與回報的會計規則。適用於需要稽核回測系統與成本假設的量化團隊。",
+        "caveats": "研究所提出的會計影響點狀區間高度依賴特定研究中的模型、投資組合決策與亂數種子。",
+        "practicality": 4,
+        "tags": [
+          "機器學習",
+          "回測",
+          "量化交易",
+          "投資組合",
+          "模型驗證"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.38974",
+      "title": "Conditional Extreme Market Risk Forecasting from Intraday Return Curves",
+      "authors": [
+        "Mohamed Chaouch",
+        "Amina Angelika Bouchentouf"
+      ],
+      "abstract": "We develop a semiparametric framework for forecasting extreme conditional Value-at-Risk (VaR) and Expected Shortfall (ES) using intraday return curves rather than daily summary statistics. Under a functional location-scale model, the conditional mean and volatility of next-day returns are estimated by local linear regression, while extreme tail risk is estimated through the Hill estimator and Weissman extrapolation applied to standardized residuals. We establish consistency and asymptotic normality under stationary, ergodic functional processes and show that location and scale estimation is asymptotically negligible relative to the extreme-value step. Monte Carlo experiments confirm that the feasible estimator approaches its oracle counterpart as probability levels become more extreme and tails become heavier, whereas operator estimation remains a significant source of error at moderate levels. A decade-long out-of-sample application to the iShares S&P 500 Value ETF using one-minute bid-ask data shows that the functional model achieves the most accurate unconditional coverage among five competing specifications at the 99.5% level. During market stress, it is the only model passing both conditional coverage and dynamic quantile tests. Its advantage thus lies in the timing rather than the average magnitude of extreme forecasts: GARCH-EVT achieves a lower average joint VaR-ES loss, while the functional model remains conservative in calm markets. These findings highlight the ability of intraday price curves to improve tail-risk forecast dynamics during stress episodes and motivate hybrid specifications combining parametric volatility filters with functional high-frequency information.",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "published": "2026-11-28T16:51:26Z",
+      "updated": "2026-11-28T16:51:26Z",
+      "abs_url": "https://arxiv.org/abs/2611.38974",
+      "pdf_url": "https://arxiv.org/pdf/2611.38974v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "high-frequency",
+        "out-of-sample"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用高頻盤中曲線預測極端風險，十年樣本外實證與壓力測試完整。",
+      "summary": {
+        "title_zh": "從日內報酬曲線進行條件極端市場風險預測",
+        "verdict": "結合日內報酬曲線與極值理論預測極端風險，在壓力期間表現優異但平時較保守。",
+        "problem": "現有方法多使用每日彙總統計量，無法充分捕捉高頻資訊中的尾部風險動態。本研究旨在改善極端條件 VaR 與 ES 的預測能力。",
+        "method": "採用半參數函數位置規模模型、區域線性迴歸與極值理論方法，使用 iShares S&P 500 Value ETF 的一分鐘買賣價差資料進行十年樣本外測試。",
+        "findings": "在 99.5% 水準下達成最準確的無條件覆蓋率，且在市場壓力期間是唯一通過條件覆蓋與動態分量檢定的模型。不過 GARCH-EVT 取得較低的平均聯合損失，函數模型在平靜市場中則顯得保守。",
+        "implication": "此方法能提升極端壓力下的風險控管能力，未來可嘗試結合參數型波動度濾波器與高頻函數資訊開發混合模型。",
+        "caveats": "函數模型在平靜市場中過於保守，且在適度極端水準下算子估計仍是顯著的誤差來源。",
+        "practicality": 4,
+        "tags": [
+          "極端風險",
+          "高頻資料",
+          "風險管理",
+          "計量經濟"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.41813",
+      "title": "NoLBERT Calls It: What Managers Will Say, and When the Market Knows It",
+      "authors": [
+        "Kevin Foley",
+        "Jonathan Hartadi",
+        "Shivesh Prakash",
+        "Hino Wirachapong Suwanphibun",
+        "Swapnil Vatsal"
+      ],
+      "abstract": "Kalshi sells contracts that pay a dollar if a company's executives say a given word on their next earnings call. We show that a language model with no view of the future can forecast these words, and that a week before the call it knows something the market does not. NoLBERT-Mentions reads a firm's two previous calls through NoLBERT-Calls, an encoder pretrained on text from 1976 to 1995 and adapted to calls up to 2023, and adds the word's mention history. On 70,231 contracts from 2025-26 calls it improves on a history-only model by 2.7% in Brier score, level with encoders pretrained on modern financial and web text. Added to the Kalshi price a week before the call, it cuts the price's Brier score by 2.3%; the price then moves a third of the way toward the model, as far as the outcomes justify, and has caught up by the hour of the call. Trading on the disagreement earns +5.4 cents per contract after fees on later calls (t = 3.7), against +0.3 cents for the same rule on the price alone. Backtests on the years an encoder has read flatter FinBERT-Calls 5.5 times as much as NoLBERT-Calls.",
+      "primary_category": "q-fin.GN",
+      "categories": [
+        "q-fin.GN",
+        "cs.CL",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "published": "2026-11-30T18:25:55Z",
+      "updated": "2026-11-30T18:25:55Z",
+      "abs_url": "https://arxiv.org/abs/2611.41813",
+      "pdf_url": "https://arxiv.org/pdf/2611.41813v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "backtest"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合語言模型與預測市場預測財報用語，實證完整且具交易獲利。",
+      "summary": {
+        "title_zh": "NoLBERT 預測法說會：經理人會說什麼以及市場何時知曉",
+        "verdict": "利用語言模型預測企業法說會用詞，在預測 Kalshi 事件合約上擊敗市場價格並賺取超額報酬。",
+        "problem": "預測企業在下一次法說會中是否會提及特定字詞，並探討市場價格是否未能完全反應這些資訊。",
+        "method": "使用名為 NoLBERT-Calls 的編碼器模型結合歷史提及紀錄，針對 2025 至 2026 年間 70,231 筆 Kalshi 合約進行預測。",
+        "findings": "在 Brier 分數上較歷史基準模型改善 2.7%，並使賽前一週的市場價格 Brier 分數降低 2.3%。扣除費用後，根據模型與市場分歧進行交易每張合約可賺取 +5.4 美分（t = 3.7）。",
+        "implication": "可用於預測財報電話會議中的特定用詞事件，並在法說會前夕透過與預測價格的差異進行套利。",
+        "caveats": "模型效能依賴歷史資料的訓練與語料品質，且受限於特定事件合約的流動性。",
+        "practicality": 4,
+        "tags": [
+          "自然語言處理",
+          "事件合約",
+          "預測模型",
+          "另類資料",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.14325",
+      "title": "Point-in-Time Encoders for Earnings Calls",
+      "authors": [
+        "Alessio Brini"
+      ],
+      "abstract": "Text encoders turn earnings calls into vectors for search, for language models that answer from retrieved passages, and for forecasting models. A live retriever can use an encoder trained once on all available text, as finance retrievers are, but a backtest needs an encoder that read no text written after the date of each vector. To address this look-ahead bias, from 412,248 calls we train vintages under four pretraining recipes, with yearly cutoffs from 2010 to 2024, and each vintage reads only text dated on or before its cutoff. We then fine-tune each vintage on the question-answer pairs of the calls themselves. The vintages we train on calls alone, with 33.8M parameters, retrieve answers on held-out calls better than the general retrievers we tested in every test quarter. Their vectors also raise by about half the rank correlation between next-day returns and forecasts built from past returns and firm size. When each vintage continues the previous one, a later vintage retrieves better on earlier quarters than the vintage available at the time, and a point-in-time language model that answers from the passages the later vintage retrieves inherits the gain. The 2024 vintage of our families also forecasts earnings surprises better, although the interval of this gain includes zero on calls that no vintage read. It forecasts returns no better, so point-in-time vintages matter most for retrieval and little for forecasts of returns.",
+      "primary_category": "cs.CL",
+      "categories": [
+        "cs.CL",
+        "cs.IR",
+        "q-fin.ST"
+      ],
+      "published": "2026-11-10T16:49:15Z",
+      "updated": "2026-11-20T16:02:23Z",
+      "abs_url": "https://arxiv.org/abs/2611.14325",
+      "pdf_url": "https://arxiv.org/pdf/2611.14325v2",
+      "comment": "10 pages, 3 figures, 7 tables. Accepted at the 3rd IEEE International Workshop on Large Language Models for Finance, IEEE BigData 2026. Code: https://github.com/Alessiobrini/point-in-time-encoders-for-earnings-calls",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "backtest"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "獲IEEE BigData 2026接受，探討財報電話會議的時間點編碼器與無前視偏誤檢驗。",
+      "summary": {
+        "title_zh": "財報電話會議的時間點編碼器",
+        "verdict": "建構具備時間點特性的財報電話會議編碼器，能有效消除回測時的未來資訊洩漏偏差。",
+        "problem": "金融檢索模型在回測時常因使用包含未來文本的編碼器而產生未來資訊偏差。本研究旨在解決此問題。",
+        "method": "使用 412,248 筆財報電話會議資料，在 2010 至 2024 年間每年設置時間截點來訓練不同版本的編碼器，並針對問答對進行微調。",
+        "findings": "僅使用財報會議訓練、具 3,380 萬參數的各個版本編碼器，在所有測試季度的保留電話會議中，其檢索答案表現均優於一般檢索器。其向量亦使次日報酬與過去報酬及公司規模預測值之間的等級相關性提升約一半。",
+        "implication": "在進行回測與檢索增強生成時，使用時間點編碼器可避免未來資訊偏差並提升檢索品質。然而，它對報酬預測的幫助有限。",
+        "caveats": "在未被任何版本讀過的電話會議上，預測盈餘驚喜的改善幅度其區間包含零。",
+        "practicality": 4,
+        "tags": [
+          "自然語言處理",
+          "財報電話會議",
+          "資訊檢索",
+          "回測偏差"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.25369",
+      "title": "Forecasting Global Equity Volatility: Econometric Anchoring and Cross-Market Attention",
+      "authors": [
+        "Xinlin Zhao",
+        "Haotian Qiao"
+      ],
+      "abstract": "International volatility forecasting requires models to combine persistent local dynamics with information observed across different trading calendars. We propose PGA-Trans-HAR, an attention model that learns a bounded correction to a frozen heterogeneous autoregressive (HAR) forecast. A rolling predictive-connectedness graph guides spatial attention, while source masks accommodate market closures on the union calendar. We evaluate daily range-based volatility for eight equity indices from March 2013 to September 2026 at leads of 1, 5, and 22 union-calendar dates. Among seven primary forecasting models, PGA-Trans-HAR achieves the lowest equal-market average MSE at the 1- and 22-date leads and the lowest average QLIKE at all three leads. Its MSE reductions relative to HAR are 1.70% and 1.13% at the two endpoints. At the 1-date lead, the standard deviation of MSE across five fitted seeds is 0.00057, compared with 0.01260 for DCRNN-HAR and 0.03727 for GNN-HAR. The model is retained in 47 of 48 market-horizon MSE cells in the 90% Model Confidence Sets across two evaluation panels. Under historical-tail calibration, joint VaR/ES scores improve on HAR at the 1- and 5-date leads. A common intraday exposure rule yields annual CER gains of 7.89 to 9.28 basis points relative to HAR across the specified cost scenarios. These results support bounded correction of a local econometric forecast as a design for accurate and stable cross-market volatility prediction.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE"
+      ],
+      "published": "2026-08-26T04:41:50Z",
+      "updated": "2026-10-23T04:56:50Z",
+      "abs_url": "https://arxiv.org/abs/2608.25369",
+      "pdf_url": "https://arxiv.org/pdf/2608.25369v3",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "volatility forecasting"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合計量經濟錨定與跨市場注意力機制預測全球股權波動度，實證扎實。",
+      "summary": {
+        "title_zh": "預測全球股票波動率：計量經濟錨定與跨市場注意力機制",
+        "verdict": "提出 PGA-Trans-HAR 模型結合計量經濟預測與跨市場注意力，在多個預測期展現出最低的平均 QLIKE 與穩定的誤差表現。",
+        "problem": "國際波動率預測需要將具持續性的在地動態與跨不同交易日曆觀察到的資訊相結合，但傳統模型難以妥善處理市場休市與跨市場關聯。",
+        "method": "使用 PGA-Trans-HAR 注意力模型對凍結的異質自迴歸（HAR）預測學習有界修正。研究評估八個股票指數從 2013 年 3 月到 2026 年 9 月的每日區間型波動率，預測期為 1、5 及 22 個聯合日曆日。",
+        "findings": "PGA-Trans-HAR 在 1 日與 22 日預測期的均方誤差（MSE）降幅分別為 1.70% 與 1.13%，並在所有預測期取得最低的平均 QLIKE。在 1 日預測期下，五次擬合種子的 MSE 標準差為 0.00057，優於其他圖神經網路基準，且在 90% 模型信心集中有 47 個（共 48 個）市場-預測期格子被保留。",
+        "implication": "透過結合計量經濟預測與空間注意力的有界修正設計，能有效提升跨市場波動率預測的準確度與穩定性。套用至歷史尾部校準與特定成本情境下，能帶來每年 7.89 到 9.28 個基點的確定性等價報酬（CER）增益。",
+        "caveats": "模型效能依賴於凍結的在地計量經濟預測基準與滾動預測連通性圖的建構品質。",
+        "practicality": 4,
+        "tags": [
+          "波動率預測",
+          "注意力機制",
+          "計量經濟學",
+          "跨市場分析"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.41833",
+      "title": "Two Faces of Financial Chaos",
+      "authors": [
+        "Masoud Ataei",
+        "Shengyuan Chen",
+        "Zijiang Yang",
+        "Sepideh Forouzi"
+      ],
+      "abstract": "The VIX measures the implied volatility of a stock index, and it is silent when stocks move apart while the index stays calm. The financial chaos index (FCIX) measures the realized disagreement among the returns of all pairs of stocks, and this paper studies what the FCIX records that the VIX does not. The closed form of the FCIX equals the average pairwise disagreement of returns, and its exact relation to the tensor index, its sampling error and its sensitivity to the collapse of a single stock are derived. An exact accounting splits the monthly FCIX into implied index variance, a wedge between realized and implied market variance, the realized co-movement of stocks and a form term. For the 1,000 largest U.S.\\ stocks over 1990--2025, implied variance accounts for 42\\% of the variance of excess chaos. Between a third and a half of the high-chaos episodes are led by dispersion and not by the VIX, and such episodes occur throughout the sample. They arise from falling co-movement, from market turmoil beyond what index options price and, in one case, from the collapse of a single stock. Months in which the news concentrates on few themes have higher implied variance and higher realized co-movement but no more dispersion, and lagged news has no robust predictive content. A regime-switching model with exponential bursts describes the eras of market chaos, and its density-forecast gains over Gaussian benchmarks stem mostly from the fat tail revealed by March 2020.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "econ.EM",
+        "physics.soc-ph",
+        "stat.AP"
+      ],
+      "published": "2026-11-30T18:33:21Z",
+      "updated": "2026-11-30T18:33:21Z",
+      "abs_url": "https://arxiv.org/abs/2611.41833",
+      "pdf_url": "https://arxiv.org/pdf/2611.41833v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 23,
+      "matched_keywords": [
+        "regime",
+        "implied volatility",
+        "stock"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出金融混亂指數，以長達35年真實市場資料進行嚴謹會計分解。",
+      "summary": {
+        "title_zh": "金融混沌的兩面",
+        "verdict": "提出金融混沌指數（FCIX）捕捉個股分歧，發現高混沌時期常由個股離散而非 VIX 驅動。",
+        "problem": "VIX 僅衡量指數隱含波動率，當個股分歧而指數平靜時無法捕捉，本研究旨在探討金融混沌指數（FCIX）所記錄而 VIX 未能捕捉的資訊。",
+        "method": "使用美國前 1,000 大股票從 1990 年到 2025 年的資料，透過數學推導將 FCIX 進行會計分解，並以體制轉換模型分析市場混沌時期。",
+        "findings": "隱含變異數佔超額混沌變異數的 42%。在三分之一到一半的高混沌事件中，主導因素是離散而非 VIX，這些事件源於共同變動下降以及超越指數選擇權訂價的市場動盪。",
+        "implication": "交易員可利用 FCIX 捕捉傳統 VIX 無法反映的個股分歧與尾部風險，作為衡量市場動盪的互補指標。",
+        "caveats": "落後新聞對預測未來混沌沒有顯著的預測能力。",
+        "practicality": 3,
+        "tags": [
+          "市場微結構",
+          "波動率",
+          "風險管理",
+          "體制轉換"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.41377",
+      "title": "When the Peg Breaks: Modeling and Measuring Stablecoin Depeg Losses across DeFi",
+      "authors": [
+        "Weilin Li",
+        "Jiahua Xu"
+      ],
+      "abstract": "Stablecoins and pegged coins are integrated deep into DeFi: pledged as collateral in lending markets, paired on AMMs, reached through vaults that lend to those markets, and held in the reserves of other coins. When such a coin loses its peg, these connections carry the loss to parties who never held it, and make it larger. Prior studies of depegs trace the coin's price, its holders' flows and causes. We give, to our knowledge, the first systematic study of how DeFi integration spreads and enlarges the losses of a depeg: we model the places a coin reaches as a graph of DeFi protocols, and derive for each kind of connection who loses and how much. The largest term arises in lending markets that fix the coin's oracle price at par: anyone can buy the coin cheaply, borrow real assets against it and never repay, leaving the loss with the lenders (oracle arbitrage). Empirically, we studied the depeg events over the last three years. 34 stablecoins and pegged tokens over USD 10M market cap depegged. In 15 depeg events, lending markets kept pricing the coin above the market, and these events caused a total loss of USD 686.8M: 66% fell on lenders who never held the coin, 27% on holders, 5% on borrowers and 2% on AMM liquidity providers. Every term of the bound is public chain state, so a coin's worst case can be computed before its depeg. Among the 30 largest of the pegged coins listed in lending markets, a fall to half of par would result in a loss from USD 291.2M (mETH) to USD 52.83B (USDT), and would cost the coin's lenders up to USD 1.05B (wstETH).",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "q-fin.RM"
+      ],
+      "published": "2026-11-30T15:17:26Z",
+      "updated": "2026-11-30T15:17:26Z",
+      "abs_url": "https://arxiv.org/abs/2611.41377",
+      "pdf_url": "https://arxiv.org/pdf/2611.41377v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 10,
+      "matched_keywords": [
+        "liquidity"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "系統性建模穩定幣脫鉤在DeFi中的損失擴散，實證與圖論分析完整。",
+      "summary": {
+        "title_zh": "當錨定失效：DeFi 中穩定幣脫鉤損失的建模與衡量",
+        "verdict": "透過圖論模型量化穩定幣脫鉤在 DeFi 協議間的損失傳導，發現預言機套利是損失的主要來源。",
+        "problem": "穩定幣脫鉤透過 DeFi 協議間的複雜連結，將損失擴大並傳導給未持有該幣的參與者，過去缺乏系統性研究。",
+        "method": "將 DeFi 協議的資產連結建模為圖，推導各類連結的損失分配，並實證分析過去三年 34 個市值超過一千萬美元的穩定幣脫鉤事件。",
+        "findings": "在 15 起預言機價格錨定於面額的脫鉤事件中，造成總計 6.868 億美元的損失：66% 落在未持有該幣的放貸者身上、27% 在持有者、5% 在借款者、2% 在 AMM 流動性提供者。實證顯示若主要代幣跌至半價，放貸者最高將承受 10.5 億美元的損失。",
+        "implication": "此方法可利用公開鏈上狀態計算穩定幣脫鉤的最糟情境，放貸協議應改善預言機定價機制以防範套利。",
+        "caveats": "模型依賴公開鏈上狀態與特定協議機制的假設，未完全納入動態清算過程中的市場衝擊。",
+        "practicality": 4,
+        "tags": [
+          "穩定幣",
+          "去中心化金融",
+          "風險管理",
+          "圖論模型",
+          "預言機套利"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
