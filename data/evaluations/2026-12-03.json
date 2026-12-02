@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-03",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.01403",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 8,
+      "reason": "證明市場衝擊賽局中臨界交易成本，推導嚴謹"
+    },
+    {
+      "arxiv_id": "2612.02021",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "使用 26 年美國股票實證，探討投組最佳化限制與學習信號"
+    },
+    {
+      "arxiv_id": "2612.00511",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "提出表格資料合成基準，揭露現有模型在極限訂單簿上的失敗模式"
+    },
+    {
+      "arxiv_id": "2612.02319",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "預先註冊檢驗現貨加密 ETF 期權流，發現週末預測力極低"
+    },
+    {
+      "arxiv_id": "2612.01559",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "貝氏模型分析因子建構溢酬，實證完整且考慮交易成本"
+    },
+    {
+      "arxiv_id": "2612.01108",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "稽核 CFTC 揭露要求與結算可觀測性，偏向法規與架構分析"
+    },
+    {
+      "arxiv_id": "2612.02302",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "預先註冊檢驗熱門技術分析腳本，實證顯示多數無預測力"
+    },
+    {
+      "arxiv_id": "2612.01659",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "研究條件報酬支撐下的穩健超額避險，結合歷史選擇權資料實證"
+    },
+    {
+      "arxiv_id": "2612.01555",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討隱含波動度微笑與幾何擴散的關係，推導嚴謹但應用間接"
+    },
+    {
+      "arxiv_id": "2612.01061",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "推導投組第四動差的一致估計量，數學理論為主"
+    },
+    {
+      "arxiv_id": "2612.00542",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "探討無窮變異跳躍下波動度的極小化速率，純理論推導"
+    },
+    {
+      "arxiv_id": "2612.01310",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "證明粗糙 CIR 與 Heston 模型路徑唯一性不足，數學證明"
+    },
+    {
+      "arxiv_id": "2612.00558",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "引入超額與二次避險平均場賽局，理論推導存在性與唯一性"
+    },
+    {
+      "arxiv_id": "2608.02778",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 5,
+      "reason": "結合區域收斂輸入的神經網路來加速選擇權訂價，僅用數值實驗"
+    },
+    {
+      "arxiv_id": "2608.01137",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "發展高維互動固定效果的雙重機器學習模型，應用於美國股票報酬實證"
+    },
+    {
+      "arxiv_id": "2607.28847",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "探討放貸決策中的努力中心公平性，使用房貸資料實證"
+    },
+    {
+      "arxiv_id": "2608.19221",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "建立信用風險結構模型並進行數值實驗，缺乏真實大規模回測"
+    },
+    {
+      "arxiv_id": "2607.12407",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "推導信用風險模型監控中分歧度量的統計性質"
+    },
+    {
+      "arxiv_id": "2607.06495",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 1,
+      "value": 6,
+      "reason": "生成F1賽事策略簡報系統，與金融交易關聯較低"
+    },
+    {
+      "arxiv_id": "2607.05091",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "提出市值軸零阿爾發診斷工具評估因子模型，使用 CRSP 資料實證"
+    },
+    {
+      "arxiv_id": "2607.05011",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "推導潛在訂單簿反應邊界的變異核與區域波動度投影，理論為主"
+    },
+    {
+      "arxiv_id": "2607.03669",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出分割交易時段集群 GARCH 模型分析資產報酬，美國股票實證"
+    },
+    {
+      "arxiv_id": "2606.27438",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "整合時間序列基礎模型至 Darts 套件，偏向軟體工具開發"
+    },
+    {
+      "arxiv_id": "2608.26122",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "針對電池儲能系統交易進行多維度概率預報與實證"
+    },
+    {
+      "arxiv_id": "2606.21515",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "提出具邊界質量比例結果的 censoring 轉換模型，應用於房貸違約損失"
+    },
+    {
+      "arxiv_id": "2606.15452",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出基於持續同調的神經網路來生成極端事件時間序列"
+    },
+    {
+      "arxiv_id": "2607.24773",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 0,
+      "value": 5,
+      "reason": "探討雲端虛擬機資源配置與預測，與金融交易無關"
+    },
+    {
+      "arxiv_id": "2606.13880",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 6,
+      "reason": "評估長期照顧保險健康狀態轉移機率，屬精算領域"
+    },
+    {
+      "arxiv_id": "2608.07479",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "指出共形預測中殘差池化的對數分數迴歸代價，理論性質探討"
+    },
+    {
+      "arxiv_id": "2606.04715",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 1,
+      "value": 5,
+      "reason": "壽險表格插值對人壽保險盈餘分解的影響，屬精算領域"
+    },
+    {
+      "arxiv_id": "2606.04217",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 9,
+      "reason": "利用 Polymarket 鏈上完整交易資料庫進行微結構基準測試，實證扎實"
+    },
+    {
+      "arxiv_id": "2606.12446",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "探討潛在違約機率路徑的時間粗粒化如何產生有效違約相關性"
+    },
+    {
+      "arxiv_id": "2605.31070",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "研究歐洲頻率控制儲備市場的最佳出價與線上學習演算法，歐洲歷史資料回測"
+    },
+    {
+      "arxiv_id": "2605.26610",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "發展多資產選擇權訂價的端到端量子演算法框架，理論與複雜度分析為主"
+    },
+    {
+      "arxiv_id": "2605.20245",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出網絡結構對稱掃描框架，應用於標普 500 歷史危機壓力偵測"
+    },
+    {
+      "arxiv_id": "2605.21504",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "評估時間序列基礎模型在多元金融預測上的表現，涵蓋美股與利率實證"
+    },
+    {
+      "arxiv_id": "2605.00196",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "推導雙變量伽瑪廣義拉普拉斯分配的最大概似估計，應用於指數報酬與波動度"
+    },
+    {
+      "arxiv_id": "2604.24705",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "介紹營運能源時間序列預測的動態基準平台，偏向方法與平台介紹"
+    },
+    {
+      "arxiv_id": "2604.10758",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 8,
+      "reason": "從資訊理論角度將凱利準則分解為金錢、熵與發散項，觀點獨特但偏理論"
+    },
+    {
+      "arxiv_id": "2604.06116",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "發展有限母體之循序稽核抽樣方法，提供精確與模擬保證"
+    }
+  ]
+}

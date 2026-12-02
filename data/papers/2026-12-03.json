@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:16:12+08:00",
+  "scanned": 2533,
+  "eligible": 2084,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2606.04217",
+      "title": "Polymarket-v1 Database",
+      "authors": [
+        "Boka Qin",
+        "Rui Yang"
+      ],
+      "abstract": "We introduce the Polymarket-v1 Database: the complete on-chain trade archive of Polymarket's first-generation CTF Exchange on Polygon, spanning 2022-11-21 to 2026-04-28 and covering the full contract lifecycle from first settlement to natural termination. The dataset comprises 1.20 billion trade records across 1.30 million markets with $61 billion in nominal volume. Its defining feature is 100% ground-truth aggressor direction derived from the blockchain settlement layer, a property unavailable in existing prediction market archives, which rely on heuristic inference. We use this truth-aligned archive to benchmark standard microstructure tools and document three findings. First, the tick rule and bulk volume classification achieve near-random aggregate accuracy (49.83% and 50.51%), but this masks a systematic, correctable price-level gradient driven by positive trade direction autocorrelation and concentrated market-making -- two structural features of prediction markets that violate the mean-reversion assumption embedded in classical classifiers. Second, these classification errors propagate into downstream metrics: inferred VPIN diverges substantially from ground-truth VPIN, and OFI estimates are directionally biased, with material consequences for Transaction Cost Analysis. Third, ground-truth microstructure quality predicts forecasting performance in ways that classification-based proxies cannot recover: True VPIN positively predicts Brier scores, while Gibbs spread negatively predicts them -- a selection effect reflecting that high-spread niche markets attract informed specialists rather than noise traders. Replacing ground-truth metrics with classified proxies attenuates both relationships, illustrating that measurement accuracy at the transaction level is a prerequisite for reliable inference about prediction market design and probability calibration.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "published": "2026-06-02T21:06:27Z",
+      "updated": "2026-06-08T11:47:35Z",
+      "abs_url": "https://arxiv.org/abs/2606.04217",
+      "pdf_url": "https://arxiv.org/pdf/2606.04217v2",
+      "comment": "35 pages, 17 figures, 15 tables. Dataset available at https://huggingface.co/datasets/TimeSeventeen/Polymarket-v1",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "transaction cost"
+      ],
+      "relevance": 9,
+      "value": 9,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用 Polymarket 鏈上完整交易資料庫進行微結構基準測試，實證扎實",
+      "summary": {
+        "title_zh": "Polymarket-v1 資料庫：預測市場鏈上交易歷史與微結構基準",
+        "verdict": "釋出 Polymarket 鏈上完整交易資料，證實傳統分類器在預測市場失效並扭曲下游分析。",
+        "problem": "現有預測市場研究依賴啟發式推導來判定主動方方向，缺乏鏈上真實資料，導致微結構分析與下游指標失真。",
+        "method": "使用 Polymarket 第一代在 Polygon 鏈上的完整交易資料庫，涵蓋 2022 年至 2026 年共 1.2 億筆交易與 130 萬個市場，對標準微結構工具進行基準測試。",
+        "findings": "傳統 tick rule 與 bulk volume 準確率僅 49.83% 與 50.51%，導致推導的 VPIN 嚴重偏離真實值；同時，真實微結構品質（如 True VPIN 與 Gibbs spread）能有效預測預測準確度（Brier 分數），但使用分類代理變數則無法捕捉此關係。",
+        "implication": "進行預測市場的微結構與交易成本分析時，必須依賴真實的交易方向資料，否則會導致嚴重的評估偏差與錯誤推論。",
+        "caveats": "資料專屬於 Polymarket 平台，其特定的造市結構與流動性特徵可能無法直接套用至傳統金融市場。",
+        "practicality": 4,
+        "tags": [
+          "區塊鏈",
+          "預測市場",
+          "市場微結構",
+          "VPIN",
+          "訂單流"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.01559",
+      "title": "The construction premium",
+      "authors": [
+        "Christoph Scheuch",
+        "Stefan Voigt"
+      ],
+      "abstract": "Factors that sort on the same characteristic earn different alphas, depending on how they are constructed. Across 23,040 specifications of each of 170 characteristics, a Bayesian hierarchical model separates the alpha of a characteristic from the construction premium of each choice. Out of sample, the factors with the largest construction premium earn a CAPM alpha 3.5% per year higher than those with the smallest, with a Sharpe ratio of 1.56. The factors earn this construction premium in microcaps and through frequent trades. Trading costs absorb the premium from microcaps, and the premium from frequent trades when the characteristic changes fast.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-12-01T11:18:18Z",
+      "updated": "2026-12-01T11:18:18Z",
+      "abs_url": "https://arxiv.org/abs/2612.01559",
+      "pdf_url": "https://arxiv.org/pdf/2612.01559v1",
+      "comment": "49 pages, 6 figures, 5 tables. JEL: C11, G11, G12, G14",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "sharpe ratio",
+        "alpha"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "貝氏模型分析因子建構溢酬，實證完整且考慮交易成本",
+      "summary": {
+        "title_zh": "建構溢酬",
+        "verdict": "依不同建構方式排序的因子會產生顯著的 Alpha 差異，高建構溢酬因子年化 CAPM Alpha 高出 3.5%，夏普值達 1.56。",
+        "problem": "基於相同特徵排序的因子，因建構方式不同而產生不同的 Alpha，其背後的溢酬來源為何。",
+        "method": "利用貝氏階層模型分析 170 種特徵的 23,040 種建構規格，透過樣本外測試評估不同建構選擇的績效。",
+        "findings": "樣本外中，建構溢酬最大的因子年化 CAPM Alpha 比最小的高出 3.5%，夏普值為 1.56。此溢酬主要來自微型股與高頻交易，但微型股的交易成本會完全吞噬此溢酬。",
+        "implication": "在進行因子投資時，建構方式的選擇至關重要，且必須嚴格將交易成本納入考量以免溢酬被侵蝕。",
+        "caveats": "微型股與頻繁交易產生的溢酬會被實際交易成本完全抵銷。",
+        "practicality": 4,
+        "tags": [
+          "因子投資",
+          "Alpha 因子挖掘",
+          "資產配置",
+          "交易成本"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.02021",
+      "title": "Does End-to-End Portfolio Optimization Always Need Constrained Decision-Focused Learning?",
+      "authors": [
+        "Christian Abou Hamad",
+        "Dorian Delacour",
+        "Theodore Gourgues-Nassans",
+        "Carl Handouka",
+        "Lucien Pena",
+        "Christian Bongiorno"
+      ],
+      "abstract": "End-to-end portfolio learning trains a covariance model directly on the realized risk of the portfolio it produces. When an investor cannot sell short, it feels natural to train with the same long-only optimizer used in practice. We test whether this alignment actually helps or whether forbidding short sales instead blocks the learning signal. Because a long-only minimum-variance portfolio holds only a small fraction of the stocks in a large market, small changes to the predicted risk or correlations of excluded stocks do not move the weights; as a result, most entries of the covariance matrix receive zero direct gradient during training. We test this effect over 26 years of US equities (2000-2025, 1,000 stocks per rebalance), comparing identical covariance networks trained under three rules: unconstrained (allowing short sales), long-only, and an intermediate limit allowing short exposure of up to 5% of capital. When tested on long-only portfolios, all three networks achieve nearly the same risk, with unconstrained and long-only training differing by less than 1% in variance. When tested on long-short portfolios, however, the long-only-trained network performs poorly, increasing realized variance by about 30% and trailing in 24 of 26 years. Allowing a total short exposure of up to 5% of capital during just ten additional training epochs removes approximately half of this excess variance, with little change in long-only risk. Comparing the learned matrices on simple long-short stock spreads shows that long-only training distorts how the model prices market risk (high- versus low-beta stocks), an error that stays hidden while constraints clamp the weights and surfaces as soon as short sales are allowed. Training a single covariance network using the simple unconstrained formula therefore works across mandates without the extra cost or blind spots of constrained-optimization layers.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-01T15:23:33Z",
+      "updated": "2026-12-01T15:23:33Z",
+      "abs_url": "https://arxiv.org/abs/2612.02021",
+      "pdf_url": "https://arxiv.org/pdf/2612.02021v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 28,
+      "matched_keywords": [
+        "portfolio optimization",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用 26 年美國股票實證，探討投組最佳化限制與學習信號",
+      "summary": {
+        "title_zh": "端對端投資組合最佳化是否總是需要受限制的決策導向學習？",
+        "verdict": "實證顯示無限制訓練的共變異數模型在長多與長空投資組合皆表現良好，無需使用受限最佳化層。",
+        "problem": "當投資人無法放空時，端對端學習是否需要採用相同的長多限制最佳化器，還是這反而會阻礙學習訊號？",
+        "method": "測試三種訓練規則的共變異數網路：無限制、僅長多、以及允許最高 5% 資金放空的折衷限制。使用 2000 年至 2025 年共 26 年的美國股票資料，每期重新平衡 1,000 檔股票。",
+        "findings": "在長多投資組合中，三種網路達到的風險幾乎相同，變異數差異小於 1%；但在長空投資組合中，僅長多訓練的網路表現差，實現變異數增加約 30%，且在 26 年中有 24 年落後。允許最高 5% 的放空曝險可消除約一半的超額變異數。",
+        "implication": "使用簡單的無限制公式訓練單一半徑共變異數網路即可適用於各種授權，省去受限制最佳化層的額外成本與盲點。",
+        "caveats": "僅長多訓練會扭曲模型對市場風險的訂價，這項錯誤在限制權重時會被隱藏，但一放開限制就會浮現。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "機器學習",
+          "共變異數矩陣",
+          "端對端學習",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.02319",
+      "title": "Options Flow in Spot Crypto ETFs Does Not Predict the Weekend: A Pre-Specified Null, a Contrarian Lead, and a Frozen Forward Test",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "abstract": "Spot bitcoin and ether ETFs trade options during US market hours, while the coins they hold trade all weekend. Does Friday's options flow in these ETFs predict the weekend crypto move? We test this with the printed flow that retail traders see: notable prints recorded by a commercial flow provider on IBIT, ETHA, FBTC, GBTC, ARKB and BITO, labelled bullish or bearish by the usual aggressor and type rules. A pre-specified grid of 12 Friday signals against seven weekend targets, on 60 weekends from July 2025 to September 2026, finds nothing: the lowest p-value among 84 cells is 0.011 against a Bonferroni bar of 0.0006, the flow's direction call is right 50% of the time at 48 hours, and the lowest raw p-values belong to two naive baselines. Sixty weekends can only detect a rank correlation above about 0.43, so this rules out a large effect, not a moderate one. A second grid, written after the first was read, pools flow over 1 to 20 days and looks up to two weeks ahead. The sign is contrarian almost everywhere, but most of the apparent strength is a regime: the 20-day call share trends strongly over the sample, and its predictive correlation shrinks from -0.26 to about -0.11 once both series are detrended. One cell stands out: 20-day basket bull share against the two-week ETH return (Spearman -0.42, -0.41 detrended, present in both halves). It does not clear the grid's bar (Bonferroni-adjusted p about 0.3), though robust to overlapping two-week returns (Hansen-Hodrick t = -3.3; -0.46 and -0.37 on two non-overlapping halves). Found in-sample, on one asset, with no known mechanism, it is hypothesis generation. We froze it as a rule with fixed acceptance criteria, judged once after 25 resolved non-overlapping Friday calls from 9 October 2026. That takes about two years. By simulation the criteria pass a null signal in under 2% of paths and a signal half the in-sample size in about a third.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-01T17:52:04Z",
+      "updated": "2026-12-01T17:52:04Z",
+      "abs_url": "https://arxiv.org/abs/2612.02319",
+      "pdf_url": "https://arxiv.org/pdf/2612.02319v1",
+      "comment": "9 pages. Forward rule frozen on OSF: https://osf.io/kbfma. Research only; not investment advice. Also on SSRN: https://ssrn.com/abstract=7758278",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "regime",
+        "bitcoin"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "預先註冊檢驗現貨加密 ETF 期權流，發現週末預測力極低",
+      "summary": {
+        "title_zh": "現貨加密貨幣 ETF 的期權資金流無法預測週末行情：預先指定的虛無假設、逆勢領先與冷凍前瞻測試",
+        "verdict": "週末加密貨幣走勢無法透過週五的現貨 ETF 期權資金流來預測，僅發現微弱的逆勢關聯。",
+        "problem": "探討美國市場交易時間內的現貨比特幣與以太幣 ETF 期權資金流，是否能預測全天候交易的週末加密貨幣價格變動。",
+        "method": "使用 IBIT、ETHA、FBTC、GBTC、ARKB 及 BITO 等商用期權資金流資料，測試 2025 年 7 月至 2026 年 9 月期間共 60 個週末的預測能力。",
+        "findings": "預先指定的 84 個測試單元中未發現顯著預測力，最低 p 值為 0.011，未達 Bonferroni 門檻 0.0006，方向正確率約 50%。次要分析發現 20 天籃市多頭佔有率對兩週以太幣報酬率呈逆勢關聯（Spearman 相關係數 -0.42），但仍需進一步驗證。",
+        "implication": "無法直接依賴週五的 ETF 期權資金流來預測週末的加密貨幣漲跌，需防範過度擬合非顯著信號。",
+        "caveats": "樣本僅包含 60 個週末，僅能排除大型效果，且多數顯著性隨資料去趨勢後而消失。",
+        "practicality": 2,
+        "tags": [
+          "加密貨幣",
+          "期權資金流",
+          "市場微結構",
+          "量化交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.02302",
+      "title": "Testing the Premises Behind Popular Technical-Analysis Scripts under Pre-Registration",
+      "authors": [
+        "Henry Zhang"
+      ],
+      "abstract": "The most popular technical-analysis scripts on retail charting platforms are not textbook indicators but drawn constructs: Fibonacci retracements, regression channels, moving-average ribbons, recency-weighted support levels and pivot-anchored channels. Testing each script would test its author. We instead extract the small number of falsifiable premises the scripts share and test each one, at its conventional parameters, with one frozen rule and no parameter search. We add eight textbook oscillator claims, the volatility-squeeze premise, five pivot-anchored channel claims at a published script's defaults, a 232-cell grid of single-condition daily rules, and a hidden-Markov-model (HMM) regime trading system. Every test was pre-registered, run through one open-source engine with a fixed battery of nine gates, judged on a session-weighted portfolio mean, and compared with simply being long. Nothing is supported. One premise, a rising regression channel bought at its lower band, passed all nine discovery gates and then lost 22 bps per session in validation. In validation every drawn-construct premise did worse than being long, the 0.618 Fibonacci decile was beaten by both of its neighbours in both windows, the squeeze preceded moves half the size of an ordinary session, and channel breakouts reverted on both sides at once. All four discovery passers in the rule grid were one feature in both directions, an artifact of a window in which being invested paid. We report every rule, and we explain why several holdouts were deliberately left unread.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-01T17:45:44Z",
+      "updated": "2026-12-01T17:45:44Z",
+      "abs_url": "https://arxiv.org/abs/2612.02302",
+      "pdf_url": "https://arxiv.org/pdf/2612.02302v1",
+      "comment": "13 pages. Research only; not investment advice. Also on SSRN: https://ssrn.com/abstract=7687483",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "預先註冊檢驗熱門技術分析腳本，實證顯示多數無預測力",
+      "summary": {
+        "title_zh": "在預先註冊下檢驗熱門技術分析腳本背後的前提",
+        "verdict": "檢驗零售圖表平台上熱門技術分析腳本的共同前提，發現所有前提皆無法通過實證檢驗。",
+        "problem": "零售圖表平台上的熱門技術分析腳本多為主觀繪製結構，其背後的前提缺乏嚴謹的實證檢驗。",
+        "method": "提取這些腳本共享的可證偽前提，使用常規參數與一組凍結規則，在預先註冊的框架下進行測試，並與單純做多進行比較。",
+        "findings": "所有測試的前提皆不支援，唯一的上升迴歸通道策略在驗證期每交易時段虧損 22 個基點，且所有繪製結構前提的表現皆不如單純做多。",
+        "implication": "零售技術分析腳本的常見前提在實證中無效，交易員不應盲目依賴這些圖表結構來產生 Alpha。",
+        "caveats": "本研究僅測試了特定的常規參數與凍結規則，未涵蓋全面的參數最佳化。",
+        "practicality": 1,
+        "tags": [
+          "技術分析",
+          "量化交易",
+          "回測",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.03669",
+      "title": "Split-Session Cluster GARCH for Overnight and Intraday Returns: The Role of Tail Heterogeneity",
+      "authors": [
+        "Xinxian Chen",
+        "Peter Reinhard Hansen",
+        "Chen Tong"
+      ],
+      "abstract": "We propose the Split-Session Cluster GARCH model for heavy-tailed multivariate dependence among asset returns decomposed into overnight and intraday components. The model uses convolution-$t$ distributions to allow tail behavior to differ across clusters defined by trading sessions and, within each session, by economic sectors. It also accommodates block-structured conditional correlation matrices, preserving parsimony and scalability in high-dimensional settings. The resulting likelihood remains tractable and yields a score-driven specification for dynamic correlations. We apply the model to U.S. equity returns in six-asset and 100-asset applications. The results reveal pronounced tail heterogeneity between overnight and intraday returns. Model comparisons show that session-specific tail parameters substantially improve fit relative to a common multivariate-$t$ specification, while sector-level tail partitioning delivers additional gains concentrated mainly in the overnight component. In the 100-asset application, asset-level tail heterogeneity delivers the strongest out-of-sample likelihood and global minimum-variance (GMV) portfolio performance.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "q-fin.RM"
+      ],
+      "published": "2026-07-04T02:45:02Z",
+      "updated": "2026-07-04T02:45:02Z",
+      "abs_url": "https://arxiv.org/abs/2607.03669",
+      "pdf_url": "https://arxiv.org/pdf/2607.03669v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "out-of-sample"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出分割交易時段集群 GARCH 模型分析資產報酬，美國股票實證",
+      "summary": {
+        "title_zh": "分割時段集群 GARCH 模型：隔夜與盤中報酬的尾端異質性",
+        "verdict": "提出分割時段集群 GARCH 模型以捕捉隔夜與盤中報酬的尾端異質性，在 100 檔資產實證中顯著提升樣本外概似度與最小變異數連接組合表現。",
+        "problem": "現有模型難以有效處理資產報酬在隔夜與盤中時段拆解後的重尾多元相依性，且高維度下的參數估計缺乏簡約性與可擴展性。",
+        "method": "運用卷積 t 分布的 Split-Session Cluster GARCH 模型，依交易時段與經濟產業劃分集群並結合區塊結構條件相關矩陣。資料為美國股票報酬，涵蓋六資產與 100 資產的應用。",
+        "findings": "隔夜與盤中報酬存在明顯的尾端異質性。分時段的尾端參數相較於一般多元 t 分布顯著提升配適度，且資產層級的尾端異質性在 100 資產應用中達到最佳的樣本外概似度與全球最低變異數投資組合表現。",
+        "implication": "此模型適用於高維度風險管理與投資組合最佳化，特別能改善隔夜風險的評估。實作時需處理區塊結構條件相關矩陣與卷積 t 分布的計算。",
+        "caveats": "模型未明確報告扣除交易成本後的實際報酬率。",
+        "practicality": 4,
+        "tags": [
+          "GARCH",
+          "風險管理",
+          "多元相依性",
+          "投資組合最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.01403",
+      "title": "The critical transaction cost in market impact games: a proof for convex decay kernels, and counterexamples",
+      "authors": [
+        "Akash Deep",
+        "Svetlozar T. Rachev"
+      ],
+      "abstract": "We study critical quadratic transaction costs in discrete-time market impact games with transient price impact. Equilibrium strategies are linear combinations of two basis vectors, one for the common part of the traders' inventories and one for their differences, and for small costs these vectors can contain trades of opposite signs. For nonnegative, convex, nonincreasing, nonconstant decay kernels we prove that both vectors are nonnegative on arbitrary trading grids at and above universal cost levels, which settles conjectures of Schied and Zhang and of Luo and Schied for such kernels. If the kernel is continuous at the origin, the levels are sharp: below them, negative components appear on grids with a sufficiently short first or last step. The result for the common-inventory vector allows several traders and a common risk aversion with a convex variance function. For the other vector a backward recursion needs only monotone decay and a nondecreasing variance function, and it gives the exact level of a fixed grid when the last step is binding. Rational counterexamples show that positive definiteness alone does not ensure nonnegativity, and that monotonicity alone does not suffice for the common-inventory vector. We characterise when nonnegative basis vectors produce one-directional individual trades and exhibit buy-backs above the universal level. The proof applies the second-difference operator of the grid and a nonnegative null-vector argument. Exact-arithmetic checks and a documented Lean formalisation support specified parts of the analysis; analytic inputs and the limits of the verification are stated separately.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF"
+      ],
+      "published": "2026-12-01T09:42:03Z",
+      "updated": "2026-12-01T09:42:03Z",
+      "abs_url": "https://arxiv.org/abs/2612.01403",
+      "pdf_url": "https://arxiv.org/pdf/2612.01403v1",
+      "comment": "24 pages, 3 figures, 3 tables. Verification code and Lean 4 files (release v1.0.0): https://github.com/akashdeepo/market-impact-critical-cost",
+      "journal_ref": "",
+      "keyword_score": 33,
+      "matched_keywords": [
+        "price impact",
+        "transaction cost"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "證明市場衝擊賽局中臨界交易成本，推導嚴謹",
+      "summary": {
+        "title_zh": "市場衝擊賽局中的關鍵交易成本：凸性衰減核心的證明與反例",
+        "verdict": "證明了凸性衰減核心在特定交易成本下市場衝擊賽局的均衡策略非負性，解決了過往猜想。",
+        "problem": "在離散時間市場衝擊賽局中，均衡策略是否會出現反向交易，以及決定此現象的關鍵交易成本水準為何？",
+        "method": "建立含暫時性價格衝擊的離散時間市場衝擊賽局模型，針對凸性衰減核心運用網格的二階差分算子進行數學證明與 Lean 形式化驗證。",
+        "findings": "未報告具體績效數字。證實在非負、凸性、遞減的衰減核心下，高於通用成本水準時基礎向量皆為非負，若核心在原點連續則此水準為極值。",
+        "implication": "提供大型交易員在多方賽局下決定最佳執行路徑的數學基礎，有助於避開非預期的反向交易。本方法為純理論推導，無法直接套用。",
+        "caveats": "本文為純理論數學證明與推導，未包含真實市場資料的實證檢驗。",
+        "practicality": 1,
+        "tags": [
+          "市場衝擊",
+          "交易成本",
+          "賽局理論",
+          "數學證明"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.10758",
+      "title": "Investing Is Compression",
+      "authors": [
+        "Oscar Stiffelman"
+      ],
+      "abstract": "In 1956 John Kelly wrote a paper at Bell Labs describing the relationship between gambling and Information Theory. What came to be known as the Kelly Criterion is both an objective and a closed-form solution to sizing wagers when odds and edge are known. Samuelson argued it was arbitrary and subjective, and successfully kept it out of mainstream economics. Luckily it lived on in computer science, mostly because of Tom Cover's work at Stanford. He showed that it is the uniquely optimal way to invest: it maximizes long-term wealth, minimizes the risk of ruin, and is competitively optimal in a game-theoretic sense, even over the short term. One of Cover's most surprising contributions to portfolio theory was the universal portfolio. Related to universal compression in information theory, it performs asymptotically as well as the best constant-rebalanced portfolio in hindsight. I borrow a trick from that algorithm to show that Kelly's objective, even in the general form, factors the investing problem into three terms: a money term, an entropy term, and a divergence term. The only way to maximize growth is to minimize divergence which measures the difference between our distribution and the true distribution in bits. Investing is, fundamentally, a compression problem. This decomposition also yields new practical results. Because the money and entropy terms are constant across strategies in a given backtest, the difference in log growth between two strategies measures their relative divergence in bits. I also introduce a winner fraction heuristic which allocates capital in proportion to each asset's probability of dominating the candidate set. The growth shortfall of this heuristic relative to the optimal portfolio is bounded by the entropy of the winner fraction distribution. To my knowledge, both the heuristic and the entropy bound are original contributions.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "q-fin.PM"
+      ],
+      "published": "2026-04-12T17:56:53Z",
+      "updated": "2026-10-08T03:54:51Z",
+      "abs_url": "https://arxiv.org/abs/2604.10758",
+      "pdf_url": "https://arxiv.org/pdf/2604.10758v5",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "backtest"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance_reason": "從資訊理論角度將凱利準則分解為金錢、熵與發散項，觀點獨特但偏理論",
+      "summary": {
+        "title_zh": "投資即壓縮：從資訊理論拆解 Kelly Criterion 與投資組合最佳化",
+        "verdict": "將投資拆解為資金、熵與發散項，證明投資本質上是資料壓縮問題。",
+        "problem": "傳統投資理論未能以資訊理論的視角統一解釋 Kelly Criterion 與通用投資組合的長線最佳性。",
+        "method": "利用資訊理論中的通用壓縮技巧，對一般形式的 Kelly 目標函數進行數學拆解，推導出相對發散與勝者比例啟發式演算法。",
+        "findings": "論文未報告具體績效數字。主要發現是將投資問題因式分解為資金項、熵項與發散項，並證明最大化成長率等同於最小化真實分佈與模型分佈的位元發散，同時提出勝者比例的生長短缺熵界限。",
+        "implication": "可用此架構透過計算不同策略的對數成長差來衡量相對位元發散，並用新提出的勝者比例啟發式演算法進行資金配置。",
+        "caveats": "理論推導基於資訊理論與漸進性質，未見真實市場交易成本與摩擦力的實證檢驗。",
+        "practicality": 2,
+        "tags": [
+          "Kelly Criterion",
+          "資訊理論",
+          "投資組合最佳化",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.38442",
+      "title": "Calibration of Passive Market Impact with a Queue-Sensitive Propagator Model",
+      "authors": [
+        "Yadh Hafsi",
+        "Fabrizio Lillo",
+        "Grégoire Szymanski"
+      ],
+      "abstract": "We develop a framework for calibrating passive market impact, defined as the price response to liquidity-providing limit orders, in contrast to the impact of liquidity-consuming market orders. We build on the model of Ouazzani Chahdi, Rosenbaum, and Szymanski (arxiv:2412.07461), which combines Hawkes-driven market-order flow with queue-reactive limit-order and cancellation dynamics. Within this model, we show that the price decomposes into a universal propagator term driven by signed order-flow imbalance and a state-dependent correction that captures the dependence of price sensitivity on volume at the best quotes. This decomposition links limit-order-book microstructure to standard propagator models and yields a regression on two observable signals: the propagator signal and the queue-weighted order-flow imbalance. We calibrate the model on high-frequency order-book data and find that the passive-impact term explains substantial variation in prices beyond the classical propagator, improving both model fit and the accuracy of predicted impact curves.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "math.PR",
+        "q-fin.MF",
+        "q-fin.ST"
+      ],
+      "published": "2026-10-28T08:22:05Z",
+      "updated": "2026-10-28T08:22:05Z",
+      "abs_url": "https://arxiv.org/abs/2610.38442",
+      "pdf_url": "https://arxiv.org/pdf/2610.38442v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 29,
+      "matched_keywords": [
+        "order flow",
+        "high-frequency",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "高頻訂單簿資料實證，改善市價衝擊曲線",
+      "summary": {
+        "title_zh": "使用佇列敏感的傳播模型校準被動市場衝擊",
+        "verdict": "提出被動市場衝擊的校準框架，結合限價單簿微結構與傳播模型，顯著改善價格預測準確度。",
+        "problem": "傳統市場衝擊模型多關注主動市價單，缺乏對被動限價單引起之價格反應的有效校準框架。",
+        "method": "採用結合 Hawkes 過程市價單流與佇列反應限價單及取消動態的模型，利用高頻限價單簿資料進行迴歸校準。",
+        "findings": "被動衝擊項能解釋超越傳統傳播模型的價格變異，有效提升模型配適度與預測衝擊曲線的準確度，論文未報告具體的績效數字。",
+        "implication": "可應用於限價單執行的成本估計與造市策略最佳化，需要高頻限價單簿資料與佇列狀態資訊。",
+        "caveats": "論文主要展示模型配適與預測改善，未提供扣除交易成本後的實際交易績效驗證。",
+        "practicality": 4,
+        "tags": [
+          "市場微結構",
+          "限價單簿",
+          "高頻資料",
+          "模型校準"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2512.12250",
+      "title": "Stochastic Volatility Modelling with LSTM Networks: A Hybrid Approach for S&P 500 Index Volatility Forecasting",
+      "authors": [
+        "Anna Perekhodko",
+        "Robert Ślepaczuk"
+      ],
+      "abstract": "Accurate volatility forecasting is essential in banking, investment, and risk management, because expectations about future market movements directly influence current decisions. This study proposes a hybrid modelling framework that integrates a Stochastic Volatility model with a Long Short Term Memory neural network. The SV model improves statistical precision and captures latent volatility dynamics, especially in response to unforeseen events, while the LSTM network enhances the model's ability to detect complex nonlinear patterns in financial time series. The forecasting is conducted using daily data from the S and P 500 index, covering the period from January 1 1998 to December 31 2024. A rolling window approach is employed to train the model and generate one step ahead volatility forecasts. The performance of the hybrid SV-LSTM model is evaluated through both statistical testing and investment simulations. The results show that the hybrid approach outperforms both the standalone SV and LSTM models and contributes to the development of volatility modelling techniques, providing a foundation for improving risk assessment and strategic investment planning in the context of the S and P 500.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "cs.LG",
+        "cs.NE",
+        "q-fin.PM"
+      ],
+      "published": "2025-12-13T09:21:43Z",
+      "updated": "2025-12-13T09:21:43Z",
+      "abs_url": "https://arxiv.org/abs/2512.12250",
+      "pdf_url": "https://arxiv.org/pdf/2512.12250v1",
+      "comment": "32 pages, 15 tables, 11 figures",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "volatility forecasting",
+        "neural network"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出隨機波動率與長短期記憶網路的混合模型來預測S&P 500指數波動率。",
+      "summary": {
+        "title_zh": "結合 LSTM 網路的隨機波動率模型：SPX 指數波動率預測的混合方法",
+        "verdict": "結合隨機波動率模型與 LSTM 的混合方法在 SPX 波動率預測上優於單一模型。",
+        "problem": "金融市場中對未來波動率的準確預測對風險管理與投資決策至關重要，傳統單一模型難以同時捕捉統計精確度與複雜非線性模式。",
+        "method": "結合隨機波動率模型與 LSTM 網路的混合模型，使用 SPX 指數日頻資料，樣本期間為 1998 年 1 月 1 日至 2024 年 12 月 31 日，採用滾動視窗進行一步向前預測。",
+        "findings": "統計檢定與投資模擬結果顯示，混合 SV-LSTM 模型表現優於單獨的 SV 與 LSTM 模型，未報告具體績效數字。",
+        "implication": "此混合方法可為 SPX 的風險評估與策略投資規劃提供更穩健的基礎，適合應用於波動率交易與風險控管系統。",
+        "caveats": "論文摘要中未報告具體的統計與投資績效數字。",
+        "practicality": 4,
+        "tags": [
+          "隨機波動率",
+          "LSTM",
+          "波動率預測",
+          "SPX",
+          "深度學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
