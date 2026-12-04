@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T19:34:18+08:00",
+  "scanned": 2552,
+  "eligible": 2094,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.04137",
+      "title": "Reinforcement Learning of Active Weights for Portfolio Optimization",
+      "authors": [
+        "Joshua Rosaler",
+        "Keiko Kimura",
+        "Hanyi Chen",
+        "Guanchao Feng",
+        "Dan Mbanga"
+      ],
+      "abstract": "While most work on reinforcement learning for portfolio optimization assumes an action space of next-timestep portfolio weights, this study explores a novel approach in which the action space consists of recommended active weights with respect to a given benchmark. By asking the RL agent to learn only tilts with respect to a given set of benchmark weights rather than full portfolio weights, this approach reduces the burden placed on the RL agent in its goal to surpass the benchmark. Focusing on information ratio as the central measure of out-of-sample performance, we introduce the differential information ratio - a straightforward generalization to the context of active management of (Moody & Saffell, 1998)'s differential Sharpe ratio - as our reward function. Like (Sood et al, 2026), who use the differential Sharpe ratio for their RL reward, we compare our RL approach to strategies based on traditional mean-variance-optimization (MVO) methods, but within the context of an active management approach, where the RL agent learns active weights with respect to a given benchmark and the reward is defined specifically with respect to the benchmark. As a proof of concept, we implement our study on a universe of 11 SPY GICs sector ETFs for both a cap-weighted benchmark (SPY), and an equal-weighted benchmark, showing that our active RL-based methodology surpasses both benchmarks and the corresponding active MVO-based strategies.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "cs.LG",
+        "q-fin.PM",
+        "q-fin.RM",
+        "stat.AP"
+      ],
+      "published": "2026-12-02T16:42:02Z",
+      "updated": "2026-12-02T16:42:02Z",
+      "abs_url": "https://arxiv.org/abs/2612.04137",
+      "pdf_url": "https://arxiv.org/pdf/2612.04137v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 52,
+      "matched_keywords": [
+        "sharpe ratio",
+        "reinforcement learning",
+        "portfolio optimization",
+        "out-of-sample"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出基準相對主動權重的強化學習方法與差分資訊比率，實證完整。",
+      "summary": {
+        "title_zh": "使用強化學習為投資組合最佳化學習主動權重",
+        "verdict": "透過讓強化學習代理人學習相對於基準的主動權重而非全權重，提升資訊比率並超越傳統均異最佳化。",
+        "problem": "多數強化學習投資組合最佳化假設動作空間為下一期權重，這增加了代理人超越基準的學習負擔。",
+        "method": "使用強化學習代理人學習相對於基準的主動權重，並以差分資訊比率作為獎勵函數。實證涵蓋 11 個 SPY GICS 產業 ETF，對比市值加權與等權重基準。",
+        "findings": "基於主動權重的強化學習方法成功超越了兩種基準以及對應的主動式均異最佳化策略，但摘要中未報告具體的報酬或資訊比率數值。",
+        "implication": "此方法降低了強化學習在投資組合管理中的學習難度，直接對標主動管理的資訊比率目標，適合應用於相對報酬策略。",
+        "caveats": "僅以 11 個 SPY GICS 產業 ETF 作為概念驗證，樣本範圍偏小。",
+        "practicality": 4,
+        "tags": [
+          "強化學習",
+          "投資組合最佳化",
+          "主動管理",
+          "資產配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.05866",
+      "title": "The Consensus Trap: LLM-Driven Algorithmic Trading, Crowding, and Fragility in Digital Asset Markets",
+      "authors": [
+        "Yiyao Yang"
+      ],
+      "abstract": "Institutional traders increasingly deploy foundation large language models (LLMs) to parse real-time news and execute low-latency algorithmic strategies, yet shared model architectures risk synchronizing order flows across the market. Exploiting the public launch of GPT4 as an exogenous shock in a 24/7 digital asset market free of trading halts, we employ a triple-difference (DDD) design across 20 major digital assets, comparing news-intensive to news-sparse digital assets during acute information arrivals. We uncover a fundamental efficiency-fragility trade-off: while foundation LLMs compress effective bid-ask spreads and accelerate intraday price discovery during news shocks, they simultaneously trigger a 48.30% surge in intraday flash crash tail risk. Using explainable machine learning, including Extreme Gradient Boosting (XGBoost) and Shapley Additive Explanations (SHAP), along with non-parametric bootstrap mediation, we show that non-linear cross-asset algorithmic crowding mediates 47.22% of the tail-risk amplification, whereas granular order splitting acts as a benign liquidity-provision mechanism. At the systemic level, unsupervised regime-switching and network structure analyses reveal that AI-driven synchronization increases latent contagion-regime occupancy, intensifies cross-group return co-movement, and expands multi-asset co-crash breadth by 54.57%. These findings remain robust to macroeconomic confounders, placebo falsifications, and alternative microstructure specifications. Finally, a friction-adjusted out-of-sample backtest demonstrates that conditioning market-making exposure on real-time crowding signals substantially mitigates flash-crash drawdowns. Overall, model homogeneity in AI trading acts as a novel channel of endogenous systemic fragility, underscoring the need for crowding-aware risk controls.",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-fin.TR"
+      ],
+      "published": "2026-12-03T15:04:17Z",
+      "updated": "2026-12-03T15:04:17Z",
+      "abs_url": "https://arxiv.org/abs/2612.05866",
+      "pdf_url": "https://arxiv.org/pdf/2612.05866v1",
+      "comment": "51 pages, 12 figures, 15 tables",
+      "journal_ref": "",
+      "keyword_score": 79,
+      "matched_keywords": [
+        "order flow",
+        "algorithmic trading",
+        "out-of-sample",
+        "backtest",
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以 20 種數位資產進行 DDD 實證，分析 LLM 擁擠與尾端風險，方法嚴謹。",
+      "summary": {
+        "title_zh": "共識陷阱：數位資產市場中LLM驅動的演算法交易、擁擠與脆弱性",
+        "verdict": "LLM加速價格發現但引發閃崩尾部風險，模型同質性導致內生性系統脆弱性。",
+        "problem": "機構交易者部署LLM解析新聞與執行演算法，可能造成市場訂單流同步化，引發流動性與穩定性隱憂。",
+        "method": "利用GPT-4公開發布作為外生衝擊，採用三重差分設計（DDD）涵蓋20種主要數位資產，搭配XGBoost與SHAP解釋性機器學習進行中介分析。",
+        "findings": "基礎模型將有效買賣價差壓縮並加速價格發現，但同時引發48.30%的日內閃崩尾部風險激增，其中跨資產演算法擁擠佔了47.22%的中介效果，且多資產共崩廣度擴大了54.57%。",
+        "implication": "造市部位需納入即時擁擠訊號進行條件式控管，以有效緩解閃崩帶來的回撤。",
+        "caveats": "主要基於GPT-4發布的特定外生衝擊事件進行推論，其結果可能受限於特定大模型架構與數位資產市場特性。",
+        "practicality": 4,
+        "tags": [
+          "LLM",
+          "演算法交易",
+          "市場微結構",
+          "擁擠效應",
+          "系統性風險"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.03947",
+      "title": "VolSDEFactor: Learning Symbolic Factors for Stochastic Volatility Forecasting",
+      "authors": [
+        "Sayan Dhan",
+        "Selvaraju Natarajan"
+      ],
+      "abstract": "Accurate financial volatility forecasts help investors assess market risk and make informed investment decisions. While symbolic factor discovery has advanced stock return prediction, its integration with stochastic volatility modelling remains less explored. We propose VolSDEFactor, a framework that integrates symbolic factor discovery with stochastic volatility forecasting. A grammar masked policy uses a shared structure aware Transformer to generate formulas conditioned on partial expressions, retained factors, and their fitted decoder coefficients. The discovered factors parameterize a local Ornstein-Uhlenbeck process whose analytic conditional moments yield forward volatility forecasts. The policy learns from improvements in cross-sectional forecasting performance after refitting trial factor pools. Empirically, VolSDEFactor achieves the highest mean IC and ICIR and the lowest QLIKE across four Chinese equity universes compared with ten baselines, while using 97% fewer formula discovery attempts and a 60% smaller factor pool capacity compared with recent symbolic alpha discovery baselines.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-fin.CP"
+      ],
+      "published": "2026-12-02T14:50:41Z",
+      "updated": "2026-12-02T14:50:41Z",
+      "abs_url": "https://arxiv.org/abs/2612.03947",
+      "pdf_url": "https://arxiv.org/pdf/2612.03947v1",
+      "comment": "8 pages, 3 figures, 2 tables",
+      "journal_ref": "",
+      "keyword_score": 31,
+      "matched_keywords": [
+        "volatility forecasting",
+        "transformer",
+        "cross-sectional",
+        "stock",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合符號因子與隨機波動度模型，在中國股票市場進行實證，表現優於基準。",
+      "summary": {
+        "title_zh": "VolSDEFactor：學習用於隨機波動率預測的符號因子",
+        "verdict": "結合符號因子與隨機波動率預測，在中國股市中以極低搜尋成本達到最佳預測績效。",
+        "problem": "現有符號因子挖掘多聚焦於報酬預測，較少與隨機波動率建模整合，且傳統搜尋方法效率低落。",
+        "method": "利用語法遮罩策略與結構感知 Transformer 生成公式，將挖掘出的因子參數化至區域 Ornstein-Uhlenbeck 過程，對四個中國股票市場宇宙進行隨機波動率預測。",
+        "findings": "在十個基準中表現最佳，取得最高的平均 IC 與 ICIR 以及最低的 QLIKE，且相較近期符號 Alpha 挖掘基準減少 97% 的公式挖掘嘗試次數與 60% 的因子池容量。",
+        "implication": "可用於提升前瞻性波動率預測與風險模型的精度，大幅降低因子挖掘的運算與搜尋成本。",
+        "caveats": "實證範圍僅限於中國股票市場宇宙，其泛化能力與在其他市場的表現仍需驗證。",
+        "practicality": 4,
+        "tags": [
+          "符號因子",
+          "隨機波動率",
+          "波動率預測",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.05014",
+      "title": "Financial Versus Industry Comparables: Evidence from Deep Learning and AI",
+      "authors": [
+        "Jiannan Jiang",
+        "Travis L. Johnson",
+        "Donal O'Cofaigh"
+      ],
+      "abstract": "Identifying comparable firms for relative valuation using financial similarity rather than industry similarity increases out-of-sample $R^2$ for valuation multiples from below 33% to 69%. We devise a transformer-based deep learning model, Forma-Comps, and train it to predict similarity in valuation ratios given a pair of quarterly histories for 78 financial statement items and industry indicators. Forma-Comps outperforms other machine learning approaches using the same features; previous academic approaches to identifying comps; text-based similarity measures; and frontier large language models. Forma-Comps chooses same-industry comps only 11% of the time, and increases its out-of-sample $R^2$ by 0.3pp when forced to ignore industry.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "q-fin.PR"
+      ],
+      "published": "2026-12-03T05:19:17Z",
+      "updated": "2026-12-03T05:19:17Z",
+      "abs_url": "https://arxiv.org/abs/2612.05014",
+      "pdf_url": "https://arxiv.org/pdf/2612.05014v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "out-of-sample",
+        "transformer",
+        "large language model",
+        "deep learning"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以財報與產業指標利用 Transformer 預測可比公司，大幅提升樣本外解釋力。",
+      "summary": {
+        "title_zh": "財務類比與產業類比：來自深度學習與人工智慧的實證",
+        "verdict": "使用財務相似度代替產業相似度進行相對評價，可將樣本外 R 平方從 33% 顯著提升至 69%。",
+        "problem": "傳統相對評價法依賴產業分類來尋找可比公司，但這可能忽略了財務特徵上的真實相似性。",
+        "method": "設計名為 Forma-Comps 的 transformer 模型，輸入 78 項財務報表項目的季度歷史資料與產業指標來預測評價比率的相似度，樣本涵蓋跨產業公司。",
+        "findings": "Forma-Comps 的表現優於其他機器學習方法、傳統學術方法、文字相似度量測及前沿大型語言模型。該模型僅在 11% 的情況下選擇同產業公司，且當強制忽略產業時，樣本外 R 平方進一步提升了 0.3 個百分點。",
+        "implication": "在進行基本面量化與相對評價時，應打破產業疆界，改用基於深度學習的財務相似度模型來挑選可比公司。這套方法可直接應用於估值模型的建構。",
+        "caveats": "論文主要聚焦於評價比率的預測準確度，未直接報告扣除交易成本後的實際投資組合多空超額報酬。",
+        "practicality": 4,
+        "tags": [
+          "機器學習",
+          "相對評價",
+          "基礎模型",
+          "財務報表",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.04096",
+      "title": "Diffusion of the correlation matrix of stock returns: empirical patterns and a model driven by the volatility of risk factors",
+      "authors": [
+        "Sebastien Valeyre"
+      ],
+      "abstract": "Measuring how the correlation matrix of stock returns changes over time is difficult, because the changes of the true matrix are hidden by measurement noise. We use five minute returns and reduce the matrix of 500 stocks to 23 market-neutral risk factors built from financial information, which makes it possible to measure the increments of the matrix. We characterise them by two patterns: the growth with the time lag of their largest eigenvalue, and the distribution of their eigenvalues. We consider a model in which only the volatilities of the risk factors are stochastic, a stochastic volatility model with constant correlations applied to the factors instead of the assets. Because the factors are not orthogonal, this is sufficient to make the eigenvectors diffuse: the leading eigenvectors are invested, at each date, in the factors that are the most volatile at that date. We compare this model with five standard models, based on Wishart processes, on the Wright-Fisher diffusion and on random walks on rotation matrices. Each model is calibrated on a single parameter, and the models are judged on the quantities that were not used in the calibration. The model driven by the factor volatilities is the closest to the measurements",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-12-02T16:17:50Z",
+      "updated": "2026-12-02T16:17:50Z",
+      "abs_url": "https://arxiv.org/abs/2612.04096",
+      "pdf_url": "https://arxiv.org/pdf/2612.04096v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 23,
+      "matched_keywords": [
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用高頻資料建立風險因子相關性矩陣的隨機波動度模型，實證比對完整。",
+      "summary": {
+        "title_zh": "股票報酬相關矩陣的擴散：實證模式與由風險因子波動度驅動的模型",
+        "verdict": "提出由風險因子波動度驅動的相關矩陣模型，能比傳統模型更好地捕捉相關矩陣的擴散特性。",
+        "problem": "真實相關矩陣的變動常被觀測雜訊掩蓋，如何有效衡量股票報酬相關矩陣隨時間的變化是一大難題。",
+        "method": "使用 5 分鐘高頻資料將 500 檔股票縮減為 23 個市場中立風險因子，並提出一個僅有因子波動度具隨機性的模型。與 Wishart 過程、Wright-Fisher 擴散及旋轉矩陣隨機漫步等五種標準模型進行比較。",
+        "findings": "透過特徵值最大值的增長與特徵值分布來刻畫矩陣增量，實證顯示由因子波動度驅動的模型最接近實際觀測值，論文未報告具體的報酬或夏普值績效數字。",
+        "implication": "可用於動態風險管理與投資組合配置中的共變異數矩陣預測，前提是需要正確萃取市場中立風險因子。",
+        "caveats": "模型依賴單一參數校準，且未考慮交易成本或極端市場壓力下的穩健性。",
+        "practicality": 3,
+        "tags": [
+          "相關矩陣",
+          "隨機波動度",
+          "統計套利",
+          "高頻資料",
+          "風險因子"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.21170",
+      "title": "Portfolio Optimization under Dynamic Rebalancing via Topological Data Analysis and News Sentiments",
+      "authors": [
+        "Divyanee Garg"
+      ],
+      "abstract": "Understanding similarity among financial assets is essential for effective portfolio diversification. This paper proposes a novel sentiment-adjusted portfolio optimization framework that integrates Topological Data Analysis (TDA) with technical indicators and FinBERT-based sentiment scores extracted from financial news. A TDA-based distance measure is employed within an agglomerative clustering framework to identify topologically dissimilar assets for portfolio construction. By incorporating sentiment information, the framework captures rapid changes in market perception and investor behavior that are not reflected by technical indicators alone. Unlike conventional correlation and Euclidean distance based approaches, the proposed method characterizes complex nonlinear relationships through topological summaries. To account for the transient nature of market sentiment, a dynamic rolling-window rebalancing strategy with frequent portfolio updates is adopted. A retention mechanism is further introduced to preserve high-quality assets across consecutive rebalancing windows, thereby reducing portfolio turnover and transaction costs. Extensive empirical analysis on S&P 500 constituents demonstrates that the proposed framework consistently outperforms correlation and Euclidean distance based methods, as well as benchmark strategies including Naïve, Index, and full-universe portfolios, in terms of returns and reward-risk performance. Furthermore, the framework exhibits strong robustness by delivering positive performance during periods of heightened market uncertainty, such as the U.S.-Israel-Iran conflict.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-07-23T10:57:13Z",
+      "updated": "2026-07-23T10:57:13Z",
+      "abs_url": "https://arxiv.org/abs/2607.21170",
+      "pdf_url": "https://arxiv.org/pdf/2607.21170v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "portfolio optimization",
+        "transaction cost",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合拓撲資料分析與情感分數，實證完整。",
+      "summary": {
+        "title_zh": "透過拓撲資料分析與新聞情緒在動態再平衡下的投資組合最佳化",
+        "verdict": "結合 TDA 與 FinBERT 情緒分數的投資組合框架，在 S&P 500 成分股實證中擊敗傳統相關性與基準策略。",
+        "problem": "傳統的相關性與歐基里德距離方法無法捕捉市場的複雜非線性關係，且忽略了技術指標無法反映的市場情緒快速變化。",
+        "method": "結合拓撲資料分析、技術指標與 FinBERT 萃取的新聞情緒分數，採用階層式分群法及動態滾動視窗再平衡策略，以 S&P 500 成份股進行實證分析。",
+        "findings": "實證顯示該框架在報酬與風險報酬表現上，持續優於基於相關性與歐基里德距離的方法，以及 Naïve、Index 與全宇宙投資組合等基準策略，並在高不確定性時期展現穩健性。論文未報告具體的報酬率與夏普值數字。",
+        "implication": "可用於改善資產配置的多元化效果，透過保留機制降低投資組合周轉率與交易成本，適合納入情緒與非線性特徵的量化策略。",
+        "caveats": "論文未提供具體的績效數字與交易成本扣除後的實際淨利資料。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "拓撲資料分析",
+          "自然語言處理",
+          "動態再平衡"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.08525",
+      "title": "Causal Effects of Protocol-Fee Changes on Liquidity Provision in Automated Market Makers",
+      "authors": [
+        "Wen-Ting Wang"
+      ],
+      "abstract": "Automated market maker (AMM) fee rules are often evaluated by liquidity-provider (LP) welfare, but that objective mixes fee revenue, adverse-selection loss (loss-versus-rebalancing, LVR), routing response, and liquidity supply. Fixed-fee Uniswap v3 history cannot separate these channels or identify counterfactual trader-facing dynamic-fee rules. Real fee-related variation nonetheless exists: the Uniswap protocol-fee switch cut LP take-rates with tier-differentiated intensity while leaving trader-facing fees unchanged. Using a pre-specified matched-overlap event-study difference-in-differences design, we estimate the liquidity-supply response to take-rate cuts, the kernel K_L that simulator-based fee-controller evaluations routinely freeze, while reconstructing treatment, event time, unit roles, and outcomes from public logs into a frozen, hash-checked panel before any estimate. We detect no large short-run average response in active liquidity or local depth; LP participation and composition, more precisely estimated, likewise show none, so the result is a non-detection at the design's resolution rather than a precise zero. Token-1 volume and native fee income fail the parallel-trends gate and are reported descriptively. A channel-admissibility audit delimits the estimand: the LP-side response K_L is design-based, while trader-facing dynamic-fee protection is a model-conditioned boundary, not a second estimand.",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-fin.TR"
+      ],
+      "published": "2026-07-09T14:21:13Z",
+      "updated": "2026-07-09T14:21:13Z",
+      "abs_url": "https://arxiv.org/abs/2607.08525",
+      "pdf_url": "https://arxiv.org/pdf/2607.08525v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "market maker",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "採用雙重差分法評估AMM協議費變動對流動性提供之因果影響。",
+      "summary": {
+        "title_zh": "自動造市商中協議手費變動對流動性提供之因果效應",
+        "verdict": "利用 Uniswap 協議費開關事件進行差異化分析，發現流動性供應對抽成比例變動在短期內無顯著反應。",
+        "problem": "AMM 的手費規則評估常混淆手費收入、逆向選擇損失（LVR）、路由反應與流動性供應，固定手費的歷史資料無法分離這些管道或辨識反事實的動態手費規則。",
+        "method": "使用預先指定的配對重疊事件研究差分法設計，分析公開日誌重建的凍結面板資料，涵蓋 Uniswap 協議費開關事件。",
+        "findings": "在主動流動性或本地深度方面，未偵測到顯著的短期平均反應；LP 參與度和組成亦同，屬於設計解析度下的未檢出結果，未報告具體績效數字。",
+        "implication": "實證顯示短期流動性對 LP 抽成變動缺乏彈性，在評估動態手費控制器時需注意此參數假設。",
+        "caveats": "Token-1 交易量與原生手費收入未通過平行趨勢檢定，僅作描述性報告。",
+        "practicality": 3,
+        "tags": [
+          "自動造市商",
+          "流動性提供",
+          "微結構",
+          "差分法"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.22385",
+      "title": "MetaPS: Adaptive Programmatic Strategy Selection for Market Agents",
+      "authors": [
+        "Jiaxiang Chen",
+        "Aotian Luo",
+        "Zhouyi Zheng",
+        "Weiyi Huang",
+        "Chi Zhang",
+        "Zenglin Xu"
+      ],
+      "abstract": "No single market strategy always wins: momentum, mean reversion, risk control,and event-driven rules can each succeed or fail as market conditions change.Rather than asking large language models to directly generate market actions,we study an executable decision paradigm where an agent selects from a library of programmatic strategies, each implemented as a code module mapping market observations to actions.We propose \\textbf{MetaPS}, a simulation-guided framework for adaptive programmatic strategy selection. MetaPS rolls out candidate strategies in simulated or backtested markets, identifies states where particular strategies lead to better future outcomes, and converts these state--strategy pairs into supervised fine-tuning data. During inference, the simulator is no longer queried: MetaPS observes only the current market state and candidate strategy context, selects a suitable strategy program, and the selected program produces the final action. Experiments on multi-stock trading and a controlled goods-exchange sandbox show that MetaPS consistently improves across model scales from 0.8B to 9B parameters. It outperforms fixed-strategy baselines, direct decision-making agents, and prompted API-based LLM agents; in several settings, compact fine-tuned models even surpass stronger API models. These results demonstrate that market simulations can provide scalable and targeted supervision for learning adaptive, interpretable, and executable strategy selection.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "published": "2026-06-21T08:22:23Z",
+      "updated": "2026-06-21T08:22:23Z",
+      "abs_url": "https://arxiv.org/abs/2606.22385",
+      "pdf_url": "https://arxiv.org/pdf/2606.22385v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "mean reversion",
+        "momentum",
+        "llm",
+        "large language model",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出模擬引導的框架來為市場代理人進行自適應程式化策略選擇。",
+      "summary": {
+        "title_zh": "MetaPS：基於市場代理人的自適應程式化策略選擇",
+        "verdict": "透過模擬回測將狀態與策略配對進行監督式微調，讓代理人動態選擇最佳程式化策略，表現超越固定策略與直接決策模型。",
+        "problem": "單一市場策略無法在所有市場環境下皆勝出，動態切換策略存在困難。如何讓代理人根據市場狀況自適應選擇合適的策略。",
+        "method": "提出 MetaPS 模擬引導框架，在模擬或回測市場中滾動候選策略，將狀態與策略配對轉換為監督式微調資料。實驗涵蓋多檔股票交易與受控商品交易所沙盒，模型規模從 0.8B 到 9B 參數。",
+        "findings": "MetaPS 在多個模型規模下皆能持續提升表現，優於固定策略基準、直接決策代理人及透過 Prompt 驅動的 API LLM 代理人。在數個設定中，精簡的微調模型甚至超越了更強大的 API 模型，未報告具體的夏普值等具體績效數字。",
+        "implication": "此方法可應用於高頻或中低頻的多策略切換系統中，以可解釋的程式化模組替代 LLM 直接輸出交易動作。前提是需要建構高保真度的市場模擬器來產生訓練資料。",
+        "caveats": "過度依賴模擬器產生的資料，若模擬環境與真實市場存在顯著落差，策略選擇的泛化能力將受限。",
+        "practicality": 3,
+        "tags": [
+          "策略選擇",
+          "大型語言模型",
+          "市場模擬",
+          "程式化交易",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.03215",
+      "title": "Trading with market resistance and concave price impact",
+      "authors": [
+        "Nathan De Carvalho",
+        "Youssef Ouazzani Chahdi",
+        "Grégoire Szymanski"
+      ],
+      "abstract": "We consider an optimal trading problem under a market impact model with endogenous market resistance generated by a sophisticated trader who (partially) detects metaorders and trades against them to exploit price overreactions induced by the order flow. The model features a concave transient impact driven by a power-law propagator with a resistance term responding to the trader's rate via a fixed-point equation involving a general resistance function. We derive a (non)linear stochastic Fredholm equation as the first-order optimality condition satisfied by optimal trading strategies. Existence and uniqueness of the optimal control are established when the resistance function is linear, and an existence result is obtained when it is strictly convex using coercivity and weak lower semicontinuity of the associated profit-and-loss functional. We also propose an iterative scheme to solve the nonlinear stochastic Fredholm equation and prove an exponential convergence rate. Numerical experiments confirm this behavior and illustrate optimal round-trip strategies under \"buy\" signals with various decay profiles and different market resistance specifications.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-01-06T17:55:32Z",
+      "updated": "2026-02-03T19:14:37Z",
+      "abs_url": "https://arxiv.org/abs/2601.03215",
+      "pdf_url": "https://arxiv.org/pdf/2601.03215v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "order flow",
+        "price impact"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance_reason": "推導最適控制與隨機弗雷德霍姆方程式，理論嚴謹",
+      "summary": {
+        "title_zh": "考慮市場阻力與凹性價格衝擊的最佳化交易",
+        "verdict": "探討精明交易者反向操作引發價格過度反應時的最佳化交易策略，證實非線性隨機 Fredholm 方程之存在性與指數收斂。",
+        "problem": "當市場存在內生市場阻力，即精明交易者會部分偵測大型訂單並反向交易以剝削價格過度反應時，如何求解最佳化交易問題。",
+        "method": "建立具備冪次傳播函數與抗力項的凹性暫態衝擊模型，透過一階最佳化條件導出隨機 Fredholm 方程，並利用數值實驗驗證不同的買入訊號與市場阻力。",
+        "findings": "當阻力函數為線性時確立了最佳控制的存在性與唯一性，並透過強制性與弱下半連續性在嚴格凸性下取得存在性結果；同時證明了解析非線性隨機 Fredholm 方程之疊代方案具備指數收斂率，未報告具體績效數字。",
+        "implication": "此方法有助於在大型訂單執行時納入對手盤阻力的動態影響，可作為最佳化執行演算法的理論基礎。",
+        "caveats": "模型依賴特定的市場阻力與暫態衝擊函數假設，實際校準至真實高頻資料的難度較高。",
+        "practicality": 2,
+        "tags": [
+          "最佳化交易",
+          "市場衝擊",
+          "訂單流",
+          "演算法交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.34474",
+      "title": "Deep kernel hedging",
+      "authors": [
+        "Jean-Loup Dupret",
+        "Donatien Hainaut",
+        "Edouard Motte"
+      ],
+      "abstract": "We introduce a deep kernel hedging framework that combines the flexibility of deep learning with the structural inductive bias of kernel methods. The hedging functional is restricted to a reproducing kernel Hilbert space whose kernel is parameterized through a neural network embedding of the input features. The framework minimizes a regularized empirical risk under convex loss functions and can accommodate path-dependent information through truncated time-augmented signature features. We derive a generalized representer theorem for the joint hedging problem, reducing the empirical optimization to a finite-dimensional problem. To further reduce the computational cost associated with large kernel matrices, we develop a scalable random Fourier feature approximation and establish convergence guarantees. The random Fourier parameters are sampled once and remain fixed throughout training, while the deep kernel adapts to market data through the learned neural representation. We evaluate the performance of the proposed deep kernel approach on both synthetic and real data and compare it with standard kernel methods and classical deep hedging architectures. Numerical results indicate competitive and robust hedging performance, particularly in low-data regimes, which highlights the benefits of combining expressive neural representations with the inductive bias of kernel methods.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "math.FA",
+        "q-fin.CP",
+        "q-fin.RM"
+      ],
+      "published": "2026-09-28T07:28:12Z",
+      "updated": "2026-10-14T08:25:41Z",
+      "abs_url": "https://arxiv.org/abs/2609.34474",
+      "pdf_url": "https://arxiv.org/pdf/2609.34474v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 23,
+      "matched_keywords": [
+        "deep learning",
+        "regime",
+        "hedging",
+        "neural network",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合深度學習與核方法進行避險，實證表現穩健",
+      "summary": {
+        "title_zh": "深度核心避險",
+        "verdict": "結合深度學習與核心方法的優勢，提出具結構歸納偏差的避險框架，在低資料量下表現穩健。",
+        "problem": "傳統深度避險模型在資料量不足時容易過擬合，而標準核心方法則缺乏彈性去捕捉複雜的市场動態。",
+        "method": "結合再生核希爾伯特空間、神經網路特徵嵌入與隨機傅立葉特徵近似，使用凸損失函數與截斷時間增廣簽章特徵處理路徑相依資訊，並在合成資料與真實資料上進行評估。",
+        "findings": "數值結果顯示該方法具備競爭力且穩健的避險表現，特別是在低資料量環境下，展現出神經表示與核心方法結合的優勢，論文未報告具體績效數字。",
+        "implication": "適合應用於樣本數受限的選擇權避險場景，能有效結合神經網路的表達能力與核心方法的穩定性。",
+        "caveats": "隨機傅立葉參數在訓練期間固定，其超參數設定可能影響最終表現。",
+        "practicality": 4,
+        "tags": [
+          "機器學習",
+          "衍生性金融商品",
+          "避險",
+          "核心方法"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
