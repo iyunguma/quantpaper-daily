@@ -1,0 +1,509 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:25:20+08:00",
+  "scanned": 2547,
+  "eligible": 2079,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2611.37390",
+      "title": "Don't Model the Price, Model the Investors: Price Forecasting through Agent Role Learning with On-Policy Distillation",
+      "authors": [
+        "Kelvin J. L. Koa",
+        "Ziling Liu",
+        "Yuncong Liu",
+        "Zhengxi Qian",
+        "Shengqiong Wu",
+        "Michael Wooldridge",
+        "Ke-Wei Huang"
+      ],
+      "abstract": "To date, there is limited theoretical justification to show that there exists any reliable way to reason over market information to forecast asset prices. In this work, we propose a new paradigm by forecasting prices by modeling investor behavior in response to market information. RoleCast represents the market as investor archetypes, trains an LLM agent to simulate each archetype's portfolio actions from real-life 13F disclosures, and aggregates these actions into simulated market demand that can yield price forecasts through a closed-form equation. Imitating real investors poses two challenges: investor mandates are private, leaving no direct supervision for specifying agent roles, and the reasoning behind disclosed actions is unobservable, leaving only a sparse reward per decision. RoleCast tackles these in two stages: it searches generated candidate role personas for the one whose optimized agent best reproduces the archetype's disclosed decisions, then uses this agent as a teacher that grades every token of a student's own reasoning traces, providing dense feedback on its thinking process. Experiments on U.S. equities show that RoleCast outperforms state-of-the-art reasoning LLMs that forecast prices directly.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.TR"
+      ],
+      "published": "2026-11-27T12:55:44Z",
+      "updated": "2026-11-27T12:55:44Z",
+      "abs_url": "https://arxiv.org/abs/2611.37390",
+      "pdf_url": "https://arxiv.org/pdf/2611.37390v1",
+      "comment": "ICAIF 2026 Workshop (Best Paper)",
+      "journal_ref": "",
+      "keyword_score": 5,
+      "matched_keywords": [
+        "llm"
+      ],
+      "relevance": 9,
+      "value": 9,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "模擬投資人行為預測價格，ICAIF最佳論文，實證嚴謹且觀點創新。",
+      "summary": {
+        "title_zh": "不要預測價格，預測投資人：透過具備在線蒸餾的代理人角色學習進行價格預測",
+        "verdict": "透過模擬投資人行為來預測價格，表現優於直接預測價格的最新 LLM。",
+        "problem": "目前缺乏理論支持能透過市場資訊直接可靠地預測資產價格。投資人授權屬於隱私且決策背後的推理不可觀測，導致代理人缺乏直接監督與稀疏獎勵。",
+        "method": "提出 RoleCast 模型將市場表示為投資人原型，利用真實 13F 申報資料訓練 LLM 代理人模擬投資組合行為，並透過閉形式方程式將行為聚合為市場需求來預測價格。進行兩個階段：搜尋候選角色人格以重現原型決策，並以該代理人作為教師對學生代理人進行在線蒸餾以提供密集反饋。資料頻率為季度的美國股票 13F 申報。",
+        "findings": "在美國股票上的實驗顯示，RoleCast 的表現優於直接預測價格的最新推理 LLM。未報告具體績效數字。",
+        "implication": "此方法提供了一種從投資人行為推導價格的新範式，可用於建構更具經濟學直覺的 Alpha 因子。前提是需要定期處理並解析 13F 申報與維持代理人模擬的運算成本。",
+        "caveats": "13F 申報頻率為季度，無法捕捉高頻或短期的動態變化。",
+        "practicality": 3,
+        "tags": [
+          "LLM",
+          "Alpha 因子",
+          "代理人模型",
+          "投資人行為"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.04972",
+      "title": "Do Large Language Models Chase Trends? Evidence from Look-Ahead-Free Daily Forecasts of the Nasdaq-100",
+      "authors": [
+        "Yujing Liu"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly asked to read and forecast markets, but most evaluations score them on history the models may have memorized. We run a prospective test instead. Five LLMs, all released before the test period, forecast the Nasdaq-100 index every trading day from September 2, 2025, to November 23, 2026, giving point forecasts and 80% intervals 1, 5 and 21 trading days ahead. We vary the price history in the prompt (5, 20 or 60 days) and the framing (an anonymized series, the named index, or the named index with a time-gated news search tool), and we certify the absence of look-ahead with a scramble test. Across 32,527 forecasts, the models extrapolate. The one-day forecast loads positively on the latest daily return in 41 of 45 model-framing-window cells, whereas the realized coefficient is -0.083, and forecast errors are predictable from that return in 34 cells. The weights on past returns have a median half-life of 1.8 trading days that does not grow with the history shown (median elasticity -0.007): more history dilutes the latest return instead of lengthening memory. The stated 80% intervals cover 67%, 60% and 57% of outcomes at the three horizons. They follow a textbook $\\pm 1.28σ\\sqrt{h}$ rule centered on the extrapolated point, and none beats a zero-centered volatility interval on the interval score. No configuration beats a no-change forecast in squared error, directional accuracy is at chance, and no long-short rule beats buy-and-hold after accounting for sampling error. Forecasts from 5-day windows turn bearish a median of 5 trading days after market peaks; forecasts from 60-day windows take 21.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-03T04:43:31Z",
+      "updated": "2026-12-03T04:43:31Z",
+      "abs_url": "https://arxiv.org/abs/2612.04972",
+      "pdf_url": "https://arxiv.org/pdf/2612.04972v1",
+      "comment": "25 pages, 6 figures, 11 tables. Code: https://github.com/yujingliu923/llm-trend-extrapolation",
+      "journal_ref": "",
+      "keyword_score": 19,
+      "matched_keywords": [
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "前瞻性測試大語言模型對那斯達克指數的日常預測，發現明顯追逐趨勢偏誤。",
+      "summary": {
+        "title_zh": "基礎模型會追逐趨勢嗎？來自那斯達克 100 指數無未來資訊日頻預測的實證",
+        "verdict": "實證發現 LLM 在預測時會盲目外推趨勢且表現不及隨機，無法擊敗簡單的不變預測與買入持有策略。",
+        "problem": "多數對 LLM 市場預測的評估受到模型已記憶之歷史資料的汙染，缺乏真正的未來盲測（prospective test）。",
+        "method": "測試 5 種發布於測試期之前的 LLM，針對那斯達克 100 指數進行每日點預測與 80% 信賴區間，測試期間為 2025 年 9 月 2 日至 2026 年 11 月 23 日，涵蓋 32,527 筆預測。",
+        "findings": "模型高度傾向外推最新日報酬，在 45 個模型配置中有 41 個對最新報酬呈現正向載荷（實際係數為 -0.083）。80% 信賴區間在各預測期僅涵蓋 67%、60% 與 57% 的實際結果，且方向準確度僅達隨機水準。",
+        "implication": "目前直接利用 LLM 進行價格點預測或方向預測並不可行，無法在扣除成本後產生超額報酬。",
+        "caveats": "本研究主要針對價格歷史與新聞提示詞的特定架構進行測試，未涵蓋更複雜的代理人互動或多模態架構。",
+        "practicality": 2,
+        "tags": [
+          "基礎模型",
+          "趨勢追逐",
+          "價格預測",
+          "回測評估",
+          "量化交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.03609",
+      "title": "From Forecast Error to Trading Outcomes: A Chronological Decision-Layer Evaluation of Frozen Models in Hourly Bitcoin",
+      "authors": [
+        "Jan Wołyniak",
+        "Robert Ślepaczuk"
+      ],
+      "abstract": "We evaluate 45 frozen forecast streams from seven families through a chronological decision layer with abstention, IR* threshold adaptation and annual configuration selection. We use 2017 calibration histories and 65,646 common return intervals in 2018-2025, execute at one-minute-delayed opens and charge actual exposure changes. We find higher H1 mean absolute error than origin-price persistence for every family. At ten basis points per exposure-unit change, all seven annual-selected procedures lose net capital, with cumulative returns between -47.03% and -6.84%; every common H1 procedure also loses. Fully invested buy-and-hold BTC returns 918.57% on the same marks, while model procedures hold sparse exposures. Under the same selector, reversal loses less than every annual-selected model account and six of seven common H1 accounts; cash outperforms all of them. Large forecast deviations often oppose preceding price changes, but their subsequent returns and tail sample sizes differ substantially. We replay H1 threshold selection and switching costs in block resampling; every reference simultaneous interval against buy-and-hold or active controls includes zero.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.CP"
+      ],
+      "published": "2026-12-02T11:00:50Z",
+      "updated": "2026-12-02T11:00:50Z",
+      "abs_url": "https://arxiv.org/abs/2612.03609",
+      "pdf_url": "https://arxiv.org/pdf/2612.03609v1",
+      "comment": "43 pages, 3 figures",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [
+        "bitcoin"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用長達多年比特幣資料回測多種預測流，扣除成本後均虧損，實證嚴格。",
+      "summary": {
+        "title_zh": "從預測誤差到交易成果：小時級比特幣中凍結模型的時間序列決策層評估",
+        "verdict": "評估 45 個凍結預測流在比特幣高頻資料上的表現，扣除手續費後所有模型均虧損且輸給現金與買進持有。",
+        "problem": "探討傳統預測誤差指標是否能有效轉化為實際交易利潤，並檢驗模型在考慮交易成本後的實戰能力。",
+        "method": "使用 2017 年校準歷史與 2018-2025 年共 65,646 個一小時報酬區間的比特幣資料，透過包含棄權機制與動態閾值調整的決策層進行 1 分鐘延遲開盤執行與手續費扣除。",
+        "findings": "所有模型家族的平均絕對誤差皆高於基準。在每單位部位變動 10 個基點的手續費下，所有年度選擇程序皆虧損，累積報酬介於 -47.03% 至 -6.84% 之間，而同期間買進持有比特幣報酬為 918.57%。",
+        "implication": "顯示低預測誤差不等於交易獲利，在加入實際交易成本後，多數複雜的預測流無法戰勝簡單的現金或買進持有策略。",
+        "caveats": "模型在測試期間多數維持稀疏部位，且手續費假設對高頻動態調整極為敏感。",
+        "practicality": 4,
+        "tags": [
+          "比特幣",
+          "市場微結構",
+          "預測誤差",
+          "交易成本"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.27188",
+      "title": "Inverse Learning of Latent Risk-Neutral Densities from Irregular Option Quotes",
+      "authors": [
+        "Lennon J. Shikhman",
+        "Michael Galarnyk",
+        "Aadi Dash",
+        "Nicholas A. Welsh"
+      ],
+      "abstract": "Accurate option prices do not imply accurate recovery of the latent risk-neutral density. We study this distinction with two complementary benchmarks. A controlled benchmark exposes simulator-truth densities for latent evaluation, while a chronological NIFTY benchmark tests only held-out market prices. A two-component lognormal mixture has the lowest aggregate price, $L^1$, Wasserstein, and fixed-tail errors on the synthetic benchmark. Learned operators retain narrower strengths: DeepONet reduces 1% quantile and variance error by 39.0% and 34.6% relative to the mixture, and a quote transformer reduces $L^1$ by 16.4% on the structurally misspecified Merton family. A numerical conditioning analysis explains why these rankings can differ: after enforcing mass and forward constraints, 95 of 126 pricing directions are numerically null, and two densities separated by $L^1 = 0.061$ produce identical prices on the covered strikes. On 524 held-out NIFTY calls, validation-selected test-time adaptation reduces DeepONet RMSE by 28.3%, but per-expiry mixture and SVI fits remain much more accurate. The evidence supports target-dependent inductive bias, not a universal winner.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.PR",
+        "q-fin.ST"
+      ],
+      "published": "2026-07-29T17:56:20Z",
+      "updated": "2026-10-15T19:20:11Z",
+      "abs_url": "https://arxiv.org/abs/2607.27188",
+      "pdf_url": "https://arxiv.org/pdf/2607.27188v3",
+      "comment": "8 pages, 4 figures, 2 tables. Published in the Proceedings of the 7th ACM International Conference on AI in Finance (ICAIF 2026)",
+      "journal_ref": "",
+      "keyword_score": 5,
+      "matched_keywords": [
+        "transformer"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "逆向學習潛在風險中立密度，ICAIF已接受論文，比較多種模型且分析透徹。",
+      "summary": {
+        "title_zh": "從不規則選擇權報價反向學習潛在風險中立密度分佈",
+        "verdict": "研究顯示選擇權定價準確不代表能精準還原潛在風險中立密度，且沒有單一模型在所有指標上勝出。",
+        "problem": "精確的選擇權價格並不意味著能準確還原潛在風險中立密度。不同模型在定價誤差與密度還原表現上可能出現分歧。",
+        "method": "使用模擬基準測試與 NIFTY 選擇權真實資料，比較對數常態混合模型、DeepONet 與報價 Transformer 等不同方法。",
+        "findings": "兩 componente 對數常態混合模型在綜合價格與 Wasserstein 誤差表現最佳；DeepONet 將 1% 分位數與變異數誤差相較混合模型降低 39.0% 與 34.6%，報價 Transformer 在 Merton 模型上將 L1 誤差降低 16.4%。在 524 筆 NIFTY 測試集上，DeepONet 經測試期調整後 RMSE 降低 28.3%，但混合模型與 SVI 擬合仍較準確。",
+        "implication": "模型選擇取決於具體預測目標，不存在普適的贏家，實務上需依賴針對特定任務的歸納偏好。",
+        "caveats": "數值條件分析顯示，在強制施加質量與遠期約定約束後，多數定價方向在數值上呈現無效，導致不同密度分佈可能產生相同的價格。",
+        "practicality": 3,
+        "tags": [
+          "選擇權定價",
+          "風險中立密度",
+          "深度學習",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.19501",
+      "title": "DeXposure-Claw: An Agentic System for DeFi Risk Supervision",
+      "authors": [
+        "Aijie Shu",
+        "Bowei Chen",
+        "Wenbin Wu",
+        "Cathy Yi-Hsuan Chen",
+        "Fengxiang He"
+      ],
+      "abstract": "Decentralized finance exposes supervisors to fast-moving, networked credit risks. General-purpose LLM agents fit this setting poorly: they over-read weak evidence and recommend high-stakes interventions, while existing evaluations offer no regulator-aligned way to measure the resulting false alarms. We introduce DeXposure-Claw, a forecast-grounded agentic supervision system that routes LLM decisions through structured evidence: (1) DeXposure-FM, a graph time-series foundation model, forecasts future exposure networks; (2) deterministic monitors and stress scenarios then turn those forecasts into typed alerts, attribution signals, and scenario evidence; and (3) data-health and confidence gates constrain escalation before DeXposure-Claw emits auditable supervisory tickets with rationales. We further develop DeXposure-Bench, a six-axis evaluation harness, whose decision axis scores tickets against a regulator-aligned absolute-loss ground truth and an explicit false-intervention rate. Experiments on five years of weekly real data fully support our system. Code is at https://github.com/EVIEHub/DeXposure-Claw.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "published": "2026-06-17T18:40:08Z",
+      "updated": "2026-06-29T18:36:47Z",
+      "abs_url": "https://arxiv.org/abs/2606.19501",
+      "pdf_url": "https://arxiv.org/pdf/2606.19501v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 5,
+      "matched_keywords": [
+        "llm"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "去中心化金融信用風險監督代理人系統，五年真實資料實證且評估嚴格。",
+      "summary": {
+        "title_zh": "DeXposure-Claw：用於去中心化金融風險監督的代理系統",
+        "verdict": "提出 DeXposure-Claw 系統，透過圖時間序列基礎模型與結構化證據過濾 LLM 誤判，改善 DeFi 風險監督。",
+        "problem": "通用 LLM 代理在應對去中心化金融的快速信用風險時，容易過度解讀微弱證據並建議高風險介入，且現有評估缺乏對應監管單位的誤報衡量方式。",
+        "method": "結合圖時間序列基礎模型 DeXposure-FM 預測風險網路、確定性監控與壓力情境轉化為警報，並透過資料健康與信心閘門限制升級。使用五年每週真實資料進行實驗。",
+        "findings": "五年的每週真實資料實驗完全支持該系統的有效性，但論文未報告具體的數值績效績效改善幅度。",
+        "implication": "可用於建構自動化合規與風險監督系統，前提是需要將圖時間序列模型與確定性監控邏輯整合至現有資料管線中。",
+        "caveats": "未在內文中提供具體的報酬或預測誤差改善數字，實際部署時其成本與誤報率的權衡仍需進一步實測。",
+        "practicality": 4,
+        "tags": [
+          "去中心化金融",
+          "基礎模型",
+          "風險管理",
+          "圖時間序列",
+          "LLM"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.14439",
+      "title": "Sustainable Investment: ESG Impacts on Large Portfolio",
+      "authors": [
+        "Ruike Wu",
+        "Yonghe Lu",
+        "Yanrong Yang"
+      ],
+      "abstract": "This paper investigates the impact of environmental, social, and governance (ESG) constraint on a regularized mean-variance (MV) portfolio optimization problem in a large-dimensional setting, in which a positive definite regularization matrix is imposed on the sample covariance matrix. We first derive the asymptotic results for the out-of-sample (OOS) Sharpe ratio (SR) of the proposed portfolio, which help quantify the impact of imposing an ESG-level constraint as well as the effect of estimation error arising from the sample mean estimation of the assets' ESG score. Furthermore, to study the influence of the choices of the regularization matrix, we develop an estimator for the OOS Sharpe ratio. The corresponding asymptotic properties of the Sharpe ratio estimator are established based on random matrix theory. Simulation results show that the proposed estimators perform close to the corresponding oracle level. Moreover, we numerically investigate the impact of various forms of regularization matrices on the OOS SR, which provides useful guidance for practical implementation. Finally, based on OOS SR estimator, we propose an adaptive regularized portfolio which uses the best regularization matrix yielding the highest estimated SR (among a set of candidates) at each decision node. Empirical evidence based on the S\\&P 500 index demonstrates that the proposed adaptive ESG-constrained portfolio achieves a high OOS SR while satisfying the required ESG level, offering a practically effective approach for sustainable investment.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-02-16T03:49:38Z",
+      "updated": "2026-02-16T03:49:38Z",
+      "abs_url": "https://arxiv.org/abs/2602.14439",
+      "pdf_url": "https://arxiv.org/pdf/2602.14439v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "sharpe ratio",
+        "portfolio optimization",
+        "out-of-sample",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "推導ESG約束下投資組合的漸近夏普值，理論與實證兼備。",
+      "summary": {
+        "title_zh": "永續投資：ESG 對大型投資組合的影響",
+        "verdict": "透過隨機矩陣理論分析 ESG 約束對大型投資組合夏普值的影響，自適應模型表現優異。",
+        "problem": "高維度投資組合在加入 ESG 約束與共變異數矩陣正規化時，缺乏對樣本外夏普值及 ESG 評分估計誤差的理論量化。",
+        "method": "運用隨機矩陣理論推導正規化均異異質模型與 ESG 約束的漸近性質，並以 S&P 500 指數進行實證檢驗。",
+        "findings": "模擬顯示估計器表現貼近預言機水準，S&P 500 實證顯示自適應 ESG 約束投資組合能滿足 ESG 要求並達成高樣本外夏普值，論文未報告具體績效數字。",
+        "implication": "可透過提出的自適應正規化矩陣方法，在維持 ESG 約束的同時建構高效能的大型投資組合，前提是須準確估計資產的 ESG 評分。",
+        "caveats": "高度依賴資產 ESG 評分的樣本均值估計，若存在顯著估計誤差將影響實際表現。",
+        "practicality": 4,
+        "tags": [
+          "環境社會治理",
+          "投資組合最佳化",
+          "隨機矩陣理論",
+          "夏普值"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.06090",
+      "title": "Correlation Structures and Regime Shifts in Nordic Stock Markets",
+      "authors": [
+        "Maksym A. Girnyk"
+      ],
+      "abstract": "Financial markets are complex adaptive systems characterized by collective behavior and abrupt regime shifts, particularly during crises. This paper studies time-varying dependencies in Nordic equity markets and examines whether correlation-eigenstructure dynamics can be exploited for regime-aware portfolio construction. Using two decades of daily data for the OMXS30, OMXC20, and OMXH25 universes, pronounced regime dependence in rolling correlation matrices is documented: crisis episodes are characterized by sharp increases in the leading eigenvalue and counter-cyclical behavior in the second eigenvalue. Eigenportfolio regressions further support a market-factor interpretation of the dominant eigenmode. Building on these findings, an adaptive portfolio allocation framework is proposed, combining correlation-matrix cleaning, an eigenvalue-ratio crisis indicator and long-only minimum-variance optimization with constraints that bound exposures to dominant eigenmodes. Backtesting results indicate improved downside protection and risk-adjusted performance during stress regimes, while remaining competitive with state-of-the-art benchmarks in tranquil periods.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2025-12-31T14:00:18Z",
+      "updated": "2025-12-31T14:00:18Z",
+      "abs_url": "https://arxiv.org/abs/2601.06090",
+      "pdf_url": "https://arxiv.org/pdf/2601.06090v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "backtesting",
+        "regime",
+        "stock",
+        "equity market"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用相關性特徵結構進行適應性投資組合配置，實證扎實。",
+      "summary": {
+        "title_zh": "北歐股票市場中的相關性結構與體制轉換",
+        "verdict": "利用相關性矩陣的特徵結構建構體制感知投資組合，在壓力期間能提升下檔保護與風險調整後報酬。",
+        "problem": "金融市場在危機期間常出現集體行為與突發的體制轉換，傳統模型難以有效捕捉隨時間變化的相關性依賴結構。",
+        "method": "使用 OMXS30、OMXC20 與 OMXH25 兩十年的日資料，結合相關性矩陣清理、特徵值比例危機指標以及限制主導特徵模組暴露的最小變異數最佳化。",
+        "findings": "危機期間會出現主導特徵值急劇上升及第二特徵值的反週期行為。回測結果顯示，該框架在壓力體制下能改善下檔保護與風險調整後報酬，並在平穩期間維持與現有基準相當的競爭力。",
+        "implication": "可用於動態調整投資組合對主導市場因子的暴露，前提是須實作相關性矩陣清理與特徵值監控機制。",
+        "caveats": "論文未報告具體的夏普值或超額報酬數字。",
+        "practicality": 4,
+        "tags": [
+          "體制轉換",
+          "投資組合最佳化",
+          "相關性結構",
+          "特徵值分析"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.08228",
+      "title": "Post-Rejection Follow-up Sampling: Measuring Outcomes of Rejected Decisions in Algorithmic DEX Trading",
+      "authors": [
+        "Arati Uday Kamat"
+      ],
+      "abstract": "Note (Oct 2026): data were collected by a tracker with a 10-minute sweep, 24-hour cap and one record per token, not the PRFS schedule of v1-v2; headline counts unchanged. Filter-gated algorithmic trading systems on decentralised exchanges reject most candidate tokens they evaluate, yet the observed forward market trajectory of those rejected candidates is rarely measured on the same live venue that produced the rejection. This paper introduces Post-Rejection Follow-up Sampling (PRFS), an observational measurement methodology in which a separate tracking subsystem samples each rejected token's price and liquidity from the same live oracle path used by the rejecting scanner, at a scheduled cadence, from the moment of rejection out to a fixed analytic horizon. The methodology is defined through a formal specification of the observation window and the reason-attribution rule, a reference implementation (prfs v2.0.0) with executable coverage and reason-ledger tests, and a secondary cross-check implementation that re-derives every headline number through a distinct code path. The companion dataset contains 67,000 forward-observation rows across 2,997 rejection events collected on a single Solana automated-market-maker sub-venue during a launch-dynamics window of 8.63 calendar days across 457 unique mints. Under the primary reason-aware three-field event key, 1,455 events (48.55 percent) receive a matched forward observation; under the reason-agnostic two-field diagnostic key, 1,641 events (54.75 percent) match. Mint-level coverage is 100 percent. The 253-row reason-conflict ledger and 8,593 unaligned outcome rows are disclosed, and coverage is shown to be filter-associated (chi-square(6) = 401.29) and source-associated (z = 14.78). No causal or counterfactual claim of a hypothetical acceptance outcome is made; the reported estimand is the observed post-rejection forward return.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.ST"
+      ],
+      "published": "2026-06-06T15:32:38Z",
+      "updated": "2026-10-12T14:08:25Z",
+      "abs_url": "https://arxiv.org/abs/2606.08228",
+      "pdf_url": "https://arxiv.org/pdf/2606.08228v3",
+      "comment": "v3: data-collection note added on page 1. The deposited data were gathered by a tracker with a 10-minute sweep, a 24-hour cap and one record per token, not under the PRFS schedule described in v1 and v2; the design, the deposit and the headline counts are unchanged. Companion dataset: doi:10.5281/zenodo.20043515. Reference implementation: doi:10.5281/zenodo.19672363",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "algorithmic trading",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出拒絕後追蹤取樣法衡量去中心化交易所被拒決訂單的市場軌跡。",
+      "summary": {
+        "title_zh": "拒絕後追蹤抽樣：衡量演算法去中心化交易所交易中被拒絕決策的結果",
+        "verdict": "提出拒絕後追蹤抽樣方法論，用於衡量去中心化交易所中被拒絕交易標的的後續市場軌跡，未報告具體報酬績效。",
+        "problem": "過濾閘道演算法交易系統在去中心化交易所中會拒絕多數評估中的代幣，但這些被拒絕代幣的後續市場軌跡很少在產生拒絕的同一個實體場地上被衡量。",
+        "method": "使用名為 PRFS 的觀察式衡量方法論，透過獨立的追蹤子系統在排定的頻率下，從與拒絕掃描器相同的即時預言機路徑對被拒絕代幣的價格與流動性進行抽樣。資料涵蓋 Solana 自動造市商子場地在 8.63 個日曆天內的 2,997 個拒絕事件、457 個獨特代幣與 67,000 筆前向觀察列。",
+        "findings": "在主要的三欄位事件金鑰下，1,455 個事件（48.55%）獲得匹配的前向觀察；在二欄位診斷金鑰下，1,641 個事件（54.75%）匹配。鑄幣級別覆蓋率為 100%，並揭露了 253 列原因衝突分類帳與 8,593 列未對齊結果列，未報告具體績效數字。",
+        "implication": "可用於評估交易過濾器的效能與被拒絕標的潛在機會成本，前提是需要建置獨立的追蹤子系統來記錄即時預言機路徑與原因分類帳。",
+        "caveats": "本論文不作任何假設性接受結果的因果或反事實推論，報告的估計量僅為觀察到的拒絕後前向報酬。",
+        "practicality": 3,
+        "tags": [
+          "去中心化交易所",
+          "演算法交易",
+          "市場微結構",
+          "自動造市商"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.06413",
+      "title": "Competition in Dealer Markets with Internalisation and Externalisation",
+      "authors": [
+        "Robert Boyce",
+        "Eyal Neuman"
+      ],
+      "abstract": "We model a market with multiple dealers who compete for client order flow by dynamically updating their bid and ask quotes for a risky asset. Dealers aim to maximise expected profits while controlling inventory risk by skewing their quotes to attract offsetting order flow (internalisation) or by directly offloading positions in the market (externalisation). Using a variational approach, we derive a closed-form equilibrium for the resulting Nash competition, shedding light on key features of dealer market dynamics. We show that dealers relying on internalisation are compelled to increase their externalisation activity when competing with externalising dealers. This strategic shift in equilibrium leads to significantly higher hedging costs for all dealers and substantially wider spreads for clients.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF"
+      ],
+      "published": "2026-06-04T17:15:54Z",
+      "updated": "2026-06-04T17:15:54Z",
+      "abs_url": "https://arxiv.org/abs/2606.06413",
+      "pdf_url": "https://arxiv.org/pdf/2606.06413v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "order flow",
+        "hedging"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "建立內化與外化機制的經紀商競局模型並導出封閉解，理論嚴謹。",
+      "summary": {
+        "title_zh": "具備內部化與外部化機制的造市商市場競爭",
+        "verdict": "探討造市商內部化與外部化訂單流的動態競爭，證明外部化競爭會推升避險成本並拉大買賣價差。",
+        "problem": "多個造市商在爭奪客戶訂單流時，如何透過動態調整報價來平衡預期利潤與庫存風險？內部化與外部化機制如何影響市場均衡？",
+        "method": "運用變分法對Nash競爭進行建模，推導出封閉形式的均衡解。模型涵蓋多個透過動態更新買賣報價來競爭風險資產客戶訂單流的造市商。",
+        "findings": "當依賴內部化的造市商與採取外部化的造市商競爭時，被迫增加其外部化活動。這種策略轉變導致所有造市商的避險成本顯著增加，並使客戶面臨大幅拉寬的買賣價差（論文未報告具體績效數字）。",
+        "implication": "可用於理解造市商在面對訂單流內外部化時的動態賽局與價差擴大主因，適合最佳化造市商的報價與庫存管理策略。",
+        "caveats": "模型為理論推導與均衡分析，未經真實市場高頻資料或考慮實際摩擦成本的實證檢驗。",
+        "practicality": 2,
+        "tags": [
+          "造市商",
+          "市場微結構",
+          "訂單流",
+          "庫存風險",
+          "賽局理論"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.06190",
+      "title": "Multi-Scale Markov Switching GARCH",
+      "authors": [
+        "Jayesh Chaudhary"
+      ],
+      "abstract": "Financial volatility exhibits substantial non-stationarity, making single-regime models inadequate for characterising changing market conditions. This paper proposes a triple-timeframe Markov-Switching GARCH (MS-GARCH) framework for volatility regime detection in EUR/USD across daily, four-hour, and hourly horizons. Three independent AR(1)-MS-GARCH models are estimated to capture macro, meso, and micro regime dynamics, while Filardo-style time-varying transition probabilities (TVTP) are incorporated at the shorter horizons through composite stress indicators. The resulting regime probabilities are combined through an outer-product construction into a 27-state cross-scale probability tensor. Using EUR/USD data from 2015-2025, the framework produces statistically distinct Calm, Turbulent, and Crisis regimes and achieves superior out-of-sample volatility forecasting performance relative to a conventional GARCH benchmark. The results suggest that volatility dynamics contain meaningful structure across multiple timescales and that modelling these scales separately provides a more informative representation of market conditions than a single-timescale approach.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "published": "2026-06-04T13:59:31Z",
+      "updated": "2026-06-04T13:59:31Z",
+      "abs_url": "https://arxiv.org/abs/2606.06190",
+      "pdf_url": "https://arxiv.org/pdf/2606.06190v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "volatility forecasting",
+        "out-of-sample",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出三時間框架馬可夫轉換 GARCH 模型捕捉匯率波動，實證扎實。",
+      "summary": {
+        "title_zh": "多尺度 Markov Switching GARCH 模型",
+        "verdict": "提出三時間框架的 MS-GARCH 模型，能有效提升波動度預測表現。",
+        "problem": "金融波動度具有顯著的非平穩性，單一體制模型不足以刻畫多變的市場狀況。",
+        "method": "採用日線、四小時與一小時的 EUR/USD 資料（2015至2025年），建立三個獨立的 AR(1)-MS-GARCH 模型並結合時變轉移機率。",
+        "findings": "成功劃分出統計上顯著的平靜、動盪與危機三種體制，並在樣本外波動度預測表現上優於傳統 GARCH 基準模型。",
+        "implication": "透過分開建模不同時間尺度能提供更具資訊量的市場狀態表徵，可用於改善風險管理與波動度預測。",
+        "caveats": "論文未報告具體的預測誤差改善數字或夏普值。",
+        "practicality": 3,
+        "tags": [
+          "體制轉換",
+          "GARCH",
+          "波動度預測",
+          "外匯"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
