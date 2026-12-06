@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T11:59:04+08:00",
+  "scanned": 2539,
+  "eligible": 2062,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2610.25822",
+      "title": "Conflicting History in Foundation Model Return Forecasts",
+      "authors": [
+        "Levent Bulut"
+      ],
+      "abstract": "Older observations can help a forecaster learn a predictive relationship while becoming misleading when that relationship changes. We study this tension using paired return histories that differ in older observations but share recent returns and the conditional distribution of the next return. Across five foundation-model forecasting procedures and three simulated processes, each evaluated on 1,024 independent replications, conflicting history reduces the probability of improving on zero in all 30 higher-signal comparisons. This loss of usefulness occurs despite successful signal recovery under stable conditions. A separate exploratory comparison on 56 assets finds that shortening inputs from 256 to 64 returns increases mean absolute error for every model by 1.77-4.58 basis points; neither length improves observed overall error over zero. The evidence distinguishes the ability to extract a signal from the ability to withstand conflicting history, while showing why context sensitivity alone does not justify discarding older data.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "published": "2026-10-19T05:35:41Z",
+      "updated": "2026-10-19T05:35:41Z",
+      "abs_url": "https://arxiv.org/abs/2610.25822",
+      "pdf_url": "https://arxiv.org/pdf/2610.25822v1",
+      "comment": "10 pages, 5 figures",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究基礎模型報酬預測中的歷史衝突問題，實證嚴謹且具反思性。",
+      "summary": {
+        "title_zh": "基礎模型報酬預測中的衝突歷史",
+        "verdict": "衝突歷史會惡化基礎模型預測，且縮短歷史長度無法改善整體誤差。",
+        "problem": "當預測關係改變時，較舊的觀察值可能從輔助學習變成具有誤導性。本研究探討此種衝突歷史對報酬預測的影響。",
+        "method": "採用 5 種基礎模型預測程序與 3 種模擬過程（各經 1,024 次獨立複製），並對 56 種真實資產進行探索性比較，測試將輸入歷史從 256 筆報酬縮短至 64 筆。",
+        "findings": "在所有 30 項高訊號比較中，衝突歷史降低了模型表現優於零預測的機率。將輸入長度從 256 筆縮短至 64 筆，使每個模型的平均絕對誤差增加 1.77 至 4.58 個基點，且無論長短皆無法在整體誤差上勝過零預測。",
+        "implication": "研究區分了模型擷取訊號與承受衝突歷史的能力，表明不能僅憑情境敏感性就直接丟棄較舊的資料。",
+        "caveats": "所有測試長度的模型整體預測誤差皆未能超越零預測，顯示其實際應用表現受限。",
+        "practicality": 2,
+        "tags": [
+          "基礎模型",
+          "機器學習",
+          "報酬預測",
+          "時間序列"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.13574",
+      "title": "$L_0$ Feature Selection via Monte Carlo Tree Search in High-Dimensional Financial Regression",
+      "authors": [
+        "Cameron Mouangue",
+        "Tristan Cazenave"
+      ],
+      "abstract": "Feature selection is a central problem in high-dimensional financial regression, where large numbers of engineered variables and strong correlations among predictors reduce model stability and interpretability. $L_1$ regularization (Lasso) is widely used for sparse regression, but its shrinkage can be restrictive when informative signals are spread across correlated variables. Exact sparse regression avoids this shrinkage but requires solving a combinatorial optimization problem that is computationally difficult and is typically fit to minimize in-sample rather than out-of-sample error. This paper presents a feature selection framework based on Monte Carlo Tree Search with Generalized Nested Rollout Policy Adaptation (GNRPA). Feature selection is formulated as a sequential decision process, and candidate subsets are scored by their out-of-sample validation performance rather than training error. The method also supports a lexicographic objective accounting for subset size and multicollinearity. We study this approach on a contemporaneous explanatory regression task: explaining the weekly return of the NASDAQ-100 index from 1,072 engineered features spanning market, macroeconomic, and factor data. This isolates the value of subset selection under multicollinearity from the separate problem of predictive forecasting. On this task, the proposed method identifies sparse feature subsets with higher out-of-sample explanatory power than an optimized Lasso baseline, reaching an out-of-sample $R^2$ of 0.6961 versus 0.6313 for Lasso. These results suggest that Monte Carlo Tree Search is a practical alternative to convex regularization for sparse explanatory feature selection in financial regression, with potential value for factor attribution and risk decomposition where transparency matters as much as out-of-sample fit.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.ST"
+      ],
+      "published": "2026-10-09T13:27:48Z",
+      "updated": "2026-10-09T13:27:48Z",
+      "abs_url": "https://arxiv.org/abs/2610.13574",
+      "pdf_url": "https://arxiv.org/pdf/2610.13574v1",
+      "comment": "Accepted at the 7th ACM International Conference on AI in Finance (ICAIF '26). 8 pages, 2 figures",
+      "journal_ref": "Proceedings of the 7th ACM International Conference on AI in Finance (ICAIF '26), pp. 226-233 (2026)",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "out-of-sample"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "獲ICAIF '26接受，利用蒙地卡羅樹搜尋進行高維金融迴歸特徵選擇，方法創新且交叉驗證扎實。",
+      "summary": {
+        "title_zh": "透過蒙地卡羅樹搜尋在高維度金融迴歸中進行 L0 特徵選擇",
+        "verdict": "利用蒙地卡羅樹搜尋進行特徵選擇，樣本外 R 平方優於 Lasso 基準。",
+        "problem": "高維度金融迴歸中變數眾多且高度相關，傳統 $L_1$ 正規化有過度縮減問題，而精確稀疏迴歸則面臨困難的組合最佳化挑戰。",
+        "method": "使用結合廣義巢狀展開策略適應的蒙地卡羅樹搜尋框架。資料採用 NASDAQ-100 指數的每週報酬以及 1,072 個橫跨市場、總體經濟與因子的特徵，樣本期間涵蓋當期解釋性迴歸任務。",
+        "findings": "提出的方法能辨識出樣本外解釋力高於最佳化 Lasso 基準的稀疏特徵子集，達到 0.6961 的樣本外 R 平方，優於 Lasso 的 0.6313。",
+        "implication": "此方法可作為傳統凸正規化的實用替代方案，在透明度與樣本外配適度同等重要的因子歸因與風險分解中具備潛在價值。",
+        "caveats": "本研究聚焦於當期解釋性迴歸而非預測性預報，其實際預測表現仍需進一步驗證。",
+        "practicality": 4,
+        "tags": [
+          "特徵選擇",
+          "蒙地卡羅樹搜尋",
+          "金融迴歸",
+          "因子歸因",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.01137",
+      "title": "Double Machine Learning with High-dimensional Interactive Fixed Effects",
+      "authors": [
+        "Binzhi Chen",
+        "Annalivia Polselli",
+        "Paul S. Clarke"
+      ],
+      "abstract": "Factor structures are central to empirical work in economics and finance, and are usually used to model time-varying unobserved heterogeneity through interactive fixed effects (IFE). Existing IFE estimators rest on low-dimensional and linear specifications in the covariates, assumptions which are increasingly restrictive in applications drawing on rich datasets with controls of unknown functional form. This paper develops a Double Machine Learning estimator for the high-dimensional partially linear panel model with interactive fixed effects (panel DML-IFE). The method combines projection-based defactorisation of the data, in the spirit of Common Correlated Effects (CCE), with a Neyman-orthogonal score function and cross-fitting procedure, and accommodates low-rank factor structures in outcomes and treatments alongside high-dimensional, potentially nonlinear covariate effects estimated by machine learning algorithms. Monte Carlo simulations show that panel DML-IFE outperforms conventional IFE estimator outside the correctly-specified linear case, with bias reduction driven primarily by the time and covariate dimensions. An empirical application to U.S. stock returns shows that several effects documented under linear specifications lose statistical significance once high-dimensional nonlinear confounding and the presence of IFE are jointly accounted for.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM"
+      ],
+      "published": "2026-08-02T10:33:39Z",
+      "updated": "2026-08-02T10:33:39Z",
+      "abs_url": "https://arxiv.org/abs/2608.01137",
+      "pdf_url": "https://arxiv.org/pdf/2608.01137v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "發展高維互動固定效果的雙重機器學習模型，應用於美國股票報酬實證",
+      "summary": {
+        "title_zh": "具備高維互動固定效果的雙重機器學習",
+        "verdict": "提出結合共同相關效果與雙重機器學習的估計量，有效處理高維非線性共變數與互動固定效果。",
+        "problem": "現有互動固定效果估計量依賴低維且線性的共變數設定，在處理具未知函數形式的高維度控制變數時顯得過於侷限。",
+        "method": "結合基於投影的資料去因子化與 Neyman 正交分數函數及交叉配適程序，建立高維部分線性追蹤資料模型。應用於美國股票報酬。",
+        "findings": "蒙地卡羅模擬顯示 panel DML-IFE 在非線性情況下優於傳統估計量。實證應用發現，多數在線性設定下記錄到的效果在共同考量高維非線性干擾與互動固定效果後失去統計顯著性。",
+        "implication": "可用於重新檢視實證金融中受未觀測異質性與非線性干擾影響的因子模型，前提是需具備處理高維資料的運算能力。",
+        "caveats": "部分傳統線性設定下的顯著效果在控制高維非線性後消失，暗示過去文獻可能存在模型設定偏誤。",
+        "practicality": 3,
+        "tags": [
+          "雙重機器學習",
+          "互動固定效果",
+          "高維資料",
+          "追蹤資料模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.28288",
+      "title": "Model Doubt, Risk Aversion, and the Threshold for Trading: A Geometry of Pricing Measures",
+      "authors": [
+        "Amine Mohamed Aboussalah"
+      ],
+      "abstract": "How much model doubt can an investor bear before they stop trading? Our investor treats every model within a given Kullback-Leibler divergence of their reference model as plausible. In a finite one-period market, they hold no risky asset exactly when this doubt reaches the smallest divergence of a pricing measure from their model, for every smooth, strictly increasing, strictly concave utility; non-traded claims then have intervals of no-trade prices. Below this threshold, for log utility and in a given market, doubt acts exactly like higher constant relative risk aversion; their robust pricing measure moves from the log-utility measure toward the pricing measure at that smallest divergence. With a century of U.S. data, a log investor who doubts the Black-Scholes mean return over its 95% confidence interval acts like a fully trusting investor with relative risk aversion of about 1.8 instead of 1. Implied doubt turns a quote into a radius; the mean VIX implies doubt beyond the threshold, but whether significantly so depends on the reference model. By a known identity, real-world, pricing, and share (stock-numeraire) measures form a triangle whose Pythagorean defect is a log risk premium; one side is half the squared (ideal) VIX times the horizon. Since 1990, the U.S. defect averages about 10% per year, about 1 point of it entropy premium.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "q-fin.PR",
+        "q-fin.RM"
+      ],
+      "published": "2026-11-20T20:08:13Z",
+      "updated": "2026-11-20T20:08:13Z",
+      "abs_url": "https://arxiv.org/abs/2611.28288",
+      "pdf_url": "https://arxiv.org/pdf/2611.28288v1",
+      "comment": "66 pages, 4 figures, 10 tables",
+      "journal_ref": "",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "stock"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合百年美國資料研究模型懷疑與交易門檻，推導與實證俱佳。",
+      "summary": {
+        "title_zh": "模型懷疑、風險趨避與交易門檻：定價度量的幾何學",
+        "verdict": "模型懷疑決定交易門檻，在對數效用下其效果等同於提高相對風險趨避係數。",
+        "problem": "投資人能承受多少模型懷疑才會停止交易？非交易狀態下資產價格會出現無交易區間。",
+        "method": "建構有限單期市場模型，結合 Kullback-Leibler 散度、百年美國歷史資料與 VIX 選擇權資料進行理論推導與實證分析。",
+        "findings": "當對數投資人懷疑 Black-Scholes 平均報酬達 95% 信賴區間時，其行為類似於相對風險趨避係數從 1 升至 1.8；自 1990 年起，美國實質、定價與股權度量的畢氏缺陷平均每年約 10%。",
+        "implication": "隱含模型懷疑可將報價轉為區間半徑，提供評估市場不確定性與無交易區間的方法。",
+        "caveats": "理論推導高度依賴 Kullback-Leibler 散度及特定參考模型假設。",
+        "practicality": 3,
+        "tags": [
+          "模型懷疑",
+          "風險趨避",
+          "定價度量",
+          "選擇權",
+          "VIX"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.17593",
+      "title": "Post-Screening Portfolio Selection",
+      "authors": [
+        "Yoshimasa Uematsu",
+        "Shinya Tanaka"
+      ],
+      "abstract": "We propose post-screening portfolio selection (PS$^2$), a two-step framework for high-dimensional mean--variance investing. First, assets are screened by Lasso-type regression of a constant on excess returns without an intercept. Second, portfolio weights are estimated on the selected set using standard low-dimensional methods. Because strong factors can destroy sparsity in real data, we further introduce PS$^2$ with factors (FPS$^2$), which defactors returns before screening and allows factor investing in the final step. We establish theoretical guarantees, and simulations and an empirical application show competitive performance, especially when sparse screening is appropriate or strong factors are explicitly accommodated.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "stat.ME"
+      ],
+      "published": "2026-04-19T19:53:31Z",
+      "updated": "2026-04-19T19:53:31Z",
+      "abs_url": "https://arxiv.org/abs/2604.17593",
+      "pdf_url": "https://arxiv.org/pdf/2604.17593v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 29,
+      "matched_keywords": [
+        "factor investing",
+        "portfolio selection",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出高維均異變數投資的後篩選兩階段框架，嚴謹。",
+      "summary": {
+        "title_zh": "篩選後投資組合選擇：高維均異投資的兩階段框架",
+        "verdict": "提出結合 Lasso 篩選與低維投資組合配置的兩階段方法，實證顯示具競爭力。",
+        "problem": "在高維度資產配置中，傳統均異最佳化容易受雜訊干擾，且真實資料中的強因子常會破壞稀疏性。",
+        "method": "使用 Lasso 型迴歸對超額報酬進行無截距常數回歸以篩選資產，隨後在選定集合上套用標準低維方法；另延伸出包含因子處理的 FPS$^2$。以模擬資料與實際市場資料進行評驗。",
+        "findings": "模擬與實證應用顯示出具競爭力的績效，特別是在適合稀疏篩選或明確納入強因子的情境下表現良好。論文未報告具體績效數字。",
+        "implication": "可用於高維度資產池的預先篩選以降低雜訊，前提是須妥善處理強因子對稀疏性的破壞。",
+        "caveats": "當真實資料中的強因子未被妥善去除時，可能會影響篩選與配置的正確性。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "Lasso",
+          "高維統計",
+          "因子投資"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.04221",
+      "title": "Robust enhanced index tracking portfolio selection under distributional uncertainty",
+      "authors": [
+        "Jun Cai",
+        "Zhiqiao Song"
+      ],
+      "abstract": "The enhanced index tracking (EIT) portfolio selection problem aims to construct a portfolio that is expected to outperform a benchmark index. In practice, investors face uncertainty in the joint distribution of asset and index losses, as the true distribution is typically unknown and only partial information is available. Moreover, portfolio selection requires balancing the trade-off between mean loss and downside risk while targeting higher returns. Effectively modeling and managing these factors in EIT portfolio selection is therefore of both practical and research interest. To address these challenges, this paper proposes robust EIT portfolio selection models under distributional uncertainty, guided by Pareto-optimality theory. The models minimize a convex combination of worst-case mean loss and downside risk, subject to a constraint on worst-case mean return. Two uncertainty sets are considered: one assuming a known mean loss vector and covariance matrix, and a more general set with unknown moments. Closed-form solutions are derived for the former, while the latter reduces to tractable convex optimization problems. Empirical results based on real market data show that the proposed models outperform not only the tracked index but also the equally weighted portfolio, robust mean-variance models, and robust variance models in terms of out-of-sample cumulative wealth, as well as Sharpe, Sortino, and Omega ratios. Moreover, portfolios that minimize a convex combination of worst-case mean loss and downside risk consistently outperform those that minimize downside risk alone. We also provide practical guidance for selecting optimal weighting coefficients to effectively balance risk and return.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM"
+      ],
+      "published": "2026-10-03T02:20:47Z",
+      "updated": "2026-10-03T02:20:47Z",
+      "abs_url": "https://arxiv.org/abs/2610.04221",
+      "pdf_url": "https://arxiv.org/pdf/2610.04221v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 28,
+      "matched_keywords": [
+        "portfolio selection",
+        "out-of-sample",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出具備分布不確定性的強健增強型指數追蹤投資組合。",
+      "summary": {
+        "title_zh": "基於分配不確定性的強健增強型指數追蹤投資組合選擇",
+        "verdict": "提出基於分配不確定性與柏拉圖最佳化的強健增強型指數追蹤模型，實證表現在多項績效指標上超越傳統模型。",
+        "problem": "實務上投資人面臨資產與指數損失聯合分配未知的不確定性，且需在追求超額報酬的同時平衡平均損失與下行風險。",
+        "method": "採用基於柏拉圖最佳化理論的強健增強型指數追蹤模型，考慮已知動差與未知動差兩種不確定性集合，使用真實市場資料進行樣本外測試。",
+        "findings": "實證結果顯示，提出的模型在樣本外累積財富、Sharpe、Sortino 與 Omega 比率上，皆優於追蹤指數、等權重投資組合、強健均異異質模型與強健變異數模型，未報告具體數字。",
+        "implication": "可直接應用於需要超越基準指數的量化資產配置中，透過調整加權係數能有效平衡風險與報酬。",
+        "caveats": "論文摘要未提供具體的報酬與風險改善數值，其實際扣除交易成本後的淨報酬尚待程式回測驗證。",
+        "practicality": 4,
+        "tags": [
+          "指數追蹤",
+          "投資組合選擇",
+          "強健最佳化",
+          "下行風險",
+          "Alpha"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.20406",
+      "title": "Bond Market Making with a Hit-Ratio Target",
+      "authors": [
+        "Alexander Barzykin",
+        "Axel Ciceri"
+      ],
+      "abstract": "We study OTC bond market making on a size ladder with quadratic inventory penalty and a running target on the dealer's size-weighted hit ratio within a stochastic optimal control approach. We demonstrate that the corresponding reduced Hamilton-Jacobi-Bellman (HJB) equation remains separable by dualizing the hit ratio target term and provides the exact optimal controls through the inverse of the fill-probability function and the Hamiltonian derivative. We then focus on the quadratic approximation á la Bergault et al., which yields a Riccati equation for the inventory curvature while retaining the exact quote map. In its linearized form, this approximation produces explicit quote decompositions into riskless spread, inventory-risk correction, and hit-ratio correction. The formulation is general and applies to multi-bond, multi-client-tier scenarios, with special cases obtained by restricting the targeted tiers, their bond coverage, and their associated targets.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM"
+      ],
+      "published": "2026-04-22T10:19:21Z",
+      "updated": "2026-07-27T11:15:24Z",
+      "abs_url": "https://arxiv.org/abs/2604.20406",
+      "pdf_url": "https://arxiv.org/pdf/2604.20406v2",
+      "comment": "16 pages, 9 figures",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "market making"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "研究具命中率目標的 OTC 債券造市 HJB 方程，推導嚴謹。",
+      "summary": {
+        "title_zh": "附帶命中率目標的債券造市",
+        "verdict": "透過隨機最佳控制處理具備部位懲罰與規模加權命中率目標的場外債券造市問題，並給出解析解與線性化報價分解。",
+        "problem": "造市商在場外債券市場中，如何同時管理庫存風險與動態命中率目標（hit-ratio target）。",
+        "method": "採用隨機最佳控制方法，結合二次庫存懲罰與規模加權命中率目標，建立簡化的 Hamilton-Jacobi-Bellman 方程，並利用 Bergault 等人的二次近似方法求解。",
+        "findings": "透過將命中率目標項對偶化，展示了 HJB 方程的可分性，並透過填單機率函數的反函數與 Hamiltonian 導數提供精確的最佳控制。線性化近似成功將報價明確分解為無風險價差、庫存風險修正與命中率修正。",
+        "implication": "此方法適用於多債券與多客戶層級的情境，實務上可直接用於調整造市商的報價策略以達成特定的命中率目標。",
+        "caveats": "論文為理論與模型推導，未報告真實資料的具體績效數字。",
+        "practicality": 3,
+        "tags": [
+          "債券造市",
+          "最佳控制",
+          "庫存風險",
+          "場外市場",
+          "量化模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.10402",
+      "title": "Risk-Sensitive Specialist Routing for Volatility Forecasting",
+      "authors": [
+        "Tenghan Zhong"
+      ],
+      "abstract": "Volatility forecasting becomes challenging when market conditions shift and model performance varies across market states. Motivated by this instability, we develop a risk-sensitive specialist routing framework for ETF volatility forecasting. The framework uses online risk-sensitive evaluation and state-dependent gating to combine different forecasting specialists across calm and stressed market states. Using a daily panel of six ETFs under a rolling walk-forward design, we find that the strongest forecaster is regime-dependent rather than stable across all states. Relative to the rolling-best baseline, the proposed routing framework reduces high-volatility forecast loss by about 24% and underprediction loss by about 22%. These results suggest that specialist routing provides a practical forecasting architecture that adapts to changing market conditions.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.RM"
+      ],
+      "published": "2026-04-12T01:24:02Z",
+      "updated": "2026-07-02T06:30:15Z",
+      "abs_url": "https://arxiv.org/abs/2604.10402",
+      "pdf_url": "https://arxiv.org/pdf/2604.10402v4",
+      "comment": "6 pages. Accepted as a regular paper at IEEE SMC 2026",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "volatility forecasting",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出風險敏感的專家路由框架進行 ETF 波動度預測，實證表現良好。",
+      "summary": {
+        "title_zh": "風險敏感的專長模型路由用於波動度預測",
+        "verdict": "提出風險敏感的專長模型路由，依市場狀態切換預測模型，顯著降低高波動與低估損失。",
+        "problem": "波動度預測模型在不同市場狀態下表現不穩定，單一最佳模型無法適應所有情境。",
+        "method": "採用線上風險敏感評估與狀態相依閘道機制，結合多個預測專長模型。資料使用六檔 ETF 的日頻面板資料，並在滾動向前設計下進行評估。",
+        "findings": "最強的預測模型會隨著體制改變而不同。相較於滾動最佳基準，該路由框架將高波動預測損失降低約 24%，低估預測損失降低約 22%。",
+        "implication": "此路由架構能適應多變的市場條件，可作為動態波動度預測的實用方法。前提是需要實作線上評估與閘道機制。",
+        "caveats": "實證僅涵蓋六檔 ETF 的日頻資料，其在其他資產類別的泛化能力仍待驗證。",
+        "practicality": 4,
+        "tags": [
+          "波動度預測",
+          "模型路由",
+          "風險管理",
+          "體制轉換"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.09789",
+      "title": "A Hybrid Quantum Circuit Born Machine Framework for Financial Volatility Forecasting: Quantum-Assisted Training and Classical Inference",
+      "authors": [
+        "Yixiong Chen"
+      ],
+      "abstract": "Accurate financial volatility forecasting is crucial but challenged by the non-linear, highly correlated nature of market data. Recently, quantum computing has emerged as a promising paradigm for solving complex high-dimensional sampling problems. To harness this, we propose a novel hybrid framework combining the temporal representation power of classical neural networks with the distribution-learning capabilities of quantum models. Specifically, we integrate a Long Short-Term Memory (LSTM) network with a Quantum Circuit Born Machine (QCBM). The LSTM extracts dynamic features, while the QCBM acts as a learnable generative prior modeling complex market distributions to guide forecasting. Evaluated on 5-minute high-frequency data from the SSE Composite and CSI 300 indices, our model significantly outperforms a classical LSTM baseline across MSE, RMSE, and QLIKE metrics. Furthermore, by introducing a stochastic ``Drop-Prior\" mechanism during training, the LSTM implicitly distills structured information from the quantum prior. This establishes a pragmatic paradigm of ``quantum-assisted training with classical-efficient inference\", whereby the model retains its quantum-enhanced accuracy even when the quantum module is entirely disabled during deployment. This demonstrates a practical pathway for leveraging quantum computing to enhance classical models without real-time quantum inference latency.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "quant-ph"
+      ],
+      "published": "2026-03-10T15:23:41Z",
+      "updated": "2026-07-06T16:00:19Z",
+      "abs_url": "https://arxiv.org/abs/2603.09789",
+      "pdf_url": "https://arxiv.org/pdf/2603.09789v3",
+      "comment": "Revised title to better highlight the paper's main theme; updated and clarified the experimental results discussion",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "high-frequency",
+        "volatility forecasting",
+        "neural network"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合 LSTM 與量子電路生長機進行波動度預測，量子輔助訓練設計具新意。",
+      "summary": {
+        "title_zh": "應用混合量子電路位元生長機器框架於金融波動度預測：量子輔助訓練與古典推論",
+        "verdict": "提出結合 LSTM 與量子電路位元生長機器的混合框架，透過量子輔助訓練提升波動度預測精度，且推論時無需量子硬體。",
+        "problem": "金融市場資料具備非線性與高度相關性，使精確預測波動度面臨挑戰，而傳統模型難以有效捕捉複雜的高維分佈特性。",
+        "method": "結合長短期記憶網路（LSTM）與量子電路位元生長機器（QCBM）的混合框架，使用上證綜合指數與滬深 300 指數的 5 分鐘高頻資料進行評估。",
+        "findings": "在 MSE、RMSE 與 QLIKE 指標上，模型顯著優於傳統的 LSTM 基準模型。透過 Drop-Prior 機制，模型在部署時即使完全關閉量子模組，仍能保持量子增強的準確度。",
+        "implication": "此方法實現了量子輔助訓練與古典高效推論的結合，可避免即時量子推論的延遲，適合直接應用於現有的高頻交易基礎設施中。",
+        "caveats": "實證僅基於上證綜合指數與滬深 300 指數的高頻資料，未報告具體的財務績效數字或扣除交易成本後的表現。",
+        "practicality": 4,
+        "tags": [
+          "波動度預測",
+          "量子計算",
+          "長短期記憶網路",
+          "高頻資料",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.30999",
+      "title": "Metaorder modelling and identification from public data",
+      "authors": [
+        "Ezra Goliath",
+        "Tim Gebbie"
+      ],
+      "abstract": "Market-order flow in financial markets exhibits long-range correlations. This is a widely known stylised fact of financial markets. A popular hypothesis for this stylised fact comes from the Lillo-Mike-Farmer (LMF) order-splitting theory. However, quantitative tests of this theory have historically relied on proprietary datasets with trader identifiers, limiting reproducibility and cross-market validation. We investigate whether it can be recovered from anonymous public data using synthetic metaorder reconstruction. Using transaction and quote data for the largest 239 stocks by market capitalisation on the JSE as of 13 March 2026 with the data range being 1 January 2023 until 31 December 2025, we conduct a grid search over reconstruction parameters and evaluate each configuration against established metaorder stylised facts and the LMF relation. Configurations selected to minimise errors across the metaorder impact stylised facts reproduce the targeted aggregate properties but yield a poor LMF relation. Configurations selected to minimise the LMF discrepancy recover the relation by construction while retaining several broad impact features, although some stock-level execution and decay fits are weaker. These asymmetric results show that recovering aggregate impact stylised facts alone is insufficient to identify LMF-consistent order splitting, while the LMF-targeted result establishes compatibility within the reconstruction class rather than an independent test. The findings support consistency with, rather than direct validation of, the LMF theory using anonymous market data.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-08-31T15:50:21Z",
+      "updated": "2026-09-01T16:12:51Z",
+      "abs_url": "https://arxiv.org/abs/2608.30999",
+      "pdf_url": "https://arxiv.org/pdf/2608.30999v2",
+      "comment": "This work was intended as a replacement of arXiv:2602.19590 and any subsequent updates will appear there",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "order flow",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討自公開資料利用合成元訂單重構 LIMF 理論，實證結果揭示部分擬合侷限",
+      "summary": {
+        "title_zh": "利用公開資料進行大型委託單建模與識別",
+        "verdict": "探討如何從匿名公開資料透過合成大型委託單重建來驗證 Lillo-Mike-Farmer 理論，發現總體衝擊特徵與理論關係存在不對稱性。",
+        "problem": "量化檢驗 Lillo-Mike-Farmer 訂單分割理論過去高度依賴帶有交易員識別碼的專有資料集，限制了可重複性與跨市場驗證。",
+        "method": "使用 2023 年 1 月至 2025 年 12 月期間 JSE 市值前 239 檔股票的交易與報價資料，進行重建參數的網格搜尋，並針對大型委託單風格化事實與 Lillo-Mike-Farmer 關係進行評估。",
+        "findings": "最小化衝擊風格化事實誤差的配置可重現目標總體屬性但 Lillo-Mike-Farmer 關係表現差；最小化 Lillo-Mike-Farmer 差異的配置則可透過建構恢復該關係並保留多數廣泛衝擊特徵，論文未報告具體的報酬或夏普值績效數字。",
+        "implication": "實務上僅恢復總體衝擊風格化事實並不足以識別理論一致的訂單分割，研究結果支持公開資料與理論的一致性而非直接驗證。",
+        "caveats": "最佳化 Lillo-Mike-Farmer 差異的配置在部分個股層級的執行與衰減擬合較弱。",
+        "practicality": 3,
+        "tags": [
+          "市場微結構",
+          "限價單簿",
+          "大型委託單",
+          "訂單流"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
