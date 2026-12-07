@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:18:32+08:00",
+  "scanned": 2536,
+  "eligible": 2050,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2603.10559",
+      "title": "A Bipartite Graph Approach to U.S.-China Cross-Market Return Forecasting",
+      "authors": [
+        "Jing Liu",
+        "Maria Grith",
+        "Xiaowen Dong",
+        "Mihai Cucuringu"
+      ],
+      "abstract": "This paper studies cross-market return predictability through a machine learning framework that preserves economic structure. Exploiting the non-overlapping trading hours of the U.S. and Chinese equity markets, we construct a directed bipartite graph that captures time-ordered predictive linkages between stocks across markets. Edges are selected via rolling-window hypothesis testing, and the resulting graph serves as a sparse, economically interpretable feature-selection layer for downstream machine learning models. We apply a range of regularized and ensemble methods to forecast open-to-close returns using lagged foreign-market information. Our results reveal a pronounced directional asymmetry: U.S. previous-close-to-close returns contain substantial predictive information for Chinese intraday returns, whereas the reverse effect is limited. This informational asymmetry translates into economically meaningful performance differences and highlights how structured machine learning frameworks can uncover cross-market dependencies while maintaining interpretability.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP"
+      ],
+      "published": "2026-03-11T09:07:15Z",
+      "updated": "2026-04-13T20:21:52Z",
+      "abs_url": "https://arxiv.org/abs/2603.10559",
+      "pdf_url": "https://arxiv.org/pdf/2603.10559v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 6,
+      "matched_keywords": [
+        "stock",
+        "equity market"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用有向二分圖捕捉美中跨市場報酬可預測性，經濟結構解釋清晰。",
+      "summary": {
+        "title_zh": "利用二分圖方法進行中美跨市場報酬預測",
+        "verdict": "建構中美股市的二分圖捕捉跨市場報酬預測力，發現美國收盤報酬對中國日內報酬具顯著預測力。",
+        "problem": "如何利用中美股市非重疊的交易時間，在維持經濟結構解釋性的同時，進行跨市場報酬預測。",
+        "method": "使用滾動視窗假設檢定建構有向二分圖作為特徵選擇層，搭配正規化與集成機器學習模型預測 open-to-close 報酬，資料為中美股票市場。",
+        "findings": "發現明顯的方向不對稱性，美國前一日收盤到收盤報酬對中國日內報酬具實質預測資訊，反之則效果有限。論文未報告具體績效數字。",
+        "implication": "可利用跨市場的時間差與二分圖結構來過濾特徵，前提是需要處理不同市場間的流動性與交易成本差異。",
+        "caveats": "未報告扣除交易成本後的實際淨報酬數字。",
+        "practicality": 3,
+        "tags": [
+          "二分圖",
+          "機器學習",
+          "跨市場預測",
+          "特徵選擇"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.14386",
+      "title": "Discovery under Hypothesis Redundancy: A Geometric Theory of Discovery Bottlenecks",
+      "authors": [
+        "Li Xia",
+        "Baoxun Wang"
+      ],
+      "abstract": "Scientific discovery saturates when new hypotheses cease to provide independent information, even if the nominal hypothesis space remains large. We study hybrid discovery systems that combine structured local search with LLM-generated non-local proposals and pose the Search Compression Hypothesis: non-local exploration helps only when three geometric conditions co-occur: spectral compression, orthogonal escape from the explored span, and residual signal alignment with the target. We formalize these conditions, derive necessary conditions for hybrid advantage, and test the mechanism in controlled synthetic environments, large-scale A-share factor discovery, and symbolic-regression benchmarks; a public tabular operational sanity check tests the associated budget-allocation implication. Signal-planting and directed-versus-random experiments show that novelty alone is insufficient: random orthogonal jumps expand coverage but do not improve yield without predictive alignment. Across compression sweeps, real factor archives, and LLM-SRBench tasks, hybrid gains concentrate in weakly represented but target-bearing directions and vanish as the hypothesis space approaches full rank. The framework turns LLM-guided discovery from generic novelty search into a diagnostic procedure for deciding when directed non-local exploration is warranted.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-fin.PM"
+      ],
+      "published": "2026-06-12T12:21:09Z",
+      "updated": "2026-06-12T12:21:09Z",
+      "abs_url": "https://arxiv.org/abs/2606.14386",
+      "pdf_url": "https://arxiv.org/pdf/2606.14386v1",
+      "comment": "23 pages, 1 figure, 27 tables",
+      "journal_ref": "",
+      "keyword_score": 5,
+      "matched_keywords": [
+        "llm"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建構假設冗餘下的發現幾何理論，包含A股因子發現實證，論述扎實。",
+      "summary": {
+        "title_zh": "假設冗餘下的發現：發現瓶頸的幾何理論",
+        "verdict": "提出搜尋壓縮假說，說明LLM引導的非區域探索僅在符合特定幾何條件時有效。",
+        "problem": "當新假設無法提供獨立資訊時，科學發現會飽和，即使名義上的假設空間仍然很大。",
+        "method": "結合結構化區域搜尋與LLM產生的非區域提案的混合發現系統，在合成環境、大規模A股Alpha因子挖掘與符號迴歸基準進行測試。",
+        "findings": "純粹的新穎性不足以提升產出，隨機正交跳躍若無預測對齊無法改善績效；混合優勢集中於弱代表性但帶有目標的方向，當假設空間趨近滿秩時則消失。",
+        "implication": "可將LLM引導的發現從一般的新穎性搜尋，轉化為判斷何時需要進行定向非區域探索的診斷程序。",
+        "caveats": "當假設空間趨近滿秩時，混合探索的優勢會消失。",
+        "practicality": 3,
+        "tags": [
+          "Alpha因子挖掘",
+          "LLM",
+          "機器學習",
+          "量化研究"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.07880",
+      "title": "The Corporate Bond Factor Replication Crisis",
+      "authors": [
+        "Alexander Dickerson",
+        "Cesare Robotti",
+        "Giulio Rossetti"
+      ],
+      "abstract": "Corporate bond factor research faces a replication crisis. The crisis stems from two sources that inflate reported factor premia: transaction prices whose measurement error enters both sorting signals and return denominators, creating a correlated errors-in-variables bias, and asymmetric ex-post return filtering that embeds future information into factor construction. Applying our framework to a 'factor zoo' of 108 signals across nine thematic clusters, we show that the majority of previously documented factors do not produce statistically significant bond CAPM alphas after correction. We provide an open source framework via Open Bond Asset Pricing, including error-corrected TRACE data, bias corrected factors, and software for reproducible research.",
+      "primary_category": "q-fin.PR",
+      "categories": [
+        "q-fin.PR"
+      ],
+      "published": "2026-04-09T06:50:49Z",
+      "updated": "2026-04-09T06:50:49Z",
+      "abs_url": "https://arxiv.org/abs/2604.07880",
+      "pdf_url": "https://arxiv.org/pdf/2604.07880v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 5,
+      "matched_keywords": [
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "指出公司債因子研究的複製危機，實證完整且提供開源框架。",
+      "summary": {
+        "title_zh": "公司債因子複製危機",
+        "verdict": "揭露公司債因子溢酬受交易價格誤差與後見之明濾網污染，修正後多數因子不再顯著。",
+        "problem": "公司債因子的研究面臨複製危機，過去文獻報告的因子溢酬被嚴重灌水。問題源於交易價格測量誤差造成的變數誤差偏差，以及嵌入未來資訊的非對稱 ex-post 報酬過濾。",
+        "method": "利用包含 9 個主題群集、共 108 個訊號的「因子動物園」進行研究，建構更正框架並分析錯誤修正後的 TRACE 資料與因子。",
+        "findings": "研究顯示，在進行修正後，先前文獻記載多數的公司債因子皆無法產生具統計顯著性的債券 CAPM 超額報酬。具體績效數字未在摘要中報告。",
+        "implication": "研究人員與交易員在進行債券因子研究與配置時，必須考慮價格測量誤差與前視偏誤。可直接利用其開源的 Open Bond Asset Pricing 框架進行可重複性研究。",
+        "caveats": "修正後的因子雖更具穩健性，但其能否在實際扣除交易成本後創造可交易的超額報酬仍需實證檢驗。",
+        "practicality": 4,
+        "tags": [
+          "公司債",
+          "因子投資",
+          "微結構",
+          "資產定價"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.28850",
+      "title": "Representation Signatures and Risk-Feedback Alignment in LLM Trading Agents",
+      "authors": [
+        "Weicheng Xue"
+      ],
+      "abstract": "We study behavioral alignment and representation dynamics of large language model (LLM) agents in financial decision environments. TradeArena, an auditable trading-agent testbed with risk reports, execution simulation, memory, and replayable trajectories, lets us analyze how rationales, positions, and interventions evolve under market stress. Code and data artifacts are available through the \\href{https://github.com/weich97/TreLLM-public}{TradeArena repository}. We find pre-failure signatures: planning embeddings drift from normal centroids, fused plan-risk representations separate normal from pre-drawdown states, and local manifolds exhibit effective-rank contraction. Across 80 rolling failure anchors and eight LLM trajectories, this pattern persists across hash, LSA, Transformer, and white-box hidden-state probes. Stress tests with CoT-free target weights, lexical controls, OHLCV noise, and false audits show that rationale-level contraction can vanish without rationales, while intent-space and fused signatures remain informative. Structured risk feedback can act as an external alignment signal without fine-tuning, but not as a universal performance enhancer: true audit feedback improves calibration for some models, returns for others, and exposes cases where placebo or hidden feedback has higher short-horizon return but weaker alignment diagnostics. A 51-stock intraday experiment reveals a correlation blind spot: LLM rationales justify exposure to coupled assets that the risk layer clips. Finally, a financial-audit task suite shifts comparison from ``which model trades best'' to whether models can audit trajectories, respect execution boundaries, reproduce artifacts, and avoid claim overreach. These results support a research claim, not a profitability claim: auditable risk feedback and representation trajectories reveal when LLM financial reasoning is aligning, drifting, or failing.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP"
+      ],
+      "published": "2026-05-16T16:53:34Z",
+      "updated": "2026-08-15T09:07:50Z",
+      "abs_url": "https://arxiv.org/abs/2605.28850",
+      "pdf_url": "https://arxiv.org/pdf/2605.28850v3",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 28,
+      "matched_keywords": [
+        "transformer",
+        "llm",
+        "large language model",
+        "drawdown",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究大型語言模型交易代理人在市場壓力下的行為對齊與表示動態。",
+      "summary": {
+        "title_zh": "LLM 交易代理的表徵特徵與風險回饋對齊",
+        "verdict": "透過 TradeArena 框架分析 LLM 交易代理在市場壓力下的表徵動態，發現潛在的崩潰前特徵，但強調這是一項研究貢獻而非獲利保證。",
+        "problem": "研究 LLM 代理在金融決策環境中的行為對齊與表徵動態，特別是在市場壓力下理性、部位與干預的演變。",
+        "method": "使用 TradeArena 測試平台，涵蓋 80 個滾動失敗錨點與 8 種 LLM 軌跡，並利用雜湊、LSA、Transformer 及白箱隱藏狀態探針進行分析。",
+        "findings": "發現崩潰前特徵：計畫嵌入偏離正常中心點、融合的計畫-風險表徵區分正常與回撤前狀態，且局部流形展現出有效秩收縮。未報告具體績效數字。",
+        "implication": "結構化風險回饋可作為不需微調的外部對齊信號，但無法作為普遍的績效提升器。可透過表徵軌跡來監控 LLM 的金融推理是處於對齊、漂移還是失敗狀態。",
+        "caveats": "這是一項研究主張而非獲利主張，結構化風險回饋不見得能提升所有模型的報酬率。",
+        "practicality": 3,
+        "tags": [
+          "LLM",
+          "風險管理",
+          "行為對齊",
+          "表徵動態"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.11917",
+      "title": "Multi-period Mean-Expectile Portfolio Optimization under Wasserstein Ambiguity: Reformulation, Degeneracy and the Role of the Ground Metric",
+      "authors": [
+        "Rupendra Yadav",
+        "Aparna Mehra"
+      ],
+      "abstract": "Expectiles are the only law-invariant risk measures that are both coherent and elicitable. Unlike Conditional Value-at-Risk (CVaR), however, they do not admit a Rockafellar--Uryasev representation that admits tractable Wasserstein reformulations. We address this difficulty by developing an envelope theorem for worst-case expectiles that characterizes the worst-case expectile over a Wasserstein ambiguity set as the unique root of a worst-case expectation with a two-piece affine integrand. This representation permits direct application of standard Wasserstein duality. Using this result, we reformulate a multi-period tri-level mean--expectile portfolio problem as four parametric linear programs with constraints. We establish four structural properties of the proposed model: an endogenously damped price of robustness, a decision-dependent critical radius beyond which the expectile tail component becomes inactive, exact recovery of the nominal model at zero ambiguity, and a characterization of how the Wasserstein ground metric determines whether the limiting portfolio becomes more concentrated or more diversified. Numerical experiments on 90 FTSE constituents over 3,341 out-of-sample trading days show that the expectile model outperforms a CVaR model matched on ambiguity set, radius, ground metric, and trade-off weight in all nine parameter cells---significantly so whenever the radius is non-trivial. The experiments further confirm the predicted degeneracy under the ground metric.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "math.OC"
+      ],
+      "published": "2026-10-08T13:14:13Z",
+      "updated": "2026-10-08T13:14:13Z",
+      "abs_url": "https://arxiv.org/abs/2610.11917",
+      "pdf_url": "https://arxiv.org/pdf/2610.11917v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 27,
+      "matched_keywords": [
+        "portfolio optimization",
+        "out-of-sample"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "在 Wasserstein 模糊度下探討多期均值期望值投組最佳化，數學推導完整。",
+      "summary": {
+        "title_zh": "Wasserstein 模糊性下的多期均值-期望值連接序列投資組合最佳化：重構、退化與基礎度量的角色",
+        "verdict": "提出 Wasserstein 模糊性下的多期均值-期望值投資組合最佳化重構方法，實證顯示績效優於 CVaR 模型。",
+        "problem": "期望值雖具備一致性與可引出性，但缺乏如 CVaR 的 Rockafellar-Uryasev 表示法以進行易處理的 Wasserstein 重構。",
+        "method": "利用包絡定理將最差情況下的期望值表示為具有兩段式仿射被積函數的最差情況期望值的唯一根，進而將多期三層均值-期望值投資組合問題重構為四個帶約束的參數化線性程式。使用 90 檔 FTSE 成份股進行 3,341 個樣本外交易日的數值實驗。",
+        "findings": "在所有九個參數設定中，期望值模型的表現皆優於同等模糊性設定下的 CVaR 模型，且在模糊性半徑非零時顯著勝出；實驗並證實了基礎度量下的退化預測。",
+        "implication": "此方法能直接應用標準 Wasserstein 對偶性來處理多期期望值最佳化，適合應用於需要考量分位數尾部風險的動態資產配置。",
+        "caveats": "模型性質高度取決於 Wasserstein 基礎度量的選擇，若設定不當可能導致投資組合非預期的集中或分散。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "模糊性集",
+          "風險衡量",
+          "動態配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.04441",
+      "title": "Explainable Regime Aware Investing",
+      "authors": [
+        "Amine Boukardagha"
+      ],
+      "abstract": "We propose an explainable regime-aware portfolio construction framework based on a strictly causal Wasserstein Hidden Markov Model. The model combines rolling Gaussian HMM inference with predictive model-order selection and template-based identity tracking using the 2-Wasserstein distance between Gaussian components. This allows regime complexity to adapt dynamically while preserving stable economic interpretation. Regime probabilities are embedded into a transaction-cost-aware mean-variance optimization framework and evaluated on a diversified daily cross-asset universe. Relative to equal-weight and SPX buy-and-hold benchmarks, the Wasserstein HMM achieves materially higher risk-adjusted performance with Sharpe ratios of 2.18 versus 1.59 and 1.18 and substantially lower maximum drawdown of negative 5.43 percent versus negative 14.62 percent for SPX. During the early 2025 equity selloff labeled Liberation Day, the strategy dynamically reduced equity exposure and shifted toward defensive assets, mitigating peak-to-trough losses. Compared to a nonparametric KNN conditional-moment estimator using the same features and optimization layer, the parametric regime model produces materially lower turnover and smoother weight evolution. The results demonstrate that regime inference stability, particularly identity preservation and adaptive complexity control, is a first-order determinant of portfolio drawdown and implementation robustness in daily asset allocation.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "q-fin.MF"
+      ],
+      "published": "2026-02-21T00:33:16Z",
+      "updated": "2026-02-21T00:33:16Z",
+      "abs_url": "https://arxiv.org/abs/2603.04441",
+      "pdf_url": "https://arxiv.org/pdf/2603.04441v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 27,
+      "matched_keywords": [
+        "sharpe ratio",
+        "drawdown",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出因果隱馬可夫模型進行資產配置，夏普值高但樣本外表現合理。",
+      "summary": {
+        "title_zh": "可解釋的體制感知投資",
+        "verdict": "提出基於 Wasserstein 隱馬可夫模型的體制感知投資框架，能顯著提升夏普值並大幅降低最大回撤。",
+        "problem": "傳統投資組合配置難以動態適應市場體制轉換，且多數模型在轉換時缺乏經濟解釋性與穩定性。",
+        "method": "結合滾動式高斯 HMM 推論與 Wasserstein 距離進行識別追蹤，應用於每日跨資產投資組合的交易成本考量均異最佳化。",
+        "findings": "Wasserstein HMM 達到 2.18 的夏普值，優於等權重的 1.59 與 SPX 買入持有策略的 1.18，最大回撤僅負 5.43%（SPX 為負 14.62%）。",
+        "implication": "體制推論的穩定性與識別保持是控制回撤的關鍵，可直接應用於跨資產動態資產配置。",
+        "caveats": "高度依賴特徵設定與模型假設，若市場結構發生非預期突變可能影響表現。",
+        "practicality": 5,
+        "tags": [
+          "體制轉換",
+          "隱馬可夫模型",
+          "投資組合最佳化",
+          "資產配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.26158",
+      "title": "A Frequency-Controlled Comparison of Tick- and Minute-Based Information Bars for Cryptocurrency Markets",
+      "authors": [
+        "Muhammad Toheed Fayyaz",
+        "Abdul Jabbar",
+        "Faheem Ahmad Qureshi",
+        "Syed Qaisar Jalil"
+      ],
+      "abstract": "This paper provides a controlled comparison of six information bar types (dollar, volume, volatility, range, Renko, and hybrid bars) constructed from both raw Binance aggTrade tick data and one-minute OHLCV bars for the BTCUSDT USDT-margined perpetual futures market over a six-year period spanning January 2020 to December 2025, and evaluated against fixed-interval time-bar baselines. Both pipelines share a common adaptive EMA calibration framework; the tick pipeline additionally uses strictly tick-native activity signals, isolating data resolution as the sole experimental variable. Results across eight statistical quality criteria reveal that the tick advantage is bar-type-specific and most pronounced in bar types whose activity signals are most sensitive to intra-minute price dynamics: tick Renko bars achieve the smallest random-walk deviation recorded ($|\\mathrm{VR}(4){-}1| = 0.020$, lag-1 autocorrelation $= 0.002$), and tick volatility bars reduce serial dependence by 69\\% relative to the minute baseline ($|\\mathrm{VR}(4){-}1|: 0.028$ versus $0.089$). In the multi-regime six-year sample, normality improvements are regime-dependent and secondary: the extreme market events of 2020--2022 inflate fat tails across all bar types, and Ljung-Box independence is rejected for all series at the sample sizes studied. A matched-frequency robustness analysis shows that the apparent tick underperformance on distributional criteria is largely a sampling-frequency artefact: when tick series are coarsened to the minute pipeline's bar count, frequency-matched tick dollar bars lead on all six criteria and matched tick volatility bars attain LB $p = 0.51$, recovering serial independence that the raw oversampled series rejects.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.CE"
+      ],
+      "published": "2026-07-07T11:40:08Z",
+      "updated": "2026-07-07T11:40:08Z",
+      "abs_url": "https://arxiv.org/abs/2608.26158",
+      "pdf_url": "https://arxiv.org/pdf/2608.26158v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "regime",
+        "cryptocurrency",
+        "futures"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "控制頻率對比加密貨幣市場的 Tick 與分鐘級資訊條，實證細緻扎實",
+      "summary": {
+        "title_zh": "加密貨幣市場中基於逐筆交易與分鐘級資訊柱體的頻率控制比較",
+        "verdict": "逐筆交易資訊柱體能降低序列相關性，但其統計優勢高度依賴柱體類型與頻率控制。",
+        "problem": "在加密貨幣市場中，使用逐筆交易與分鐘級資料建構資訊柱體時，兩者的統計特性與優劣勢存在何種差異？",
+        "method": "評估六種資訊柱體，使用幣安 BTCUSDT 永續合約 2020 年 1 月至 2025 年 12 月的逐筆交易與一分鐘 OHLCV 資料。兩者共用自我調適的指數移動平均校準框架並進行頻率匹配分析。",
+        "findings": "逐筆 Renko 柱體達成最小隨機漫步偏差（VR(4)-1 = 0.020），逐筆波動度柱體較分鐘基準降低 69% 的序列相依性。頻率匹配後，逐筆金額柱體在六項標準領先，逐筆波動度柱體在 Ljung-Box 檢定達到 p = 0.51。",
+        "implication": "建構資訊柱體時若妥善控制採樣頻率，高解析度逐筆資料可有效降低序列相關性並改善特徵品質，有助於微結構建模。實務上需注意過度取樣帶來的統計假象。",
+        "caveats": "樣本期間包含 2020 至 2022 年的極端市場事件，導致所有柱體皆呈現顯著厚尾現象，且常態性改善效果具體制相依性。",
+        "practicality": 4,
+        "tags": [
+          "資訊柱體",
+          "市場微結構",
+          "高頻交易",
+          "加密貨幣"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.21769",
+      "title": "Optimal Dynamic Fees for Automated Market Makers: A Stochastic Control Approach to Loss-Versus-Rebalancing",
+      "authors": [
+        "Farbod Ghasemlu"
+      ],
+      "abstract": "We study the fee policy of a liquidity provider (LP) in a constant-product automated market maker (AMM) whose fee can be adjusted continuously, as enabled by programmable hooks. Building on the loss-versus-rebalancing (LVR) framework of Milionis et al. (2022) and its extension to nonzero fees by Milionis et al. (2024), we model the LP's wealth relative to the continuously rebalanced benchmark as a controlled process in which the fee governs two opposing forces: it raises revenue per uninformed trade while discouraging uninformed volume, and it widens the no-arbitrage band, which lowers the rate at which arbitrageurs extract value. Because the fee enters only the drift of relative wealth and never its diffusion, the LP's expected-utility problem reduces to an ergodic control problem whose solution is a pointwise volatility feedback. We prove that the growth-optimal fee is independent of the LP's wealth and of its constant relative risk aversion, that it collapses to a static constant when volatility is constant, and that it is strictly increasing in instantaneous variance, so that the optimal schedule is pro-cyclical. When volatility is stochastic, we characterise the optimal fee through a scalar ergodic Hamilton-Jacobi-Bellman equation and a linear Poisson equation, solved by a finite-difference scheme. We further show that the optimal fee is invariant to price jumps under logarithmic preferences, relate the optimal fee to a stylised model of competition among venues, and treat gas costs through an impulse-control dead-band. In a calibration to liquid large-capitalisation conditions, the optimal dynamic fee weakly dominates every static and volatility-linked heuristic fee on each simulated path, improving the LP's growth rate over the best static fee by a modest but uniformly positive margin, with a dead-band rendering gas costs negligible.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "q-fin.TR"
+      ],
+      "published": "2026-06-19T21:34:27Z",
+      "updated": "2026-06-19T21:34:27Z",
+      "abs_url": "https://arxiv.org/abs/2606.21769",
+      "pdf_url": "https://arxiv.org/pdf/2606.21769v1",
+      "comment": "18 pages, 3 figures, 1 table; JEL: G12, G14, C61, D47",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "market maker",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "利用隨機控制方法推導 AMM 最佳動態手續費，數學推導嚴謹且具實務啟發",
+      "summary": {
+        "title_zh": "自動造市商的最佳動態手續費：針對重新平衡損失的隨機控制方法",
+        "verdict": "提出 AMM 最佳動態手續費的隨機控制模型，證明最佳費率隨波動度呈順週期變動且優於靜態手續費。",
+        "problem": "在具有可程式化鉤點的定常乘積自動造市商中，流動性提供者如何透過動態調整手續費來平衡手續費收入、未授權交易量與套利者價值提取。",
+        "method": "基於重新平衡損失框架，將流動性提供者相對於基準的相對財富建模為受控過程，使用 ergodic control 求解，並透過有限差分法處理隨機波動度模型。",
+        "findings": "成長最佳手續費獨立於流動性提供者財富與風險趨避係數，且隨瞬時變異數嚴格遞增；在流動性佳的大市值條件校準下，最佳動態手續費在每個模擬路徑上皆微幅且一致地優於所有靜態與波動度啟發式手續費。",
+        "implication": "實務上可透過可程式化鉤點實作隨市場波動度調整的動態手續費，並利用脈衝控制死區將 Gas 成本降至可忽略的水準。",
+        "caveats": "模型依賴特定的市場微結構與流動性假設，且校準對象侷限於高流動性的大市值資產條件。",
+        "practicality": 4,
+        "tags": [
+          "自動造市商",
+          "動態手續費",
+          "隨機控制",
+          "重新平衡損失",
+          "流動性提供者"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.06604",
+      "title": "A Geometry-Aware Residual Correction of Hagan's SABR Implied Volatility Formula",
+      "authors": [
+        "Adil Reghai",
+        "Lama Tarsissi",
+        "Gérard Biau",
+        "Alex Lipton"
+      ],
+      "abstract": "This paper proposes a hybrid methodology to improve the approximation of SABR (Stochastic Alpha Beta Rho) implied volatility by combining analytical structure with machine learning. The approach augments the neural-network input representation with geometric features derived from the stochastic differential equations of the SABR model. Unlike approaches that fully replace analytical formulas with black-box models, the proposed framework preserves the analytical backbone of the model. The hybridization operates along two complementary dimensions. First, geometry-aware variables reflecting intrinsic properties of the SABR dynamics are used as structured inputs to the network. Second, the neural network is trained to learn the residual error relative to Hagan's closed-form approximation rather than implied volatility directly. The resulting model acts as a structured residual correction to the analytical formula, retaining interpretability while capturing higher-order effects that are not included in the asymptotic expansion. Numerical experiments conducted over realistic parameter domains, as well as stressed environments, show that the method improves accuracy and robustness compared with both analytical approximations and standard neural-network approaches. Because the correction remains lightweight and structurally consistent with the underlying model, the framework is well suited for real-time pricing and calibration in practical trading environments.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "published": "2026-05-07T17:22:39Z",
+      "updated": "2026-09-06T16:42:08Z",
+      "abs_url": "https://arxiv.org/abs/2605.06604",
+      "pdf_url": "https://arxiv.org/pdf/2605.06604v2",
+      "comment": "33 pages, 17 figures",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "implied volatility",
+        "neural network",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "SABR 模型殘差修正，結合解析結構與機器學習，實用性高。",
+      "summary": {
+        "title_zh": "Hagan SABR 隱含波動率公式的幾何感知殘差修正",
+        "verdict": "結合解析結構與機器學習，對 Hagan 的 SABR 隱含波動率公式進行殘差修正，在保持可解釋性的同時提升準確度。",
+        "problem": "Hagan 的 SABR 封閉式漸進展開近似公式在高階效應上存在誤差，而完全黑箱的機器學習模型則缺乏模型結構一致性。",
+        "method": "結合 SABR 模型隨機微分方程式的幾何特徵作為類神經網路輸入，並以 Hagan 解析近似的殘差為學習目標。實證涵蓋真實參數領域及壓力環境。",
+        "findings": "數值實驗顯示，此方法在準確度與穩健性上皆優於傳統解析近似與標準類神經網路方法，但論文未報告具體績效數字。",
+        "implication": "由於修正項輕量且與底層模型結構一致，非常適合實務交易環境中的即時定價與參數校準。",
+        "caveats": "模型依賴 Hagan 解析公式作為基準，若基礎公式在極端參數下失效，可能影響殘差修正的效果。",
+        "practicality": 4,
+        "tags": [
+          "SABR模型",
+          "隱含波動率",
+          "機器學習",
+          "選擇權定價",
+          "模型校準"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.07120",
+      "title": "A Rough Instantaneous Squared VIX Model for Term Structure and Option Pricing",
+      "authors": [
+        "Tianfeng Yang",
+        "Wen Su",
+        "Blanka Horvath"
+      ],
+      "abstract": "The VIX term structure provides forward-looking measures of market uncertainty across horizons, while VIX options allow investors to hedge volatility risk. This paper proposes a rough instantaneous squared VIX (RISVIX) model by introducing fractional memory into the conventional Markovian framework. We derive an explicit representation of the VIX term structure governed by Mittag--Leffler decay and a semi-closed-form pricing formula for VIX options based on an affine Fourier--Laplace transform. These results support a two-step calibration procedure that estimates memory, mean reversion, and date-specific initial states from VIX term-structure indices before calibrating the remaining distributional parameters to VIX option prices. Using daily VIX term-structure indices and VIX option quotes from January 2018 to June 2025, we find that RISVIX improves upon the Markovian benchmark in fitting the VIX term structure, with larger gains during elevated-volatility periods and for its slope and curvature. RISVIX also improves out-of-sample option pricing, reducing MSE and MAE by 13.06\\% and 6.33\\%, respectively, with larger gains at shorter maturities and in high-VIX states. These findings suggest that the gains from fractional memory are particularly pronounced when volatility is elevated and can be obtained within a tractable direct model of VIX derivatives. Comparisons with additional benchmarks from the recent literature also show improvements to varying degrees in both VIX term-structure fitting and option pricing.",
+      "primary_category": "q-fin.PR",
+      "categories": [
+        "q-fin.PR",
+        "q-fin.MF"
+      ],
+      "published": "2026-11-04T20:34:55Z",
+      "updated": "2026-11-04T20:34:55Z",
+      "abs_url": "https://arxiv.org/abs/2611.07120",
+      "pdf_url": "https://arxiv.org/pdf/2611.07120v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "out-of-sample",
+        "mean reversion",
+        "option pricing"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出 RISVIX 模型，VIX 期權定價實證改善",
+      "summary": {
+        "title_zh": "用於期限結構與選擇權定價的粗糙瞬時平方 VIX 模型",
+        "verdict": "提出結合分數記憶的 RISVIX 模型，顯著改善 VIX 期限結構擬合與選擇權定價。",
+        "problem": "傳統馬可夫框架無法完全捕捉 VIX 期限結構與選擇權價格中的複雜動態，尤其是在波動率高漲時期。",
+        "method": "使用引入分數記憶的粗糙瞬時平方 VIX 模型，基於 Mittag--Leffler 衰減推導 VIX 期限結構與半閉式定價公式。使用 2018 年 1 月至 2025 年 6 月的每日 VIX 期限結構指數與 VIX 選擇權報價進行實證。",
+        "findings": "RISVIX 在樣本外選擇權定價中將均方誤差（MSE）與平均絕對誤差（MAE）分別降低了 13.06% 與 6.33%，在短天期與高 VIX 狀態下改善幅度更大。",
+        "implication": "此模型提供一個易於處理且考慮分數記憶的 VIX 衍生性商品直接模型，特別適用於高波動環境下的避險與定價。",
+        "caveats": "需要兩階段校準程序，計算相較於傳統馬可夫模型更為繁複。",
+        "practicality": 4,
+        "tags": [
+          "VIX 選擇權",
+          "波動率模型",
+          "衍生性商品定價",
+          "分數記憶"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
