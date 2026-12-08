@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-08",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.09851",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 9,
+      "value": 8,
+      "reason": "結合Almgren-Chriss模型推導GRPO獎勵正規化偏差，分析扎實"
+    },
+    {
+      "arxiv_id": "2612.08107",
+      "topic": "Alpha 與因子",
+      "evidence": "看不出來",
+      "relevance": 7,
+      "value": 5,
+      "reason": "提出兩階段元標籤框架，但摘要未提供具體實證結果與資料"
+    },
+    {
+      "arxiv_id": "2612.08094",
+      "topic": "Alpha 與因子",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 3,
+      "reason": "使用合成選擇權與過擬合調參，缺乏扣除成本的真實市場實證"
+    },
+    {
+      "arxiv_id": "2612.10760",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "使用A股逐筆資料評估LLM阿爾法挖掘過程，實驗設計嚴謹"
+    },
+    {
+      "arxiv_id": "2612.09638",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "結合路徑積分與神經網絡代理加速期權校準，實證檢驗扎實"
+    },
+    {
+      "arxiv_id": "2612.08991",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "對開源量化庫進行缺陷普查與規格測試，方法具實用價值"
+    },
+    {
+      "arxiv_id": "2612.08834",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "建立多代理人系統進行量化論文復現與驗證，架構完整"
+    },
+    {
+      "arxiv_id": "2612.11507",
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "結合私有庫存與MSCI重組預測，實證檢驗十五個美國週期"
+    },
+    {
+      "arxiv_id": "2612.08878",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "提出事件驅動脈衝圖神經網絡進行資產定價預測，實證完整"
+    },
+    {
+      "arxiv_id": "2612.09652",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "探討含無風險資產與基數約束的ESG投組最佳化，推導完整"
+    },
+    {
+      "arxiv_id": "2612.10349",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "推導二元事件合約部位限制與獲取成本的實際界線"
+    },
+    {
+      "arxiv_id": "2612.11615",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "提出多變量Hawkes過程與動差估計法，應用於德國電力價格"
+    },
+    {
+      "arxiv_id": "2612.10106",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出美式期權高階緊緻ADI-IMEX懲罰法，數值與理論推導嚴謹"
+    },
+    {
+      "arxiv_id": "2612.08823",
+      "topic": "其他",
+      "evidence": "看不出來",
+      "relevance": 2,
+      "value": 3,
+      "reason": "建構G20國際貿易均衡模型與演算法，應用於中國與歐洲貿易"
+    },
+    {
+      "arxiv_id": "2612.08778",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "實證比較不同風險指標對風險預算配置的影響，結論明確"
+    },
+    {
+      "arxiv_id": "2612.08006",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "運用神經常微分方程預測價格暴漲，並在美韓股市進行實證"
+    },
+    {
+      "arxiv_id": "2612.08253",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "以頻譜多解析度框架實現投資組合權重跨時間尺度配置，推導完整"
+    },
+    {
+      "arxiv_id": "2605.23905",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "檢視210個美國報酬預測因子發表後的衰減現象，實證規模大"
+    },
+    {
+      "arxiv_id": "2612.09376",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "利用中國投資者平台巨量貼文分解注意力與情緒，具預測力"
+    },
+    {
+      "arxiv_id": "2612.10722",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出競賽反演算法建構投組並注入尾部風險觀點，運算高效"
+    },
+    {
+      "arxiv_id": "2612.10829",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "證明經典風險模型中動態預防策略的存在性與HJB方程解"
+    },
+    {
+      "arxiv_id": "2612.08019",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "區分模型優勢與校準偏差，Polymarket實證扎實"
+    },
+    {
+      "arxiv_id": "2609.39256",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出隨機Knothe-Rosenblatt法加速隨機區域波動度校準"
+    },
+    {
+      "arxiv_id": "2612.10372",
+      "topic": "造市與微結構",
+      "evidence": "只有模擬資料",
+      "relevance": 8,
+      "value": 5,
+      "reason": "在離線RFQ引擎中評估自融資庫存控制策略，僅使用合成資料"
+    },
+    {
+      "arxiv_id": "2609.04420",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "推導依賴序列中稀有事件預測的最佳分層配置，實證嚴謹"
+    },
+    {
+      "arxiv_id": "2609.02381",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "證明非局部自由邊界問題的黏性超解障礙存在性，純理論推導"
+    },
+    {
+      "arxiv_id": "2611.18599",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "在控制資料洩漏下對Mamba選擇性閘門進行機械可解釋性研究"
+    },
+    {
+      "arxiv_id": "2609.00911",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "量化DeFi協議操作風險與尾部資本緩衝，實證分析具洞察力"
+    },
+    {
+      "arxiv_id": "2609.22202",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "提出系統性風險動態的運算子視覺化分析管線，僅用合成實驗"
+    },
+    {
+      "arxiv_id": "2608.31041",
+      "topic": "回測與研究方法",
+      "evidence": "看不出來",
+      "relevance": 7,
+      "value": 6,
+      "reason": "綜述代理人量化交易的工作流與評估，文獻整理詳盡"
+    },
+    {
+      "arxiv_id": "2609.29700",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "建立連續時間內生儲存期權均衡的存在性與數值解法"
+    },
+    {
+      "arxiv_id": "2608.29786",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "提出信用風險隱藏狀態EM延伸模型，僅透過模擬實驗評估"
+    },
+    {
+      "arxiv_id": "2608.27229",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "以條件式Wasserstein GAN近似複合損失模型後驗分布"
+    },
+    {
+      "arxiv_id": "2608.26473",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出分離時間依賴的變分自編碼器用於信用風險預測"
+    },
+    {
+      "arxiv_id": "2608.24871",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出自然參數化保險模型並透過霜凍個案研究basis risk"
+    },
+    {
+      "arxiv_id": "2608.22703",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出Fokker-Planck方程的Diagonal Frog-ADI數值解法"
+    },
+    {
+      "arxiv_id": "2610.08806",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "以數學模型探討代理人AI系統對金融穩定與系統性風險的影響"
+    },
+    {
+      "arxiv_id": "2608.21506",
+      "topic": "回測與研究方法",
+      "evidence": "看不出來",
+      "relevance": 5,
+      "value": 6,
+      "reason": "從塗爾幹自殺論反思量化風險建模的方法論與批判思維"
+    },
+    {
+      "arxiv_id": "2608.15447",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "建立盧安達行動支付洗錢偵測機器學習框架，基於合成資料"
+    },
+    {
+      "arxiv_id": "2608.15212",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "分析不同社交揭露管道對企業特異性風險的影響，實證完整"
+    }
+  ]
+}

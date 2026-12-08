@@ -1,0 +1,519 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:16:50+08:00",
+  "scanned": 2560,
+  "eligible": 2064,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.09851",
+      "title": "One Order, One Vote: How GRPO's Reward Normalization Reweights an Execution Desk, Measured Exactly",
+      "authors": [
+        "Nilay Tiwari"
+      ],
+      "abstract": "Reinforcement learning is widely used in quantitative finance, from execution and market making to hedging and LLM agents. Group Relative Policy Optimization (GRPO) standardizes rewards within each training instance before every update. We show that this default quietly changes what a trading desk optimizes. An execution desk cares about total, dollar-weighted cost, so large and risky orders should dominate training. GRPO's update is invariant to each order's cost scale: every order gets one vote, resembling inverse-volatility (naive risk-parity) weighting. We make this precise in the Almgren-Chriss model of optimal execution, where the expected cost, gradient, variance, and optimal schedule are available in closed form. In a noise-free benchmark where one schedule model serves every order, the exact GRPO limit costs the desk 5.0% more than its optimum, and trained GRPO raises total risk-adjusted execution cost by 12.7% (95% CI 4.6-19.6%) relative to an unbiased estimator (RLOO). The loss falls on the three most urgent orders, which carry half of the desk's cost, while the average order does no worse. The theory identifies which orders pay (correlation 0.998, or 0.993 without the three largest losers). Its prediction holds at practical group sizes, though trained GRPO overshoots it on the most urgent orders. With market price noise, the effect shrinks to +2.1% (not significant), consistent with the exact prediction of +2.6%. Normalizing once across the whole book removes the effect, and pass/fail execution benchmarks largely neutralize it. Whether execution quality is judged per order or per dollar is a business decision; it should not be made silently by an optimizer default.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG"
+      ],
+      "published": "2026-12-06T16:20:07Z",
+      "updated": "2026-12-06T16:20:07Z",
+      "abs_url": "https://arxiv.org/abs/2612.09851",
+      "pdf_url": "https://arxiv.org/pdf/2612.09851v1",
+      "comment": "Accepted for poster presentation at Agenthon 2026, a NeurIPS 2026 workshop",
+      "journal_ref": "",
+      "keyword_score": 53,
+      "matched_keywords": [
+        "market making",
+        "optimal execution",
+        "reinforcement learning",
+        "execution cost",
+        "llm",
+        "hedging"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance_reason": "結合Almgren-Chriss模型推導GRPO獎勵正規化偏差，分析扎實",
+      "summary": {
+        "title_zh": "單一訂單、單一投票：GRPO 的獎勵正規化如何重新賦予交易台權重及其精確衡量",
+        "verdict": "GRPO 的獎勵正規化使大訂單與小訂單等權重，無形中增加交易台 12.7% 的風險調整執行成本。",
+        "problem": "強化學習中的 GRPO 在每次更新前會對訓練實例內的獎勵進行標準化，這會悄悄改變交易台的最佳化目標。這導致交易台關心的總金額加權成本遭到扭曲，大型與高風險訂單無法在訓練中主導。",
+        "method": "使用 Almgren-Chriss 最佳執行模型進行理論與實證分析，推導出期望成本、梯度、變異數與最佳排程的封閉解，比較 GRPO 與無偏估計量 RLOO 在不同訂單規模下的表現。",
+        "findings": "在無雜訊基準下，精確的 GRPO 極限使交易台成本比最佳狀態高出 5.0%，訓練後的 GRPO 將總風險調整執行成本提高 12.7%（95% 信賴區間為 4.6% 至 19.6%）。成本增加主要集中在前三大緊急訂單上，而有市場價格雜訊時，影響縮小至 2.1%（未達顯著水準）。",
+        "implication": "在實務上若採用 GRPO 進行交易執行模型的訓練，必須意識到其對訂單權重的隱含改變，改用全書一次性正規化或通過／失敗執行基準可消除此負面影響。",
+        "caveats": "模型主要基於 Almgren-Chriss 理論框架，且在有市場價格雜訊時影響顯著縮小，其實際表現在高度動態市場中仍受限於假設條件。",
+        "practicality": 4,
+        "tags": [
+          "強化學習",
+          "演算法交易",
+          "最佳執行",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.10760",
+      "title": "Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with QBX",
+      "authors": [
+        "Yichong Bai",
+        "Qi Wang",
+        "Zheng Xing",
+        "Xi Mao"
+      ],
+      "abstract": "Benchmarks of LLM alpha mining score one dimension: the quality of the signal an agent ends with. How the agent got there is rarely recorded: what it tried, what failed and why, what it cost, how much was repeated, how the winner was chosen, and whether the winner can be executed again. QBX, a typed research API, makes every mining step a validated, content-addressed record, and a staged referee adds frozen nominations, an independent confirmation stage and separate tests on later dates and on unseen stocks. On this record we define a benchmark of eleven measures in three groups: process, integrity and outcome. We run it on Chinese A-share limit-order-book data with a QBX arm and a free-form Python control at a matched budget of 180,000 weighted tokens per run: 16 runs, 2,086 candidates and twelve non-adaptive reference models. We detect no difference in quality (QBX minus free-form, unseen-stock rank IC: +0.0035, 95% interval [-0.0023, +0.0102]; no equivalence is claimed), and QBX is cheaper (62% less CPU, 37% fewer tokens per distinct prediction). The harness rejected 37 free-form candidates whose predictions depended on other rows, and three nominated free-form models failed replay; the QBX arm has neither. Boosted-tree models are 15% of QBX candidates but 7 of 8 final nominations, while unseen-stock IC stays flat. Gains over a fixed ridge hold on the research stocks later in time (+0.012 IC) and not on unseen stocks. The QBX record does not find better signals or prevent this overfitting; it reaches signals of indistinguishable quality for less compute, in a form that can be verified, and it shows where the search concentrates while the gains fail to transfer. We report rank IC before costs and make no claim of tradable alpha.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "cs.AI",
+        "q-fin.CP"
+      ],
+      "published": "2026-12-07T10:14:03Z",
+      "updated": "2026-12-07T10:14:03Z",
+      "abs_url": "https://arxiv.org/abs/2612.10760",
+      "pdf_url": "https://arxiv.org/pdf/2612.10760v1",
+      "comment": "11 pages, 1 figure, 13 tables. Accepted at the AAAI 2027 Workshop on Foundation Models and Generative AI for Finance (FinFM) under the title \"Beyond the Final IC: Recording and Benchmarking the Process of LLM Alpha Mining with a Typed Research API\"; for anonymous review the submission did not name QBX and called it a typed research API",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "llm",
+        "stock",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用A股逐筆資料評估LLM阿爾法挖掘過程，實驗設計嚴謹",
+      "summary": {
+        "title_zh": "超越最終 IC：使用 QBX 記錄與基準化 LLM Alpha 因子挖掘的過程",
+        "verdict": "透過型別化研究 API 記錄 LLM Alpha 挖掘過程，能以較低運算成本達到相同訊號品質，並消滅前瞻偏誤。",
+        "problem": "現有 LLM Alpha 挖掘評測只看最終訊號品質，忽略了探索過程中的嘗試、失敗原因、成本、重複率與可執行性。",
+        "method": "使用 QBX 型別化研究 API 與自由形式 Python 控制組，在中國 A 股限價單簿資料上進行 16 次執行、2,086 個候選模型與 12 個非適應性參考模型的對比測試。",
+        "findings": "QBX 與自由形式在未見過股票的 rank IC 上無顯著差異（差值 +0.0035，95% 區間 [-0.0023, +0.0102]），但 QBX 節省了 62% CPU 與 37% token；自由形式有 37 個候選因資料依賴問題被拒絕、3 個提名模型回放失敗，QBX 則無此問題。",
+        "implication": "QBX 框架能有效確保研究過程的完整性與可重現性，並大幅降低運算與 API 成本，適合用於工程化落地。",
+        "caveats": "未考慮交易成本，且 QBX 記錄雖然能驗證過程，但並未解決模型過擬合或提升未見過股票的泛化能力。",
+        "practicality": 4,
+        "tags": [
+          "Alpha 因子挖掘",
+          "限價單簿",
+          "基礎模型",
+          "回測檢定"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.09638",
+      "title": "Option Pricing and Market Calibration of Merton-Garman Stochastic Volatility via Feynman Path Integrals and Neural Surrogates",
+      "authors": [
+        "Cláudia Nunes",
+        "Pedro Teigão"
+      ],
+      "abstract": "We develop a hybrid path-integral and neural-surrogate framework for option pricing and market calibration under the Merton-Garman stochastic volatility model. Building on a Hamiltonian formulation and Feynman path integrals, we derive a semi-analytical pricing method that analytically integrates over the asset-price path, reducing the original path integral to a lower-dimensional numerical problem involving only the stochastic volatility process. We benchmark this approach against standard Monte Carlo simulation and show that, for comparable statistical accuracy, it delivers a 3.7- to 15-fold speedup while reducing memory usage by approximately 50%, with the largest gains for deep out-of-the-money options and long maturities. A systematic sensitivity analysis further reveals how the model parameters shape the implied volatility surface. To accelerate market calibration, we train neural-network surrogates that emulate the pricing operator, replacing computationally expensive forward evaluations with a single network inference while providing closed-form Greeks through automatic differentiation. Applying this framework to sixteen trading days of S&P 500 index option data, we compare four calibration objectives reflecting the priorities of market makers, risk managers, structurers, and exotics desks. We show that the choice of calibration objective materially influences which regions of the implied volatility surface are fitted most accurately. Together, these results demonstrate that combining semi-analytical path-integral pricing with neural surrogates provides a scalable framework for fast option valuation, real-time market calibration, and application-aware fitting of stochastic volatility models.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-12-06T11:27:39Z",
+      "updated": "2026-12-06T11:27:39Z",
+      "abs_url": "https://arxiv.org/abs/2612.09638",
+      "pdf_url": "https://arxiv.org/pdf/2612.09638v1",
+      "comment": "33 pages, 24 figures, 5 tables. Submitted to The Journal of Computational Finance",
+      "journal_ref": "",
+      "keyword_score": 23,
+      "matched_keywords": [
+        "market maker",
+        "implied volatility",
+        "option pricing"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合路徑積分與神經網絡代理加速期權校準，實證檢驗扎實",
+      "summary": {
+        "title_zh": "利用費曼路徑積分與類神經代理模型進行 Merton-Garman 隨機波動率選擇權訂價與市場校準",
+        "verdict": "結合路徑積分與類神經代理模型，實現 Merton-Garman 模型的高效選擇權訂價與即時校準。",
+        "problem": "傳統選擇權訂價與隨機波動率模型校準運算成本高昂，難以滿足即時交易需求。",
+        "method": "建構漢密爾頓公式與費曼路徑積分的半解析訂價法，並訓練類神經代理模型進行加速；資料採用 S&P 500 指數選擇權 16 個交易日的資料進行實證。",
+        "findings": "相較於標準 Monte Carlo 模擬，此方法在達到相近統計準確度時，可提速 3.7 到 15 倍，記憶體使用量減少約 50%，對深價外與長天期選擇權的效益最顯著。",
+        "implication": "可用於即時市場校準與選擇權訂價，且透過自動微分可直接取得封閉式的 Greeks。",
+        "caveats": "校準目標函數的選擇會顯著影響隱含波動率曲面上不同區域的擬合準確度。",
+        "practicality": 4,
+        "tags": [
+          "選擇權訂價",
+          "隨機波動率",
+          "路徑積分",
+          "神經網路",
+          "市場校準"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.23905",
+      "title": "Published Return Predictors from Machine Learning to Large Language Models",
+      "authors": [
+        "Shuchen Meng",
+        "Xupeng Chen"
+      ],
+      "abstract": "Published stock-return predictors often earn less after publication. We ask whether this decline became larger as machine learning and, from late 2022, large language models spread through asset management. We study monthly returns for 210 U.S. predictors through 2024, separating publication vintage, calendar time, and months since publication. The updated data preserve a large post-publication loss, with the pooled decline reaching 47%. They do not provide robust evidence of a larger recent loss. The most recent vintage has lower estimated retention, but the contrast is imprecise and is sensitive to the baseline window and portfolio weighting. Calendar comparisons do not show the predicted ordering, and the publication-age analysis does not identify a decay rate. Non-U.S. signs are mixed, net returns decline less than gross returns from 2005 onward, and the fund-disclosure comparison is uninformative and rests on disclosure labels that an open-weights classifier reproduces only weakly. A stationary price-discovery calculation shows that the recent sample has little power at survey-based adoption scenarios; the large-language-model period covers only 2023 and 2024. The results provide an updated benchmark for published predictors while leaving an AI-specific effect unidentified.",
+      "primary_category": "q-fin.GN",
+      "categories": [
+        "q-fin.GN",
+        "cs.AI",
+        "cs.GT"
+      ],
+      "published": "2026-03-23T06:49:42Z",
+      "updated": "2026-12-07T08:37:19Z",
+      "abs_url": "https://arxiv.org/abs/2605.23905",
+      "pdf_url": "https://arxiv.org/pdf/2605.23905v2",
+      "comment": "30 pages, 4 figures. Fund comparisons now report sensitivity to the classifier. The replication archive is linked in the manuscript",
+      "journal_ref": "",
+      "keyword_score": 10,
+      "matched_keywords": [
+        "large language model",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "檢視210個美國報酬預測因子發表後的衰減現象，實證規模大",
+      "summary": {
+        "title_zh": "從機器學習到大型語言模型：已發布報酬預測因子的衰減情形",
+        "verdict": "研究顯示已發布的預測因子在發表後顯著衰減，但未發現近期因 AI 普及而加速衰減的穩健證據。",
+        "problem": "探討隨著機器學習與大型語言模型在資產管理中的普及，已發布股票報酬預測因子的發表後績效衰減是否變得更加嚴重。",
+        "method": "研究 210 個美國股票預測因子至 2024 年的月度報酬，採用分層分析區分發表年份、日曆時間及發表後經過的月數。",
+        "findings": "更新後的資料維持顯著的發表後績效損失，彙總衰減幅度達 47%。然而，近期發表因特徵無法提供加速衰減的穩健證據，且日曆時間與發表年齡分析皆未顯示出預期的衰減速率。",
+        "implication": "已發布的 Alpha 因子在發表後普遍面臨衰減，實務上直接套用歷史文獻中的因子需要高度警惕。目前尚無法證實生成式 AI 的普及已顯著加速此衰減過程。",
+        "caveats": "大型語言模型普及的樣本期間僅涵蓋 2023 與 2024 年，價格發現計算顯示近期樣本在此短期間內缺乏足夠的檢定力。",
+        "practicality": 3,
+        "tags": [
+          "機器學習",
+          "大型語言模型",
+          "Alpha 因子",
+          "報酬預測",
+          "市場效率"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.08019",
+      "title": "Model Edge or Model Miscalibration? A Prospective Test on Polymarket Tennis",
+      "authors": [
+        "Dmitrii Yushkov"
+      ],
+      "abstract": "Claims that machine-learning models beat betting markets usually rest on the model's edge, its disagreement with the price, mixing information the price lacks with the model's own miscalibration. We separate the two on Polymarket tennis, logging live ensemble forecasts before resolution (April-June 2026; 5,498 resolved observations). The market is calibrated before play; the live ensembles are not. A clean rebuild restores calibration, locating the defect in the pipeline, yet ranks worse than the market on 486 shared matches; recalibration fixes scale, not ranking. Controlling for the current price, the models anticipate the pre-start price a day ahead, mostly on markets whose order book has not formed, and add almost nothing from six hours out. The negative edge coefficient a naive regression returns is omitted-variable bias. No taker strategy earns a gross return significantly above zero. An edge against a market price is not evidence that the price is wrong.",
+      "primary_category": "econ.GN",
+      "categories": [
+        "econ.GN",
+        "q-fin.ST",
+        "stat.AP"
+      ],
+      "published": "2026-10-02T21:50:24Z",
+      "updated": "2026-10-02T21:50:24Z",
+      "abs_url": "https://arxiv.org/abs/2612.08019",
+      "pdf_url": "https://arxiv.org/pdf/2612.08019v1",
+      "comment": "34 pages, 5 figures, 7 tables. Also available at SSRN: https://ssrn.com/abstract=7550440",
+      "journal_ref": "",
+      "keyword_score": 7,
+      "matched_keywords": [
+        "order book"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "區分模型優勢與校準偏差，Polymarket實證扎實",
+      "summary": {
+        "title_zh": "模型優勢還是模型校準失靈？Polymarket 網球市場的前瞻性測試",
+        "verdict": "實證指出模型與市場價格的差異多源自模型自身的校準失靈，去除盲點後並未展現出優於市場的預測能力。",
+        "problem": "機器學習模型宣稱能打敗預測市場，往往混淆了真正的 Alpha 與模型自身的校準失靈。本研究旨在 Polymarket 網球市場中分離這兩種因素。",
+        "method": "使用機器學習集成預測模型，針對 Polymarket 網球賽事進行即時預測紀錄，樣本期間為 2026 年 4 月至 6 月，包含 5,498 筆已結算觀察值。",
+        "findings": "市場在開賽前已充分校準而模型則否，重建管道雖能修正校準但排名仍輸給市場。控制當前價格後，模型主要在開賽前一天預測價格，且對沒有形成訂單簿的市場效果較差，任何 taker 策略皆未獲得顯著大於零的報酬。",
+        "implication": "對市場價格的優勢並不代表價格錯誤，交易員在盲目追逐模型與價格的落差時需小心排除校準問題。",
+        "caveats": "本研究的樣本僅侷限於 Polymarket 的網球賽事預測。",
+        "practicality": 2,
+        "tags": [
+          "預測市場",
+          "機器學習",
+          "模型校準",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.18599",
+      "title": "Mechanistic Interpretability of Mambas Selective Gate in Financial Markets: A Leakage-Controlled Study",
+      "authors": [
+        "Dip Roy",
+        "Rajiv Misra",
+        "Sanjay Kumar Singh",
+        "Anisha Roy"
+      ],
+      "abstract": "Selectively gated state-space models (SSMs), notably Mamba, are increasingly used for financial time series, yet how they internally represent market regimes (bull, bear, sideways) remains opaque. This paper applies Mechanistic Interpretability (MI) to a six-layer Mamba trained on approximately twenty-one years of daily data for a point-in-time set of S&P 500 constituents plus macroeconomic and Fama-French factors, decomposing per-layer hidden states with Top-K Sparse Autoencoders (SAEs). Our central contribution is methodological and cautionary. A prior, uncontrolled configuration recovered market regimes from SAE features at F1 = 1.00. Under a controlled protocol that (i) removes the three input features that overlap the HMM label definition, (ii) disables the auxiliary regime-classification head, (iii) uses a point-in-time constituent universe, and (iv) evaluates against labels disjoint from the inputs, the same regime label is recovered at only F1 = 0.398, indistinguishable from a logistic baseline on raw inputs (0.435) and from an SAE trained on a randomly initialized, untrained Mamba (0.364). A 2x2 attribution grid shows the near-perfect result is an interaction of auxiliary supervision and label-defining inputs: neither factor alone exceeds F1 ~ 0.40. Effect sizes with block-bootstrap inference show the residual selective-gate (Delta t) regime effect is statistically detectable but economically negligible and uniform across layers rather than layer-specialized; the apparent polysemanticity gradient disappears under continuous, theory-grounded measures. We contribute a reproducible leakage-control protocol for interpretability evaluation of financial SSMs, a quantified demonstration that previously reported regime structure is a label-contamination artifact, and a modest economically grounded feature subset that genuinely survives the controls.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-09-01T09:54:04Z",
+      "updated": "2026-09-01T09:54:04Z",
+      "abs_url": "https://arxiv.org/abs/2611.18599",
+      "pdf_url": "https://arxiv.org/pdf/2611.18599v1",
+      "comment": "",
+      "journal_ref": "Volume 182 Article: 114809 Year: February 2027",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "regime"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "在控制資料洩漏下對Mamba選擇性閘門進行機械可解釋性研究",
+      "summary": {
+        "title_zh": "金融市場中 Mamba 選擇性閘門的機械式可解釋性：一項控制資料洩漏的研究",
+        "verdict": "透過嚴格的洩漏控制，證實先前金融時序列中 Mamba 識別市場體制的完美結果僅為標籤汙染的產物。",
+        "problem": "選擇性閘門狀態空間模型（如 Mamba）在金融時間序列中日益普及，但其內部如何表示多頭、空頭或盤整等市場體制仍不透明。",
+        "method": "對訓練於 21 年日頻 S&P 500 成分股與總經因子的六層 Mamba 模型應用機械式可解釋性，利用 Top-K 稀疏自編碼器分解隱藏狀態。",
+        "findings": "在未控制的配置中，模型以 F1 = 1.00 恢復市場體制；但在嚴格控制洩漏的協定下，F1 降至 0.398，與羅吉斯基線（0.435）及隨機初始化模型（0.364）無顯著差異。選擇性閘門的體制效應在統計上可檢定，但在經濟上可忽略且無層級特化現象。",
+        "implication": "評估金融領域的深度學習模型時必須嚴格防範資料洩漏與輔助監督的影響，避免將人為構造的相關性誤認為模型的內在經濟學機制。",
+        "caveats": "本研究主要針對日頻資料與特定的體制標籤定義，結果未必完全適用於高頻微結構或不同的目標變數。",
+        "practicality": 2,
+        "tags": [
+          "機械式可解釋性",
+          "狀態空間模型",
+          "市場體制",
+          "資料洩漏",
+          "稀疏自編碼器"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.00943",
+      "title": "Illiquidity at Risk",
+      "authors": [
+        "Demetrio Lacava",
+        "Paolo Santucci de Magistris"
+      ],
+      "abstract": "Market efficiency relies fundamentally on stable liquidity. Consequently, forecasting liquidity dynamics is a priority for both investors and regulators. We introduce a new tail-risk metric, Illiquidity-at-Risk (IlliQaR), designed to quantify the magnitude of extreme liquidity dry-ups. Relying upon the realized Amihud (a precise illiquidity measurement derived from high-frequency data as the ratio of realized volatility to trading volume) we assess the predictive power of various linear and non-linear econometric models, with a specific focus on the impact of discontinuous jump components. Accounting for these jumps is essential for achieving accurate probability coverage and better IlliQaR predictions during periods of systemic stress, where standard continuous models systematically underestimate the severity of liquidity evaporation. Our empirical analysis, encompassing the S&P 500 index and a cross-section of 25 large U.S. equities, demonstrates that incorporating jumps significantly improves forecasts of illiquidity. Our results suggest that individual stock IlliQaR violations often cluster during periods of S&P 500 liquidity stress. This indicates that Illiquidity at Risk is not just a localized concern but a systemic one, where the main index acts as a leading indicator for extreme dry-ups in individual stock liquidity.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "econ.EM"
+      ],
+      "published": "2026-09-01T09:04:42Z",
+      "updated": "2026-09-01T09:04:42Z",
+      "abs_url": "https://arxiv.org/abs/2609.00943",
+      "pdf_url": "https://arxiv.org/pdf/2609.00943v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "high-frequency",
+        "realized volatility",
+        "liquidity",
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "考慮跳躍成分來預測極端流動性風險，實證完整且具系統性意義。",
+      "summary": {
+        "title_zh": "流動性風險值：評估極端流動性乾涸",
+        "verdict": "提出 IlliQaR 指標預測極端流動性乾涸，證實納入跳躍成分能顯著改善系統性壓力時的預測準確度。",
+        "problem": "標準的連續模型在系統性壓力期間會系統性地低估流動性蒸發的嚴重性，因此需要更精確地預測流動性動態。",
+        "method": "使用基於高頻資料計算的已實現 Amihud 流動性指標，評估多種線性與非線性計量經濟學模型，樣本涵蓋 SPX 指數與 25 檔美國大型股票。",
+        "findings": "納入跳躍成分對於在系統性壓力期間達到準確的機率涵蓋範圍與提升 IlliQaR 預測至關重要。研究顯示，個別股票的 IlliQaR 違約常在 SPX 流動性壓力期間集群出現，且大盤指數可作為個股極端流動性乾涸的領先指標。",
+        "implication": "可用於監控市場與個股的尾部流動性風險，特別是在系統性危機時能作為有效的預警訊號。",
+        "caveats": "論文摘要中未報告具體的預測誤差改善幅度或報酬等績效數字。",
+        "practicality": 4,
+        "tags": [
+          "流動性風險",
+          "高頻資料",
+          "尾部風險",
+          "SPX",
+          "計量經濟學"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.12490",
+      "title": "Transformer-based CoVaR: Systemic Risk in Textual Information",
+      "authors": [
+        "Junyu Chen",
+        "Tom Boot",
+        "Lingwei Kong",
+        "Weining Wang"
+      ],
+      "abstract": "Conditional Value-at-Risk (CoVaR) quantifies systemic financial risk by measuring the loss quantile of one asset, conditional on another asset experiencing distress. We develop a Transformer-based methodology that integrates financial news articles directly with market data to improve CoVaR estimates. Unlike approaches that use predefined sentiment scores, our method incorporates raw text embeddings generated by a large language model (LLM). We prove explicit error bounds for our Transformer CoVaR estimator, showing that accurate CoVaR learning is possible even with small datasets. Using U.S. market returns and Reuters news items from 2006--2013, our out-of-sample results show that textual information impacts the CoVaR forecasts. With better predictive performance, we identify a pronounced negative dip during market stress periods across several equity assets when comparing the Transformer-based CoVaR to both the CoVaR without text and the CoVaR using traditional sentiment measures. Our results show that textual data can be used to effectively model systemic risk without requiring prohibitively large data sets.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "q-fin.RM",
+        "stat.ML"
+      ],
+      "published": "2026-02-13T00:10:30Z",
+      "updated": "2026-02-13T00:10:30Z",
+      "abs_url": "https://arxiv.org/abs/2602.12490",
+      "pdf_url": "https://arxiv.org/pdf/2602.12490v1",
+      "comment": "80 pages, 15 figures",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "out-of-sample",
+        "transformer",
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合 Transformer 與新聞文本估計系統性風險 CoVaR，方法與實證完整。",
+      "summary": {
+        "title_zh": "基於 Transformer 的 CoVaR：文本資訊中的系統性風險",
+        "verdict": "結合大型語言模型文本嵌入與市場資料的 Transformer-based CoVaR，能有效改善系統性風險預測。",
+        "problem": "傳統 CoVaR 模型僅依賴市場資料或預先定義的情緒分數，忽略了原始文本中的豐富資訊，且缺乏將非結構化文字與計量模型結合的嚴謹理論框架。",
+        "method": "使用 Transformer 架構整合財經新聞原始文字嵌入與市場報酬資料，研究美國市場報酬與路透社新聞（2006-2003 年），並推導出明確的誤差界限。",
+        "findings": "out-of-sample 結果顯示文本資訊能顯著影響 CoVaR 預測，在市場壓力期間，相比無文本或傳統情緒測量的模型，能辨識出明顯的負向跌幅。論文報告指出即使在小樣本資料集下也能進行準確的 CoVaR 學習，但未報告具體的夏普值或報酬數字。",
+        "implication": "交易員可直接將財經新聞的 LLM 嵌入納入尾部風險與系統性風險控管模型中，作為壓力測試的強大輔助工具。",
+        "caveats": "實證樣本期間僅涵蓋 2006 至 2013 年，且未包含詳細的交易成本與執行細節。",
+        "practicality": 3,
+        "tags": [
+          "系統性風險",
+          "Transformer",
+          "大型語言模型",
+          "文本分析",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.03325",
+      "title": "A Novel approach to portfolio construction",
+      "authors": [
+        "T. Di Matteo",
+        "L. Riso",
+        "M. G. Zoia"
+      ],
+      "abstract": "This paper proposes a machine learning-based framework for asset selection and portfolio construction, termed the Best-Path Algorithm Sparse Graphical Model (BPASGM). The method extends the Best-Path Algorithm (BPA) by mapping linear and non-linear dependencies among a large set of financial assets into a sparse graphical model satisfying a structural Markov property. Based on this representation, BPASGM performs a dependence-driven screening that removes positively or redundantly connected assets, isolating subsets that are conditionally independent or negatively correlated. This step is designed to enhance diversification and reduce estimation error in high-dimensional portfolio settings. Portfolio optimization is then conducted on the selected subset using standard mean-variance techniques. BPASGM does not aim to improve the theoretical mean-variance optimum under known population parameters, but rather to enhance realized performance in finite samples, where sample-based Markowitz portfolios are highly sensitive to estimation error. Monte Carlo simulations show that BPASGM-based portfolios achieve more stable risk-return profiles, lower realized volatility, and superior risk-adjusted performance compared to standard mean-variance portfolios. Empirical results for U.S. equities, global stock indices, and foreign exchange rates over 1990-2025 confirm these findings and demonstrate a substantial reduction in portfolio cardinality. Overall, BPASGM offers a statistically grounded and computationally efficient framework that integrates sparse graphical modeling with portfolio theory for dependence-aware asset selection.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.RM",
+        "stat.ML"
+      ],
+      "published": "2026-02-03T09:52:06Z",
+      "updated": "2026-02-03T09:52:06Z",
+      "abs_url": "https://arxiv.org/abs/2602.03325",
+      "pdf_url": "https://arxiv.org/pdf/2602.03325v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "portfolio optimization",
+        "realized volatility",
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出最佳路徑演算法稀疏圖模型以改善高維度投資組合建構的有限樣本表現。",
+      "summary": {
+        "title_zh": "基於最佳路徑演算法與稀疏圖模型的創新投資組合建構方法",
+        "verdict": "結合稀疏圖模型與最佳路徑演算法進行依賴導向的資產篩選，提升高維度投資組合的樣本外績效。",
+        "problem": "傳統馬可維茲投資組合在有限樣本下對估計誤差高度敏感，高維度資產配置容易因共線性與雜訊導致績效惡化。",
+        "method": "使用最佳路徑演算法稀疏圖模型（BPASGM），透過蒙地卡羅模擬與 1990 至 2025 年美國股票、全球股指及外匯資料進行實證。",
+        "findings": "BPASGM 能有效降低投資組合資產數量，蒙地卡羅模擬顯示其達成更穩健的風險報酬外觀、更低的實現波動度，以及更佳的風險調整後表現。",
+        "implication": "可用於高維度資產池的動態資產篩選，透過移除冗餘及正相關資產來強化分散風險效果，前提是需將其嵌入標準均異最佳化流程中。",
+        "caveats": "論文摘要中未報告具體的報酬率與夏普值數字。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "機器學習",
+          "圖模型",
+          "投資組合最佳化",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.24680",
+      "title": "One Other Option Pricing Scheme",
+      "authors": [
+        "Jimin Lin"
+      ],
+      "abstract": "We present a distinctive approach to parameterizing the risk neutral distribution. Using parsimonious and interpretable parameters, the model provides direct and localized control over the shape of the implied volatility curve. It captures a wide variety of shapes, including those with local concavity. Empirical results demonstrate accurate calibration across a quarter million curves from a two-year Standard and Poor's 500 index option dataset. The fitted parameters exhibit stable patterns across tenors, enabling term structure interpolation and dynamic process construction without static arbitrage.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "math.PR"
+      ],
+      "published": "2026-07-27T17:21:10Z",
+      "updated": "2026-07-27T17:21:10Z",
+      "abs_url": "https://arxiv.org/abs/2607.24680",
+      "pdf_url": "https://arxiv.org/pdf/2607.24680v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "implied volatility",
+        "option pricing",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用大量標普五百選擇權資料進行參數化校準，實證扎實。",
+      "summary": {
+        "title_zh": "另一種選擇權訂價方案",
+        "verdict": "提出具備參數精簡與可解釋性的風險中立分佈參數化方法，能精確校準隱含波動率曲線並避免靜態套利。",
+        "problem": "現有模型難以在保持參數精簡的同時，靈活且直接地控制隱含波動率曲線的局部形狀（包含局部凹陷）。",
+        "method": "使用具可解釋性的參數來對風險中立分佈進行參數化；市場資料為SPX（Standard and Poor's 500 index）選擇權二年間約二十五萬條曲線。",
+        "findings": "在涵蓋二十五萬條曲線的SPX資料集上展現出準確的校準表現。擬合出的參數在不同天期（tenors）間展現出穩定的模式，可用於天期結構插補與動態過程建構。",
+        "implication": "可用於構建無套利的隱含波動率動態過程與期權定價，前提是需將其參數化方法轉化為實際的定價與風控程式。",
+        "caveats": "摘要中未報告具體的定價誤差數字或執行效能資料。",
+        "practicality": 4,
+        "tags": [
+          "選擇權定價",
+          "隱含波動率",
+          "SPX",
+          "無套利"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
