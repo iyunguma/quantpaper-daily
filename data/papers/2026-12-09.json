@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T15:44:35+08:00",
+  "scanned": 2561,
+  "eligible": 2056,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.12578",
+      "title": "Learning tilt intensity and direction in end-to-end portfolio optimization with dual-space governance",
+      "authors": [
+        "Huijia Wang",
+        "Angelos Stefanidis",
+        "Zhengyong Jiang",
+        "Jionglong Su"
+      ],
+      "abstract": "End-to-end portfolio optimization trains on a decision loss, so training should decide a portfolio's tilt intensity and direction. The former is how far it tilts from reference weights; the latter, which stocks it overweights. However, if the network outputs only a return signal, which the allocation layer standardizes across stocks with fixed scaling, training cannot set either directly. We show that, before weight capping, tilt intensity is then nearly constant and the direction fixed by the signal. Freeing both requires adjusting weights beyond the signal, raising two problems. First, such adjustments can offset signal changes, letting the signal scale drift from that of realized returns. Second, the portfolio can take larger style exposures, partly by chasing styles rewarded in training. We propose GovE2E (governed end-to-end), a dual-space governance framework that frees both choices while addressing both problems. A direction gate and allocation residual adjust each stock's tilt, an error budget constrains the signal's prediction error, and penalties constrain style exposure and active risk relative to equal weight. On the CSI 300 and S&P 500, GovE2E's out-of-sample Sharpe ratios significantly exceed those of equal weight and four existing methods across seeds. At a common intensity, learned directions outperform those predicted by a two-stage model in all four market-periods, significantly in three. The error budget brings the signal scale from several times that of realized returns to a comparable level; the penalties weaken style chasing and significantly raise the Sharpe ratio when added style exposure loses money.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG"
+      ],
+      "published": "2026-12-08T06:53:56Z",
+      "updated": "2026-12-08T06:53:56Z",
+      "abs_url": "https://arxiv.org/abs/2612.12578",
+      "pdf_url": "https://arxiv.org/pdf/2612.12578v1",
+      "comment": "50 pages, 5 figures. Code and results: https://doi.org/10.5281/zenodo.24580979",
+      "journal_ref": "",
+      "keyword_score": 41,
+      "matched_keywords": [
+        "sharpe ratio",
+        "portfolio optimization",
+        "out-of-sample",
+        "stock"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "在 CSI 300 與 S&P 500 進行樣本外回測，實證完整且基準明確。",
+      "summary": {
+        "title_zh": "透過雙空間治理在端對端投資組合最佳化中學習偏離強度與方向",
+        "verdict": "提出 GovE2E 框架，解決端對端投資組合最佳化中無法直接調整偏離強度與方向的問題，顯著提升夏普值。",
+        "problem": "傳統端對端投資組合在分配層使用固定縮放時，無法直接設定投資組合的偏離強度與方向；自由調整又會導致訊號尺度飄移及過度追求風格暴露。",
+        "method": "運用 GovE2E 雙空間治理框架，結合方向閘門、分配殘差、誤差預算以及風格暴露與主動風險懲罰。測試於 CSI 300 與 S&P 500 指數。",
+        "findings": "在 CSI 300 與 S&P 500 上，GovE2E 的樣本外夏普值顯著優於等權重與四種現有方法。學習到的偏離方向在所有四個市場期間皆優於兩階段模型，其中三期達顯著水準。",
+        "implication": "此方法能有效控制訊號尺度並抑制盲目追逐風格，在實際資產配置中可直接應用以改善風險調整後報酬。",
+        "caveats": "論文未明確報告扣除交易成本後的實際淨報酬與周轉率表現。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "機器學習",
+          "Alpha 因子挖掘",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.12087",
+      "title": "Adverse Selection and Fill Timing in Limit Orders: A Dynamic Competing-Risks Framework",
+      "authors": [
+        "Chun Hin Cheung",
+        "Guanqiao Feng",
+        "Shravanth Srinivas",
+        "Bhiksha Ramakrishnan"
+      ],
+      "abstract": "Passive limit order execution exposes traders to adverse selection: informed counterparties fill orders just before unfavorable price moves. Prior work models fill timing or toxicity separately, and dominant Transformer-based approaches incur $O(L^{2})$ re-evaluation cost prohibitive for live order management. We present a dynamic competing-risks survival framework that jointly models when an order fills and whether the fill will be adversely selected, re-evaluating both as the limit order book updates. Within this framework, we compare four sequence encoders: GRU, Transformer, GRU-Transformer, and Mamba. All improve fill-timing discrimination substantially over an uninformed baseline, while toxicity detection proves horizon-dependent: gains are large at short markout horizons and vanish where a long horizon coincides with a scarce toxic class. No encoder leads on both objectives. The linear-time Mamba encoder is the strongest operational candidate: it is fastest at the small batch sizes characteristic of live order management, and in a passive-order backtest it delivers the largest reduction in toxic cost.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "published": "2026-12-07T21:09:43Z",
+      "updated": "2026-12-07T21:09:43Z",
+      "abs_url": "https://arxiv.org/abs/2612.12087",
+      "pdf_url": "https://arxiv.org/pdf/2612.12087v1",
+      "comment": "9 pages, 5 figures, 9 tables",
+      "journal_ref": "",
+      "keyword_score": 41,
+      "matched_keywords": [
+        "limit order book",
+        "order book",
+        "backtest",
+        "transformer"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出動態競爭風險存活框架並進行被動訂單回測，實證扎實。",
+      "summary": {
+        "title_zh": "限價單的逆向選擇與成交時機：動態競爭風險框架",
+        "verdict": "提出動態競爭風險生存分析框架聯合建模限價單成交與逆向選擇，Mamba 編碼器在即時交易中表現最佳。",
+        "problem": "被動限價單容易遭受知情交易者的逆向選擇，而現有文獻將成交時機與毒性分開建模，且 Transformer 的運算成本過高無法應用於即時限價單管理。",
+        "method": "採用動態競爭風險生存框架，比較 GRU、Transformer、GRU-Transformer 與 Mamba 四種序列編碼器，使用極限訂單簿更新資料進行評估。",
+        "findings": "所有編碼器在成交時機的辨識上均大幅優於未受過訓練的基準，Mamba 編碼器在小批次即時運算中最快，並在被動單回測中帶來最大幅度的毒性成本降低。",
+        "implication": "線性時間的 Mamba 編碼器是即時限價單管理的最佳實務候選，適合用於降低逆向選擇成本。",
+        "caveats": "毒性檢測具有時間跨度相依性，在長期跨度下毒性類別稀少時增益會消失。",
+        "practicality": 4,
+        "tags": [
+          "限價單簿",
+          "逆向選擇",
+          "生存分析",
+          "Mamba",
+          "高頻交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.19453",
+      "title": "Predictive Extrema, Unprofitable Policies: An AI-Assisted Audit of Candle-Based Binance Spot Timing Models",
+      "authors": [
+        "Ayoub Jadouli"
+      ],
+      "abstract": "We audit whether candle-based machine-learning models can turn predictions of cryptocurrency extrema or short-horizon outcomes into positive Binance Spot paper policies after assumed costs. Numerical results come from scripted fixed-seed model runs and deterministic simulators; human-supervised AI agents supported the July 20 evidence-integrity revision through literature retrieval, separately tasked critique, artifact reconciliation, documentation, and source packaging, not trading decisions. The strongest later-period evidence, conditional on extensive predecessor search, is negative: an unchanged ten-pair mandatory-daily selector lost 6.72\\% over 19 July cycles at an assumed 31-bps completed-cycle cost, with 3 wins and 16 losses. In short model-specific July evaluations, the validation-selected local-minimum policy returned -1.79\\%, while the local-maximum sell-to-cash/re-entry policy underperformed continuous holding by 2.80\\%; their gross mean advantages of 11.11 and 12.21 bps were below even the 21-bps stress. A Gurgul-inspired, OHLCV-only daily adaptation attained minimum/maximum ROC AUC of 0.874/0.896 but average precision of only 0.134/0.116 and lost 44.30\\% over seven cycles, versus -41.20\\% for buy-and-hold. A forensic audit also downgraded an earlier One4All \"30-day holdout\": its dates had influenced prior architecture work, its four-hour outcome horizon was not purged at split boundaries, it used same-close entry, and its raw result directories were absent. Across the tested, mostly exploratory protocols, event-ranking performance did not establish positive executable policy value. Every operational decision remains NO\\_TRADE.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "published": "2026-07-21T14:04:15Z",
+      "updated": "2026-07-21T14:04:15Z",
+      "abs_url": "https://arxiv.org/abs/2607.19453",
+      "pdf_url": "https://arxiv.org/pdf/2607.19453v1",
+      "comment": "23 pages, 5 figures, 8 tables. Simulation-only negative empirical study and human-supervised AI-assisted evidence audit. No live trading or investment advice. Code and available artifacts: https://github.com/AyoubJadouli/Quantbot-Research-Framework",
+      "journal_ref": "",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "cryptocurrency"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "對幣安現貨網格模型進行嚴格的 AI 輔助稽核與回測，結果為負面（虧損），實證真實。",
+      "summary": {
+        "title_zh": "預測極值卻造就無利可圖的策略：以 AI 輔助稽核基於K線的幣安現貨時機選擇模型",
+        "verdict": "經稽核發現，基於K線的機器學習模型在計入交易成本後無法產生正報酬，所有策略均維持不交易。",
+        "problem": "探討基於K線的機器學習模型是否能將加密貨幣極值或短線預測轉化為幣安現貨市場的獲利紙上策略。",
+        "method": "使用腳本化固定隨機種子模型與確定性模擬器，針對幣安現貨資料進行評估，並由人工監督的 AI 代理協助文獻檢索與文件編製。",
+        "findings": "十個交易對的選擇器在 19 個週期內於 31 基點成本假設下虧損 6.72%；驗證選出的區域低點策略報酬率為 -1.79%，而 OHLCV 日頻適應模型七個週期虧損 44.30% 劣於買入持有。",
+        "implication": "在當前測試的探索性協議下，事件排序表現無法轉化為可執行的獲利策略，所有運作決策維持不交易。",
+        "caveats": "早期樣本分割存在資料洩漏與架構過擬合問題，且未扣除真實高頻摩擦成本。",
+        "practicality": 1,
+        "tags": [
+          "機器學習",
+          "加密貨幣",
+          "高頻交易",
+          "策略回測",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.30037",
+      "title": "Heads, Not Backbones: Output Heads Dominate Architectures on Fat-Tailed Returns",
+      "authors": [
+        "Sichao He",
+        "Yansong Zhang"
+      ],
+      "abstract": "In a deep forecasting pipeline for fat-tailed financial returns at short horizons, which matters more - the backbone architecture or the output head? We compare four modern backbones (TimesNet, DLinear, N-BEATS, iTransformer) under three output heads: a point head, a single-Gaussian density head, and a Gaussian mixture density head with K=4 components. On S and P 500 monthly log-returns (1871-2023) under anchored walk-forward validation, the three heads form a strict gradient: switching from point to Gaussian improves CRPS by about 1.3 percent; switching from Gaussian to mixture adds a further about 2.4 percent. Switching between backbones, in contrast, changes CRPS by less than 1.5 percent on the point-head row and on the backbone-mean axis; density-head backbone spread is larger (up to 5.1 percent on the h=1 Gaussian row, driven by N-BEATS) but the head gradient (3.7 percentage points) still dominates. The Model Confidence Set on squared errors does not exclude any of the 12 variants at the 5 percent level: the head separates them only on distributional metrics (CRPS, pinball, coverage), not on squared error. The mixture head incremental value over a single Gaussian is largest in the highest-volatility regimes (13.9 percent in 1970s stagflation at h=12), confirming the mixture captures tail risk beyond what a unimodal Gaussian can express. The picture is horizon-dependent: the head dominates at short horizons, but at long horizons (h >= 6) the backbone re-takes the lead - an h-split we document against classical baselines (section 5.1). We conclude that on fat-tailed returns at short horizons, the head dominates the backbone, and the mixture distribution adds genuine value over a single Gaussian during crisis periods when risk-management decisions actually matter.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "published": "2026-06-29T09:35:21Z",
+      "updated": "2026-06-29T09:35:21Z",
+      "abs_url": "https://arxiv.org/abs/2606.30037",
+      "pdf_url": "https://arxiv.org/pdf/2606.30037v1",
+      "comment": "Code & data: https://github.com/Routhleck/heads-not-backbones",
+      "journal_ref": "",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "regime"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "比較肥尾報酬預測中骨幹架構與輸出頭部的影響，使用百年 S&P 500 資料回測。",
+      "summary": {
+        "title_zh": "非常態尾部報酬下：輸出頭部在模型架構中主導預測表現",
+        "verdict": "在短天期肥尾報酬預測中，輸出頭部的選擇比骨幹網路架構更關鍵，混和高斯分布能有效捕捉危機時期的尾部風險。",
+        "problem": "在處理短期肥尾金融報酬的深度預測管線中，究竟是骨幹網路架構還是輸出頭部對預測表現的影響更大？",
+        "method": "比較 4 種現代骨幹架構（TimesNet、DLinear、N-BEATS、iTransformer）與 3 種輸出頭部（點預測、單高斯密度、K=4 混和高斯密度）。使用 S&P 500 月度對數報酬資料（1871-2023 年）進行錨定歩進向前驗證。",
+        "findings": "從點預測切換至單高斯可使 CRPS 改善約 1.3%，再切換至混和高斯可額外改善約 2.4%；相較之下，更換骨幹網路對 CRPS 的影響小於 1.5%。混和頭部在 1970 年代停滯性通膨等高波動體制下的增量價值最高達 13.9%。",
+        "implication": "在進行短天期風險管理與預測時，應優先投入資源最佳化輸出頭部的機率分佈設計，而非盲目追求複雜的骨幹網路。但在長天期預測（h >= 6）時，骨幹網路的影響力會重新超越輸出頭部。",
+        "caveats": "模型信心集基於平方誤差並未在 5% 水準下排除任何變體，頭部的優勢主要體現在分佈指標而非平方誤差上。",
+        "practicality": 4,
+        "tags": [
+          "機器學習",
+          "時間序列預測",
+          "風險管理",
+          "肥尾分佈"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.01217",
+      "title": "Amortizing the Calibration Triple: A Projection-Consistent Neural Operator for Local-Stochastic Volatility",
+      "authors": [
+        "Xiaozhen Wang",
+        "Anaïs Després",
+        "Martin Dureau",
+        "Francois Buet-Golfouse"
+      ],
+      "abstract": "Local-stochastic volatility (LSV) combines vanilla marginals with richer smile dynamics, but calibration requires a slow, noisy and sequential McKean--Vlasov fixed point. We learn a projection-consistent operator for the calibration triple. Given finite quotes and a stochastic-volatility (SV) backbone, it jointly returns an implied-volatility surface subject to static-arbitrage constraints, its Dupire local volatility, LSV leverage and the conditional moment required by the projection identity. Starting from option-price marginals, we derive a division-free Dupire residual in log-implied-variance coordinates and a quotient Fokker--Planck equation after Gyöngy projection. Deep Operator Network (DeepONet) and Fourier Neural Operator (FNO) implementations enforce quote fit, static-arbitrage, Dupire and projection constraints. For the witness-augmented residual system, we prove conditional identification and empirical consistency under LSV existence and inverse residual stability. In controlled synthetic tests, forward-start and cliquet errors differ from a particle method by 0.1 and 0.2 percentage points, while calibration latency falls from 98.5 to 0.6 ms. Compared with the tested baselines, local-volatility root-mean-square error (RMSE) falls by 36% and leverage RMSE by 7-16%. These results support amortizing the LSV fixed point: the expensive solve moves offline, while online calibration reduces to a single projection-consistent operator evaluation.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "cs.LG"
+      ],
+      "published": "2026-08-02T13:03:48Z",
+      "updated": "2026-08-02T13:03:48Z",
+      "abs_url": "https://arxiv.org/abs/2608.01217",
+      "pdf_url": "https://arxiv.org/pdf/2608.01217v1",
+      "comment": "16 pages, 4 figures, 3 tables",
+      "journal_ref": "",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用神經算子進行局部隨機波動度模型校準，顯著降低計算延遲並有實證檢驗。",
+      "summary": {
+        "title_zh": "攤提校準三元組：用於區域隨機波動率的投影一致性神經算子",
+        "verdict": "利用神經算子將繁複的 LSV 固定點求解移至離線，線上校準延遲降至 0.6 毫秒且維持高精度。",
+        "problem": "區域隨機波動率（LSV）結合了選擇權邊際與豐富的微笑動態，但校準過程需要緩慢、嘈雜且循序的 McKean-Vlasov 固定點疊代。",
+        "method": "採用 DeepONet 與 Fourier Neural Operator 實作，輸入有限報價與隨機波動率主幹，輸出隱含波動率表面、Dupire 區域波動率、LSV 槓桿與條件動差。利用合成資料進行控制測試。",
+        "findings": "前瞻起始與點選選擇權誤差與粒子法相差 0.1 與 0.2 個百分點，校準延遲從 98.5 毫秒降至 0.6 毫秒。相較於基準模型，區域波動率的均方根誤差（RMSE）下降 36%，槓桿均方根誤差下降 7% 至 16%。",
+        "implication": "適合需要極低延遲的選擇權定價與風險管理系統，將昂貴的數值求解離線化，線上僅需單次神經算子評估。",
+        "caveats": "實證結果基於合成資料測試，真實市場資料下的穩定性仍需進一步驗證。",
+        "practicality": 4,
+        "tags": [
+          "區域隨機波動率",
+          "神經算子",
+          "選擇權校準",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.03552",
+      "title": "An Entropic Factor Model for Robust Portfolio Replication",
+      "authors": [
+        "Argimiro Arratia",
+        "Henryk Gzyl"
+      ],
+      "abstract": "Portfolio replication, or the construction of a tradable basket of assets to match the risk-return profile of a target benchmark, is fundamentally an ill-posed inverse problem. When restricted to a subset of available assets, classical variance-minimizing models often yield unstable, over-leveraged portfolios highly vulnerable to market shocks. We propose a unified, two-stage methodology rooted in information theory to achieve robust portfolio replication. First, we model the constituent asset returns against target factors, estimating parameters within data-driven empirical bounds via an entropy minimization principle. Second, using the same entropic approach, we determine the optimal weight replication. In both cases we use an entropy function of the Fermi-Dirac type defined directly on sets of constraints of the inverse problem. We validate this Entropic Factor Model (EFM) against standard Ordinary Least Squares (OLS) across five numerical experiments, including standard equity tracking, multi-asset synthesis, and severe stress-test scenarios. Empirical results demonstrate that the EFM consistently outperforms OLS in terms of annualized turnover and net-of-fees returns. Crucially, during the COVID-19 market crash and under severe idiosyncratic data corruption, the entropic framework acts as a probabilistic ``circuit breaker\", defensively reducing capital allocation to compromised assets and providing a highly robust, risk-averse solution for generalized portfolio replication.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "math.OC",
+        "q-fin.CP"
+      ],
+      "published": "2026-09-03T08:54:26Z",
+      "updated": "2026-09-03T08:54:26Z",
+      "abs_url": "https://arxiv.org/abs/2609.03552",
+      "pdf_url": "https://arxiv.org/pdf/2609.03552v1",
+      "comment": "20 pages, 1 figure",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "factor model",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "熵因子模型用於強健投資組合複製，經危機考驗表現佳。",
+      "summary": {
+        "title_zh": "基於熵的穩健投組複製因子模型",
+        "verdict": "提出基於資訊理論與費米-狄拉克熵的投組複製方法，在壓力測試下表現穩健並降低週轉率。",
+        "problem": "傳統變異數最小化模型在處理投組複製時屬於不適定反問題，常導致過度槓桿與對市場衝擊高度敏感的不穩定投組。",
+        "method": "使用基於資訊理論的兩階段方法，透過熵最小化原理在經驗界限內估計參數並決定最佳權重，涵蓋五項數值實驗與多資產合成情境。",
+        "findings": "實證結果顯示該模型在年化週轉率與扣除手續費後的報酬上皆持續優於傳統最小平方法，在 COVID-19 崩盤與資料受損時能自動防禦性地降低資金配置。",
+        "implication": "適用於需要高穩健性與防禦極端市場衝擊的指數追蹤或投組複製任務，可降低交易成本並避免過度槓桿。",
+        "caveats": "論文摘要未報告具體的報酬率與夏普值改善數字。",
+        "practicality": 4,
+        "tags": [
+          "投組複製",
+          "資訊理論",
+          "因子模型",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.14134",
+      "title": "Photonic Quantum Computing vs. Classical Solvers in Constrained Factor Portfolio Optimization",
+      "authors": [
+        "Nirvik Sahoo",
+        "Chyng Wen Tee",
+        "Paul Robert Griffin"
+      ],
+      "abstract": "The authors present a rigorous empirical evaluation of three distinct optimization paradigms for institutional factor portfolio construction: an entropy-based photonic quantum annealer (Dirac-3, Quantum Computing Inc.), a commercial mixed-integer programming solver (Gurobi), and a model-free deep reinforcement learning agent (SAC). Evaluating these pipelines on the Jensen-Kelly-Pedersen 13-factor equity library across 164 months test window, we implement a full factorial penalty sweep comprising 48 hyperparameter configurations that govern return, volatility, and skewness trade-offs. Our findings demonstrate that while photonic hardware can locate superior risk-return topologies within a narrow operating range, classical mixed-integer programming remains superior for risk-constrained mandates requiring tight tail-risk control and cross-seed stability. Furthermore, we document structural failure modes in reinforcement learning factor allocators under unanchored higher-moment shaping. We translate these empirical results into actionable, mandate-specific guidelines for quantitative portfolio managers deploying advanced optimization engines.",
+      "primary_category": "quant-ph",
+      "categories": [
+        "quant-ph",
+        "q-fin.PM"
+      ],
+      "published": "2026-08-14T09:40:58Z",
+      "updated": "2026-08-14T09:40:58Z",
+      "abs_url": "https://arxiv.org/abs/2608.14134",
+      "pdf_url": "https://arxiv.org/pdf/2608.14134v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "reinforcement learning",
+        "portfolio optimization",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "光學量子退火與傳統求解器在因子投組最佳化的實證比較。",
+      "summary": {
+        "title_zh": "光子量子計算與傳統求解器在受限因子投資組合最佳化之比較",
+        "verdict": "比較量子退火器、傳統規劃與強化學習在因子投資組合的最佳化表現，發現傳統方法仍較穩健。",
+        "problem": "機構級因子投資組合建構需處理複雜的風險與高動差限制，新興最佳化演算法的實際表現與極限尚待評估。不同求解器在實際投組中的適用性不明。",
+        "method": "評估光子量子退火器、Gurobi 商業求解器與 SAC 強化學習代理人三種最佳化範式。使用 Jensen-Kelly-Pedersen 13 因子資料庫與 164 個月測試窗口，進行 48 種超參數組態的罰分掃描。",
+        "findings": "光子硬體能在狹窄操作區間尋找風險報酬拓樸，但傳統混合整數規劃在尾端風險與跨種子穩定性上較優。強化學習配置器在無錨定高動差形塑下出現結構性失效，論文未報告具體績效數字。",
+        "implication": "量化經理人應依委任需求選擇引擎，具備嚴格尾端風險控制的委任仍應優先採用傳統混合整數規劃求解器。光子硬體僅適用於特定狹窄操作區間，需審慎評估。",
+        "caveats": "強化學習在無錨定高動差形塑下會出現結構性失效。",
+        "practicality": 4,
+        "tags": [
+          "量子計算",
+          "投資組合最佳化",
+          "強化學習",
+          "混合整數規劃",
+          "因子投資"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.06618",
+      "title": "Beyond Co-Movement: Locality by Exposures Enables a Joint Factor-Graph Framework for Portfolio Diversification",
+      "authors": [
+        "Sara Chehab",
+        "Giorgos Iacovides",
+        "Parisa Yazdanparast",
+        "Danilo Mandic"
+      ],
+      "abstract": "Current portfolio construction methods are either agnostic to the effects of idiosyncratic shocks (standard factor models) or to the latent data structure driving systematic returns (recent graph-based approaches). This presents an opportunity to combine the complementary market aspects captured by the factor and graph domains, allowing asset allocations to operate directly on the underlying market structure, rather than on its observed co-movement or its finite-sample artefacts. In this work, we introduce the Mutually-INformed Graph-Locality and Exposures framework (MINGLE), which mutually regularises the factor and graph domains by redefining graph locality through systematic factor exposure profiles, rather than via observed co-movements. This is formalised through a unified Alternating Direction Method of Multipliers (ADMM) framework that jointly learns a latent factor representation and its induced graph topology directly from market returns. The resulting exposure-similarity graph aligns more closely with established economic sectors than conventional correlation-based graphs. Portfolios constructed from this representation are shown to consistently outperform their correlation-based counterparts across a range of volatility regimes and transaction cost levels. For rigour, paired statistical testing confirms that these gains stem from the reconciliation of the graph and factor domains.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "q-fin.ST"
+      ],
+      "published": "2026-08-06T22:07:26Z",
+      "updated": "2026-11-18T12:20:22Z",
+      "abs_url": "https://arxiv.org/abs/2608.06618",
+      "pdf_url": "https://arxiv.org/pdf/2608.06618v3",
+      "comment": "7th ACM International Conference on AI in Finance (ICAIF '26)",
+      "journal_ref": "Proceedings of the 7th ACM International Conference on AI in Finance (ICAIF '26), November 14-17, 2026, Milan, Italy",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "factor model",
+        "transaction cost",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合因子與圖模型的投資組合多元化框架，實證表現穩健。",
+      "summary": {
+        "title_zh": "超越共同走勢：基於因子曝險的區域性建構投資組合分散化的聯合因子圖框架",
+        "verdict": "提出 MINGLE 框架，結合因子模型與圖論，利用曝險特徵定義圖形區域性來最佳化投資組合分散化。",
+        "problem": "現行的投資組合建構方法無法同時捕捉特異性衝擊的影響，以及驅動系統性報酬的潛在資料結構。這導致資產配置常受限於觀察到的共同走勢或有限樣本的偽影。",
+        "method": "結合因子與圖論領域的 Mutually-INformed Graph-Locality and Exposures (MINGLE) 框架，利用交替方向乘子法 (ADMM) 直接從市場報酬中聯合學習潛在因子表徵與圖形拓樸。未報告具體資料頻率與樣本期間。",
+        "findings": "建構出的曝險相似性圖比傳統相關性圖更貼近既有的經濟產業。在各種波動率體制與交易成本水準下，基於此表徵建構的投資組合一致性地表現優於基於相關性的對照組。",
+        "implication": "可用於改善資產配置與風險分散，前提是需要將因子曝險與圖論結構進行聯合最佳化。實際執行時需注意 ADMM 演算法的求解效率。",
+        "caveats": "論文摘要中未報告具體的夏普值或報酬改善幅度等具體績效數字。",
+        "practicality": 4,
+        "tags": [
+          "投資組合配置",
+          "圖論",
+          "因子模型",
+          "風險分散"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.22491",
+      "title": "Susceptible Reservoir Architectures for Regime-Conditional Volatility Forecasting",
+      "authors": [
+        "Aliaksei Kaliutau"
+      ],
+      "abstract": "Volatility forecasting is dominated by persistence and measurement noise, leaving limited residual structure for nonlinear models to exploit. We introduce Susceptible Architectures (SUSA), a reservoir-design principle for volatility forecasting, and its two concrete implementations, based on complex-valued open-chain and periodic reservoirs and regime-conditioned experts to interpret reservoir features across calm, onset, recovery, and persistent-stress states. We also implement open-system $q$-qubit counterparts in Qiskit while retaining a common AR-Ridge anchor and a bounded residual correction trained under QLIKE. We evaluate models on 16 U.S. equity and exchange-traded-fund series using three disjoint chronological training, validation, and test folds, a 12-observation input window, and a five-observation forecast horizon. The proposed models perform competitively with GARCH, achieving statistically significant QLIKE improvements for specific assets (IWM, XLP). Also models' forecasts complement HARQ-style predictions: a stacked ensemble improves mean QLIKE by 0.0116 over its strongest constituent and wins in 75% of test scenarios.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-07-24T17:03:08Z",
+      "updated": "2026-07-27T17:43:16Z",
+      "abs_url": "https://arxiv.org/abs/2607.22491",
+      "pdf_url": "https://arxiv.org/pdf/2607.22491v2",
+      "comment": "15 pages, 6 figures",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "volatility forecasting",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出狀態相依波幅預測架構，具備具體資產回測與顯著性檢定。",
+      "summary": {
+        "title_zh": "適用於體制條件波動度預測的易感儲集層架構",
+        "verdict": "提出 SUSA 儲集層架構進行波動度預測，結合體制條件專家模型與疊加集成，在特定資產上顯著改善 QLIKE。",
+        "problem": "波動度預測受限於持續性與量測雜訊，非線性模型的殘差結構極少，難以有效利用。",
+        "method": "採用基於複數開鏈與週期性儲集層的 SUSA 架構，搭配 Qiskit 的 $q$ 量子位元對應實作，以 AR-Ridge 為基礎並在 QLIKE 下訓練殘差修正。評估 16 個美國股票與 ETF 系列，採用三段相異的時間序列分割、12 期輸入視窗與 5 期預測地平線。",
+        "findings": "提出之模型表現與 GARCH 具競爭力，對特定資產（IWM、XLP）達成具統計顯著性的 QLIKE 改善。疊加集成模型的平均 QLIKE 較最強的單一組成模型改善 0.0116，並在 75% 的測試情境中勝出。",
+        "implication": "可將此類儲集層特徵與現有的 HARQ 型預測結合，透過集成提升預測穩健性。",
+        "caveats": "僅在特定資產上展現顯著改善，且多數資產的具體效能改善幅度未詳細報告。",
+        "practicality": 3,
+        "tags": [
+          "波動度預測",
+          "儲集層運算",
+          "體制轉換",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.04959",
+      "title": "Fairness and Strategy-Proofness in Automated Market Makers",
+      "authors": [
+        "Frank M. V. Feys"
+      ],
+      "abstract": "No deployed automated market maker lets its liquidity providers vote on the trading function. We show this is structural, not an oversight. On the weighted-product family with $n \\geq 3$ assets, no aggregation rule is at once fair and strategy-proof. Arrovian fairness forces a unique form, the weighted Aitchison centroid, the weighted geometric mean of the providers' preferred pools. But fairness forces mean-type aggregation and strategy-proofness forces median-type, and the only rule that is both is a single-provider dictator. The obstruction is sharp: it vanishes at $n = 2$, where a fair strategy-proof rule exists. Under the Frongillo--Papireddygari--Waggoner equivalence, the centroid is Genest's logarithmic opinion pool, and the impossibility transfers to externally Bayesian pooling.",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "econ.TH",
+        "q-fin.TR"
+      ],
+      "published": "2026-06-03T14:46:55Z",
+      "updated": "2026-06-03T14:46:55Z",
+      "abs_url": "https://arxiv.org/abs/2606.04959",
+      "pdf_url": "https://arxiv.org/pdf/2606.04959v1",
+      "comment": "52 pages",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "market maker",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "證明自動造市商公平性與策略防禦性的不可能定理，數學推導嚴謹。",
+      "summary": {
+        "title_zh": "自動造市商中的公平性與策略防禦性",
+        "verdict": "證明權重商品池中不存在兼顧公平與策略防禦的流動性提供者投票機制，此乃結構性限制。",
+        "problem": "探討為何已部署的自動造市商皆不允許流動性提供者對交易函數進行投票，是否為結構性必然而非疏忽。",
+        "method": "運用賽局理論與社會選擇理論，分析包含 $n \neq 3$ 個資產的權重商品家族，研究聚合規則的公平性與策略防禦性。",
+        "findings": "當資產數量 $n \neq 3$ 時，公平性迫使聚合規則呈現加權 Aitchison 質心形式，而公平性與策略防禦性在數學上衝突，唯一同時滿足兩者的規則為單一提供者獨裁。此阻礙在 $n = 2$ 時消失，此時存在公平且具策略防禦性的規則。",
+        "implication": "流動性提供者的治理投票若涉及修改交易函數，在多資產自動造市商中會面臨理論上的不可能定理，實務設計應避免此類直接投票機制。",
+        "caveats": "本研究為純理論推導與機制設計限制，未涉及回測績效或真實交易成本實證。",
+        "practicality": 2,
+        "tags": [
+          "自動造市商",
+          "機制設計",
+          "賽局理論",
+          "流動性提供者"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
