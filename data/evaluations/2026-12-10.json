@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-10",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.13753",
+      "topic": "投組與風險",
+      "evidence": "看不出來",
+      "relevance": 7,
+      "value": 5,
+      "reason": "樣本外與基準比較模糊，內容增量有限"
+    },
+    {
+      "arxiv_id": "2612.14020",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "語意離散度預測報酬，實證完整"
+    },
+    {
+      "arxiv_id": "2612.14586",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 5,
+      "reason": "提出 GMM 投組最佳化並有數值實驗"
+    },
+    {
+      "arxiv_id": "2612.14486",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "跨期與跨市場檢驗嚴格，基準比較透徹"
+    },
+    {
+      "arxiv_id": "2612.13736",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "使用合成市場模擬，未涉及真實金融交易"
+    },
+    {
+      "arxiv_id": "2612.13723",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "實測 Polymarket 歷史交易，盈虧分析詳實"
+    },
+    {
+      "arxiv_id": "2612.13737",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "提出α常態分布並對資產報酬進行擬合"
+    },
+    {
+      "arxiv_id": "2612.14298",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "分析鏈上資金流向，解釋穩定幣脫鉤現象"
+    },
+    {
+      "arxiv_id": "2612.14872",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "數學推導卜瓦松最佳停時與高強度極限"
+    },
+    {
+      "arxiv_id": "2606.23980",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出顯式有限差分法解 Fokker-Planck"
+    },
+    {
+      "arxiv_id": "2606.23142",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 2,
+      "value": 4,
+      "reason": "探討分數階經濟模型的頻譜特徵，無實證"
+    },
+    {
+      "arxiv_id": "2606.22956",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "探討集中式風險分擔的柏拉圖最適性"
+    },
+    {
+      "arxiv_id": "2606.22884",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "證明 VaR 的通用超可加性性質與理論推導"
+    },
+    {
+      "arxiv_id": "2606.22162",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "建立動態低秩狀態空間模型分析違約相依性"
+    },
+    {
+      "arxiv_id": "2606.21871",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討風險測度的謹慎性性質與數學證明"
+    },
+    {
+      "arxiv_id": "2606.20485",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "發展多代理人系統互動與群體秩序的理論框架"
+    },
+    {
+      "arxiv_id": "2606.20079",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "使用真實銀行信用衍生品資料評估異常檢測框架"
+    },
+    {
+      "arxiv_id": "2606.15755",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "運用多工網路霍克斯模型分析 CDS 系統性風險"
+    },
+    {
+      "arxiv_id": "2606.14830",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "建立氣候不確定性下的保險與 CAT 債券定價模型"
+    },
+    {
+      "arxiv_id": "2606.05392",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "推導強健風險測度與不確定集合的對偶表示"
+    },
+    {
+      "arxiv_id": "2605.29526",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "提出區塊鏈異常檢測的圖對抗適應方法，實證扎實"
+    },
+    {
+      "arxiv_id": "2605.25559",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出 Comb-Bernoulli 模型並以丹麥火災資料驗證"
+    },
+    {
+      "arxiv_id": "2605.19685",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "提出擴散 Copula 模型預測極端風險，表現優於基準"
+    },
+    {
+      "arxiv_id": "2605.18049",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "探討大型信用與保險投資組合非預期損失漸近行為"
+    },
+    {
+      "arxiv_id": "2605.17986",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 6,
+      "reason": "評估 AI 代理人防範提示詞注入攻擊的基準測試"
+    },
+    {
+      "arxiv_id": "2605.17768",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "分析中國退休金制度的精算公平性與死亡率異質性"
+    },
+    {
+      "arxiv_id": "2605.17425",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "建立區塊鏈市場離散清算與優先權費用的理論模型"
+    },
+    {
+      "arxiv_id": "2605.17299",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "延伸幾何布朗運動加入進出機制的理論與靜態分佈推導"
+    },
+    {
+      "arxiv_id": "2605.16448",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "推導累積淨損失的最大赤字並以丹麥火災資料應用"
+    },
+    {
+      "arxiv_id": "2605.11200",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "建立計量風險管理的認識論與模態框架"
+    },
+    {
+      "arxiv_id": "2605.10066",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "統一歷史模擬法與其擴充模型的底層假設分析"
+    },
+    {
+      "arxiv_id": "2605.07558",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 4,
+      "reason": "探討黑期模型中資產預期報酬率角色的簡化推導"
+    },
+    {
+      "arxiv_id": "2605.06818",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "提出動態收縮先驗估計時變相關矩陣，實證完整"
+    },
+    {
+      "arxiv_id": "2605.02656",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 5,
+      "reason": "比較量子長短期記憶與量子水庫計算在金融預測表現"
+    },
+    {
+      "arxiv_id": "2605.02436",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出基於雙式簿記與雙邊清算的 Cycles Protocol"
+    },
+    {
+      "arxiv_id": "2605.01178",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "建立儲能系統日間調度的隨機博弈模型與納許均衡"
+    },
+    {
+      "arxiv_id": "2604.27837",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討 Bregman-Wasserstein 散度下的強健保險合約"
+    },
+    {
+      "arxiv_id": "2604.26151",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "提出區域佔用波動度模型並透過選擇權鏈校準驗證"
+    },
+    {
+      "arxiv_id": "2604.25977",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "評估行銷預算配置的反事實後設審計框架"
+    },
+    {
+      "arxiv_id": "2604.21734",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "結合隱馬可夫模型與總體經濟變數預測作業風險損失"
+    }
+  ]
+}

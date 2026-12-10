@@ -1,0 +1,505 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T19:20:20+08:00",
+  "scanned": 2566,
+  "eligible": 2051,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.14486",
+      "title": "When Does Hindsight Supervision Help Commodity Futures Forecasting? Evidence from Matched Neural Controls, Latent Factor Audits, and Signal-to-Noise Transitions",
+      "authors": [
+        "Abhijit Gupta"
+      ],
+      "abstract": "Training a neural forecaster with a hindsight teacher -- refining a sparse latent code from realized future targets while an amortized encoder predicts it from history -- instantiates privileged-information learning in time series. We test whether this improves deployed commodity futures forecasts or yields valid latent factors across 15 public daily futures markets (2007-2026; 3 development, 12 transfer) using purged splits, matched direct controls, and exact diagnostics. On copper, WTI, and gold, revealing targets cuts reconstruction RMSE by 67.6-74.8% (within 1.22-1.47% of the convex optimum). At deployment, matched direct supervision beats the compact teacher in 8/9 historical cells, persistence beats both in all 18 historical and 2026 cells, and zeroing the code lowers error in 7/9 historical and 9/9 later cells. Benchmark choices reverse rankings: the teacher beats joint-channel patch attention in 9/9 cells but loses to channel-independent patches in 9/9, and expanding the Ridge grid flips wins from 4/9 to 0/9. Factor audits fail out of sample (axis r=0.166-0.189; WTI inventory r=0.079, [-0.033, 0.191]; sign flips across refits). Across 12 transfer markets (756 fits), a +0.25% edge vanishes under shrinkage (-0.004%), trailing persistence by 6.16%. In a 421,075-parameter dual-LSTM, a +22.22% WTI gain flips to -4.71% under amplitude matching; joint calibration leaves +8.30% in WTI but -0.31% across 216 transfer fits. On 5,472 protected 2026 outcomes, a pooled model (+0.19% excess RMSE) and Chronos-Bolt-Tiny (+8.22%) trail persistence, and Hansen's MCS eliminates both compact arms and Chronos-Bolt-Tiny (p=0.0070). A synthetic experiment reconciles these results via SNR reversal below R^2_true approx 0.01 and parallel-bypass starvation alongside a 75-89% oracle mirage.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "cs.LG",
+        "econ.EM",
+        "q-fin.ST",
+        "stat.AP"
+      ],
+      "published": "2026-12-09T07:22:23Z",
+      "updated": "2026-12-09T07:22:23Z",
+      "abs_url": "https://arxiv.org/abs/2612.14486",
+      "pdf_url": "https://arxiv.org/pdf/2612.14486v1",
+      "comment": "35 pages, 12 figures, 15 tables. Code, public data manifests, and replication scripts: https://github.com/abhijitmjj/SLFF . Companion contract-roll benchmark paper: arXiv:2612.04031",
+      "journal_ref": "",
+      "keyword_score": 10,
+      "matched_keywords": [
+        "futures"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "跨期與跨市場檢驗嚴格，基準比較透徹",
+      "summary": {
+        "title_zh": "事後監督何時有助於商品期貨預測？來自匹配神經控制、潛在因子稽核與訊噪比轉移的證據",
+        "verdict": "事後監督雖能降低重建誤差，但在實際部署與過渡市場中表現卻不如傳統持續性基準，潛在因子稽核也宣告失敗。",
+        "problem": "在時間序列中，利用事後教師（hindsight teacher）進行特權資訊學習是否能真正改善商品期貨預測或產生有效的潛在因子？",
+        "method": "使用 15 個公開日頻期貨市場（2007-2026年；3個開發市場、12個轉移市場）的資料，透過清除分割、匹配直接控制與精確診斷來評估模型。",
+        "findings": "在銅、WTI 原油與黃金上，揭露目標可將重建 RMSE 降低 67.6% 至 74.8%。然而在實際部署中，匹配的直接監督在 8/9 個歷史儲存格中輸給持續性基準，且橫跨 12 個轉移市場（756次擬合）時，原本的 +0.25% 優勢在收縮後消失（-0.004%），落後持續性基準 6.16%。",
+        "implication": "事後監督產生的潛在因子與效能優勢在樣本外與轉移市場中容易失效，實務上不應過度依賴此類教師模型，應以簡單的持續性基準作為防禦性對照。",
+        "caveats": "因子稽核在樣本外失敗且訊號容易隨擬合反轉，顯示模型高度受限於特定的資料結構與參數設定。",
+        "practicality": 2,
+        "tags": [
+          "機器學習",
+          "商品期貨",
+          "預測模型",
+          "特權資訊"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.06818",
+      "title": "Modeling Dynamic Correlation Matrices with Shrinkage Priors",
+      "authors": [
+        "Daniel Andrew Coulson",
+        "David S. Matteson",
+        "Martin T. Wells"
+      ],
+      "abstract": "Estimating time-varying correlation matrices is challenging because existing methods may adapt slowly to structural changes, impose insufficient regularization, or produce diffuse posterior uncertainty. In moderate dimensions, an additional difficulty is summarizing the estimated evolving dependence structure for downstream decision-making tasks. We propose a Bayesian approach based on a low-rank factor representation, with latent states evolving under a dynamic shrinkage prior and observation errors following a multivariate factor stochastic volatility model. This specification allows locally adaptive regularization of the estimated correlation structure over time and informative uncertainty quantification. We establish, to our knowledge, a first-of-its-kind posterior contraction result for dynamically regularized Bayesian models, showing contraction around the true model parameters at an explicit rate under averaged Hellinger distance. To summarize the estimated correlation matrices, we build on the information-theoretic concept of total correlation to obtain a scalar measure of cross-sectional dependence. Simulation studies show improved accuracy and responsiveness relative to competing methods in a range of challenging scenarios. We then apply our method to monitoring the correlation evolution of equity portfolios during periods of financial market stress.",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-fin.ST"
+      ],
+      "published": "2026-05-07T18:18:27Z",
+      "updated": "2026-09-27T21:02:41Z",
+      "abs_url": "https://arxiv.org/abs/2605.06818",
+      "pdf_url": "https://arxiv.org/pdf/2605.06818v2",
+      "comment": "150 pages, 21 figures, 15 tables",
+      "journal_ref": "",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "cross-sectional"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出動態收縮先驗估計時變相關矩陣，實證完整",
+      "summary": {
+        "title_zh": "利用收縮先驗模型化動態相關係數矩陣",
+        "verdict": "提出結合動態收縮先驗與多變量隨機波動率的貝氏低秩因子模型，改善時變相關係數矩陣的估計與不確定性量化。",
+        "problem": "現有方法在估計時變相關係數矩陣時，常面臨結構轉變適應緩慢、正則化不足或後驗不確定性過於擴散的問題，且中維度下難以總結相依結構以供下游決策使用。",
+        "method": "採用基於低層次因子表示的貝氏方法，潛在狀態遵循動態收縮先驗，觀測誤差則採用多變量因子隨機波動率模型，並以資訊論中的總相關性作為純量測度。",
+        "findings": "建立動態正規化貝氏模型的後驗收縮結果，在平均 Hellinger 距離下以明確速率收縮至真實參數。模擬研究顯示其在多種具挑戰性的情境中，相較於競爭方法具備更高的準確性與反應速度，論文中未報告具體的報酬與夏普值數字。",
+        "implication": "可用於監控金融市場壓力期間的股票投資組合相關性演變，提供具資訊量的後驗不確定性量化以支援下游決策。",
+        "caveats": "在中維度以上的實際應用中，計算負擔與參數調校仍需考量工程可行性。",
+        "practicality": 3,
+        "tags": [
+          "動態相關係數",
+          "貝氏模型",
+          "隨機波動率",
+          "收縮先驗",
+          "投資組合監控"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.14117",
+      "title": "Fine-Tuning an Order-Flow Foundation Model for Sub-Second Forecasting",
+      "authors": [
+        "Fedor Shabashev"
+      ],
+      "abstract": "Generative models have become the standard approach in language and vision. These models are typically pretrained first and then fine-tuned. Recent work demonstrates how to pretrain an autoregressive generative model on Level-3 order-flow data. However, to our knowledge, no one has fine-tuned such a model yet for downstream tasks. Here we first pretrain a 300M-parameter generative model on Level-3 order-flow data collected from two crypto exchanges, Bitstamp and Bitfinex. Then we fine-tune the pretrained model to predict the microprice return and its realized volatility. We show that our fine-tuned model outperforms classical baselines, such as gradient boosting on handcrafted features, in predicting microprice returns over sub-second horizons. Furthermore, the predictive ability of the model transfers zero-shot to assets it was never fine-tuned on. Due to the short-term nature of these forecasts, the predicted microprice moves are smaller than the bid-ask spread plus fees, so the natural applications are in execution and market making. These results indicate that a pretrained generative model can be turned into a competitive short-horizon price forecaster via fine-tuning.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-11-10T14:07:39Z",
+      "updated": "2026-11-10T14:07:39Z",
+      "abs_url": "https://arxiv.org/abs/2611.14117",
+      "pdf_url": "https://arxiv.org/pdf/2611.14117v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 33,
+      "matched_keywords": [
+        "market making",
+        "realized volatility",
+        "bid-ask spread",
+        "gradient boosting"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "微秒級預測超出點差與費用，自然應用於執行與造市。",
+      "summary": {
+        "title_zh": "微調訂單流基礎模型以進行次秒級預測",
+        "verdict": "將預訓練的 3M 參數訂單流生成式模型進行微調，在次秒級微價格報酬與實現波動率預測上優於傳統基準。",
+        "problem": "現有工作雖有對 Level-3 訂單流資料預訓練自迴歸生成式模型，但尚未有人將其微調應用於下游任務。",
+        "method": "使用收集自 Bitstamp 與 Bitfinex 兩家加密貨幣交易所的 Level-3 訂單流資料，預訓練 300M 參數的生成式模型，隨後微調以預測微價格報酬與實現波動率。",
+        "findings": "微調後的模型在次秒級時間範圍內的微價格報酬預測上表現優於手動特徵的梯度提升等傳統基準，且預測能力可零樣本轉移至未微調過的其他資產，未報告具體績效數字。",
+        "implication": "由於預測的微價格變動小於買賣價差加上手續費，自然應用場景在於演算法執行與造市，適合有此需求的量化團隊參考。",
+        "caveats": "預測的微價格變動小於 bid-ask spread 加手續費，無法直接用於簡單的單純投機交易。",
+        "practicality": 4,
+        "tags": [
+          "限價單簿",
+          "基礎模型",
+          "次秒級預測",
+          "造市",
+          "執行"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.03858",
+      "title": "A Spectral Generalisation of the Variance Ratio: Eigenstructure of Long-Horizon Portfolio Covariance and a Multi-Memory Factor Model of U.S. Equity Returns",
+      "authors": [
+        "Anders G Frøseth"
+      ],
+      "abstract": "We propose a multivariate generalisation of the Lo-MacKinlay (1988) variance ratio that decomposes long-horizon equity-return dynamics into separate return-channel and volatility-channel memory components across the cross-section of asset returns. The framework identifies a parsimonious five-factor model - capturing persistent, antipersistent, and multi-scale memory in returns and volatility - that fits four U.S. portfolio panels (the Fama-French 49-industry universe, its pre/post-1998 halves, and the Fama-French 100 size x book-to-market sort) and a European replication (Fama-French Europe 25), recovering seven stylised facts of long-horizon equity dynamics simultaneously across all five panels. Three findings carry economic content. (i) The same five-factor decomposition fits all five panels, indicating a cross-sectional structure robust to industry vs. size-and-value sorts, to sub-periods, and to U.S. vs. developed-European markets. (ii) U.S. equity volatility memory underwent a regime transition in the late 1980s - not at the static 1998 split-half boundary - with the slowest component of the volatility cascade lengthening from approximately two to four years; a 1000-replicate rolling-window bootstrap localises the transition with strictly non-overlapping 90% confidence bands separating pre- and post-transition windows. (iii) The cross-sectional loadings driving return-channel long memory are economically distinct from those driving volatility-channel cascade memory: a cross-channel beta-inversion test finds no panel with the positive alignment a single shared loading predicts, rejecting the shared-loading hypothesis toward anti-alignment on the two largest panels at Bonferroni p = 0.0004. Characteristics that predict return-momentum patterns therefore need not predict volatility-persistence patterns.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "physics.soc-ph",
+        "q-fin.PM"
+      ],
+      "published": "2026-07-04T12:57:40Z",
+      "updated": "2026-07-04T12:57:40Z",
+      "abs_url": "https://arxiv.org/abs/2607.03858",
+      "pdf_url": "https://arxiv.org/pdf/2607.03858v1",
+      "comment": "53 pages, 5 figures, 13 tables. Main text and supplementary appendices in a single self-contained document",
+      "journal_ref": "",
+      "keyword_score": 33,
+      "matched_keywords": [
+        "factor model",
+        "momentum",
+        "regime",
+        "cross-sectional"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出變異數比率的頻譜廣義化模型，在多個面板資料上恢復長期動態的化石事實，實證完整。",
+      "summary": {
+        "title_zh": "變異數比率的頻譜推廣：長期投資組合共變異數的特徵結構與美國股票報酬的多重記憶體因子模型",
+        "verdict": "提出多變量變異數比率推廣模型，分離報酬與波動率記憶體，並在美歐市場複現七大市場風格化事實。",
+        "problem": "傳統模型難以同時捕捉長期資產報酬中跨截面的報酬通道與波動率通道的多重記憶體動態。",
+        "method": "使用特徵結構分析與五因子模型，針對美國四大投資組合面板（Fama-French 49 行業、前後 1998 年區間、Fama-French 100 大小與市值比排序）及歐洲 25 組合進行研究。",
+        "findings": "五因子模型成功在所有面板中同時恢復七大長期股票動態的風格化事實。研究發現美股波動率記憶體在 1980 年代晚期經歷體制轉換，最慢的波動率瀑布成分從約兩年延長至四年。跨通道測試拒絕了單一共用負載假設，顯示報酬動能與波動率持續性的特徵截然不同。",
+        "implication": "交易員在建構長期多因子模型時，應將報酬通道與波動率通道的記憶體分開建模，不應假設兩者由相同的特徵負荷驅動。",
+        "caveats": "未報告具體交易策略的報酬或夏普值績效數字。",
+        "practicality": 3,
+        "tags": [
+          "多因子模型",
+          "波動率",
+          "報酬動態",
+          "特徵結構",
+          "計量金融"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.02355",
+      "title": "Path Portfolio Optimization: Defect, Lift, and the Price of Path Complexity",
+      "authors": [
+        "Miquel Noguer i Alonso"
+      ],
+      "abstract": "This paper builds Path Portfolio Optimization: portfolio theory on a path-first framework in which the signature is the universal coordinate of the price path, and asks whether it survives estimation. A portfolio is a linear functional of the signature, so the control lives in a truncated tensor algebra, the covariance of signature coordinates is the non-group-like part of the expected signature --- a defect form --- and the whole mean--variance problem becomes a linear system in one tensor. Two structural results follow. The lift is the execution convention: the gap between the Marcus and forward lifts, contracted with portfolio weights, is Fernholz's excess growth rate exactly, so excess growth is the geometricity defect of the portfolio map. And the antisymmetric block at level two is lift-invariant pathwise, so directional signals are convention-free while variance signals and ruin are not. The empirical finding is a dimensional trade-off. With the expected signature known, quadratic path functionals raise the certainty equivalent elevenfold for a pair of assets and sixtyfold for a cross section of twenty; with it estimated, the unregularized policy is severely negative until the sample exceeds roughly six observations per parameter, and shrinkage flips from harmful in the pair to indispensable in the cross section. The entire gain sits in the symmetric block, which is convexity in the terminal increment rather than path-dependence; the path-dependent antisymmetric block earns nothing when the driver has no expected area. And the sample-size floor belongs to unstructured estimation rather than to path complexity: an estimator that fits only the generator of the driver and rebuilds the expected signature recovers almost all of the attainable value at barely one observation per parameter",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-08-03T15:06:00Z",
+      "updated": "2026-08-03T15:06:00Z",
+      "abs_url": "https://arxiv.org/abs/2608.02355",
+      "pdf_url": "https://arxiv.org/pdf/2608.02355v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "portfolio optimization",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "運用路徑簽名進行路徑投資組合最佳化，理論深刻且有實證維度權衡。",
+      "summary": {
+        "title_zh": "路徑投資組合最佳化：缺陷、提升與路徑複雜度的代價",
+        "verdict": "以簽章方法構建路徑投資組合最佳化，實證顯示效能提升來自終端增量而非路徑相依，且非結構化估計需要龐大樣本。",
+        "problem": "傳統投資組合理論未將資產價格的路徑特性納入框架，且直接應用路徑簽章進行估計時面臨嚴重的樣本大小與估計誤差問題。",
+        "method": "使用路徑簽章（signature）作為價格路徑的通用座標，探討 Marcus 與 forward 提升之間的差距，並以二元資產及二十個資產的橫截面資料進行實證。",
+        "findings": "已知預期簽章時，二次路徑泛函使一對資產的確定性等價報酬提升 11 倍，二十個資產提升 60 倍；但若採用未正規化估計，樣本須達每個參數約 6 個觀測值以上才不會出現嚴重負報酬。全部的增益皆來自對稱區塊（即終端增量的凸性），非對稱的路徑相依區塊無超額報酬。",
+        "implication": "實務上可利用估計驅動因子生成器並重建預期簽章的方法，大幅降低樣本需求至每個參數約 1 個觀測值，即可回收絕大部分的可得價值。",
+        "caveats": "當驅動因子無預期面積時，路徑相依的非對稱區塊無法帶來報酬，且未正規化的估計在樣本不足時表現極差。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "路徑簽章",
+          "數量金融",
+          "協方差"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.25696",
+      "title": "A Two-Stage Decision Support System for Sustainability-Aware Long Short Portfolio Optimization",
+      "authors": [
+        "Giacomo di Tollo",
+        "Massimiliano Kaucic",
+        "Filippo Piccotto"
+      ],
+      "abstract": "This paper proposes a two-stage decision support system for long-short portfolio optimization under environmental, social, and governance (ESG) considerations. In the first stage, assets are evaluated using a multi-criteria procedure based on TODIMSort, with criterion weights derived using the MEREC (Removal Effects of Criteria) method. This allows assets to be assigned to classes ordered according to preferences that respond to market conditions and investor priorities, thus generating sets of long and short opportunities that dynamically adapt to the prevailing regime. In the second stage, we formulate a non-convex portfolio optimization problem that maximizes the Omega ratio while respecting budget, bound and leverage constraints. To solve it, we introduce an adaptive particle swarm solver equipped with a controller that selects, at each iteration, the most suitable recombination operator from a diverse pool of operators and combines it with a projection-based repair mechanism for constraint management. The empirical study, conducted on 421 stocks in the STOXX Europe 600 index, examines both the exploration capabilities and solution quality of the proposed solver compared to state-of-the-art benchmarks, as well as the ex post profitability of the resulting portfolio strategies. The results show that ESG-enhanced long-short portfolios offer competitive and often superior performance compared to their non-ESG counterparts and the market-value-weighted benchmark.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "q-fin.CP",
+        "q-fin.PM"
+      ],
+      "published": "2026-06-24T11:07:49Z",
+      "updated": "2026-06-24T11:07:49Z",
+      "abs_url": "https://arxiv.org/abs/2606.25696",
+      "pdf_url": "https://arxiv.org/pdf/2606.25696v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "portfolio optimization",
+        "regime",
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出結合ESG考量的兩階段多頭空頭投資組合最佳化決策支援系統。",
+      "summary": {
+        "title_zh": "結合永續考量的多空投資組合最佳化二階段決策支援系統",
+        "verdict": "提出結合 ESG 評分與 Omega 比率最佳化的二階段多空投資組合策略，實證顯示具備競爭力。",
+        "problem": "如何在納入環境、社會與公司治理（ESG）考量下，動態篩選多空標的並求解非凸投資組合最佳化問題。",
+        "method": "第一階段使用基於 TODIMSort 與 MEREC 的多準則評估法分類資產，第二階段使用具備動態重組算子的自適應粒子群演算法最大化 Omega 比率。實證資料涵蓋 STOXX Europe 600 指數中的 421 檔股票。",
+        "findings": "未報告具體績效數字，僅指出 ESG 增強的多空投資組合展現出具競爭力且通常優於非 ESG 對應組合與市值加權基準的表現。",
+        "implication": "可用於建構考量永續發展的多空量化策略，但需要實作自適應粒子群演算法與非凸最佳化求解器。",
+        "caveats": "論文未提供具體的報酬率、夏普值或交易成本後的淨績效數字。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "多空策略",
+          "ESG",
+          "粒子群演算法"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.25631",
+      "title": "The Privacy Subsidy in Continuous-Time Kyle: Cumulative Welfare under Noise-Perturbed Order-Flow Observation",
+      "authors": [
+        "Yuki Nakamura"
+      ],
+      "abstract": "We extend the closed-form privacy-subsidy result of Nakamura~(2026, arXiv:2605.15746) from the single-period Kyle model to continuous-time. A committed Bayesian automated market maker observes the aggregate order flow perturbed by an independent Brownian privacy channel of diffusion intensity $σ_\\varepsilon$. Under the Markovian linear equilibrium, the price-impact coefficient is $λ= σ_v / \\sqrt{σ_u^2 + σ_\\varepsilon^2}$ -- constant in time -- and the cumulative expected transfer from the protocol's liquidity pool to traders over $[0,1]$ is $|Π_M| = σ_v σ_\\varepsilon^2 / \\sqrt{σ_u^2 + σ_\\varepsilon^2}$. We then establish a structural correspondence between this cumulative privacy subsidy and Loss-Versus-Rebalancing (Milionis et al.~2022), identifying privacy-noise welfare as the order-flow observation analog of LVR's price observation gap. The result completes the continuous-time Kyle leg of the program of quantifying break-even fees for committed-AMM exchanges under privacy-aggregated information environments.",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "cs.CR",
+        "math.PR",
+        "q-fin.TR"
+      ],
+      "published": "2026-05-25T09:31:40Z",
+      "updated": "2026-05-31T05:56:52Z",
+      "abs_url": "https://arxiv.org/abs/2605.25631",
+      "pdf_url": "https://arxiv.org/pdf/2605.25631v4",
+      "comment": "v4: Framing reconciliation (competition-robust coarse-signal subsidy); explicit per-increment covariance; LVR stated as a structural correspondence (not identity). 14 pages. Third paper in a privacy-subsidy cluster (companions: arXiv:2605.15746, arXiv:2605.19742)",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "order flow",
+        "market maker",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "將凱爾模型推廣至連續時間隱私補貼，理論推導扎實。",
+      "summary": {
+        "title_zh": "連續時間 Kyle 模型中的隱私補貼：噪聲擾動訂單流觀察下的累積福利",
+        "verdict": "將單期 Kyle 模型推廣至連續時間，推導自動造市商在隱私噪聲下的累積預期轉移並建立 LVR 對應。",
+        "problem": "在隱私聚合資訊環境下，自動造市商面臨訂單流受噪聲擾動時，缺乏對連續時間內累積福利與定價衝擊的精確理論推導。",
+        "method": "使用具備獨立布朗隱私通道的連續時間 Kyle 模型與 Markovian 線性均衡，研究擴散強度與訂單流變異數之間的關係。",
+        "findings": "在 Markovian 線性均衡下，價格衝擊係數為常數 λ = σ_v / √(σ_u^2 + σ_ε^2)，且在 [0,1] 區間內流動性池對交易者的累積預期轉移為 |Π_M| = σ_v σ_ε^2 / √(σ_u^2 + σ_ε^2)，未報告其他具體績效數字。",
+        "implication": "確立了隱私噪聲福利與流失避險（Loss-Versus-Rebalancing）之間的結構對應，可用於量化自動造市商交易所的損益平衡手續費。",
+        "caveats": "模型基於連續時間與特定的噪聲擴散假設，較難直接應用於具備離散跳躍特徵的真實市場微結構。",
+        "practicality": 2,
+        "tags": [
+          "市場微結構",
+          "Kyle 模型",
+          "自動造市商",
+          "隱私補貼",
+          "流失避險"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.17117",
+      "title": "Geometric Observables for Financial Regime Detection",
+      "authors": [
+        "Will Hammond"
+      ],
+      "abstract": "We extract four geometric observables -- Berry Phase Rate, Spectral Entropy, Reduced State Purity, and Hamiltonian Sensitivity -- from a learned spectral embedding of equity-index returns and evaluate them as regime-shift detectors against 46 classical and machine-learning baselines on 17 historical crises spanning 2000-2024. Under walk-forward nested hyperparameter selection on nine labelled windows, the Berry Phase Rate achieves an unbiased out-of-sample median Cohen's $d = 0.72$ (95% percentile-bootstrap CI $[0.34, 1.18]$, 10,000 resamples) and produces approximately 67% fewer false alarms per year than a label-supervised Random Forest (1.2 vs. 3.6 per year). Reduced State Purity attains the highest in-sample separability of any method ($d = 0.83$), tied closely by the Absorption Ratio ($d = 0.80$); geometric and classical channels are largely uncorrelated (mean $|ρ| \\approx 0.22$), suggesting they capture distinct risk signals. Score construction is unsupervised; hyperparameter selection is the only supervised step.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "published": "2026-05-16T18:49:00Z",
+      "updated": "2026-11-04T13:25:38Z",
+      "abs_url": "https://arxiv.org/abs/2605.17117",
+      "pdf_url": "https://arxiv.org/pdf/2605.17117v3",
+      "comment": "This paper has been withdrawn by the author. An independent re-run of results found that one or more reported numbers did not reproduce in a single run; a corrected version will be posted shortly",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "out-of-sample",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用幾何可觀測量進行金融體制偵測，歷史危機回測完整。",
+      "summary": {
+        "title_zh": "金融體制轉換偵測的幾何可觀測量",
+        "verdict": "從股價指數報酬的頻譜嵌入中萃取四個幾何可觀測量，有效偵測市場體制轉變，且誤報率低。",
+        "problem": "傳統方法在偵測市場危機與體制轉換時，常面臨高誤報率與對未知危機適應力不足的問題。",
+        "method": "使用 2000 年至 2024 年間的歷史危機資料，透過學習得到的頻譜嵌入萃取貝里相位速率等四個幾何可觀測量，並與 46 個基準方法進行比較。",
+        "findings": "貝里相位速率達到無偏樣本外中位數 Cohen's d = 0.72，每年產生的誤報比監督式隨機森林少約 67%（1.2 次對 3.6 次）。精簡狀態純度達到最高的樣本內可分性 d = 0.83。",
+        "implication": "此方法的分數建構為非監督式，僅超參數選擇需要監督，適合作為低誤報率的風險預警指標。",
+        "caveats": "幾何指標與傳統指標相關性低，雖然捕捉了不同風險訊號，但仍需注意超參數選擇過程的過擬合風險。",
+        "practicality": 4,
+        "tags": [
+          "體制轉換",
+          "機器學習",
+          "風險管理",
+          "頻譜嵌入"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.15746",
+      "title": "The Privacy Subsidy: Kyle's $λ$ under Noise-Perturbed Order-Flow Observation",
+      "authors": [
+        "Yuki Nakamura"
+      ],
+      "abstract": "Privacy-preserving cryptocurrency exchanges alter what the pricing mechanism observes about order flow. We derive the unique linear Kyle equilibrium when a committed Bayesian market maker observes order flow perturbed by independent Gaussian privacy noise. The price-impact coefficient and informed-trader strategy rescale by reciprocal factors of the privacy parameter (one down, one up), so their product is invariant. A welfare decomposition then identifies a closed-form per-period transfer from the protocol's LP pool to traders -- the \"privacy subsidy\", the break-even fee any privacy-aggregated exchange must charge. The result is the single-period closed-form privacy-noise analog of Loss-Versus-Rebalancing (Milionis et al. 2022). The primary application is shielded AMMs with explicit additive-noise injection (e.g., differential privacy); related designs (batched swaps, sealed-bid auctions, oracle-pegged crossings) require separate frameworks that we leave to future work.",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "cs.CR",
+        "math.PR",
+        "q-fin.TR"
+      ],
+      "published": "2026-05-15T08:56:16Z",
+      "updated": "2026-05-31T05:48:24Z",
+      "abs_url": "https://arxiv.org/abs/2605.15746",
+      "pdf_url": "https://arxiv.org/pdf/2605.15746v5",
+      "comment": "v5: Framing reconciliation (the privacy subsidy is the generic, competition-robust cost of pricing on a signal coarser than the settled flow); reference corrections; manuscript body refactored. 17 pages, 1 figure",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "order flow",
+        "market maker",
+        "cryptocurrency"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "推導雜訊干擾下凱爾模型的隱私補貼閉形式解，理論架構清晰。",
+      "summary": {
+        "ok": false,
+        "error": "伺服器錯誤 503",
+        "source": "none",
+        "title_zh": "The Privacy Subsidy: Kyle's $λ$ under Noise-Perturbed Order-Flow Observation",
+        "verdict": "這篇的自動摘要沒有成功產生，請直接閱讀原文。",
+        "problem": "",
+        "method": "",
+        "findings": "",
+        "implication": "",
+        "caveats": "",
+        "tags": [],
+        "practicality": 0
+      }
+    },
+    {
+      "arxiv_id": "2606.08285",
+      "title": "Execution Realism and Reproducibility in LLM-Based Trading Systems: A Systematic Scoping Review and Evidence Audit",
+      "authors": [
+        "Junyi Yao",
+        "Zihao Zheng",
+        "Baichuan Li",
+        "Jiayu Long"
+      ],
+      "abstract": "Execution realism remains weakly standardized in research on large-language-model-based trading systems, limiting comparison and reproduction across backtests, simulations, and portfolio benchmarks. This article presents a PRISMA-ScR systematic scoping review with a nested execution-reproducibility evidence audit. Eight reproducible query families returned 796 query-level records; DOI/title deduplication left 687 unique records, 101 reports were sought for retrieval, and 59 full texts were recovered through direct and fallback open-access routes. Fifty-three reports are provisionally eligible for expanded evidence charting, subject to reconciliation of two blind author-validation packets. The charting framework separately evaluates point-in-time controls, temporal splits, held-out evaluation, trading costs and turnover, execution semantics, universe construction, architecture reporting, and artifact availability. Direct-trading, portfolio or alpha-construction, and benchmark studies are retained as distinct descriptive subgroups rather than pooled as a common performance estimand. Search responses, retrieval attempts, file hashes, evidence excerpts, screening decisions, and coding worksheets are archived with the review materials. Final field-level counts are intentionally withheld until author validation is complete.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CE",
+        "q-fin.CP",
+        "q-fin.TR"
+      ],
+      "published": "2026-06-06T18:14:29Z",
+      "updated": "2026-10-07T16:13:07Z",
+      "abs_url": "https://arxiv.org/abs/2606.08285",
+      "pdf_url": "https://arxiv.org/pdf/2606.08285v3",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 19,
+      "matched_keywords": [
+        "backtest",
+        "llm",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance_reason": "LLM 交易系統執行真實性之系統性回顧審查",
+      "summary": {
+        "title_zh": "LLM 交易系統的執行真實性與可重複性：系統性範圍文獻綜述與證據稽核",
+        "verdict": "探討基於 LLM 交易系統的執行真實性與可重複性，發現現有研究標準不一且缺乏可比性。",
+        "problem": "基於 LLM 的交易系統研究在執行真實性上缺乏標準化，導致回測、模擬與投資組合基準之間的比較和複製受到限制。",
+        "method": "採用 PRISMA-ScR 系統性範圍文獻綜述與巢狀執行可重複性證據稽核，透過八個可重複的查詢群組篩選出 59 篇完整文獻進行分析。",
+        "findings": "論文建立了包含時點控制、交易成本與換手率等維度的圖表框架，並將直接交易、投資組合或 Alpha 因子建構及基準研究分為不同子群組，未報告具體績效數字。",
+        "implication": "提供評估 LLM 交易研究品質的實用框架，研究人員可用於檢視自身回測系統的真實性與可重複性。",
+        "caveats": "最終的欄位級統計資料在作者驗證完成前暫時保留不發布。",
+        "practicality": 3,
+        "tags": [
+          "LLM",
+          "Alpha 因子挖掘",
+          "回測",
+          "市場微結構",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
