@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-11",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.16415",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "六大加密貨幣市場實證、考慮非平穩性，提供開源資料集。"
+    },
+    {
+      "arxiv_id": "2612.15702",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "探討馬可維茲變異數極限與市場高階動差，具備理論價值但無實證。"
+    },
+    {
+      "arxiv_id": "2612.15565",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "使用政府價格資料進行預測與配置實證，分析完整。"
+    },
+    {
+      "arxiv_id": "2612.16306",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "解出存在違約風險下的最適停損問題，數學推導嚴謹。"
+    },
+    {
+      "arxiv_id": "2612.15568",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "分析 Polymarket 7.6 億筆真實鏈上交易，實證扎實。"
+    },
+    {
+      "arxiv_id": "2612.15550",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討金融報酬重尾現象的 Langevin 模型，有實證但偏物理金融。"
+    },
+    {
+      "arxiv_id": "2612.16166",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 7,
+      "reason": "將 QuantLib 引擎修改搭配 Lean 機器驗證定理，開源且方法創新。"
+    },
+    {
+      "arxiv_id": "2612.15979",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "解決 SABR 模型二十年來無法精確模擬的問題，數值實驗完整。"
+    },
+    {
+      "arxiv_id": "2612.16128",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "使用十七年美股資料分析知情交易與資訊傳遞，已被會議接受。"
+    },
+    {
+      "arxiv_id": "2612.15528",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "評估金融 RAG 幻覺檢測器，建構新基準並有多種模型對比。"
+    },
+    {
+      "arxiv_id": "2612.17089",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "以保險賽局框架處理人工智慧風險，理論推導嚴謹但應用間接。"
+    },
+    {
+      "arxiv_id": "2609.35063",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "解出支撐與阻力下的最適進出場問題，數學結構完整。"
+    },
+    {
+      "arxiv_id": "2612.16151",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "建立擴散市場中穩健隨機最佳化的統一框架，理論嚴謹。"
+    },
+    {
+      "arxiv_id": "2612.15955",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "研究真實世界資產代幣化的網頁溯源與驗證，開源視覺化工具。"
+    },
+    {
+      "arxiv_id": "2612.15892",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "針對鏈上 AI 代理人市場進行實證篩選與監控分析。"
+    },
+    {
+      "arxiv_id": "2604.19956",
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "分析以太坊 Gas 費異質性與排程矩陣，實證扎實。"
+    },
+    {
+      "arxiv_id": "2604.18243",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "探討健康險負債的市場一致性評價，彌補實務落差。"
+    },
+    {
+      "arxiv_id": "2604.18118",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "分析違約計數中的傳染效應與環境波動的可辨識性，檢驗嚴謹。"
+    },
+    {
+      "arxiv_id": "2605.00016",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "透過 900 筆交易探討處分效應與槓桿長短倉關係，開源 R 套件。"
+    },
+    {
+      "arxiv_id": "2604.11561",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出信貸風險模型驗證中 KS 退化的反事實診斷框架。"
+    },
+    {
+      "arxiv_id": "2604.20877",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 7,
+      "reason": "證明結構型信用評等的極限與不可能定理，論點深刻。"
+    },
+    {
+      "arxiv_id": "2604.08765",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "開發 ETF 尾端風險監控服務，已獲 IEEE SMC 2026 接受。"
+    },
+    {
+      "arxiv_id": "2604.16467",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "證明永續借貸池中目標權重機制無法統一降低 Delta。"
+    },
+    {
+      "arxiv_id": "2604.05985",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 7,
+      "reason": "建立路徑基礎最大尾部相依性的尾部 copula 表示法，數學推導扎實。"
+    },
+    {
+      "arxiv_id": "2604.05008",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "引入預期神經跳躍擴散流與泛化界線，具備深厚數學工具。"
+    },
+    {
+      "arxiv_id": "2604.02023",
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "實作自主代理人 API 支付執行系統，評估資料完整。"
+    },
+    {
+      "arxiv_id": "2604.00120",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 5,
+      "reason": "探討生成式 AI 輔助軟體工程與金融學習的教學經驗。"
+    },
+    {
+      "arxiv_id": "2603.29430",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出超短期期權波動度曲面模型，展開式推導快速且準確。"
+    },
+    {
+      "arxiv_id": "2603.26491",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "透過資本配置隨機化引導風險共担規則，理論創新。"
+    },
+    {
+      "arxiv_id": "2603.25813",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "提出去中心化自主模型生成系統，涵蓋加密貨幣方向預測。"
+    },
+    {
+      "arxiv_id": "2603.24640",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "研究極端理賠金額的隨機序結果，已刊登於 Ricerche di Matematica。"
+    },
+    {
+      "arxiv_id": "2603.23842",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 7,
+      "reason": "提出環境 CVA 與穩健錯誤方向風險框架，具備前瞻性政策價值。"
+    },
+    {
+      "arxiv_id": "2605.12508",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "分析跨鏈協議對 DeFi 放貸風險模型的影響，已被 BCCA 接受。"
+    },
+    {
+      "arxiv_id": "2603.19414",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "研究多期純交換經濟中的動態柏金斯最佳解，數學推導完整。"
+    },
+    {
+      "arxiv_id": "2603.18969",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討相關性模糊對保險供應與投資的影響，分析細緻。"
+    },
+    {
+      "arxiv_id": "2603.17954",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "建立穩健擬凸風險度量的統一框架與對偶表示。"
+    },
+    {
+      "arxiv_id": "2603.17792",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "擴展多變量殘差估計風險並進行零售信用回溯測試。"
+    },
+    {
+      "arxiv_id": "2603.14557",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 7,
+      "reason": "簡化巴塞爾協定三約束下的銀行資本結構最適控制問題。"
+    },
+    {
+      "arxiv_id": "2603.12767",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "探討對數凹與弱對稱分布在隨機變數兩步近似的性質。"
+    },
+    {
+      "arxiv_id": "2603.07753",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出不確定性閘門生成建模，在電力與金融序列大幅降低均方誤差，已獲 ICLR 接受。"
+    }
+  ]
+}
