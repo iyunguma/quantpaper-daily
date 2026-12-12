@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-12",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2603.07616",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 5,
+      "reason": "提出 SABR 與利率市場模型的綜合定義與實作，偏理論架構。"
+    },
+    {
+      "arxiv_id": "2603.06238",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "推導壽險與金融市場混合模型的生存機率上下界，屬精算與風險理論。"
+    },
+    {
+      "arxiv_id": "2603.05283",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 4,
+      "reason": "以福克-普朗克方程式重新表述財富稅架構，無實際交易實證。"
+    },
+    {
+      "arxiv_id": "2603.01821",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "研究次協定克拉姆-隆德堡模型中的破產機率漸近性，已刊登於期刊。"
+    },
+    {
+      "arxiv_id": "2603.01109",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "將 Vasicek 信用風險模型延伸至隨機相關性，並用美國銀行資料擬合。"
+    },
+    {
+      "arxiv_id": "2602.19663",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 4,
+      "reason": "利用模擬資料研究信用風險中低違約組合的類別不平衡問題。"
+    },
+    {
+      "arxiv_id": "2602.18572",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "結合衛星雷達與新聞情緒預測次城市房地產價格，實證完整且有基準比較。"
+    },
+    {
+      "arxiv_id": "2602.17373",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 4,
+      "reason": "分析比特幣代幣經濟中經濟政策對財富分配的影響，偏經濟學探討。"
+    },
+    {
+      "arxiv_id": "2602.16401",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "探討保險市場中的史塔克柏格均衡與扭曲風險度量，已刊登於期刊。"
+    },
+    {
+      "arxiv_id": "2602.15474",
+      "topic": "Alpha 與因子",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "以超導量子電路進行量子儲集層計算，僅作統計與模擬金融資料分類。"
+    },
+    {
+      "arxiv_id": "2602.14575",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 4,
+      "reason": "將金融市場視為通訊系統並使用資訊理論推導理想模型，缺乏實證。"
+    },
+    {
+      "arxiv_id": "2602.14350",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 5,
+      "reason": "為美式選擇權的隱藏風險與選擇權特性建立啟發式定價框架。"
+    },
+    {
+      "arxiv_id": "2602.11020",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "探討多視角時間序列圖像融合與對抗強固性，設定嚴謹並有時間區塊切分。"
+    },
+    {
+      "arxiv_id": "2602.08039",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "建立跨序列 CDO 價格完美擬合的理論框架與演算法，無實際交易回測。"
+    },
+    {
+      "arxiv_id": "2602.06401",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "利用 Wishart 過程推導多變量條件尾部風險度量，提供數值範例說明。"
+    },
+    {
+      "arxiv_id": "2602.01361",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出透過預期信用損失衡量情境影響的方法論，具備實際監管壓力測試應用。"
+    },
+    {
+      "arxiv_id": "2602.00784",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "探討有限模型的相干風險與漸近性質，偏計量與風險理論推導。"
+    },
+    {
+      "arxiv_id": "2601.10375",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "運用鞅最佳運輸理論研究動態再保險問題，純理論架構。"
+    },
+    {
+      "arxiv_id": "2601.18803",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出無監督多變量時間序列的潛在結構相似性網路，並以加密貨幣報酬資料展示。"
+    },
+    {
+      "arxiv_id": "2601.07675",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出適用於保險定價的微型遞歸網路架構，橋接傳統精算與機器學習。"
+    },
+    {
+      "arxiv_id": "2601.07626",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 6,
+      "reason": "證明金融均衡中存在全民基本收入模型，偏經濟學理論，將刊登於專門期刊。"
+    },
+    {
+      "arxiv_id": "2601.04914",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "研究係數受限淺層網路的近似極限與解析規律性，屬理論分析。"
+    },
+    {
+      "arxiv_id": "2601.04246",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "利用空間網路方法分析金融系統中的技術採用與網路外部性，偏經濟網路。"
+    },
+    {
+      "arxiv_id": "2601.06114",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出群組區段 Shapley 值解釋多變量時間序列，涵蓋金融等領域的實證評估。"
+    },
+    {
+      "arxiv_id": "2512.24747",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出保險定價的多目標最佳化公平性框架，結合機器學習與柏累圖前沿分析。"
+    },
+    {
+      "arxiv_id": "2512.23981",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出低維嵌入的資訊理論品質指標，並以金融時間序列資料進行驗證。"
+    },
+    {
+      "arxiv_id": "2512.13562",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "以平均場方法擴展失能保險模型，並透過模擬研究驗證運算表現。"
+    },
+    {
+      "arxiv_id": "2512.12871",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "將電力容量市場定價視為可靠度選擇權，並對歷史電力價格資料進行框架應用。"
+    },
+    {
+      "arxiv_id": "2611.36747",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "透過簡單符號一致性計數衡量指數成份股的系統性相關性，方法簡潔且實證清晰。"
+    },
+    {
+      "arxiv_id": "2611.30953",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "提出 K-midranks 穩健分群演算法，並應用於光譜與標普 500 股票報酬分群。"
+    },
+    {
+      "arxiv_id": "2611.28468",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "推導高斯平滑適應性 Wasserstein 距離的極限定理與拔靴法，純數學與計量理論。"
+    },
+    {
+      "arxiv_id": "2611.22730",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "估計非平衡面板資料的共變數索引包含機率，並對美國股票違約資料進行預測。"
+    },
+    {
+      "arxiv_id": "2611.16471",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "在綜合雙頭壟斷中評估 AI 買家的價格比較管道與社會福利，偏經濟賽局理論。"
+    },
+    {
+      "arxiv_id": "2611.16087",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "建立截斷與離散化簽名展開的收斂速率，應用於隨機延遲方程式與選擇權定價。"
+    },
+    {
+      "arxiv_id": "2611.15564",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出具備調適性尺度選擇的高階重組演算法，用於隨機微分方程式的弱近似。"
+    },
+    {
+      "arxiv_id": "2611.08528",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "探討成交量加權平均價定義與價格-成交量相關性計算上的盲點與正確計量方式。"
+    },
+    {
+      "arxiv_id": "2611.04223",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "指出總體校準可能掩蓋壓力狀態下的覆蓋不足，針對金融區間預測的嚴謹實證分析。"
+    },
+    {
+      "arxiv_id": "2611.03463",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "對 CGMY 模型進行符號基底殘差認證，屬數值方法與選擇權定價的高效逼近理論。"
+    },
+    {
+      "arxiv_id": "2610.34754",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "透過預測市場鏈上交易重建智慧錢包行為，並進行實單與模擬交易評估，切中交易實務。"
+    },
+    {
+      "arxiv_id": "2610.34629",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "提出無需後驗模擬的非線性狀態空間模型貝氏模型比較法，對大量高頻股票報酬進行實證。"
+    }
+  ]
+}

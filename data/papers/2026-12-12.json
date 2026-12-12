@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:20:55+08:00",
+  "scanned": 2569,
+  "eligible": 2036,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2610.34754",
+      "title": "Beyond Profit Rankings: Identifying, Understanding, and Evaluating Smart Money in Prediction Markets",
+      "authors": [
+        "Huaiyu Jia",
+        "Shuo Sun"
+      ],
+      "abstract": "Prediction markets have emerged as an important mechanism for aggregating information and trading beliefs about future events. The transparency of on-chain transactions has enabled investors to identify historically profitable wallets, commonly referred to as smart money, and replicate their trading activities through copy trading. However, despite the growing popularity of smart-money tracking, systematic research on these wallets' trading behavior, profitability persistence, and the economic feasibility of following their trades remains limited. To address this gap, we conduct a comprehensive empirical study of Polymarket, the most popular decentralized prediction market, by reconstructing wallet-level trading activities from on-chain transactions, position changes, market histories, and settlement outcomes. We first examine the distribution and persistence of historical profitability using statistical analysis and logistic regression, and further characterize heterogeneous trading strategies through multidimensional behavioral profiling and unsupervised clustering. Building on these findings, we develop an evidence-grounded multi-agent research framework that integrates wallet behavior, market conditions, and real-world information to generate interpretable and verifiable explanations of individual trades. Finally, we implement a real-time copy-trading system and evaluate its practical feasibility through order-book-aware paper trading and live on-chain execution. Our findings reveal substantial behavioral heterogeneity among historically profitable wallets and highlight the challenges of translating observed trading performance into replicable economic returns.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE"
+      ],
+      "published": "2026-10-26T02:58:19Z",
+      "updated": "2026-10-26T02:58:19Z",
+      "abs_url": "https://arxiv.org/abs/2610.34754",
+      "pdf_url": "https://arxiv.org/pdf/2610.34754v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 3,
+      "matched_keywords": [
+        "empirical"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "透過預測市場鏈上交易重建智慧錢包行為，並進行實單與模擬交易評估，切中交易實務。",
+      "summary": {
+        "title_zh": "超越獲利排名：預測市場中聰明錢的識別、理解與評估",
+        "verdict": "透過分析 Polymarket 鏈上資料，發現複製歷史獲利錢包的交易行為面臨高度挑戰，實際經濟報酬不如預期。",
+        "problem": "鏈上透明度讓投資人能追蹤並複製歷史獲利錢包的交易，但目前缺乏對這些聰明錢交易行為、獲利持續性及跟單經濟可行性的系統性研究。",
+        "method": "使用 Polymarket 鏈上交易、持倉變化、市場歷史與結算結果等資料，結合統計分析、羅吉斯迴歸、非監督式分群，並實作即時模擬交易與鏈上實盤執行。",
+        "findings": "研究揭示了歷史獲利錢包具有顯著的行為異質性，並突顯出將觀察到的交易績效轉化為可複製經濟報酬的困難，論文未報告具體的報酬率數字。",
+        "implication": "盲目跟單歷史獲利錢包風險高，必須考量限價單簿的實際流動性與交易成本，無法直接套用。",
+        "caveats": "未提供具體的跟單報酬率與扣除手續費後的淨利數字。",
+        "practicality": 3,
+        "tags": [
+          "預測市場",
+          "鏈上資料",
+          "跟單交易",
+          "行為分析"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.18572",
+      "title": "Sub-City Real Estate Price Index Forecasting at Weekly Horizons Using Satellite Radar and News Sentiment",
+      "authors": [
+        "Baris Arat",
+        "Hasan Fehmi Ates",
+        "Emre Sefer"
+      ],
+      "abstract": "Reliable real estate price indicators are typically published at city level and low frequency, limiting their use for neighborhood-scale monitoring and long-horizon planning. We study whether sub-city price indices can be forecasted at weekly frequency by combining physical development signals from satellite radar with market narratives from news text. Using over 350,000 transactions from Dubai Land Department (2015-2025), we construct weekly price indices for 19 sub-city regions and evaluate forecasts from 2 to 34 weeks ahead. Our framework fuses regional transaction history with Sentinel-1 SAR backscatter, news sentiment combining lexical tone and semantic embeddings, and macroeconomic context. Results are strongly horizon dependent: at horizons up to 10 weeks, price history alone matches multimodal configurations, but beyond 14 weeks sentiment and SAR become critical. At long horizons (26-34 weeks), the full multimodal model reduces mean absolute error from 4.48 to 2.93 (35% reduction), with gains statistically significant across regions. Nonparametric learners consistently outperform deep architectures in this data regime. These findings establish benchmarks for weekly sub-city index forecasting and demonstrate that remote sensing and news sentiment materially improve predictability at strategically relevant horizons.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.ST"
+      ],
+      "published": "2026-02-20T19:25:48Z",
+      "updated": "2026-02-20T19:25:48Z",
+      "abs_url": "https://arxiv.org/abs/2602.18572",
+      "pdf_url": "https://arxiv.org/pdf/2602.18572v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "regime"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合衛星雷達與新聞情緒預測次城市房地產價格，實證完整且有基準比較。",
+      "summary": {
+        "title_zh": "利用衛星雷達與新聞情緒預測週頻次次級城市房地產價格指數",
+        "verdict": "結合衛星雷達與新聞情緒可改善次級城市房地產長天期價格預測，MAE 降低 35%。",
+        "problem": "傳統房地產價格指標多為城市層級且頻次低，無法滿足鄰里規模監控與長天期規劃的需求。",
+        "method": "使用杜拜土地局 2015 至 2025 年超過 35 萬筆交易資料、Sentinel-1 衛星雷達與新聞情緒，建構 19 個次級城市區域的週頻次價格指數進行 2 至 34 週預測。",
+        "findings": "在 26 至 34 週的長天期預測中，加入多模態特徵將平均絕對誤差從 4.48 降至 2.93，降幅達 35%。同時，非參數學習器在此資料環境下的表現優於深度學習架構。",
+        "implication": "遙測與新聞情緒能實質提升房地產長天期預測能力，可應用於策略性資產配置與規劃。",
+        "caveats": "研究結果高度依賴特定區域與資料設定，跨市場的通用性仍待驗證。",
+        "practicality": 3,
+        "tags": [
+          "衛星雷達",
+          "新聞情緒",
+          "替代資料",
+          "房地產預測"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.19517",
+      "title": "Do Prediction Markets Match Option Prices? Bitcoin Threshold Evidence from Binance and Polymarket",
+      "authors": [
+        "Victoria Portnaya"
+      ],
+      "abstract": "The digitization of financial markets has produced two classes of platforms that price, in principle, the same state - contingent payoffs: centralized crypto-option exchanges and blockchain-based prediction markets. This paper provides the first option-implied benchmark test of prediction-market pricing for cryptocurrency threshold contracts. For each hour in a matched sample, we compare the Polymarket Yes price with the discounted risk-neutral binary value implied by a listed Binance call option on the same underlying, strike, and maturity, and study the gap between them. In the main September 2023 Bitcoin contract, the mean pricing gap equals 5.6 percentage points across 214 hourly observations (t = 6.46, p < 10^{-9}). Pooling three Binance-compatible Bitcoin threshold markets yields a mean gap of 6.3 percentage points across 287 observations, robust to HAC and block-bootstrap inference. The gap is persistent - with an AR(1) half-life of roughly four hours - yet mean-reverting, consistent with slow information transmission between segmented venues rather than mechanical noise. Cross-sectional regressions reveal that the wedge is largest at low option-implied probabilities and long maturities, a pattern consistent with speculative demand for prediction-market contracts rather than measurement error. A delta-hedged arbitrage proxy remains profitable after conservative transaction costs, though with marginal statistical precision. A Deribit extension on the same three Bitcoin contracts produces a larger pooled gap of 11 percentage points, while a smaller Ethereum exercise yields mixed evidence. The results demonstrate that digital fragmentation of financial markets generates systematic, persistent pricing wedges even for economically identical payoffs.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-06-17T19:06:52Z",
+      "updated": "2026-06-17T19:06:52Z",
+      "abs_url": "https://arxiv.org/abs/2606.19517",
+      "pdf_url": "https://arxiv.org/pdf/2606.19517v1",
+      "comment": "22 pages, 6 figures, 7 tables; JEL: G13, G14, G19",
+      "journal_ref": "",
+      "keyword_score": 32,
+      "matched_keywords": [
+        "transaction cost",
+        "cryptocurrency",
+        "cross-sectional",
+        "bitcoin"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "比較預測市場與期權價格的定價差距，實證發現持續性價差與均值回歸現象。",
+      "summary": {
+        "title_zh": "預測市場價格是否吻合選擇權價格？來自 Binance 與 Polymarket 的比特幣門檻契約實證",
+        "verdict": "Polymarket 與加密貨幣選擇權定價存在顯著且具持久性的價差，但扣除成本後套利空間有限。",
+        "problem": "數位化金融市場中提供相同狀態依存報酬的平台（中心化選擇權交易所與區塊鏈預測市場）是否存在定價偏差。",
+        "method": "使用 2023 年 9 月比特幣合約的每小時配對樣本，將 Polymarket 的 Yes 價格與 Binance 掛牌買權隱含的風險中立二元價值進行比較；並延伸擴及 Deribit 與以太坊合約。",
+        "findings": "在 214 個每小時觀測值中，主要比特幣合約的平均定價價差為 5.6 個百分點（t = 6.46，p < 10^{-9}）；合併三個比特幣相容市場的平均價差為 6.3 個百分點。價差具備 AR(1) 半衰期約 4 小時的持久性且會均值回歸，Delta 避險套利代理指標在計入保守交易成本後仍具獲利能力。",
+        "implication": "跨平台流動性分割創造了系統性定價價差，量化團隊可利用此均值回歸特性進行跨市套利。不過需要注意不同造市環境與摩擦成本對策略執行的影響。",
+        "caveats": "Delta 避險套利代理指標的統計精確度邊際，且擴展到以太坊的實證結果呈現混雜證據。",
+        "practicality": 4,
+        "tags": [
+          "預測市場",
+          "選擇權定價",
+          "跨市套利",
+          "加密貨幣",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.19937",
+      "title": "AllocFlow: End-to-End Portfolio Trading Action Generation from Raw Market Data",
+      "authors": [
+        "Annan Wang",
+        "Yuchen Xie",
+        "Yu Cen",
+        "Leon Liangyu Chen",
+        "Qianyu Julie Zhu",
+        "Xin Li",
+        "Tianyi Wei",
+        "Weisi Lin"
+      ],
+      "abstract": "Real-world portfolio management requires converting noisy market observations into coordinated, simultaneous allocations across multiple assets under shared capital constraints. Advances in forecasting models and alpha discovery help identify opportunities. However, traditional pipelines often decouple signal forecasting from portfolio construction, potentially misaligning learning with allocation and execution objectives. We present AllocFlow, an end-to-end flow-matching framework that directly generates joint portfolio allocations from raw multi-asset market histories. To capture dependencies among portfolio positions, AllocFlow employs a cross-asset flow Transformer conditioned on temporal market representations to generate continuous, signed position weights across all instruments jointly. To address the sample inefficiency and instability of learning continuous allocation policies from scratch, we establish a two-stage training scheme: strategy-supervised imitation shapes a structured distribution of candidate portfolios, followed by group-relative reinforcement learning (RL) that refines joint decisions using portfolio-level financial rewards and a frozen policy reference. On hourly cryptocurrency perpetual futures, RL refinement raises the annualized net return of the imitation policy from $27.79\\%$ to $51.38\\%$ and its Calmar ratio from $0.955$ to $4.043$, surpassing the teacher strategy on every metric, and AllocFlow reaches a Calmar ratio of $4.90$ on six further months of unseen 2026 data without retraining.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.TR"
+      ],
+      "published": "2026-11-15T11:10:37Z",
+      "updated": "2026-11-15T11:10:37Z",
+      "abs_url": "https://arxiv.org/abs/2611.19937",
+      "pdf_url": "https://arxiv.org/pdf/2611.19937v1",
+      "comment": "Project Page: https://allocflow.github.io/",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "reinforcement learning",
+        "transformer",
+        "cryptocurrency",
+        "futures",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "端到端流匹配組合配置，加密貨幣實證",
+      "summary": {
+        "title_zh": "AllocFlow：從原始市場資料進行端對端投資組合交易動作生成",
+        "verdict": "提出名為 AllocFlow 的端對端流匹配框架，直接從原始市場資料生成跨資產聯合部位權重，在加密貨幣永續合約上大幅提升年化報酬與 Calmar 比率。",
+        "problem": "傳統管線將訊號預測與投資組合建構拆離，導致學習目標與配置及執行目標不一致，且多資產配置需在共享資本限制下進行。",
+        "method": "採用結合跨資產流 Transformer 與兩階段訓練（策略監督模仿學習與群體相對強化學習）的框架，使用每小時頻率的加密貨幣永續合約資料進行實證。",
+        "findings": "強化學習微調將模仿學習的年化淨報酬從 27.79% 提升至 51.38%，Calmar 比率從 0.955 提升至 4.043，並在 2026 年未見過的六個月測試資料上達到 4.90 的 Calmar 比率。",
+        "implication": "此端對端方法能有效解決訊號與資產配置脫節的問題，可直接應用於多資產聯合部位的動態調整。",
+        "caveats": "實證僅針對加密貨幣永續合約，在傳統資產類別或不同流動性條件下的泛用性仍需進一步驗證。",
+        "practicality": 4,
+        "tags": [
+          "投資組合管理",
+          "強化學習",
+          "流匹配",
+          "加密貨幣",
+          "端對端模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.08283",
+      "title": "Macro Economists in the Machine: A Multi-Agent LLM Framework for Commodity-Related ETF Portfolio Construction",
+      "authors": [
+        "Yiqing Wang",
+        "Dehao Dai",
+        "Ding Ma",
+        "Kerui Geng"
+      ],
+      "abstract": "We test whether large language models (LLMs) add value in commodity portfolio construction when the information set and implementation rules are held fixed across strategies. A Hawkish Agent (inflation-tightening prior), a Dovish Agent (growth-easing prior), a Debate Agent, and a deterministic z-score Rule Agent each receive identical FRED macro z-scores and route their tilt signals through the same portfolio engine. Across 124 weekly rebalancing dates spanning the 2023 U.S. rate peak and the 2024-2025 soft landing, all three LLM strategies outperform the Rule Agent in Sharpe terms; the Hawkish and Debate Agents record the largest gains (ΔSharpe = +0.044 and +0.040, both p < 0.10 under a block bootstrap) and preserve a net-of-cost advantage over the passive inverse-volatility benchmark at one-way trading costs up to 30 basis points, while the Rule Agent's thin margin over passive disappears at approximately 5 basis points.The Debate Agent does not outperform the best single agent (ΔSharpe = -0.004, p = 0.769); its contribution is bias correction -- averaging out the Dovish Agent's miscalibrated prior -- rather than deliberation-generated return. The performance advantage is concentrated in the soft-landing sub-period, the evaluation window spans a single rate cycle, and the reported $p$-values are unadjusted for multiple comparisons. Within these limits, the results suggest that an LLM acting as a constrained macro-interpretation function can add modest but economically meaningful value over a transparent rule layer, though the margin is small and its persistence beyond this sample is unknown.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.TR"
+      ],
+      "published": "2026-06-06T18:07:28Z",
+      "updated": "2026-06-06T18:07:28Z",
+      "abs_url": "https://arxiv.org/abs/2606.08283",
+      "pdf_url": "https://arxiv.org/pdf/2606.08283v1",
+      "comment": "45 pages, 4 figures",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "多代理人 LLM 框架進行商品 ETF 配置，扣除成本後有微幅優勢。",
+      "summary": {
+        "title_zh": "機器中的總體經濟學家：用於商品相關 ETF 投資組合建構的多智慧體 LLM 框架",
+        "verdict": "透過多智慧體 LLM 框架解讀總體經濟指標，在商品 ETF 投資組合中擊敗傳統規則策略。",
+        "problem": "探討大型語言模型是否能在固定資訊集與實施規則下，為商品投資組合建構帶來額外價值。",
+        "method": "使用鷹派、鴿派、辯論及確定性 z-score 規則等智慧體，接收相同的 FRED 總體經濟 z-score 並透過相同投資組合引擎調整權重。資料頻率為每週再平衡，樣本期間涵蓋 123 個每週再平衡日期（跨越 2023 年美國利率高點至 2024-2025 年軟著陸）。",
+        "findings": "所有 LLM 策略的夏普值皆優於規則智慧體；鷹派與辯論智慧體獲得最大增幅（夏普值分別增加 0.044 與 0.040，p < 0.10），在單邊交易成本最高達 30 個基點時仍保持淨成本優勢。相較之下，規則智慧體的被動優勢在約 5 個基點時即消失。",
+        "implication": "LLM 作為受限制的總體經濟解釋函數，能在透明的規則層之上提供微小但具經濟意義的價值，可應用於受限的總體經濟訊號調整。",
+        "caveats": "表現優勢集中於軟著陸子期間，評估視窗僅跨越單一利率週期，且報告的 p 值未針對多次比較進行調整。",
+        "practicality": 4,
+        "tags": [
+          "大型語言模型",
+          "投資組合建構",
+          "總體經濟",
+          "商品 ETF",
+          "多智慧體"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.14206",
+      "title": "Portfolio Optimization Proxies under Label Scarcity and Regime Shifts via Bayesian and Deterministic Students under Semi-Supervised Sandwich Training",
+      "authors": [
+        "Adhiraj Chattopadhyay"
+      ],
+      "abstract": "This paper proposes a machine learning assisted portfolio optimization framework designed for low data environments and regime uncertainty. We construct a teacher student learning pipeline in which a Conditional Value at Risk (CVaR) optimizer generates supervisory labels, and neural models (Bayesian and deterministic) are trained using both real and synthetically augmented data. The synthetic data is generated using a factor based model with t copula residuals, enabling training beyond the limited real sample of 104 labeled observations. We evaluate four student models under a structured experimental framework comprising (i) controlled synthetic experiments (3 x 5 seed grid), (ii) in-distribution real market evaluation (C2A) and (iii) cross-universe generalization (D2A). In real-market settings, models are deployed using a rolling evaluation protocol where a frozen pretrained model is periodically fine tuned on recent observations and reset to its base state, ensuring stability while allowing limited adaptation. Results show that student models can match or outperform the CVaR teacher in several settings, while achieving improved robustness under regime shifts and reduced turnover. These findings suggest that hybrid optimization learning approaches can enhance portfolio construction in data constrained environments",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.PM",
+        "stat.ML"
+      ],
+      "published": "2026-04-04T06:42:38Z",
+      "updated": "2026-04-04T06:42:38Z",
+      "abs_url": "https://arxiv.org/abs/2604.14206",
+      "pdf_url": "https://arxiv.org/pdf/2604.14206v1",
+      "comment": "18 pages of main text. 10 pages of appendices. 35 references. Around 13 figures",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "portfolio optimization",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "低資料與體制轉換下的半監督三明治訓練投組最佳化框架。",
+      "summary": {
+        "title_zh": "在標籤稀缺與體制轉換下利用貝氏與確定性學生模型透過半監督三明治訓練進行投資組合最佳化代理",
+        "verdict": "提出結合 CVaR 教師與貝氏／確定性學生模型的半監督框架，在低資料與體制轉換下提升投資組合穩健性並降低換手率。",
+        "problem": "真實市場中常面臨標籤資料稀缺（僅有 104 個樣本）以及市場體制轉換的不確定性，導致傳統機器學習在投資組合最佳化上表現不穩。",
+        "method": "建構教師學生學習管線，由 CVaR 最佳化器產生監督標籤，並利用基於 t Copula 殘差的因子模型生成合成資料來擴增樣本。評估了貝氏與確定性兩種神經網路學生模型，採用滾動評估協議在真實市場與跨資產池中進行測試。",
+        "findings": "學生模型在多數設定下能匹敵或超越 CVaR 教師模型，在體制轉換下展現較佳的穩健性並降低了換手率，論文未報告具體的報酬或夏普值等具體績效數字。",
+        "implication": "此混合最佳化學習方法適用於資料受限的環境，透過合成資料擴增與凍結預訓練模型的定期微調機制，能有效維持部署穩定度。",
+        "caveats": "模型高度依賴基於 t Copula 殘差的因子模型所生成合成資料的品質，若合成資料無法捕捉真實市場動態則效果可能打折。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "半監督學習",
+          "CVaR",
+          "體制轉換",
+          "合成資料"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.36392",
+      "title": "The Term Structure of Implied Fee Rates in Liquidity Pools",
+      "authors": [
+        "Diogo Duarte",
+        "Lucas X. Ferreira",
+        "Emmanuel Gobet",
+        "Yuri F. Saporito"
+      ],
+      "abstract": "We develop a no-arbitrage framework to recover implied fee rates from option-implied information and quantify fee compensation for liquidity providers in automated market maker (AMM) pools. Expected accumulated fees equal the current pool value minus the risk-neutral value of its terminal payoff, reducing forward-looking LP compensation to pricing the LP payoff. We apply the framework to Uniswap v2 and Uniswap v3 ETH--USDC pools using a stochastic-volatility jump-diffusion model calibrated to Deribit options. Implied fee rates are positive, time varying, downward sloping in maturity, and highly sensitive to range design, with tighter near-the-money ranges earning larger implied returns.",
+      "primary_category": "q-fin.PR",
+      "categories": [
+        "q-fin.PR"
+      ],
+      "published": "2026-10-26T23:17:02Z",
+      "updated": "2026-10-26T23:17:02Z",
+      "abs_url": "https://arxiv.org/abs/2610.36392",
+      "pdf_url": "https://arxiv.org/pdf/2610.36392v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "market maker",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建立自動造市商隱含費率的無套利框架，實證 Uniswap 資料。",
+      "summary": {
+        "title_zh": "流動性池中隱含手續費率的期限結構",
+        "verdict": "建構無套利框架推導 AMM 流動性池的隱含手續費率，發現其隨期限遞減且對區間設計高度敏感。",
+        "problem": "如何從選擇權隱含資訊中量化自動造市商 (AMM) 池中流動性提供者的手續費補償。",
+        "method": "使用基於 Deribit 選擇權校準的隨機波動率跳躍擴散模型，應用於 Uniswap v2 與 Uniswap v3 的 ETH-USDC 交易池。",
+        "findings": "隱含手續費率為正且隨時間變動，呈現期限結構向下傾斜的特徵；較窄的價平區間可賺取較大的隱含報酬，未報告具體績效數字。",
+        "implication": "可用於評估流動性提供者的前瞻性補償，前提是需要正確校準隨機波動率模型與選擇權定價資訊。",
+        "caveats": "模型結果高度依賴所選用的隨機波動率跳躍擴散模型及其參數校準品質。",
+        "practicality": 3,
+        "tags": [
+          "自動造市商",
+          "流動性提供者",
+          "選擇權定價",
+          "隱含手續費率"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.27138",
+      "title": "Surface-Driven Stochastic Volatility for Commodity Options: Identification of Stochastic Vol-of-Vol and Leverage from Smile Dynamics",
+      "authors": [
+        "Arthur Steve Tchoneteck",
+        "Tingjia Zhang",
+        "Frederi Viens"
+      ],
+      "abstract": "Commodity option surfaces contain information beyond the at-the-money volatility level. We develop a surface-driven stochastic-volatility framework for soybean futures options using daily Chicago Mercantile Exchange Group Volatility Index (CME CVOL) indicators from October 2013 to August 2025. The ATM level and convexity are positive, right-skewed, and well described by log Ornstein Uhlenbeck dynamics, whereas the additive skew changes sign and is modeled on the real line by an Ornstein Uhlenbeck process. These empirical features motivate a joint mean-reverting surface-factor system. Under a log OU futures volatility model, leading-order smile relations map the ATM level to the latent volatility state, convexity to an effective surface-implied volatility- of-volatility state, and skew to an effective leverage state. We derive the associated risk-neutral pricing equation and Feynman Kac representation, benchmark prices by Monte Carlo simulation, validate the pricing PDE by finite differences, and train a neural-network surrogate for fast repeated valuation. The empirical results show substantial variation in surface states across market regimes, with the 2021 La Nina drought window exhibiting elevated volatility and skewness. The numerical results show close agreement between finite-difference and Monte Carlo prices over the validation grid, while the neural-network surrogate reproduces the pricing map at substantially lower inference cost. Overall, the results support the use of level, skew, and convexity jointly as dynamic inputs for commodity-option pricing and model diagnostics.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-09-22T22:56:12Z",
+      "updated": "2026-09-22T22:56:12Z",
+      "abs_url": "https://arxiv.org/abs/2609.27138",
+      "pdf_url": "https://arxiv.org/pdf/2609.27138v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "regime",
+        "implied volatility",
+        "option pricing",
+        "futures",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建立商品期權表面驅動隨機波動度模型，結合蒙地卡羅與神經網路。",
+      "summary": {
+        "title_zh": "大宗商品選擇權的曲面驅動隨機波動率：從微笑動態識別隨機波動率之波動率與槓桿",
+        "verdict": "建構大宗商品選擇權的曲面動態模型，結合類神經網路代理模型大幅降低評價成本。",
+        "problem": "大宗商品選擇權曲面包含超越價平波動率水準的豐富資訊，需要更完善的動態框架來捕捉其特徵。",
+        "method": "使用芝商所波動率指數的每日資料，樣本期間為 2013 年 10 月至 2025 年 8 月，建立包含價平水準、凸度與偏度的均值迴歸曲面因子系統，並利用有限差分、蒙地卡羅模擬與類神經網路代理模型進行評價驗證。",
+        "findings": "實證結果顯示不同市場體制下的曲面狀態有顯著變異，例如 2021 年拉尼娜乾旱期間展現出高波動率與偏度；數值結果表明有限差分與蒙地卡羅價格高度一致，且類神經網路代理模型能以極低推論成本複製評價映射。文中未報告具體交易績效數字。",
+        "implication": "可將價平水準、偏度與凸度聯合做為大宗商品選擇權定價與模型診斷的動態輸入，透過神經網路加速評價。",
+        "caveats": "本研究側重於模型建構與數值驗證，尚未包含扣除交易成本後的實際交易回測。",
+        "practicality": 3,
+        "tags": [
+          "隨機波動率",
+          "選擇權定價",
+          "商品期貨",
+          "波動率微笑",
+          "神經網路"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.11097",
+      "title": "KANHedge: Efficient Hedging of High-Dimensional Options Using Kolmogorov-Arnold Network-Based BSDE Solver",
+      "authors": [
+        "Rushikesh Handal",
+        "Masanori Hirano"
+      ],
+      "abstract": "High-dimensional option pricing and hedging present significant challenges in quantitative finance, where traditional PDE-based methods struggle with the curse of dimensionality. The BSDE framework offers a computationally efficient alternative to PDE-based methods, and recently proposed deep BSDE solvers, generally utilizing conventional Multi-Layer Perceptrons (MLPs), build upon this framework to provide a scalable alternative to numerical BSDE solvers. In this research, we show that although such MLP-based deep BSDEs demonstrate promising results in option pricing, there remains room for improvement regarding hedging performance. To address this issue, we introduce KANHedge, a novel BSDE-based hedger that leverages Kolmogorov-Arnold Networks (KANs) within the BSDE framework. Unlike conventional MLP approaches that use fixed activation functions, KANs employ learnable B-spline activation functions that provide enhanced function approximation capabilities for continuous derivatives. We comprehensively evaluate KANHedge on both European and American basket options across multiple dimensions and market conditions. Our experimental results demonstrate that while KANHedge and MLP achieve comparable pricing accuracy, KANHedge provides improved hedging performance. Specifically, KANHedge achieves considerable reductions in hedging cost metrics, demonstrating enhanced risk control capabilities.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "cs.LG"
+      ],
+      "published": "2026-01-16T08:57:17Z",
+      "updated": "2026-01-16T08:57:17Z",
+      "abs_url": "https://arxiv.org/abs/2601.11097",
+      "pdf_url": "https://arxiv.org/pdf/2601.11097v1",
+      "comment": "8 pages",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "hedging",
+        "option pricing"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以 KAN 改善 BSDE 選擇權避險表現，實證對比清楚",
+      "summary": {
+        "title_zh": "KANHedge：基於 Kolmogorov-Arnold Network 的 BSDE 求解器實現高效高維選擇權避險",
+        "verdict": "提出基於 KAN 的 BSDE 避險模型 KANHedge，在選擇權定價精度與 MLP 相近的情況下，顯著降低避險成本並提升風險控制能力。",
+        "problem": "傳統基於偏微分方程式的方法在處理高維選擇權定價與避險時面臨維數災難，而現有基於 MLP 的深度 BSDE 求解器在避險表現上仍有改進空間。",
+        "method": "使用 KAN 結合 BSDE 框架的 KANHedge 模型。對歐式與美式籃子選擇權在多個維度與市場條件下進行全面評估。",
+        "findings": "KANHedge 與 MLP 達到相近的定價準確度，但在避險表現上有所改善，具體實現了避險成本指標的大幅降低。",
+        "implication": "適合應用於高維選擇權的動態避險，可直接替換傳統 MLP 架構以獲得更好的風險控制。",
+        "caveats": "論文未報告具體各項績效數字與交易成本細節。",
+        "practicality": 3,
+        "tags": [
+          "選擇權避險",
+          "神經網路",
+          "衍生性金融商品",
+          "數值方法"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2512.19838",
+      "title": "Equilibrium Liquidity and Risk Offsetting in Decentralised Markets",
+      "authors": [
+        "Fayçal Drissi",
+        "Xuchen Wu",
+        "Sebastian Jaimungal"
+      ],
+      "abstract": "We study the economic viability of liquidity provision in decentralised exchanges (DEXs) within a structural framework in which market outcomes are endogenous. We formulate strategic interactions as a sequential game: a risk-averse liquidity provider (LP) sets the supply of liquidity in the DEX and a costly dynamic replication strategy in a centralised exchange (CEX), price-sensitive traders determine trading volumes, and arbitrageurs align prices. We establish existence of equilibrium under general trading functions. We show that DEX liquidity depth is a central instrument for risk management, because the LP adjusts liquidity ex ante to manage exposure. In addition to the classical trade-off between liquidity demand and adverse selection, we identify two further determinants of the viability of liquidity provision: the ratio of risk aversion to replication costs and private information. The ratio governs the aggressiveness of replication: greater relative risk aversion reduces risk but also lowers equilibrium liquidity and its mean profitability. Private information has a non-monotonic effect. For moderate price movements, speculative benefits increase liquidity. For large price movements, anticipated adverse selection and replication costs lead to thinner markets.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.GN",
+        "q-fin.MF"
+      ],
+      "published": "2025-12-22T19:46:23Z",
+      "updated": "2026-03-03T19:10:21Z",
+      "abs_url": "https://arxiv.org/abs/2512.19838",
+      "pdf_url": "https://arxiv.org/pdf/2512.19838v3",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "DEX 流動性提供與風險抵銷之結構化賽局模型",
+      "summary": {
+        "title_zh": "去中心化市場中的均衡流動性與風險避險",
+        "verdict": "建構去中心化交易所流動性均衡模型，證明流動性深度與跨市場複製為關鍵風險管理工具。",
+        "problem": "探討去中心化交易所中流動性提供的經濟可行性，以及流動性提供者如何在去中心化與中心化市場間進行風險避險。",
+        "method": "採用結構化框架將策略互動表述為序列賽局，分析流動性提供者、價格敏感交易者與套利者的行為。此為理論模型研究，未涉及具體資料頻率與樣本期間。",
+        "findings": "證明一般交易函數下均衡的存在性，並指出風險趨避與複製成本比值及私人資訊為決定流動性提供可行性的關鍵因素。本文為理論推導，未報告具體績效數字。",
+        "implication": "提供跨市場造市的理論洞察，適用於設計跨去中心化與中心化交易所的動態避險策略。前提是需精確估計市場風險趨避係數與私人資訊結構。",
+        "caveats": "本文為純理論與結構化模型推導，缺乏實際交易資料的經驗檢驗。",
+        "practicality": 2,
+        "tags": [
+          "去中心化交易所",
+          "流動性提供",
+          "市場微結構",
+          "風險避險"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
