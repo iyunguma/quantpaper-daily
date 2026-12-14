@@ -1,0 +1,529 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:50:22+08:00",
+  "scanned": 2571,
+  "eligible": 2020,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2602.23330",
+      "title": "Toward Expert Investment Teams:A Multi-Agent LLM System with Fine-Grained Trading Tasks",
+      "authors": [
+        "Kunihiro Miyazaki",
+        "Takanobu Kawahara",
+        "Stephen Roberts",
+        "Stefan Zohren"
+      ],
+      "abstract": "The advancement of large language models (LLMs) has accelerated the development of autonomous financial trading systems. While mainstream approaches deploy multi-agent systems mimicking analyst and manager roles, they often rely on abstract instructions that overlook the intricacies of real-world workflows, which can lead to degraded inference performance and less transparent decision-making. Therefore, we propose a multi-agent LLM trading framework that explicitly decomposes investment analysis into fine-grained tasks, rather than providing coarse-grained instructions. We evaluate the proposed framework using Japanese stock data, including prices, financial statements, news, and macro information, under a leakage-controlled backtesting setting. Experimental results show that fine-grained task decomposition significantly improves risk-adjusted returns compared to conventional coarse-grained designs. Crucially, further analysis of intermediate agent outputs suggests that alignment between analytical outputs and downstream decision preferences is a critical driver of system performance. Moreover, we conduct standard portfolio optimization, exploiting low correlation with the stock index and the variance of each system's output. This approach achieves superior performance. These findings contribute to the design of agent structure and task configuration when applying LLM agents to trading systems in practical settings.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-fin.TR"
+      ],
+      "published": "2026-02-26T18:37:36Z",
+      "updated": "2026-02-26T18:37:36Z",
+      "abs_url": "https://arxiv.org/abs/2602.23330",
+      "pdf_url": "https://arxiv.org/pdf/2602.23330v1",
+      "comment": "14 pages, 3 figures",
+      "journal_ref": "",
+      "keyword_score": 31,
+      "matched_keywords": [
+        "portfolio optimization",
+        "backtesting",
+        "llm",
+        "large language model",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以多代理人大語言模型系統將投資分析分解為細粒度任務，並在控制資料洩漏下回測。",
+      "summary": {
+        "title_zh": "邁向專家投資團隊：具備細緻交易任務的多代理人LLM系統",
+        "verdict": "提出將投資分析細粒度拆解的多代理人 LLM 交易系統，實證顯示能顯著提升風險調整後報酬。",
+        "problem": "主流多代理人系統常依賴抽象的高階指令，忽略真實工作流程的細節，導致推斷效能退化且決策透明度不足。",
+        "method": "使用多代理人 LLM 交易框架，將投資分析分解為細緻任務。資料包含日本股票的價格、財務報表、新聞與總體經濟資訊，並在防資料洩漏的回測設定下進行評估。",
+        "findings": "實驗結果顯示，細粒度任務分解相較於傳統粗粒度設計，能顯著提升風險調整後報酬。此外，分析顯示分析輸出與下游決策偏好的對齊是系統效能的關鍵驅動因素，結合標準連接埠最佳化可達成優異表現。",
+        "implication": "設計 LLM 代理人交易系統時，應將任務細粒度拆解並確保分析與決策偏好的對齊，此方法可用於實際自動化交易流程。",
+        "caveats": "論文未報告具體的夏普值或絕對報酬百分比數字。",
+        "practicality": 4,
+        "tags": [
+          "大型語言模型",
+          "多代理人系統",
+          "量化投資",
+          "任務分解",
+          "投資組合最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.10801",
+      "title": "Trained, Frozen, or Absent: Identifying What a Quantum Layer Contributes to Cross-Sectional Equity Ranking",
+      "authors": [
+        "Chi-Sheng Chen",
+        "Xinyu Zhang",
+        "En-Jui Kuo",
+        "Rong Fu",
+        "Qiuzhe Xie",
+        "Fan Zhang"
+      ],
+      "abstract": "Hybrid quantumclassical models are increasingly proposed for nancial prediction, but reported gains are rarely separated from the classical components around them. We study a hybrid quantum temporal convolutional network for daily cross-sectional ranking of 2000 Tokyo Stock Exchange equities under a protocol built to make the quantum contribution identiable: six conditions (circuit trained, frozen or absent, a parameter-matched classical surrogate, and the circuit alone, trained or frozen) through one code path; four walk-forward folds with ve seeds; bootstrap intervals, Deated Sharpe Ratios, backtest-overtting probabilities and family-wise error control; ve classical baselines including a gradient-boosted tree; and a locked holdout. On 500 out-of-sample days two one-sided tests place the trained-versus-frozen dierence inside 0.03 annualised Sharpe (p = 0.0055, minimum detectable eect 0.02): the circuit is equivalent to a frozen one, not merely indistinguishable from it. With the circuit as the head's only input the two are equivalent inside 0.25; against the network with no circuit the design resolves only 0.50. No condition is distinguishable from zero (best De-ated Sharpe Ratio 0.17). The holdout reproduces the ablation on a protable window, and 2000 US equities reproduce it where every condition loses money.",
+      "primary_category": "quant-ph",
+      "categories": [
+        "quant-ph",
+        "cs.AI",
+        "q-fin.CP"
+      ],
+      "published": "2026-11-07T15:29:16Z",
+      "updated": "2026-11-07T15:29:16Z",
+      "abs_url": "https://arxiv.org/abs/2611.10801",
+      "pdf_url": "https://arxiv.org/pdf/2611.10801v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "sharpe ratio",
+        "out-of-sample",
+        "backtest",
+        "cross-sectional",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "嚴格檢驗混合量子模型在跨期選股中的實際貢獻，發現與凍結電路無異。",
+      "summary": {
+        "title_zh": "已訓練、凍結或缺席：識別量子層對橫截面股票排序的貢獻",
+        "verdict": "透過嚴格消融實驗發現，混合量子模型中的量子層與隨機凍結電路無異，無法產生顯著的正超額報酬。",
+        "problem": "混合量子古典模型在金融預測中的表現常被誇大，且極難分離出量子元件相對於周圍古典元件的實際貢獻。",
+        "method": "採用混合量子時間摺積網路對東京證交所兩千檔股票進行每日橫截面排序，設立六種實驗條件與多項古典基準，並透過四個步進向前折疊與五百天樣本外測試進行評估。",
+        "findings": "實驗顯示訓練後與凍結的量子電路差異小於 0.03 年化夏普值，各條件最佳校正夏普值僅 0.17，且美國股票實測發現所有條件皆呈現虧損。",
+        "implication": "顯示現有混合量子模型中的量子層可能未真正提供主動學習能力，未來開發類似架構時必須設置嚴格的消融控制組。",
+        "caveats": "本研究僅針對特定混合量子網路架構與任務進行測試，無法完全排除其他量子演算法存在優勢的可能性。",
+        "practicality": 2,
+        "tags": [
+          "量子計算",
+          "橫截面排序",
+          "模型消融",
+          "量化金融"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.01705",
+      "title": "Portfolio Optimization with Interacting Fast and Slow Latent Drift Factors",
+      "authors": [
+        "Dannin J. Eccles",
+        "Roger Lee"
+      ],
+      "abstract": "We consider a class of partial-information portfolio optimization problems where a traded spread exhibits short-run momentum and long-run mean reversion driven by latent Gaussian factors. Using Kalman-Bucy filtering, we derive and verify optimal portfolios under logarithmic, exponential, and power utility over arbitrary finite horizons. In each case, optimal demand decomposes into a myopic bet on expected price changes and, under power and exponential utility, an additional intertemporal hedging component. At finite times, we show that myopic demand is generated by a causal affine functional of current price and a filter adaptive MACD signal, a difference of fast and slow exponential moving averages of price whose loadings follow the Kalman gain. As the gain converges, the myopic portfolio converges to one of two forms. When the separation between the decay rates of the fast and slow estimates dominates the feedback that learning creates between them, the limit is a function of current price, an MACD-type signal, and, under logarithmic and power utility, current wealth, and we characterize exactly when it is a function of current price and a conventional MACD indicator. When feedback dominates, the signal has damped oscillatory price-history weights.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-07-02T04:56:40Z",
+      "updated": "2026-12-02T23:53:46Z",
+      "abs_url": "https://arxiv.org/abs/2607.01705",
+      "pdf_url": "https://arxiv.org/pdf/2607.01705v2",
+      "comment": "37 pages. Presented at Quantitative Finance Conference 2026 and Peter Carr Conference on Mathematical Finance 2026",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "portfolio optimization",
+        "mean reversion",
+        "momentum",
+        "hedging"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance_reason": "證明 MACD 型交易訊號可由潛在動量飄移的濾波估計自然導出，數學推導扎實。",
+      "summary": {
+        "title_zh": "結合互動式快慢潛在飄移因子的投資組合最佳化",
+        "verdict": "推導出由潛在高斯因子驅動的快慢動能與均值回歸價差之最佳投資組合解析解。",
+        "problem": "在部分資訊下，當交易價差同時受短期動能與長期均值回歸影響時，如何求解有限時間內的最佳化投資組合。",
+        "method": "使用 Kalman-Bucy 濾波器，在對數、指數與冪次效用函數下推導任意有限時間的最佳投資組合。",
+        "findings": "論文未報告具體績效數字。主要發現為最佳需求可分解為對預期價格變化的短期押注，以及跨期避險成份；短期需求可由價格與適應性 MACD 訊號的因果仿射泛函生成。",
+        "implication": "可用於結合 MACD 訊號與卡爾曼增益進行動態資產配置，需依據模型假設估計快慢衰減率。",
+        "caveats": "模型基於潛在高斯因子的理論推導，未見真實市場回測的具體績效驗證。",
+        "practicality": 2,
+        "tags": [
+          "投資組合最佳化",
+          "卡爾曼濾波",
+          "均值回歸",
+          "MACD"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.22852",
+      "title": "Your AI, On a Dial: Controlling Investment Bias in LLMs with a Single Neuron",
+      "authors": [
+        "Sahong Park",
+        "Suhwan Park",
+        "Hoyoung Lee",
+        "Gakyung Kwon",
+        "Wonbin Ahn",
+        "Jaewon Choi",
+        "Alejandro Lopez-Lira",
+        "Yoon Kim",
+        "Chanyeol Choi",
+        "Hyeongwoo Kong",
+        "Yongjae Lee"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly used in investment decision-making, yet prior work shows that they exhibit systematic, model-specific investment preferences. We study whether a model's overall investment stance can be calibrated to a specified direction and strength. We introduce an investment-bias dial, an inference-time intervention on a single neuron that continuously adjusts a model-level decision prior---its overall tendency toward buying or selling---without targeting specific firms or investment attributes. Using matched positive and negative evidence, we evaluate five open-weight LLMs and find that the dial produces monotonic changes in investment stance without modifying prompts or model parameters. At the response level, the dial shifts both investment decisions and the evidential emphasis of generated rationales under identical inputs. In an agentic retrieval setting, the dial also changes what information the model searches for, which evidence it selects, and which evidence is reflected in its final analysis. In a long-context evaluation, the dial maintains stable stance control as context length increases, whereas a matched system-prompt instruction progressively attenuates. We further show that changes in the dial propagate to security rankings and downstream portfolio composition in an exploratory backtest. Overall, our results show that an LLM's aggregate investment stance can be calibrated toward a specified target at inference time.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CL",
+        "q-fin.GN"
+      ],
+      "published": "2026-08-24T06:33:02Z",
+      "updated": "2026-08-24T06:33:02Z",
+      "abs_url": "https://arxiv.org/abs/2608.22852",
+      "pdf_url": "https://arxiv.org/pdf/2608.22852v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "backtest",
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "透過單一神經元在推論時調整 LLM 投資偏好與立場，創新且具備下游回測評估",
+      "summary": {
+        "title_zh": "你的 AI 轉盤：透過單一神經元控制 LLM 的投資偏誤",
+        "verdict": "透過對 LLM 單一神經元進行推論時干預，可穩定調控模型的整體投資立場與下游投組配置。",
+        "problem": "大型語言模型在投資決策中常展現出系統性且特定於模型的投資偏好，缺乏靈活校準整體投資立場的方向與強度之機制。",
+        "method": "使用五個開源 LLM，透過配對的正負面證據，在推論時對單一神經元進行干預，調整模型層級的決策先驗。",
+        "findings": "該轉盤能在不修改提示詞或模型參數的情況下，產生單調的投資立場改變；在長期上下文中維持穩定控制，且能傳導至證券排名與下游投資組合配置，論文未報告具體績效數字。",
+        "implication": "可用於動態調整 AI 投資助理的買賣傾向與風險偏好，且不需重新訓練模型或修改複雜提示詞。",
+        "caveats": "僅在探索性回測中展示了概念，實際交易中的損益表現與交易成本影響尚待驗證。",
+        "practicality": 3,
+        "tags": [
+          "LLM",
+          "投資偏誤",
+          "模型校準",
+          "神經元干預",
+          "投資組合"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.26625",
+      "title": "Portfolio Optimization for Commodity ETFs under Heavy-Tailed Returns",
+      "authors": [
+        "Nicholas Appiah",
+        "Ali Jaffri",
+        "Dilmi C. W. Hettiachchi-Halpe-Kankanamalage",
+        "Svetlozar T. Rachev"
+      ],
+      "abstract": "This paper examines portfolio optimization for commodity exchange-traded funds (ETFs) under heavy-tailed return behavior. Using daily Bloomberg data for 30 U.S.-listed commodity ETFs from 12 December 2018 to 16 December 2024, we study funds spanning agriculture, energy, metals, and broad commodity index exposure. We compare a passive buy-and-hold portfolio with rolling-window optimized portfolios formed under mean--variance and conditional value-at-risk (CVaR) criteria, considering both long-only and restricted long--short strategies. The results showed substantial heterogeneity across commodity sectors, with energy and broad commodity index funds displaying pronounced volatility, skewness, and excess kurtosis. Historical optimization indicated that minimum-risk and CVaR-based portfolios provided more stable cumulative performance than tangent portfolios and generally improved Sharpe, Calmar, and STARR$_{0.95}$ ratios. Extreme-value diagnostics showed that optimized portfolios remained exposed to heavy downside tails, so improved risk-adjusted performance did not eliminate extreme-loss risk. A dynamic extension based on ARMA--GARCH marginal models, Student--$t$ copula dependence, and one-step-ahead predictive scenarios improved performance mainly when combined with minimum-risk or CVaR-based objectives. Dynamic mean--variance tangent portfolios performed less reliably, reflecting sensitivity to expected-return estimation error. Transaction-cost robustness checks further showed that the practical value of dynamic optimization depended on turnover control, with low-turnover dynamic CVaR tangent portfolios remaining more resilient to implementation costs. Overall, the analysis showed that commodity ETF allocation benefited most from conservative and downside-risk-aware optimization, while optimized portfolios continued to require explicit tail-risk and implementation diagnostics.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM"
+      ],
+      "published": "2026-06-25T05:40:06Z",
+      "updated": "2026-06-25T05:40:06Z",
+      "abs_url": "https://arxiv.org/abs/2606.26625",
+      "pdf_url": "https://arxiv.org/pdf/2606.26625v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究商品 ETF 在厚尾報酬下的投組最佳化，使用彭博實證資料，結論實用",
+      "summary": {
+        "title_zh": "重尾報酬下商品 ETF 的投資組合最佳化",
+        "verdict": "探討重尾報酬對商品 ETF 投資組合最佳化的影響，發現保守的最小風險與 CVaR 策略能提升績效，但仍需注意極端尾部風險與換手率控制。",
+        "problem": "商品 ETF 常見重尾報酬特性，傳統平均變異數與 CVaR 最佳化在面對商品領域時的實際表現與風險調整效益需要被全面評估。",
+        "method": "使用 2018 年 12 月 12 日至 2024 年 12 月 16 日的 30 檔美國上市商品 ETF 日資料，涵蓋農業、能源、金屬與廣泛商品指數，並比較被動買入持有、滾動視窗最佳化（平均變異數與 CVaR）以及結合 ARMA-GARCH 與 Student-t Copula 的動態延伸模型。",
+        "findings": "能源與廣泛商品指數基金展現出顯著的波動度、偏態與峰態。歷史最佳化顯示，最小風險與基於 CVaR 的投資組合比切線投資組合提供更穩定的累積績效，並普遍改善 Sharpe、Calmar 與 STARR 比率。未報告具體績效數字。",
+        "implication": "商品 ETF 配置受惠於保守且具備下檔風險意識的最佳化方法，實務上動態最佳化的價值取決於換手率控制，低換手率的動態 CVaR 投資組合對交易成本更具韌性。",
+        "caveats": "最佳化投資組合依然暴露於極端下檔尾部風險中，且動態切線投資組合對預期報酬估計誤差高度敏感。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "商品 ETF",
+          "重尾分布",
+          "CVaR",
+          "動態風險模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.23367",
+      "title": "Asymmetry PRISM: A CPU/GPU Portfolio Optimization Engine for Deadline-Bounded Institutional Rebalancing",
+      "authors": [
+        "Debdoot Ghosh"
+      ],
+      "abstract": "Institutional rebalancing is a batched optimization workload with a hard operating deadline: hundreds of accounts need new weights under budget, turnover, exposure, exclusion, and tax-aware controls before trading can proceed. This paper evaluates Asymmetry PRISM, a CPU/GPU portfolio optimization engine, through a public evaluation boundary; problem data in, and returned weights, status codes, timings, memory class, external feasibility diagnostics, eligible objective comparisons, and audit records out. Within that boundary, the evaluation protocol fixes hardware and software versions, declares timing lanes, separates cold single calls from repeated workloads, and admits objective-gap claims only where an eligible reference solver completed. On completed multi-solver rows from N=100 to N=2,000, Asymmetry PRISM-CPU is 4.5x to 24.1x faster than the fastest completed reference row in the same lane. In the production queue study, Asymmetry PRISM-GPU completes 500/500 accounts over a 10,000-instrument universe in 109.5 s within a declared 25-minute operating window, with zero missed deadlines and an audit record for every solve; the recorded OSQP queue baseline completes 4/500. On an operationally constrained real-data suite (tax-motivated transition penalties, restriction caps, turnover controls, batches), Asymmetry PRISM clears constrained solves 3.4x to 126.7x faster than the best completing incumbent at certified-equal objectives, and the GPU route widens to 8.8x over the CPU route at N=384,800. Rows without a completed reference are reported as feasibility, timing, memory, and failure-status evidence.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "cs.CE",
+        "cs.DC",
+        "math.OC",
+        "q-fin.PM"
+      ],
+      "published": "2026-06-22T14:03:54Z",
+      "updated": "2026-06-22T14:03:54Z",
+      "abs_url": "https://arxiv.org/abs/2606.23367",
+      "pdf_url": "https://arxiv.org/pdf/2606.23367v1",
+      "comment": "22 pages, 8 figures",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "評估 Asymmetry PRISM CPU/GPU 最佳化引擎在機構再平衡的效能，速度大幅提升",
+      "summary": {
+        "title_zh": "Asymmetry PRISM：適用於具時限之機構再平衡的 CPU/GPU 投資組合最佳化引擎",
+        "verdict": "Asymmetry PRISM 引擎在符合複雜約束與時限下，投資組合最佳化速度較傳統基準快上數十倍。",
+        "problem": "機構投資組合再平衡需在嚴格時限內，處理預算、週轉率、曝險與稅務等多重約束的批次最佳化，傳統求解器常面臨逾時問題。",
+        "method": "評估 Asymmetry PRISM 的 CPU 與 GPU 運算引擎，透過規模從 N=100 到 N=384,800 的多種投資組合測試，並與 OSQP 等基準求解器進行比較。",
+        "findings": "Asymmetry PRISM-CPU 比最快基準快 4.5 至 24.1 倍；GPU 於 10,000 檔標的下在 109.5 秒內完成 500 個帳戶（OSQP 僅 4 個）；在受限真實資料集上速度快 3.4 至 126.7 倍。",
+        "implication": "適合需要極高運算速度與嚴格時限的大規模機構再平衡作業，可直接部署於生產環境取代傳統求解器。",
+        "caveats": "依賴特定的硬體與軟體評估邊界，極端約束下的實際表現仍需視具體基礎設施而定。",
+        "practicality": 5,
+        "tags": [
+          "投資組合最佳化",
+          "高效能運算",
+          "GPU加速",
+          "資產再平衡"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.02844",
+      "title": "Optimal Routing across Constant Function Market Makers with Gas Fees",
+      "authors": [
+        "Carlos Escudero",
+        "Felipe Lara",
+        "Miguel Sama"
+      ],
+      "abstract": "We study the optimal routing problem in decentralized exchanges built on Constant Function Market Makers when trades can be split across multiple heterogeneous pools and execution incurs fixed on-chain costs (gas fees). While prior routing formulations typically abstract from fixed activation costs, real on-chain execution presents non-negligible gas fees. They also become convex under concavity/convexity assumptions on the invariant functions. We propose a general optimization framework that allows differentiable invariant functions beyond global convexity and incorporates fixed gas fees through a mixed-integer model that induces activation thresholds. Subsequently, we introduce a relaxed formulation of this model, whereby we deduce necessary optimality conditions, obtaining an explicit Karush-Kuhn-Tucker system that links prices, fees, and activation. We further establish sufficient optimality conditions using tools from generalized convexity (pseudoconcavity/pseudoconvexity and quasilinearity), yielding a verifiable optimality characterization without requiring convex trade functions. Finally, we relate the relaxed solution to the original mixed-integer model by providing explicit approximation bounds that quantify the utility gap induced by relaxation. Our results extend the mathematical theory for routing by offering no-trade conditions in fragmented on-chain markets in the presence of gas fees.",
+      "primary_category": "math.OC",
+      "categories": [
+        "math.OC",
+        "q-fin.MF"
+      ],
+      "published": "2026-03-03T10:40:09Z",
+      "updated": "2026-03-03T10:40:09Z",
+      "abs_url": "https://arxiv.org/abs/2603.02844",
+      "pdf_url": "https://arxiv.org/pdf/2603.02844v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [
+        "market maker"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "推導考量 Gas 費用的 AMM 最佳路由數學性質，推導扎實",
+      "summary": {
+        "title_zh": "考慮 Gas 費用的恆定函數造市商跨池最佳路由",
+        "verdict": "研究帶有 Gas 費用的去中心化交易所最佳路由問題，提出混合整數模型與放寬後的解析解，建立無需全域凸性的最佳性條件。",
+        "problem": "去中心化交易所的訂單路由往往忽略鏈上固定成本（Gas 費用），且現有模型高度依賴不變函數的凸性假設。",
+        "method": "利用混合整數模型捕捉啟動門檻與 Gas 費用，並引入放寬後的模型推導 Karush-Kuhn-Tucker 系統與廣義凸性最佳條件，分析資料為數學最佳化框架。",
+        "findings": "論文未報告具體績效數字，主要貢獻在於建構可驗證的最佳性特徵、推導明確的 KKT 系統，並提供量化效用差距的具體近似界線。",
+        "implication": "可用於去中心化交易所的訂單分割與路由演算法開發，前提是需要將 Gas 費用與流動性池的非凸特性納入最佳化引擎中。",
+        "caveats": "屬於理論最佳化與數學推導，缺乏真實交易資料的實證績效與回測。",
+        "practicality": 2,
+        "tags": [
+          "去中心化交易所",
+          "訂單路由",
+          "最佳化",
+          "市場微結構",
+          "Gas費用"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.30539",
+      "title": "Dynamics of the Liquidity Profile in Concentrated Liquidity Provision: An SPIDE Approach",
+      "authors": [
+        "Cheuk Yin Lee",
+        "Jimmy Risk",
+        "Shen-Ning Tung",
+        "Tai-Ho Wang"
+      ],
+      "abstract": "We model the dynamics of the liquidity profile in Uniswap~V3 and other concentrated-liquidity automated market makers with a stochastic partial integro-differential equation (SPIDE). The profile, the aggregate of all provider positions across tick space, evolves under a degenerate Sturm--Liouville operator, which encodes mean-reverting concentration around the market price, coupled with a Hilbert--Schmidt integral operator, which captures nonlocal redistribution driven by provider repositioning. We establish existence and uniqueness of the mild solution in a weighted $L^2$ space built on the Gegenbauer eigensystem, and reduce the SPIDE to a coupled system of linear stochastic differential equations whose low-order modes describe the level, slope, and curvature of the profile. Pairing the SPIDE with a log-price process yields tractable expressions for pool reserves, pool value, and loss-versus-rebalancing under Ornstein--Uhlenbeck-type and Black--Scholes-type noise. A finite-rank calibration in a fixed reference frame, applied to three Uniswap pools, gives interpretable estimates and lowers active-band forecast error relative to a martingale benchmark on the two pools compatible with the stationary specification. On the third pool, out-of-sample diagnostics are consistent with nonstationarity, which motivates price-aware and time-varying extensions.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "math.PR",
+        "q-fin.TR"
+      ],
+      "published": "2026-10-21T23:53:50Z",
+      "updated": "2026-10-21T23:53:50Z",
+      "abs_url": "https://arxiv.org/abs/2610.30539",
+      "pdf_url": "https://arxiv.org/pdf/2610.30539v1",
+      "comment": "55 pages, 1 figure, 7 tables",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "market maker",
+        "out-of-sample",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以隨機偏微分方程式塑模集中流動性動態，數學模型深入",
+      "summary": {
+        "title_zh": "集中式流動性供給中流動性分佈的動態：SPIDE 方法",
+        "verdict": "以隨機偏積分微分方程（SPIDE）模型化 Uniswap V3 流動性分佈動態，在支援平穩特性的資金池中降低了主動區間的預測誤差。",
+        "problem": "現有研究缺乏對集中式流動性自動造市商中流動性分佈動態的嚴謹隨機模型，難以掌握造市者重新調整部位所引起的非局域重新分配。",
+        "method": "使用隨機偏積分微分方程（SPIDE）結合 Sturm-Liouville 算子與 Hilbert-Schmidt 積分算子，將分佈降維為一組線性隨機微分方程式系統。應用於三個 Uniswap 資金池進行有限秩校準。",
+        "findings": "在符合平穩性規範的兩個資金池中，相較於鞅基準模型，該方法降低了主動區間的預測誤差；第三個資金池的樣本外診斷則顯示出非平穩性。",
+        "implication": "可用於推導資金池準備金、池價值與再平衡損失的易處理表達式，前提是市場價格與流動性符合平穩性假設。",
+        "caveats": "部分資金池可能表現出非平穩性，需要進一步擴展為價格感知與時變的模型。",
+        "practicality": 3,
+        "tags": [
+          "自動造市商",
+          "流動性分佈",
+          "隨機偏微分方程式",
+          "DeFi"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.02830",
+      "title": "Outcome-Classified Precision Auditing of Filter Rules in Algorithmic DEX Trading: Evidence from 2,400 Rejection Events",
+      "authors": [
+        "Arati Uday Kamat"
+      ],
+      "abstract": "This paper reports a precision audit of a production filter stack against a 13-day window of post-rejection forward-market observations on Solana DEX trading (2026-04-10 to 2026-04-23, UTC). The audit yielded 99,510 follow-up samples across 2,402 unique rejection events spanning eight active filter rules. We classify each event under a five-tier outcome rule and report per-filter distributions. The descriptive result is a save-to-miss ratio of 3.7 : 1 (418 windowed measured-drawdown saves against 112 misses). This ratio is a descriptive count, not by itself evidence of filter skill: a fair-game price path also reaches a 50 percent drawdown before a 100 percent rise more often than the reverse, and a rebuilt analysis supersedes it. Correction (October 2026): I withdraw the early-death tier, the wider 14.8 : 1 ratio that rested on it, and the matched lifecycle comparison (48.9 versus 57.6 percent of mints reaching the gone state). In 1,235 of the 1,236 single-sample \"early-death\" events the same token was rejected again about 10 minutes later and the tracker restarted its record, so these events are tracker artefacts, not token deaths, and gone is a tracker state, not confirmation of a rug pull. I also withdraw the claim that every adequately sampled filter is individually net-positive (filter_7 has 3 saves and 3 misses). Per-filter estimates may be affected because follow-up records are keyed by token rather than by rejection decision. Details are in the correction notice on page 1.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.CP",
+        "q-fin.ST"
+      ],
+      "published": "2026-07-02T23:47:33Z",
+      "updated": "2026-10-08T13:35:40Z",
+      "abs_url": "https://arxiv.org/abs/2607.02830",
+      "pdf_url": "https://arxiv.org/pdf/2607.02830v2",
+      "comment": "v2: correction notice added; see first page. 10 pages, 2 figures. Also available at SSRN 6638259. Companion dataset: Zenodo concept DOI 10.5281/zenodo.19987695 (CC-BY-4.0)",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "drawdown"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "對DEX演算法交易過濾規則進行精確審計並更正早期錯誤，實務參考價值高。",
+      "summary": {
+        "title_zh": "演算法去中心化交易所交易中過濾規則的結果分類精確度稽核：來自2,400個拒絕事件的實證",
+        "verdict": "探討 Solana 去中心化交易所過濾規則的稽核結果，發現原本的 save-to-miss 資料受追蹤器缺陷影響而需修正。",
+        "problem": "量化評估生產環境中過濾堆疊的精確度，並分析過濾規則拒絕交易事件後的市場表現。",
+        "method": "使用 Solana 去中心化交易所 2026 年 4 月 10 日至 23 日共 13 天的交易資料，涵蓋 8 個主動過濾規則與 2,402 個唯一拒絕事件產生的 99,510 個後續樣本。",
+        "findings": "描述性結果顯示 save-to-miss 比率為 3.7 比 1（418 次測量回撤拯救對上 112 次錯過），但作者後續修正並撤回了早死分層、14.8 比 1 的比率以及個別過濾規則淨正向的說法，指出部分資料為追蹤器人工痕跡。",
+        "implication": "在評估去中心化交易所過濾規則與代幣生命週期時，必須小心排除追蹤器重複記錄產生的假象，不能直接將其視為過濾器的實質成效。",
+        "caveats": "後續記錄是以代幣而非拒絕決策作為鍵值，且部分結果受到追蹤器狀態的干擾而需撤回。",
+        "practicality": 2,
+        "tags": [
+          "去中心化交易所",
+          "演算法交易",
+          "過濾規則",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.02035",
+      "title": "Reinforcement Learning for Speculative Trading under Exploratory Framework",
+      "authors": [
+        "Yun Zhao",
+        "Alex S. L. Tse",
+        "Harry Zheng"
+      ],
+      "abstract": "We study a speculative trading problem within the exploratory reinforcement learning (RL) framework of Wang et al. [2020]. The problem is formulated as a sequential optimal stopping problem over entry and exit times under general utility function and price process. We first consider a relaxed version of the problem in which the stopping times are modeled by the jump times of Cox processes driven by bounded, non-randomized intensity controls. Under the exploratory formulation, the agent's randomized control is characterized via the probability measure over the jump intensities, and their objective function is regularized by Shannon's differential entropy. This yields a system of the exploratory HJB equations and Gibbs distributions in closed-form as the optimal policy. Error estimates and convergence of the RL objective to the value function of the original problem are established. Finally, an RL algorithm is designed, and its implementation is showcased in a pairs-trading application.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "cs.LG",
+        "math.OC",
+        "q-fin.CP",
+        "q-fin.TR"
+      ],
+      "published": "2026-04-02T13:41:05Z",
+      "updated": "2026-04-02T13:41:05Z",
+      "abs_url": "https://arxiv.org/abs/2604.02035",
+      "pdf_url": "https://arxiv.org/pdf/2604.02035v1",
+      "comment": "37 pages, 14 figures",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "reinforcement learning"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance_reason": "在探索性強化學習框架下研究投機交易的最佳停損問題，附帶配對交易應用示範。",
+      "summary": {
+        "title_zh": "基於探索性框架的投機交易強化學習",
+        "verdict": "提出結合探索性框架與香農微分熵正規化的強化學習投機交易模型，並透過配對交易展示實作。",
+        "problem": "如何在大範圍效用函數與價格過程下，解決投機交易中進出點的最佳停止問題。進而改善傳統強化學習在探索與利用上的限制。",
+        "method": "利用探索性強化學習框架，將停止時間建模為由強度控制驅動的 Cox 過程跳躍時間，目標函數以香農微分熵進行正規化，並應用於配對交易應用程式中。",
+        "findings": "推導出探索性 HJB 方程組與最佳策略的封閉形式吉布斯分佈，並建立強化學習目標至原始問題價值函數的誤差估計與收斂性。未報告具體績效數字。",
+        "implication": "提供一個具理論收斂保證的動態進出點交易框架，適合需要納入隨機控制與熵正規化的策略設計。",
+        "caveats": "論文未提供實際交易的報酬或夏普值等具體量化績效數字。",
+        "practicality": 3,
+        "tags": [
+          "強化學習",
+          "最佳停止",
+          "配對交易",
+          "隨機控制"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
