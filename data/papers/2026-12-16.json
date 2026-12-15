@@ -1,0 +1,524 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:53:14+08:00",
+  "scanned": 2597,
+  "eligible": 2038,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.17405",
+      "title": "LLMs as Automated Trading Strategy Generators",
+      "authors": [
+        "Niv Vaknin",
+        "Daniel Yellin"
+      ],
+      "abstract": "Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space through an iterative reflect--debug--retest loop. We instantiate this framework in ATSG (Algorithmic Trading Strategy Generator). Given an asset ticker, ATSG produces a natural-language strategy, corresponding Python code, and a reproducible backtest report. The LLM is used during strategy design/code generation, but not during trading-time execution. Auditability is enhanced by exposing the rules, implementation, and execution results for inspection. We evaluate ATSG on 19 assets spanning equities, commodities, and cryptocurrency. For each asset, ATSG generates 5 candidates. In full-window backtests, the candidate set attains the strongest trade-level Sharpe statistic for 14/19 assets and the least severe normalized drawdown for 14/19 assets relative to Momentum and simple-moving-average baselines. Under a strict chronological out-of-sample split, at least one frozen ATSG candidate attains the strongest trade-level Sharpe statistic for 12/19 assets. Independent LLM judges assign an average clarity-and-consistency score of 3.53/5. These results demonstrate the feasibility of using LLMs to synthesize traceable and reproducible strategy artifacts under simplified backtesting assumptions.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-09-18T08:07:08Z",
+      "updated": "2026-09-18T08:07:08Z",
+      "abs_url": "https://arxiv.org/abs/2612.17405",
+      "pdf_url": "https://arxiv.org/pdf/2612.17405v1",
+      "comment": "32 pages, 20 Tables, 8 Figures",
+      "journal_ref": "",
+      "keyword_score": 66,
+      "matched_keywords": [
+        "trading strategy",
+        "algorithmic trading",
+        "out-of-sample",
+        "backtesting",
+        "backtest",
+        "momentum"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出LLM交易策略生成器，跨多資產進行嚴謹的樣本外與基準比較。",
+      "summary": {
+        "ok": false,
+        "error": "伺服器錯誤 503",
+        "source": "none",
+        "title_zh": "LLMs as Automated Trading Strategy Generators",
+        "verdict": "這篇的自動摘要沒有成功產生，請直接閱讀原文。",
+        "problem": "",
+        "method": "",
+        "findings": "",
+        "implication": "",
+        "caveats": "",
+        "tags": [],
+        "practicality": 0
+      }
+    },
+    {
+      "arxiv_id": "2612.21695",
+      "title": "Probabilistic mid-price forecasting with relative order book representations",
+      "authors": [
+        "Peiguang Zhang",
+        "Heping Fang",
+        "Peng Yang"
+      ],
+      "abstract": "Probabilistic mid-price forecasting guides liquidity provision, yet differing price scales, depth, and static-quote rates complicate calibration across stocks. Existing workflows either leak unit mismatch or collapse spreads under adaptive scaling, while models entangle coordinates with bilateral history. To separate both effects, the Relative-state Limit Order Book predictor (RelaLOB) pairs relative coordinates with window attention and a bid-ask branch. Controlled ablations and score decompositions across six Shanghai panels show RelaLOB beats z-scores and individual benchmarks mostly by calibrating movement activity. Depth shares remain informative on static quotes, whereas branch gains favor training stocks and quieter sessions over 33 days. Contrasting NASDAQ regimes bound these mechanisms: static one-tick books favor linear logit, while wider spreads and slower clocks leave RelaLOB calibrating only activity. Forecasters should therefore match complexity to quote dynamics, separate movement from direction, and apply relative inputs to risk monitoring.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-12-14T07:55:08Z",
+      "updated": "2026-12-14T07:55:08Z",
+      "abs_url": "https://arxiv.org/abs/2612.21695",
+      "pdf_url": "https://arxiv.org/pdf/2612.21695v1",
+      "comment": "89 pages, 11 figures, including the Online Supplement",
+      "journal_ref": "",
+      "keyword_score": 48,
+      "matched_keywords": [
+        "limit order book",
+        "order book",
+        "regime",
+        "liquidity",
+        "stock"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "針對中價預測提出相對訂單簿預測器，跨面板進行實證分析。",
+      "summary": {
+        "title_zh": "使用相對限價單簿表徵進行機率性中間價預測",
+        "verdict": "提出 RelaLOB 模型結合相對座標與雙邊分支，改善不同股票間的機率性中間價預測，未報告具體績效數字。",
+        "problem": "不同股票間的價格尺度、深度與靜態報價頻率不同，導致校準困難；現有工作常出現單位不匹配或在自適應縮放時壓縮價差的問題。",
+        "method": "使用 Relative-state Limit Order Book predictor (RelaLOB) 模型搭配視窗注意力機制與買賣雙邊分支，分析上海六個面板的 33 天資料並對比 NASDAQ 體制。",
+        "findings": "控制實驗與分數分解顯示，RelaLOB 主要透過校準移動活動來擊敗 z-score 與個別基準模型。深度占比在靜態報價上仍具資訊量，且雙邊分支在訓練股票與較安靜的時段表現較佳。",
+        "implication": "預測模型應根據報價動態調整複雜度，將價格移動與方向分離，並將相對輸入應用於風險監控。",
+        "caveats": "模型效果受限於特定市場體制，在靜態一檔的限價單簿中，線性 logit 模型可能更適用。",
+        "practicality": 3,
+        "tags": [
+          "限價單簿",
+          "中間價預測",
+          "機器學習",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.19974",
+      "title": "Multi-Period Portfolio Optimization via Spatio-Temporal Graph Attention Networks for Tactical Wealth Accumulation",
+      "authors": [
+        "Supriadi"
+      ],
+      "abstract": "Conventional graph-enhanced and hierarchical portfolio optimizers operate primarily in a myopic, single-period, self-financing setting that ignores ongoing investor cash inflows, remaining horizons, and trajectory-level wealth targets. Consequently, strategies tuned solely for next-period variance or Sharpe ratios often face compounding drag in bull markets or sequence-of-returns vulnerability near terminal dates. Intersecting computer science with complex economic ecosystems, we propose Multi-Period Spatio-Temporal Graph Attention Networks with Nested Clustered Optimization (Multi-Period ST-GAT-NCO) for tactical wealth accumulation across traditional banking-linked liquidity/credit channels, global capital markets, and decentralized cryptocurrency networks. To guarantee non-anticipative temporal integrity, we build a local Medallion Financial Data Lakehouse (Apache Parquet Bronze, Silver, Gold) spanning 13 global assets and macro benchmarks (2018-2025). Each month, a causal ST-GAT encoder learns spatial asset embeddings, expected returns, and modulated downside semi-covariances from point-in-time Gold tensors, feeding a two-stage NCO allocator conditioned on wealth funding ratio, horizon glidepath, VIX stress gates, asymmetric shortfall penalties, and a post-inflow routing anchor. Across a 72-month walk-forward test (2020-2025, \\$10,000 initial plus \\$500/month, 10 bps fee), the framework achieves \\$73,001.68 terminal wealth (12.55% IRR, 0.83 Sharpe; five-seed mean \\$73,509.25 $\\pm$ \\$1,161.27), outperforming Equal-Weight (\\$68,999.17), 60/40 (\\$65,737.81), and myopic ST-GAT-NCO (\\$65,974.35, 9.79% IRR) while cutting max drawdown (-22.40% to -18.70%) and Ulcer pain (35.9%) and more than doubling 36-month rolling goal attainment (43.2% vs. 18.9%).",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-12-12T14:04:30Z",
+      "updated": "2026-12-12T14:04:30Z",
+      "abs_url": "https://arxiv.org/abs/2612.19974",
+      "pdf_url": "https://arxiv.org/pdf/2612.19974v1",
+      "comment": "15 pages, 17 figures, 12 tables. Code and data: https://github.com/obo-cloud/multi-period-stgat-nco",
+      "journal_ref": "",
+      "keyword_score": 41,
+      "matched_keywords": [
+        "sharpe ratio",
+        "portfolio optimization",
+        "drawdown",
+        "liquidity",
+        "cryptocurrency"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出多期投資組合最佳化架構，進行長期回測與現金流考量，實證完整。",
+      "summary": {
+        "title_zh": "透過時空圖注意力網路與巢狀分群最佳化進行多期投資組合最佳化以實現戰術性財富累積",
+        "verdict": "提出結合圖注意力網路與多期配置的模型，在考慮現金流與動態地平線下顯著提升終端財富與夏普值。",
+        "problem": "傳統的圖強化與階層式投資組合最佳化器多採用短視的單期自我融資設定，忽略了持續的投資人現金流、剩餘投資期限與軌跡層級的財富目標。",
+        "method": "使用多期時空圖注意力網路搭配巢狀分群最佳化（Multi-Period ST-GAT-NCO）模型，涵蓋 13 項全球資產與巨集基準（2018-2025 年）。資料儲存於本地資料湖倉，每月進行因果時空圖編碼並輸入兩階段配置器中。",
+        "findings": "在 72 個月的步進式前向測試中（2020-2025 年，初始 10,000 美元加上每月 500 美元，10 個基點手續費），該框架實現 73,001.68 美元終端財富、12.55% 內部報酬率與 0.83 的夏普值，優於等權重、60/40 及短視型模型，並將最大回檔從 -22.40% 降至 -18.70%。",
+        "implication": "此方法適合需要納入定期現金流與動態風險控管的長線資產配置，能有效降低牛市拖累與期末序列報酬脆弱性。",
+        "caveats": "實測資料僅涵蓋 13 項全球資產與特定總體基準，擴展至更大資產池時的運算與雜訊問題需要額外驗證。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "圖注意力網路",
+          "動態資產配置",
+          "財富累積"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.19051",
+      "title": "From Games to Frictional Markets: How Experience Organization Governs the Transfer of Self-Discovered RL Rules",
+      "authors": [
+        "Haomin Luo"
+      ],
+      "abstract": "Transferring reinforcement learning from games to frictional markets requires rules that learn from changing experience while accounting for costly actions. Disco103, a state-of-the-art self-discovered RL rule, provides a strong starting point. Motivated by the era of experience and the big world hypothesis, we separate experience organization from rule initialization across 56 matched seed triplets and 168 meta-training runs. At a ten-bar decision interval, structured volatility-by-momentum tasks increase test Sharpe by 0.232 and compound annual growth by 1.58 percentage points over pooling, while reducing annual turnover by 68%, from 16.78 to 5.32 turns (all Holm-adjusted $p_H<0.001$). Trajectories from 96 additional policy evaluations show direct long-short reversals falling from 34.29% to 11.63% and mean completed holding spells extending from 2.85 to 11.78 decisions. At 20 bp one-way cost, mean Sharpe is 0.270 under structured experience versus -0.227 under pooling. Mean fixed-action arithmetic break-even cost rises from 13.12 to 160.78 bp, expanding the friction breakeven margin by more than twelve-fold. Across 1,680 checkpoints and 403,200 meta-training steps, structured adaptation yields 12.7% higher normalized parameter-change effective rank and 26.2% lower late-stage learner-gradient magnitude spread. The game-derived prior accelerates training. A finite-unroll sensitivity bound formalizes the derivative horizon; matched-seed subsampling identifies an exact five-seed resolution barrier for two-sided sign-flip tests at 5% and an empirical 20-30-seed planning range. Using Disco103 as a representative case, we formulate a design principle for transferring self-discovered RL rules and learned optimizers to frictional systems: organize target-domain experience as deliberately as the update rule itself.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG",
+        "stat.ME"
+      ],
+      "published": "2026-09-27T18:05:17Z",
+      "updated": "2026-09-27T18:05:17Z",
+      "abs_url": "https://arxiv.org/abs/2612.19051",
+      "pdf_url": "https://arxiv.org/pdf/2612.19051v1",
+      "comment": "47 pages, 27 figures, 15 tables",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "reinforcement learning",
+        "momentum",
+        "empirical"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "將強化學習規則從遊戲轉移至摩擦市場，探討經驗組織與交易成本的影響。",
+      "summary": {
+        "title_zh": "從遊戲到摩擦市場：經驗組織如何主導自發現強化學習規則的轉移",
+        "verdict": "透過結構化經驗組織轉移自發現強化學習規則至摩擦市場，能顯著提升夏普值並大幅降低交易週轉率。",
+        "problem": "強化學習從遊戲轉移至具交易成本的摩擦市場時，如何有效處理成本並將自發現更新規則順利落地。",
+        "method": "使用自發現強化學習規則 Disco103，進行 168 次元訓練執行與 403,200 次元訓練步驟的實證評估。",
+        "findings": "結構化經驗使測試夏普值增加 0.232、年化週轉率減少 68%，在 20 bp 成本下平均夏普值達 0.270，損益兩平摩擦成本擴大逾十二倍。",
+        "implication": "在將自發現強化學習規則應用於摩擦系統時，將目標領域經驗進行結構化組織與更新規則本身同樣重要，具備高度實用性。",
+        "caveats": "實證效能依賴特定的種子設定與有限展開敏感度邊界。",
+        "practicality": 5,
+        "tags": [
+          "強化學習",
+          "摩擦市場",
+          "機器學習",
+          "Alpha"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.19077",
+      "title": "Implementing Topological Data Analysis to Optimize Forecasting of Short-Horizon Volatility in High Frequency Cryptocurrency Markets",
+      "authors": [
+        "Matt Koffman"
+      ],
+      "abstract": "This paper builds upon the novel introduction of Topological Data Analysis as a feature in machine learning models used to trade equities. Specifically, we aim to improve upon current industry-standard realized-volatility models within high-frequency cryptocurrency markets. We do this by adding various topological features derived from persistent homology, in an aim to improve forecasting performance during volatile periods. Using one-minute BTC/USDT and ETH/USDT data spanning 2020-2023, we embed rolling windows of returns as point clouds, compute persistence diagrams, and extract twelve topological summary features that augment both a linear (HAR-RV) and a nonlinear (XGBoost) benchmark. We identify and correct for a frequency confound: because topological features are computed on finer-frequency returns than the baseline models observe, part of their apparent benefit is attributable to frequency information rather than topology itself. After controlling for this with a ladder of robust one-minute volatility estimators, we find that the naive six-to-fourteen percent reduction in QLIKE loss shrinks by roughly half, but a statistically decisive residual gain of 3.2 to 5.9 percent survives (Diebold-Mariano statistics between 7.6 and 9.9). This residual gain concentrates in turbulent regimes and nonlinear models, and is carried in part by a scale-invariant topological feature. We therefore provide evidence that persistent homology contributes genuine, non-redundant information for forecasting realized volatility in high-frequency cryptocurrency markets during turbulent periods, provided the frequency confound is properly controlled.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "published": "2026-10-06T17:56:14Z",
+      "updated": "2026-10-06T17:56:14Z",
+      "abs_url": "https://arxiv.org/abs/2612.19077",
+      "pdf_url": "https://arxiv.org/pdf/2612.19077v1",
+      "comment": "27 pages, 9 figures, 4 tables",
+      "journal_ref": "",
+      "keyword_score": 44,
+      "matched_keywords": [
+        "high-frequency",
+        "high frequency",
+        "realized volatility",
+        "regime",
+        "cryptocurrency"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "將拓樸資料分析應用於高頻波動率預測，經過嚴格的頻率混淆控制與實證。",
+      "summary": {
+        "title_zh": "應用拓撲資料分析最佳化高頻加密貨幣市場的短期波動率預測",
+        "verdict": "加入持久同調的拓撲特徵可提升高頻加密貨幣波動率預測，在控制頻率混淆後仍有顯著改善。",
+        "problem": "現有產業標準的已實現波動率模型在加密貨幣高頻市場中，於波動劇烈時期的預測表現仍有不足。",
+        "method": "使用 2020 至 2023 年一分鐘頻率的 BTC/USDT 與 ETH/USDT 資料，將滾動窗口報酬嵌入為點雲並計算持久同調，提取 12 個拓撲摘要特徵來擴充線性 HAR-RV 與非線性 XGBoost 模型。",
+        "findings": "控制頻率混淆後，QLIKE 損失減少 3.2% 至 5.9%，Diebold-Mariano 統計量介於 7.6 至 9.9 之間，殘餘增益集中於動盪體制與非線性模型中。",
+        "implication": "拓撲特徵能為高頻波動率預測提供真實且非冗餘的資訊，特別適合在市場動盪時期應用於非線性模型。",
+        "caveats": "若未妥善控制特徵計算頻率高於基準模型的頻率混淆，會高估拓撲特徵的實際貢獻。",
+        "practicality": 4,
+        "tags": [
+          "拓撲資料分析",
+          "波動率預測",
+          "高頻交易",
+          "加密貨幣",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.19908",
+      "title": "ReflexiveMarket: Counterfactual Analysis of Adaptive Dynamics in Endogenous LLM-Agent Markets",
+      "authors": [
+        "Tianmi Ma",
+        "Xian Zhong",
+        "Jiawei Du",
+        "Wenxin Huang",
+        "Xu Wang",
+        "Lin Li",
+        "Joey Tianyi Zhou"
+      ],
+      "abstract": "Large language models (LLMs) enable autonomous financial agents whose adaptive decisions can reshape the markets they trade in. Recent LLM-agent trading environments go beyond static backtesting by letting agent actions affect subsequent market states, yet they mainly evaluate reasoning and trading performance, leaving unclear how collective behavior reshapes the mechanisms governing signal-linked opportunities. Attribution is difficult because competition, trading capacity, information alignment, price feedback, and strategy adaptation co-evolve. We propose a controllable and auditable reflexive market testbed (ReflexiveMarket) for counterfactual analysis of adaptive dynamics in endogenous LLM-agent markets. It unifies public information, agent decisions, order execution, price formation, and strategy updates in one pipeline, enabling matched interventions on individual mechanisms. In the order-book comparison, proportional capacity scaling eliminates unfilled buy notional and reverses the decline in market returns observed as population increases under fixed capacity. Residual opportunity attenuation remains visible under scaled depth. In separate batch net-flow experiments, aligned information increases target-directed order submissions and strengthens feedback-induced valuation-gap compression at both tested population sizes. Factorial interventions separate the effects of information alignment and closing-price feedback. A frozen signal-aware rule preserves the direction of these effects when substituted for eight LLM policies. ReflexiveMarket shifts LLM-agent market evaluation from performance comparison to counterfactual analysis of adaptive market dynamics.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE"
+      ],
+      "published": "2026-12-12T12:18:24Z",
+      "updated": "2026-12-12T12:18:24Z",
+      "abs_url": "https://arxiv.org/abs/2612.19908",
+      "pdf_url": "https://arxiv.org/pdf/2612.19908v1",
+      "comment": "Accepted at AAAI-27. 16 pages, 6 figures. Includes a supplementary appendix",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "backtesting",
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建立內生LLM代理市場的反事實分析測試平台，AAAI已接受。",
+      "summary": {
+        "ok": false,
+        "error": "伺服器錯誤 503",
+        "source": "none",
+        "title_zh": "ReflexiveMarket: Counterfactual Analysis of Adaptive Dynamics in Endogenous LLM-Agent Markets",
+        "verdict": "這篇的自動摘要沒有成功產生，請直接閱讀原文。",
+        "problem": "",
+        "method": "",
+        "findings": "",
+        "implication": "",
+        "caveats": "",
+        "tags": [],
+        "practicality": 0
+      }
+    },
+    {
+      "arxiv_id": "2612.21344",
+      "title": "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
+      "authors": [
+        "Hyunoh Yeo",
+        "Jaehoon Lee",
+        "Seunghan Lee",
+        "Jun Seo",
+        "Junhyeok Kang",
+        "Sungdong Yoo",
+        "Minjae Kim",
+        "Tae Yoon Lim",
+        "Sangjun Han",
+        "Dongwan Kang",
+        "Hwanil Choi",
+        "Soonyoung Lee",
+        "Wonbin Ahn"
+      ],
+      "abstract": "Forecasting models work when test days look like training days. For the implied-volatility surface this usually holds, since the surface changes little from one day to the next. The exception arrives on a schedule. An earnings announcement is known in advance, yet the surface response to it is a discontinuous change in the joint distribution over strikes and maturities. We measure that shift, forecast the shifted surface, and judge the forecast where options trade, against the quoted bid and ask. On 1,395 earnings transitions across 63 names drawn from a 319-underlying option corpus, models that are strong on ordinary days degrade $6.0$ to $7.9\\times$ against matched non-event days of the same symbol and month. The model with the lowest ordinary-day error is the worst hit. Event-LoRA, a rank-8 adapter on a surface-sequence Transformer that is pretrained on pre-2022 market transitions and then frozen, comes in 22% under a linear regression fit on past earnings events, significant under two-way clustered tests and in each held-out year. It also beats a transfer-pretrained VAE+LSTM, the strongest deep comparator, with a margin that grows from 7% to 37% as event labels are cut tenfold. Tolerance to scarce labels comes from transfer, while the adapter matches full fine-tuning of the same backbone with $42\\times$ fewer trainable weights. Repricing 155,206 held-out contracts at the realized spot, Event-LoRA prices closer to the market than the benchmark in units of the quoted spread, and no model places more prices inside the spread. Under a controlled counterfactual with fills at the quoted bid and ask, it lowers the break-even directional hit rate of a stated policy by 0.42 percentage points.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "published": "2026-12-14T02:13:39Z",
+      "updated": "2026-12-14T02:13:39Z",
+      "abs_url": "https://arxiv.org/abs/2612.21344",
+      "pdf_url": "https://arxiv.org/pdf/2612.21344v1",
+      "comment": "Accepted at the ICAIF 2026 Workshop on AI-Driven Market Microstructure",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "transformer",
+        "implied volatility"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究財報驅動分佈轉移下的隱含波動率表面預測， ICAIF 工作坊接受。",
+      "summary": {
+        "title_zh": "財報驅動分佈偏移下的隱含波動率曲面預測：從一般交易日的轉移",
+        "verdict": "提出 Event-LoRA 模型來預測財報日的隱含波動率曲面跳躍，優於傳統基準並在價差內精準定價。",
+        "problem": "財報發布會導致隱含波動率曲面在履約價與到期日上的聯合分佈發生不連續改變，使一般日表現良好的預測模型在財報日效能大幅退化。",
+        "method": "使用 Transformer 架構搭配 rank-8 的 Event-LoRA 適配器，訓練資料涵蓋 319 個標的之選擇權語料庫，包含 63 檔標的的 1,395 次財報轉換事件。",
+        "findings": "一般日表現最佳的模型在財報日的誤差惡化了 6.0 到 7.9 倍；Event-LoRA 比過去財報事件的線性迴歸擬合低了 22% 的誤差，且在稀疏標籤下比 VAE+LSTM 基準備受青睞，表現更佳。",
+        "implication": "此方法能有效解決財報事件造成的波動率曲面分佈偏移，可用於改善財報期間的選擇權定價與交易策略執行。",
+        "caveats": "模型依賴於歷史市場轉移的預訓練，且在真實成交時仍需考量市場流動性與實際成交價差。",
+        "practicality": 4,
+        "tags": [
+          "隱含波動率曲面",
+          "機器學習",
+          "選擇權定價",
+          "分佈偏移",
+          "Transformer"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.21195",
+      "title": "GenMarketBench: A Leakage-Safe Benchmark for Evaluating Generative Market Models under Unseen Crises",
+      "authors": [
+        "Shin-Sheng Chiou",
+        "Kei Hin Li"
+      ],
+      "abstract": "Two market generators can have similar errors on their median forecasts yet assign very different probabilities to a crash. We introduce GenMarketBench, a benchmark that evaluates conditional return paths under a common calendar split. It measures interval coverage, path quality, stylized facts, and crisis recovery on 3,015 US equities over 2000-2026, with train-only scaling. The 2008 crisis is masked during training, while 2020 and 2022 are forward tests. Equity-trained checkpoints transfer to ETFs and cryptocurrencies. A separate stress test refits models on 2,007 stocks drawn from a 25,306-stock CRSP universe that includes delisted firms. Across five models, mean absolute error differs by at most 1.4% (0.13% among diffusions), yet absolute 80% coverage error ranges from 1.7 to 80.0 percentage points. At full equity scale, pooled excess kurtosis approaches $1.8 \\times 10^{5}$ across models, while empirical 80% coverage still distinguishes Student-t from Gaussian forward noise (0.747 vs. 0.722). In the CRSP bankruptcy-labeled group, their 1% terminal value-at-risk breach rates are 4.14% and 5.06%, respectively. Both exceed the nominal rate.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI"
+      ],
+      "published": "2026-12-13T22:00:45Z",
+      "updated": "2026-12-13T22:00:45Z",
+      "abs_url": "https://arxiv.org/abs/2612.21195",
+      "pdf_url": "https://arxiv.org/pdf/2612.21195v1",
+      "comment": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Main Track. 11 pages, 5 figures, including supplementary material",
+      "journal_ref": "",
+      "keyword_score": 10,
+      "matched_keywords": [
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出防範資料洩漏的生成式市場基準測試，AAAI已接受，品質高。",
+      "summary": {
+        "title_zh": "GenMarketBench：在未見危機下評估生成式市場模型的無資料洩漏基準",
+        "verdict": "提出名為 GenMarketBench 的基準，發現傳統預測誤差相似的模型在極端尾部風險的機率分配上差異極大。",
+        "problem": "現有市場生成器在中間預測的誤差相近，但無法有效評估其對市場崩盤等尾部風險與極端情境的機率指派能力。",
+        "method": "使用 2000 至 2026 年 3,015 檔美國股票資料進行條件報酬路徑評估，訓練集遮蔽 2008 年金融海嘯，並以 2020 與 2022 年作為前瞻測試。",
+        "findings": "五個模型的平均絕對誤差最大僅差 1.4%，但 80% 區間覆蓋率誤差介於 1.7 到 80.0 個百分點之間。在 CRSP 破產標籤群體中，Student-t 與 Gaussian 前瞻雜訊的 1% 期末 VaR 突破率分別為 4.14% 與 5.06%，皆超過名目費率。",
+        "implication": "交易員不能僅依賴中位數預測誤差來選擇生成模型，必須針對尾部風險與極端情境進行壓力測試，以避免低估崩盤機率。",
+        "caveats": "模型在處理極端市場崩盤時的實質突破率仍高於名目率，顯示尾部風險建模仍有不足。",
+        "practicality": 4,
+        "tags": [
+          "生成式市場模型",
+          "基準測試",
+          "尾部風險",
+          "VaR",
+          "資料洩漏防範"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.18365",
+      "title": "Market Making and Informed Trading: Leakage of Information and Adverse Selection",
+      "authors": [
+        "Álvaro Cartea",
+        "Adrien Mathieu",
+        "Leandro Sánchez-Betancourt"
+      ],
+      "abstract": "We characterize the equilibrium between an informed trader and a monopolist market maker who cannot distinguish informed orders from the orders of price-sensitive uninformed traders. The informed trader has private information about the drift of the asset's fundamental value, which we call the signal, and responds optimally to the quotes. The market maker anticipates this response when she sets her quotes and decides how much to pay for the signal. In equilibrium, she mitigates adverse selection costs without the signal when she skews her quotes with respect to her inventory. When she uses the signal, her quotes leak her information to the informed trader. The leak can improve his estimate and increase the market maker's adverse selection costs, and, in some cases, the cost of the leak exceeds the benefit of better-informed quotes, so she prefers not to use the signal.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-12-11T11:28:12Z",
+      "updated": "2026-12-11T11:28:12Z",
+      "abs_url": "https://arxiv.org/abs/2612.18365",
+      "pdf_url": "https://arxiv.org/pdf/2612.18365v1",
+      "comment": "46 pages, 4 figures",
+      "journal_ref": "",
+      "keyword_score": 36,
+      "matched_keywords": [
+        "market making",
+        "market maker"
+      ],
+      "relevance": 9,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "探討造市商與資訊交易者之間的均衡模型，推導嚴謹的逆向選擇成本。",
+      "summary": {
+        "title_zh": "造市與知情交易：資訊外洩與逆向選擇",
+        "verdict": "探討造市商與知情交易者的均衡，發現買賣報價可能洩漏造市商資訊，導致逆向選擇成本反而增加。",
+        "problem": "當造市商無法區分知情交易者與價格敏感的未知情交易者，且造市商自身也能取得基本面訊號時，雙方的互動與報價均衡為何？",
+        "method": "建立賽局理論均衡模型，分析知情交易者與獨佔造市商的互動，研究範圍涵蓋資產基本面趨勢的私有資訊與造市商的庫存調整。",
+        "findings": "未報告具體績效數字。研究發現當造市商利用訊號調整報價時，其報價會將資訊洩漏給知情交易者，這會改善知情交易者的估計並增加造市商的逆向選擇成本，甚至在某些情況下讓造市商寧願不使用該訊號。",
+        "implication": "造市商在設計報價策略與外購訊號時，必須權衡資訊優勢與報價洩漏帶來的逆向選擇風險。",
+        "caveats": "本研究為理論均衡模型推導，未納入真實市場的高頻微結構摩擦與交易成本進行實證檢驗。",
+        "practicality": 2,
+        "tags": [
+          "造市",
+          "逆向選擇",
+          "知情交易",
+          "微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.27990",
+      "title": "Quantum-Inspired Risk Portfolio Optimization via Exponential Tilting",
+      "authors": [
+        "Fabio Vitale",
+        "Francesca Cibrario",
+        "Davide Veronelli",
+        "Chiara Vercellino",
+        "Valeria Zaffaroni",
+        "Giacomo Vitali",
+        "Gregorio Antonio Polito",
+        "Emanuele Dri",
+        "Carla Monferrato",
+        "Olivier Terzo",
+        "Davide Corbelletto",
+        "Marco Bianchetti"
+      ],
+      "abstract": "Financial portfolio optimization is often framed through mean-variance objectives, yet real profit-and-loss (P&L) scenario distributions are typically discrete and non-Gaussian. To explore realistic P&L distributions, we propose an objective function based on exponential tilting and certainty equivalent under constant absolute risk aversion. We then derive a second-order approximation, recovering a quadratic optimization problem solvable through mixed integer quadratic programming (MIQP) and quadratic unconstrained binary optimization (QUBO). Constraints in the QUBO formulation are incorporated via Lagrangian relaxation and slack variable approaches, enabling a direct comparison between classical constrained MIQP and quantum-inspired methods. In order to study how exponential tilting affects mean, standard deviation, and tail-risk measures such as Value at Risk and Conditional Value at Risk, we design an experimental protocol based on scanning a grid of tilt parameters and solving the associated optimization problems. The results on a realistic trading portfolio show how the tilts can be tuned to optimize different risk-return profiles while remaining competitive with those found using other state-of-the-art approaches. Moreover, performance analysis suggests that, even using classical solvers, the QUBO formulation with Lagrangian relaxation scales better than the MIQP approach, providing the best constraint encoding strategy.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.CE",
+        "q-fin.RM",
+        "quant-ph"
+      ],
+      "published": "2026-06-16T15:35:01Z",
+      "updated": "2026-06-16T15:35:01Z",
+      "abs_url": "https://arxiv.org/abs/2611.27990",
+      "pdf_url": "https://arxiv.org/pdf/2611.27990v1",
+      "comment": "17 pages, 9 figures. Submitted to IEEE QCE26 conference",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出指數傾斜的量子啟發風險投組最佳化，對比多種求解方法。",
+      "summary": {
+        "title_zh": "基於指數傾斜的量子啟發式風險投資組合最佳化",
+        "verdict": "提出結合指數傾斜與確定性等價的投資組合最佳化方法，透過 QUBO 與混合整數二次規劃求解，展現良好的效能與擴展性。",
+        "problem": "真實的損益情境分布通常是離散且非高斯分布的，傳統的均值變異數目標函數無法充分捕捉此特性。如何在複雜限制條件下進行實際的資產配置是個難題。",
+        "method": "採用基於指數傾斜與絕對風險趨避常數下確定性等價的目標函數，導出二次近似並轉化為混合整數二次規劃（MIQP）與無限制二次二元最佳化（QUBO）問題，利用真實交易投資組合進行實驗。",
+        "findings": "實驗結果顯示，透過調整傾斜參數可有效最佳化不同的風險報酬設定，且採用拉格朗日鬆弛的 QUBO 表述法在擴展性上表現優於傳統的 MIQP 方法。",
+        "implication": "此方法能直接調整尾部風險如 VaR 與 CVaR，對於有嚴格限制條件與非高斯分布特徵的實際資產配置具有高度參考價值。",
+        "caveats": "論文未報告具體的交易績效數字或扣除成本後的淨報酬。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "CVaR",
+          "量子啟發式",
+          "QUBO"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
