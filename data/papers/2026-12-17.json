@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T11:17:45+08:00",
+  "scanned": 2618,
+  "eligible": 2049,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.23417",
+      "title": "LEXICON: Making Factors Talk with Language-Grounded Anchors in Stock Return Prediction",
+      "authors": [
+        "Namhyoung Kim",
+        "Jiwon Park",
+        "Yosep Na",
+        "Jae Wook Song"
+      ],
+      "abstract": "Modern neural architectures improve cross-sectional stock-return prediction, but their latent representations lack stable financial identities across stocks and dates. We propose LEXICON, an interpretable factor model in which prediction and explanation share one computation path. LEXICON comprises: (i) a frozen anchor dictionary of atomic financial concepts, expressed as natural-language propositions tied to market states observable at prediction time and embedded by a frozen language model; (ii) a temporal-cross-sectional encoder grounded using those observed states; and (iii) balanced Optimal Transport that composes anchors into factors. Each learned factor composition defines the factor's financial meaning and provides the weights used to compute stock-specific loadings. The systematic score thus decomposes exactly into factor- and anchor-level contributions, with a bounded idiosyncratic alpha reported separately. On CSI 300 and S&P 500, LEXICON attains the highest mean RankIC (0.0773 and 0.0128, respectively) among 11 baselines, as well as the highest gross annualized return and Sharpe ratio in both markets. Semantic audits show that anchor alignments agree with observed market states, and ablations and inference-time audits support the predictive roles of state grounding, balanced composition, and anchor identity.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.PM",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-14T22:54:28Z",
+      "updated": "2026-12-14T22:54:28Z",
+      "abs_url": "https://arxiv.org/abs/2612.23417",
+      "pdf_url": "https://arxiv.org/pdf/2612.23417v1",
+      "comment": "Extended version of the paper accepted at KDD 2027",
+      "journal_ref": "",
+      "keyword_score": 29,
+      "matched_keywords": [
+        "sharpe ratio",
+        "factor model",
+        "cross-sectional",
+        "stock",
+        "alpha"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "已被 KDD 2027 接受，在 CSI 300 與 S&P 500 實證完整。",
+      "summary": {
+        "title_zh": "LEXICON：利用語言錨定在股票報酬預測中讓因子會說話",
+        "verdict": "提出名為 LEXICON 的可解釋性因子模型，在 CSI 300 與 SPX 取得最佳 RankIC 與夏普值。",
+        "problem": "現代神經網路架構用於橫截面股票報酬預測時，其潛在表示法缺乏跨股票與日期的穩定金融識別性。",
+        "method": "結合凍結的語言模型錨定字典、時間橫截面編碼器與平衡最佳化傳輸，使用 CSI 300 與 S&P 500 資料進行實證評估。",
+        "findings": "在 CSI 300 與 S&P 500 分別達到最高的平均 RankIC 0.0773 與 0.0128，並在兩個市場中皆創下最高的總年化報酬率與夏普值。",
+        "implication": "提供具備財務語義解釋力的因子組合與個股負荷量權重，可直接應用於提升預測準確度與模型可解釋性。",
+        "caveats": "模型高度依賴語言模型所嵌入之自然語言命題的品質與市場狀態的可觀測性。",
+        "practicality": 4,
+        "tags": [
+          "機器學習",
+          "Alpha因子",
+          "自然語言處理",
+          "最佳化傳輸"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.23047",
+      "title": "Decoupling Calibration, Cross-Sectional Ranking, and Execution in Financial News Models",
+      "authors": [
+        "Haomin Luo",
+        "Ersha Li"
+      ],
+      "abstract": "Probability calibration, directional discrimination, and portfolio performance measure different properties of financial news models. Evaluating TypeSafe Jev (jev-1.13.0), GPT-5.6-sol, DeepSeek-V4.1-flash, and verbalized Qwen3-8B across 150,623 news articles, 103,279 ticker-days, and 361 equities over 2019-2023, we document their empirical separation across the evaluated models and samples. Low expected calibration error (ECE), 0.0113 for GPT and 0.0151 for DeepSeek, accompanies probabilities concentrated near one half. On a separate matched-title sample, AUC estimates are close to 0.5 and their confidence intervals include chance performance. Shifting to daily cross-sectional ranking reveals positive ranking information and positive six-factor-adjusted alpha: daily Rank IC reaches 0.0204 for GPT and 0.0241 for DeepSeek. Under five Fama-French factors and momentum adjustment and a fixed deduction of 10 bps/day, long-short spreads deliver net alphas of 11.43 bps/day ($t=3.830$) and 10.92 bps/day ($t=3.541$). Selecting predictions at nominal 10% confidence coverage selects a subset with higher discrimination, raising 2022-2023 temporal-evaluation AUC to 0.5318 and 0.5306. A separate exploratory consensus portfolio, requiring both models to be in their daily nominal top-20% confidence tails and agree on direction, records daily Rank IC of 0.0555 ($t=5.596$) on 906 dates and net factor alpha of 60.50 bps/day ($t=6.220$) on 905 dates after measured-turnover costs. Ranking associations are strongest in the close-to-open interval (GPT overnight IC 0.0329, $t=8.60$ vs. 0.0032 intraday), making signal availability and attainable entry prices central to economic interpretation.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.LG"
+      ],
+      "published": "2026-10-13T13:41:54Z",
+      "updated": "2026-10-13T13:41:54Z",
+      "abs_url": "https://arxiv.org/abs/2612.23047",
+      "pdf_url": "https://arxiv.org/pdf/2612.23047v1",
+      "comment": "30 pages, 17 figures, 26 tables",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "momentum",
+        "cross-sectional",
+        "empirical",
+        "alpha"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "扣除 10 bps 成本後有顯著正阿法，實證完整。",
+      "summary": {
+        "title_zh": "金融新聞模型中機率校準、橫截面排序與執行的解耦",
+        "verdict": "大型語言模型的新聞機率預測雖無校準與方向區分能力，但用於橫截面排序與多空組合可產生顯著的淨 Alpha。",
+        "problem": "金融新聞模型的機率校準、方向區分與投資組合績效衡量不同的屬性，各模型的表現與實際交易潛力需要釐清。",
+        "method": "評估 TypeSafe Jev、GPT-5.6-sol、DeepSeek-V4.1-flash 與 Qwen3-8B 等模型，使用 150,623 篇新聞文章、103,279 個標的日與 361 檔股票，樣本期間為 2019至2023 年。",
+        "findings": "GPT 與 DeepSeek 的預期校準誤差分別為 0.0113 與 0.0151，但 AUC 接近 0.5。每日 Rank IC 分別達到 0.0204 與 0.0241，在扣除每日 10 bps 交易成本與多因子調整後，多空避險組合產生每日 11.43 bps（t=3.830）與 10.92 bps（t=3.541）的淨 Alpha。雙模型共識組合的 Rank IC 達 0.0555（t=5.596），淨因子 Alpha 達每日 60.50 bps（t=6.220）。",
+        "implication": "模型預測不應用作絕對機率或二元方向判斷，而應直接作為橫截面排序的訊號，且訊號主要集中在收盤到開盤的時段，進場價格與流動性為獲利關鍵。",
+        "caveats": "模型預測的機率高度集中於 0.5 附近，個別新聞的方向鑑別力在隨機水準附近。",
+        "practicality": 4,
+        "tags": [
+          "自然語言處理",
+          "大型語言模型",
+          "Alpha 因子挖掘",
+          "橫截面排序",
+          "新聞情緒"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.23219",
+      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
+      "authors": [
+        "Gaochen Wu",
+        "Yuehan Jin",
+        "Junhui Liu",
+        "Dingbin Huang",
+        "Hengyu Zhang",
+        "Yu Lei",
+        "Min Yang"
+      ],
+      "abstract": "Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external memory rather than in model weights, or train a single agent with reinforcement learning driven solely by sparse trajectory-level rewards, which provide only coarse credit assignment over long-horizon interactions. We propose CoCo-Alpha, a continual co-evolving framework that formulates alpha mining as a long-horizon agentic task with partially observable Markov decision processes and trains a single LLM agent through interaction with the stock markets. CoCo-Alpha lets the agent analyze and summarize its own agent-market interaction histories into genuine structural alpha-skills and, conditioned on these alpha-skills, serve as its own teacher that provides token-level dense supervision through on-policy self-distillation (OPSD). Jointly optimized with group relative policy optimization (GRPO), the policy and the alpha-skill researcher share parameters and thus co-evolve, while the deployed agent requires no alpha-skill researcher, or external memory. On unseen test seeds in the CSI500 market, CoCo-Alpha-4B, trained from Qwen3-4B-Thinking, achieves an annualized excess return (AER) of 0.582 within the evolution window and retains an AER of 0.407 with an information ratio (IR) of 3.657 out of the window, where all single- and multi-agent baselines driven by frontier LLMs such as Kimi-K3 and DeepSeek-V4-Pro suffer negative AER and IR.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.CE",
+        "cs.CL"
+      ],
+      "published": "2026-12-14T19:22:34Z",
+      "updated": "2026-12-14T19:22:34Z",
+      "abs_url": "https://arxiv.org/abs/2612.23219",
+      "pdf_url": "https://arxiv.org/pdf/2612.23219v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 23,
+      "matched_keywords": [
+        "reinforcement learning",
+        "llm",
+        "stock",
+        "alpha"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出代理人自我蒸餾架構進行阿法探勘，實證完整。",
+      "summary": {
+        "title_zh": "CoCo-Alpha：基於持續共同演化與長視野代理人動態上線自蒸餾的Alpha因子挖掘",
+        "verdict": "提出 CoCo-Alpha 框架，利用上線自蒸餾與 GRPO 訓練 LLM 代理人進行 Alpha 因子挖掘，在中證500市場中展現優異的樣本外超額報酬。",
+        "problem": "金融市場具備高維度、時變波動率、厚尾與低訊號雜訊比等特徵，現有 LLM 方法難以在模型權重中累積經驗，且長期互動的信用分配過於粗糙。",
+        "method": "將 Alpha 因子挖掘建模為部分可觀馬可夫決策過程，透過持續共同演化框架與上線自蒸餾（OPSD）聯合最佳化模型參數。使用基於 Qwen3-4B-Thinking 訓練的 CoCo-Alpha-4B 進行實證，資料涵蓋中證500市場。",
+        "findings": "在演化視窗內達到 0.582 的年化超額報酬，在視窗外仍保持 0.407 的年化超額報酬與 3.657 的資訊比率（IR），而對照的前沿 LLM 基準表現皆為負數。",
+        "implication": "此方法能將代理人與市場的互動歷史轉化為結構化的 Alpha 技能並內化至模型權重中，適合部署於實際的自動化因子發掘流程。",
+        "caveats": "論文僅針對中證500市場進行測試，其在其他成熟市場或極端波動環境下的穩健性仍需進一步驗證。",
+        "practicality": 4,
+        "tags": [
+          "Alpha因子挖掘",
+          "基礎模型",
+          "強化學習",
+          "代理人",
+          "量化交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.26164",
+      "title": "TickSSM 3: Nested Multi-Horizon Order-Flow Forecasting with Fused Continuous-Time Scans",
+      "authors": [
+        "Anubhav Pandey"
+      ],
+      "abstract": "Continuous-time state-space models such as TickSSM v2 learn compact representations from raw asynchronous trade streams with O(1) per-tick inference, but still need a separate downstream probe for each horizon. TickSSM 3 is a 3.54M-parameter continuous-time order-flow model (width 216, six selective layers, 192 KB constant streaming state). It adds a 16-dimensional causal microstructure stream with a fused Triton zero-order-hold scan, one anchored nested decision head that emits monotone forecasts of realized volatility, trade count, return, order-flow imbalance, and jump probability from 5 seconds to 15 minutes, and a session-local adapter that calibrates only after each horizon has elapsed. On a five-day-gap non-overlapping BTC/ETH transfer test, the zero-shot head leads on order-flow imbalance at 15 seconds, 60 seconds, 5 minutes, and 15 minutes, and on several return, trade-count, and jump targets. Under the same January 8-10, 2025 probe protocol as the tree and linear baselines, a frozen TickSSM 3 state beats TickSSM v2 on 19 of 20 targets. The paper also reports five-venue transfer, a 24-shard futures probe, strategy-coupling markouts on the held-out sessions, and a 60-day zero-shot evaluation on unseen SUIUSDT through 12 December 2026.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "published": "2026-12-16T08:48:14Z",
+      "updated": "2026-12-16T08:48:14Z",
+      "abs_url": "https://arxiv.org/abs/2612.26164",
+      "pdf_url": "https://arxiv.org/pdf/2612.26164v1",
+      "comment": "15 pages, 6 figures. Code: https://github.com/koderAP/tickssm. Weights: https://huggingface.co/koderAP/TickSSM-3-3.5M",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "realized volatility",
+        "futures"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出連續時間訂單流模型，跨市場測試完整並開源。",
+      "summary": {
+        "title_zh": "TickSSM 3：結合融合式連續時間掃描的巢狀多期訂單流預測",
+        "verdict": "提出 TickSSM 3 連續時間模型，以單一巢狀決策頭實現多期訂單流預測，跨市場遷移表現優異。",
+        "problem": "前代連續時間狀態空間模型（如 TickSSM v2）雖能進行 O(1) 的單筆成交推論，但每個預測期需要額外的獨立探針。為了解決此效率與架構問題，本篇論文提出了改進模型。",
+        "method": "使用 3.54M 參數的連續時間訂單流模型，包含 16 維因果微結構串流、Triton 零階保持掃描，以及一個錨定巢狀決策頭。資料涵蓋 BTC 與 ETH 的加密貨幣交易資料，並進行跨交易所與跨資產（如 SUIUSDT）的零樣本測試。",
+        "findings": "在 BTC/ETH 轉移測試中，零樣本決策頭在多個時間點的訂單流不平衡、報酬、交易次數與跳躍機率目標上表現領先。凍結狀態的 TickSSM 3 在 20 個預測目標中有 19 個擊敗 TickSSM v2，但論文未報告具體報酬率與夏普值數字。",
+        "implication": "該模型適用於高頻交易的即時多期預測，其 O(1) 推論與常數串流狀態有助於降低延遲。前提是需要實現 Triton 相關的最佳化核心來支援高效的連續時間掃描。",
+        "caveats": "論文主要報告相對比較與效能提升，未提供扣除交易成本後的實際策略淨報酬數字。",
+        "practicality": 4,
+        "tags": [
+          "狀態空間模型",
+          "訂單流",
+          "高頻交易",
+          "微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.25552",
+      "title": "Field theory and intrinsic metric of the implied volatility surface",
+      "authors": [
+        "Victor Le Coz",
+        "Pavel Ioselevich",
+        "Jean-Philippe Bouchaud"
+      ],
+      "abstract": "The options written on one underlying move together. The structure of these comovements is a rank-four object, the correlation tensor of the implied-volatility surface, with a maturity and a strike on each of its two legs. Factor models reduce it to a few risk factors, and so leave combinations of options that carry no risk. We model instead the daily moves of the surface as a Gaussian field driven by white noise, whose stiffness penalizes its deformations along maturity and along strike. No combination of options is riskless in the model, and the whole tensor follows from a local operator with five parameters: two stiffnesses, a time-distortion scale, a deformation of the strike coordinate and the angle between the maturity and strike axes. The field lives on a grid in maturity and volatility-normalized log-moneyness, its increments are those of the listed contracts, and, unlike a forward curve, whose short end is the spot rate, it carries no boundary condition at the short end. Calibrated on fourteen liquid underlyings over 2012-2026, it reproduces, natural gas aside, the 11,628 distinct pairwise correlations of the 153-node surface with a typical error of 1.3%, close to the sampling noise of the data. The seasonality of the natural gas curve raises its error to 3.6%, and the mean over the fourteen to 1.5%. Without further adjustment, the same five numbers reproduce the three stylized facts of the surface: principal modes resembling those of an elastic membrane, eigenvalues decaying as a power law of their rank, and a curvature of the diagonal ridge that is a power law of maturity and of strike. Natural gas aside, the parameters are stable in time, to 17-25% across three-year windows, and nearly universal: the number of correlation lengths that the surface spans varies across underlyings by a factor of 1.8 along maturity and 1.5 along strike.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.MF"
+      ],
+      "published": "2026-12-15T22:08:04Z",
+      "updated": "2026-12-15T22:08:04Z",
+      "abs_url": "https://arxiv.org/abs/2612.25552",
+      "pdf_url": "https://arxiv.org/pdf/2612.25552v1",
+      "comment": "40 pages, 19 figures, 2 tables",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "factor model",
+        "implied volatility"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用 2012-2026 年真實選擇權資料校準，實證紮實。",
+      "summary": {
+        "title_zh": "隱含波動率曲面的場論與內在度量",
+        "verdict": "以五參數高斯場模型刻劃隱含波動率曲面變動，能以 1.5% 典型誤差精準重現相關性與三大風格化事實。",
+        "problem": "傳統因子模型將隱含波動率曲面的相關張量簡化為少數風險因子，忽略了未被涵蓋的組合風險。同時，現有方法無法完整捕捉曲面在到期日與行使價維度上的連續形變。",
+        "method": "將隱含波動率曲面的日常變動建模為由白雜訊驅動的高斯場，並引入包含五個參數的區域算子來懲罰形變。使用 2012 至 2026 年間 14 種流動性標的的選擇權資料進行實證校準。",
+        "findings": "模型能以 1.5% 的平均典型誤差重現 153 個節點曲面的 11,628 種成對相關性，接近取樣雜訊水準（天然氣因季節性誤差升至 3.6%）。不需額外調整即可自然重現彈性薄膜般的主要是態、特徵值冪次法則衰減，以及對角線脊線曲率等三大風格化事實。",
+        "implication": "此框架免去了傳統因子模型的無風險組合盲點，提供更完整的選擇權曲面相關結構，適用於精細的選擇權投資組合風險管理。前提是需穩定估計五個核心參數。",
+        "caveats": "面對具備強烈季節性特徵的標的（如天然氣）時，模型的擬合誤差會顯著增加。",
+        "practicality": 4,
+        "tags": [
+          "隱含波動率",
+          "隨機場",
+          "選擇權定價",
+          "相關張量",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.25661",
+      "title": "Oligopolistic Kyle Models: Discrete-Time Limits and Continuous-Time Admissibility",
+      "authors": [
+        "Seongjin Kim",
+        "Jin Hyuk Choi",
+        "Byung Hwa Lim"
+      ],
+      "abstract": "We study Kyle-type models with imperfect competition among market makers. In discrete time we prove existence and uniqueness of linear equilibria both when the informed trader observes noise trades and when noise is not observable, and we derive explicit convergence rates as the number of trading periods increases. To resolve the ill-posedness of prices in continuous time, we formulate equilibria in terms of a belief process, obtaining two versions depending on admissibility, namely the finite-variation restriction on the informed trader's strategy class and the unrestricted case with a martingale component. We show that the continuous-time equilibria arise as precise limits of their discrete-time counterparts, thereby giving the finite-variation restriction an informational foundation based on noise observability. Under imperfect competition, temporary price impact and negative autocorrelation arise, and admissibility shifts profits from the informed trader to market makers.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF"
+      ],
+      "published": "2026-12-16T00:09:21Z",
+      "updated": "2026-12-16T00:09:21Z",
+      "abs_url": "https://arxiv.org/abs/2612.25661",
+      "pdf_url": "https://arxiv.org/pdf/2612.25661v1",
+      "comment": "To appear in SIAM Journal on Financial Mathematics",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "market maker",
+        "price impact"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "將被 SIAM Journal on Financial Mathematics 接受，推導嚴謹。",
+      "summary": {
+        "title_zh": "寡佔式 Kyle 模型：離散時間極限與連續時間容許性",
+        "verdict": "探討造市者不完全競爭下的 Kyle 模型，證明離散時間線性均衡的唯一性，並推導其連續時間的極限定理與獲利轉移。",
+        "problem": "造市者之間存在不完全競爭時，如何求解 Kyle 模型中的線性均衡，以及如何解決連續時間下價格設定的不適定性問題？",
+        "method": "建構具備造市者不完全競爭的 Kyle 模型，涵蓋離散時間與連續時間架構，分析知情交易者是否能觀察到雜訊交易的不同情境。",
+        "findings": "論文證明了在雜訊可觀察與不可觀察下離散時間線性均衡的存在性與唯一性，並推導出明確的收斂速率。研究顯示不完全競爭會產生暫時性價格衝擊與負自我相關，且容許性條件會將利潤從知情交易者轉移給造市者。",
+        "implication": "可用於最佳化寡佔市場或流動性不足環境下的訂價與交易執行策略，前提是必須精確估計雜訊交易的可觀察性與價格衝擊。",
+        "caveats": "理論推導未附上實際回測的具體績效數字。",
+        "practicality": 2,
+        "tags": [
+          "市場微結構",
+          "Kyle 模型",
+          "造市",
+          "價格衝擊"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.13606",
+      "title": "CorrFlow: Exact and Permutation-Equivariant Flow Matching on the Correlation Elliptope",
+      "authors": [
+        "Gautier Marti"
+      ],
+      "abstract": "Correlation matrices combine nonlinear positive-definiteness constraints with a simultaneous row-column permutation symmetry. Their generation therefore involves two distinct problems. First, every output must remain on the correlation elliptope, irrespective of how its variables are ordered. Second, the generator must learn the domain-specific distribution occupied by empirical data inside that valid space. Existing financial image generators mix these problems: they learn ordered matrix entries and repair invalid draws afterward. We introduce CorrFlow, which separates them. A generalized Fisher transform maps full-rank correlation matrices bijectively to unconstrained coordinates, guaranteeing valid outputs without projection. A graph flow-matching network learns the empirical distribution in those coordinates and is permutation equivariant: reordering the variables only reorders the output. We compare a conditional CorrGAN reimplementation, image diffusion, and CorrFlow on $80\\times80$ Taiwan equity matrices using five seeds per neural method. CorrFlow produces 100% valid draws without repair and obtains feature sliced-Wasserstein distance $.712\\pm.141$, versus $4.339\\pm.252$ for CorrGAN and $4.610\\pm.191$ for image diffusion after their invalid outputs are projected back to the correlation space. It also improves this distance over historical lookup, while lookup retains higher local coverage. These results support the combined construction under the evaluated training budget; they do not establish superiority over fully tuned image models or isolate the contribution of each component.",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "published": "2026-10-09T13:53:24Z",
+      "updated": "2026-10-09T13:53:24Z",
+      "abs_url": "https://arxiv.org/abs/2610.13606",
+      "pdf_url": "https://arxiv.org/pdf/2610.13606v1",
+      "comment": "Accepted at NeurReps 2026, the NeurIPS workshop on Symmetry and Geometry in Neural Representations. Code: https://github.com/gautiermarti/CorrFlow",
+      "journal_ref": "",
+      "keyword_score": 3,
+      "matched_keywords": [
+        "empirical"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "已被 NeurReps 2026 接受，提出相關矩陣的流匹配生成方法。",
+      "summary": {
+        "title_zh": "CorrFlow：相關性橢圓體上的精確且具排列等變性的流匹配",
+        "verdict": "提出 CorrFlow 生成相關性矩陣，具 100% 有效輸出且無須投影，表現優於傳統影像擴散模型。",
+        "problem": "相關性矩陣同時具備非線性正定限制與行列排列對稱性，現有金融影像生成器常混淆此兩問題並需事後修復。",
+        "method": "利用廣義 Fisher 轉換將相關性矩陣雙射對應至無限制座標，並結合圖流匹配網路學習經驗分佈，使用 80x80 台灣權益證券矩陣進行實證。",
+        "findings": "CorrFlow 產生 100% 有效抽樣且無須修復，特徵 Sliced-Wasserstein 距離為 0.712±0.141，優於 CorrGAN 的 4.339±0.252 與影像擴散模型的 4.610±0.191。",
+        "implication": "可用於生成具備真實相關性結構的資產矩陣，適合需要嚴格半正定矩陣的風險管理與組合最佳化模型。",
+        "caveats": "本研究未建立對完全調校後影像模型的優勢，亦未隔離各組件的實際貢獻。",
+        "practicality": 4,
+        "tags": [
+          "流匹配",
+          "相關性矩陣",
+          "生成模型",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.23378",
+      "title": "Leaky-integrator reconstruction: taming error accumulation in recursive differenced time-series forecasting",
+      "authors": [
+        "Zijiang Yang"
+      ],
+      "abstract": "Recursive differenced forecasting, the standard remedy for non-stationarity, predicts one-step changes and integrates them by cumulative summation. We show that this reconstruction is a discrete integrator with a pole on the unit circle, so the biased increment errors of a learned nonlinear model are summed without bound and the rollout diverges: at 336 steps its normalised MAE reaches 1.6-3.8 for every neural architecture tested, against 0.80 for a stable linear recursion. We then introduce leaky-integrator reconstruction, a training-free fix that moves the pole inside the unit circle with H(z) = 1/(1 - gamma z^-1), gamma < 1, bounding the accumulation of the model's own increment errors. Applied post hoc with a single fixed gamma=0.9 (no retraining, a two-line change to any deployed one-step or foundation-model forecaster), it beats the traditional recursive integrator at every horizon, with the mean gain over seven diverging architectures and twenty datasets growing from ~3% at H=24 to 23% at H=96, 37% at H=192 and 51% at H=336 (43-75% across those architectures; 78% with an oracle pole), bringing all of them to 0.87-0.97. Based on these extensive empirical experiments, adding a leaky integrator thus improves recursive differenced time-series forecasting.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-fin.CP"
+      ],
+      "published": "2026-09-20T05:59:33Z",
+      "updated": "2026-09-23T07:23:53Z",
+      "abs_url": "https://arxiv.org/abs/2609.23378",
+      "pdf_url": "https://arxiv.org/pdf/2609.23378v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 3,
+      "matched_keywords": [
+        "empirical"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出漏水積分器重建以解決遞迴差分時間序列預測誤差累積。",
+      "summary": {
+        "title_zh": "漏積分器重建：抑制遞迴差分時間序列預測中的誤差累積",
+        "verdict": "提出漏積分器重建法，免重新訓練即可解決遞迴差分預測的誤差無限累積問題。",
+        "problem": "非定常時間序列的遞迴差分預測會因單位圓上的極點導致增量誤差無限累積，使長期預測發散。",
+        "method": "使用漏積分器將極點移至單位圓內（gamma < 1），套用於 7 種神經網路架構與 20 個資料集。",
+        "findings": "在 336 步預測時，平均增益隨步數增加，從 H=24 的約 3% 成長至 H=336 的 51%，並將所有測試架構的標準化 MAE 降至 0.87-0.97 之間。",
+        "implication": "只需改動兩行程式碼且不需重新訓練，即可直接套用於現有的單步或基礎模型預測器中。",
+        "caveats": "gamma 值的選擇需要根據實際資料特性進行調整。",
+        "practicality": 5,
+        "tags": [
+          "時間序列預測",
+          "機器學習",
+          "差分方法",
+          "誤差累積"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.25190",
+      "title": "Decoupled Schur Allocation: A Two-Channel Bridge between Risk Parity and Minimum Variance",
+      "authors": [
+        "Petar Knežević",
+        "Petra Posedel Šimović"
+      ],
+      "abstract": "We study a recursive allocation scheme that connects hierarchical risk parity with the unconstrained minimum-variance portfolio. The construction propagates a Schur-complement covariance and a residualized target separately, allowing the deformation of the risk metric and the residualization of the target to be controlled by two parameters. For the specified recursion, we prove exact recovery of both endpoints, spectral bounds at every depth and real-analyticity of the unnormalized allocation. Budget normalization can nevertheless fail at finitely many points on the one-parameter diagonal. We characterize this failure for two assets and show that, when target residualization is switched off, the portfolio is strictly long-only for every value of the metric parameter. Numerical experiments distinguish this normalization mechanism from deterioration in matrix conditioning. In a study of seven empirical universes, the best retrospectively selected diagonal allocation reduces volatility relative to the tree-matched HRP benchmark by 7.4% to 40.0%. An interior parameter improves significantly on minimum variance within one universe, although the finding does not remain significant after correction across universes. Leverage constraints remove much of the improvement in several cases. The results clarify both the mathematical connection between hierarchical and minimum-variance allocation and the conditions under which an intermediate allocation can be useful.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "math.OC",
+        "q-fin.RM"
+      ],
+      "published": "2026-10-14T14:04:11Z",
+      "updated": "2026-10-14T14:04:11Z",
+      "abs_url": "https://arxiv.org/abs/2612.25190",
+      "pdf_url": "https://arxiv.org/pdf/2612.25190v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "risk parity",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究階層式風險平價與最小變異數投組的連接，實證清楚。",
+      "summary": {
+        "title_zh": "解耦舒爾配置：風險平價與最小變異投組間的雙通道橋樑",
+        "verdict": "串接階層式風險平價與最小變異，回測顯示適當配置可有效降低波動度。",
+        "problem": "探討如何建立階層式風險平價與未約束最小變異投組之間的數學橋樑。研究遞迴配置機制中的參數控制與數學性質。",
+        "method": "建構分離 Schur 補償共變異數與殘差化目標的遞迴配置模型，並於七個實證資產宇宙進行數值實驗。",
+        "findings": "最佳回顧性對角配置相較於樹狀對應的階層式風險平價基準，可降低 7.4% 至 40.0% 的波動度。但在多個案例中，槓桿限制會抹去大部分的改善幅度。",
+        "implication": "此方法釐清了不同配置方法間的數學連結，提供中介配置選項，但前提需考量槓桿限制。",
+        "caveats": "預算正規化在單一參數對角線上可能會於有限點失效。",
+        "practicality": 3,
+        "tags": [
+          "資產配置",
+          "風險平價",
+          "最小變異投組",
+          "投資組合最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.01176",
+      "title": "Decision-Induced Ranking Explains Prediction Inflation and Excessive Turnover in SPO-Based Portfolio Optimization",
+      "authors": [
+        "Yi Wang",
+        "Takashi Hasuike"
+      ],
+      "abstract": "Decision-focused learning (DFL) is attractive for portfolio optimization because it trains predictors according to downstream decision quality rather than prediction accuracy alone. However, SPO(Smart, Predict then Optimize surrogate)-based DFL may produce inflated return signals and unstable portfolio reallocations. This study provides a KKT-based interpretation showing that portfolio decisions can be viewed as ranking over risk- and transaction-cost-adjusted marginal scores. Empirically, we examine prediction inflation and excessive turnover in SPO-trained portfolios, and evaluate clipping, min-max rescaling, and partial portfolio adjustment as practical stabilization mechanisms. The results suggest that realistic output constraints and portfolio-level turnover control improve the implementability of SPO-based portfolio strategies.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.CP"
+      ],
+      "published": "2026-05-02T00:48:16Z",
+      "updated": "2026-07-13T10:36:25Z",
+      "abs_url": "https://arxiv.org/abs/2605.01176",
+      "pdf_url": "https://arxiv.org/pdf/2605.01176v4",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討決策導向學習的預測膨脹與過度周轉，提供具體穩定機制。",
+      "summary": {
+        "title_zh": "決策引發的排序解釋了基於 SPO 的投資組合最佳化中的預測膨脹與過度周轉",
+        "verdict": "SPO 導向的決策焦點學習容易導致預測訊號膨脹與投資組合過度周轉，透過實務穩定機制可改善可落實性。",
+        "problem": "基於 SPO 的決策焦點學習在投資組合最佳化中，常伴隨報酬預測訊號膨脹以及不穩定的投資組合頻繁調整。",
+        "method": "採用基於 KKT 條件的解釋方法分析邊際分數排序，並在實證中檢驗 SPO 訓練的投資組合之預測膨脹與周轉率，同時評估截斷、極大極小縮放與部分投資組合調整等穩定機制。",
+        "findings": "研究指出 SPO 訓練的投資組合會出現預測膨脹與過度周轉現象，透過實務上的輸出限制與投資組合層級的周轉控制，可有效改善策略的可落實性，但論文未報告具體績效數字。",
+        "implication": "在實務上套用 SPO 進行最佳化時，必須搭配輸出限制與周轉率控制，否則容易因過度調整而侵蝕交易成效。",
+        "caveats": "論文主要聚焦於理論解釋與穩定機制的定性評估，未提供詳細的扣除交易成本後具體報酬改善數字。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "機器學習",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
