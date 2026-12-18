@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:23:16+08:00",
+  "scanned": 2618,
+  "eligible": 2039,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2607.28577",
+      "title": "Train Often, Deploy Selectively: Forward-Gated Model Replacement in Crypto Markets",
+      "authors": [
+        "Aditya Dutta"
+      ],
+      "abstract": "Production forecasting systems retrain models regularly, but a retrained candidate does not necessarily outperform a continuously maintained incumbent that has continued to learn. We introduce Shadow Before Swap (SBS), a deployment policy that warm-refits a challenger off the serving path, evaluates it against the maintained incumbent on the same next week of delayed labels, and promotes it only after a fixed paired negative-log-likelihood (NLL) advantage. In historical replay over two nonoverlapping Binance episodes spanning 48 UTC weeks, three seeds, eight underlyings, and two perpetual-futures contract types, SBS reduces NLL by 0.1472% relative to calendar replacement, 0.0755% relative to schedule-matched automatic promotion, and 0.0428% relative to continuous maintenance. The corresponding episode-stratified four-week block intervals are 0.1139%-0.1754%, 0.0521%-0.0980%, and 0.0301%-0.0554%, respectively. SBS promotes 114 of 528 challengers, reducing deployed model changes by 78.4% while improving the serving trajectory. The effect remains directionally consistent across seeds, trial budgets, promotion margins, an earlier 20-asset panel, and a topology-matched supervised objective. SBS thus provides a practical deployment policy that improves probabilistic forecasts while limiting consequential model-state transitions.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "q-fin.TR"
+      ],
+      "published": "2026-07-30T17:38:45Z",
+      "updated": "2026-07-30T17:38:45Z",
+      "abs_url": "https://arxiv.org/abs/2607.28577",
+      "pdf_url": "https://arxiv.org/pdf/2607.28577v1",
+      "comment": "",
+      "journal_ref": "Proceedings of the 7th ACM International Conference on AI in Finance (ICAIF '26), 2026",
+      "keyword_score": 3,
+      "matched_keywords": [
+        "futures"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出前向閘控模型替換策略，歷史回測完整且已獲 ICAIF 接受。",
+      "summary": {
+        "title_zh": "經常訓練、選擇性部署：加密貨幣市場中的前向閘門模型置換",
+        "verdict": "提出 SBS 部署策略，透過離線評估與條件晉升降低模型變動並提升預測表現。",
+        "problem": "生產環境中的預測系統經常重新訓練模型，但新訓練的候選模型不見得能勝過持續學習的現有模型，盲目替換會導致不必要的模型狀態波動。",
+        "method": "提出 Shadow Before Swap (SBS) 部署政策，在線上路徑外進行候選模型熱微調，並利用延遲標籤的負對數概似值優勢決定是否晉升。回測涵蓋 Binance 的 48 個 UTC 週、8 種標的及 2 種永續合約。",
+        "findings": "SBS 相較於行事曆替換、自動晉升與持續維護，分別降低負對數概似值 0.1472%、0.0755% 與 0.0428%。同時減少了 78.4% 的部署模型變動次數，效果在不同隨機種子與資產面板間保持穩健。",
+        "implication": "此策略能有效減少量化交易系統中因頻繁換模帶來的工程風險與效能衰退，可直接應用於生產環境的預測模型管理。",
+        "caveats": "其表現高度依賴延遲標籤與固定的晉升門檻，在劇烈變動的市場體制下可能需要動態調整超參數。",
+        "practicality": 5,
+        "tags": [
+          "模型部署",
+          "加密貨幣",
+          "機器學習",
+          "預測模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.17914",
+      "title": "Writing Rules and Returns-Only Inputs for Better Evaluation of LLM Trading Agents in Financial Backtests across Three Markets",
+      "authors": [
+        "Hanyue Shen",
+        "Tianze Guan",
+        "Youya Wang",
+        "William Eiers"
+      ],
+      "abstract": "Large language model (LLM) trading agents are judged by financial backtests, but the model may remember the test period, so a backtest can reward memory instead of skill. We propose a rule-writing workflow, in which the LLM writes fixed rules once and a program runs them every test day, and a testing environment whose returns-only inputs hide the asset's name, dates and price level. We test DeepSeek V4 Pro on cryptocurrency, Chinese and Indian stocks in a historical and a recent window. We find that (1) returns-only inputs hide the asset (Bitcoin aside) and keep the ranking of seven methods (Spearman correlation 0.95); (2) telling LLMs to output fixed written rules outperforms daily decisions in 27 of 36 recent asset-framing pairs, with lower turnover and drawdown and 15 times fewer tokens, halves the loss when recent prices fall and beats a regression baseline; and (3) rules suppress the gain from recognising the asset: the historical named-input advantage on stocks falls from +3.9 to +0.8 percentage points. Hence, we show that requiring LLMs to form rules improves trading over daily decisions at a fraction of the token cost, while returns-only inputs preserve the integrity of the evaluation.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE"
+      ],
+      "published": "2026-12-11T03:16:19Z",
+      "updated": "2026-12-11T03:16:19Z",
+      "abs_url": "https://arxiv.org/abs/2612.17914",
+      "pdf_url": "https://arxiv.org/pdf/2612.17914v1",
+      "comment": "13 pages, 7 figures, 3 tables",
+      "journal_ref": "",
+      "keyword_score": 43,
+      "matched_keywords": [
+        "backtest",
+        "llm",
+        "large language model",
+        "drawdown",
+        "cryptocurrency",
+        "bitcoin"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討LLM交易代理的規則寫作與報酬純輸入評估，方法實用且考量資料洩漏。",
+      "summary": {
+        "title_zh": "透過撰寫規則與純報酬輸入來改善金融回測中LLM交易代理的評估：涵蓋三個市場",
+        "verdict": "利用規則撰寫與純報酬輸入，可防堵回測記憶作弊並提升LLM交易表現。",
+        "problem": "LLM交易代理在回測中常因記住測試期間而獲得超額表現，獎勵的是記憶力而非真實能力。此外，資產名稱與價格水準的暴露也會扭曲評估結果。",
+        "method": "提出規則撰寫工作流程（由LLM撰寫一次固定規則並交由程式執行）與純報酬輸入測試環境（隱藏資產名稱、日期與價格）。使用 DeepSeek V4 Pro 對加密貨幣、中國與印度股票進行歷史及近期視窗的實證。",
+        "findings": "純報酬輸入可成功隱藏資產身分並維持七種方法的排名（Spearman相關係數 0.95）。在36組近期資產情境中，固定規則有27組優於每日決策，週轉率與回檔降低且Token消耗減少15倍，並將歷史具名輸入的優勢從+3.9降至+0.8個百分點。",
+        "implication": "實務上可採用純報酬輸入與規則導向架構來評估LLM代理，既能大幅降低Token成本，又能避免模型靠背誦歷史資料通過回測。",
+        "caveats": "實證結果高度依賴特定LLM的效能與所選定的歷史市場資料。",
+        "practicality": 4,
+        "tags": [
+          "大語言模型",
+          "量化回測",
+          "交易代理",
+          "過度擬合"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.17389",
+      "title": "Evaluation Choices Account for the Reported Edge of an LLM Trading Pipeline",
+      "authors": [
+        "Minhan Cho",
+        "Jiwoong Kim",
+        "Bongho Tae",
+        "Gwanghyeon Kim"
+      ],
+      "abstract": "Language-model trading pipelines report information coefficients and Sharpe ratios that rest on three rarely varied evaluation choices: the label the signal is scored against, the protocol that aggregates the scores, and the universe of stocks they are computed over. We reimplement Trading-R1 on US large-capitalisation stocks over 2015-2026 and vary one choice at a time while holding the predictor fixed, measuring each on the rule-based signals we can re-score. The smoothed label accounts for +0.202 points of the momentum baseline's information coefficient, a paired 95% interval of [+0.165, +0.238] on identical rows. What remains has a pooled interval of [-0.007, +0.134], wide enough to contain all but two of the nine re-scored arms, a ladder running from a one-feature linear model to a distilled reasoning model. A point-in-time cross-section costs 0.99 of Sharpe ratio, and 0.66 in the sub-period where 97.8% of index members have price data, so the effect is not an artifact of missing names. Under all three corrections and an execution treatment that respects when each earnings announcement became public, no signal we can re-score is significant two-sided; the strongest, post-earnings drift, reaches a one-sided bootstrap p of 0.029. An unmodified distribution-free exposure controller on the same return streams is indifferent to every correction, but is not established to beat volatility targeting: the archetype-weighted pin-error difference is [-5.1%, +10.0%], and at matched exposure its drawdown advantage sits at the 0.9th percentile of its own resampling distribution. Its adaptive threshold is nonetheless necessary, at [-79.0%, -37.7%]. A momentum feature carries about eleven times more information about the dispersion of returns than about their direction, each against its own permutation null, which is why the two layers behave so differently.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.CE",
+        "cs.LG"
+      ],
+      "published": "2026-09-15T14:36:26Z",
+      "updated": "2026-09-15T14:36:26Z",
+      "abs_url": "https://arxiv.org/abs/2612.17389",
+      "pdf_url": "https://arxiv.org/pdf/2612.17389v1",
+      "comment": "31 pages, 10 tables, and 4 figures",
+      "journal_ref": "",
+      "keyword_score": 36,
+      "matched_keywords": [
+        "sharpe ratio",
+        "momentum",
+        "llm",
+        "drawdown",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "重新審視LLM交易管道的評估選擇，指出標籤與點對點截面的重大影響。",
+      "summary": {
+        "title_zh": "評估選擇解釋了大型語言模型交易管線所報告的超額報酬優勢",
+        "verdict": "調整標籤、聚合協議與股票池後，LLM 交易管線的邊際優勢大幅消失，雙尾檢定皆不再顯著。",
+        "problem": "大型語言模型交易管線報告的資訊係數與夏普值，往往依賴於鮮少變動的三項評估選擇：標籤、分數聚合協議與股票池。",
+        "method": "在 2015 至 2026 年美國大型股資料集上重新實作 Trading-R1，固定預測器並每次變動一項評估選擇，評估規則式訊號。",
+        "findings": "平滑標籤為動能基線貢獻了 +0.202 點的資訊係數（95% 信賴區間為 [+0.165, +0.238]）。在套用三項修正與考慮財報發布時間的執行處理後，沒有任何可重新評估的訊號達到雙尾顯著；最強的財報後漂移訊號單尾 bootstrap p 值達到 0.029。",
+        "implication": "回測結果對評估選擇極為敏感，實務上在建構交易管線時，不能忽略標籤定義與股票池切片對績效的膨脹效果。",
+        "caveats": "研究所檢視的訊號與模型表現受限於特定重新評估的架構。",
+        "practicality": 3,
+        "tags": [
+          "大型語言模型",
+          "量化交易",
+          "回測評估",
+          "資訊係數"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.39911",
+      "title": "Portfolio Optimisation with Causal Networks",
+      "authors": [
+        "Joshua Muthu"
+      ],
+      "abstract": "Hierarchical portfolio allocators typically take the return correlation matrix as their input, but correlation carries no notion of direction or causality. Causal discovery algorithms supply this as a directed acyclic graph (DAG), which can be decomposed into a skeleton (which assets are linked) and edge orientations (which assets affect which). This paper asks whether replacing the correlation matrix in hierarchical allocation with a causal graph improves performance, and how much of any improvement comes from the skeleton rather than the orientations. I feed an identical DAG to two classes of allocators: one that uses only the graph's skeleton, and a new family that also uses its edge orientations. Comparing them with each other and with standard Hierarchical Risk Parity (HRP) decomposes the effect of the graph into its two components. I estimate this decomposition on a 99-asset subset of the S&P 500 over 2007-2024, with four estimation windows from 9 months to 2 years, using DYNOTEARS and VARLiNGAM for causal discovery. Replacing the correlation matrix with a causal DAG does not improve the Sharpe ratio. Standard HRP outperforms every graph-fed hierarchical allocator at the two shorter windows, while at the two longer windows, that is not the case (though the performance difference is slight). The skeleton lowers performance at every window and the edge orientations offset part or all of this, so the total effect is indistinguishable from zero. The orientations' contribution comes from the DAG's removal of the common market factor: a de-factored covariance built without any graph reproduces it. No Sharpe-ratio comparison is statistically significant after correcting for the search over allocators. A test on mean returns rejects only because of a single allocator, which earns higher returns by taking more risk.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.LG",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "published": "2026-11-29T17:34:25Z",
+      "updated": "2026-12-12T18:56:32Z",
+      "abs_url": "https://arxiv.org/abs/2611.39911",
+      "pdf_url": "https://arxiv.org/pdf/2611.39911v2",
+      "comment": "41 pages, 5 figures, 13 tables. Code: https://github.com/j-muthu/portfolio-optimisation-causal-networks",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "sharpe ratio",
+        "risk parity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "嚴謹檢驗因果圖取代相關矩陣的效果，結果中立且實證完整。",
+      "summary": {
+        "title_zh": "使用因果網路進行投資組合最佳化",
+        "verdict": "以因果有向無環圖取代相關性矩陣進行階層式資產配置，並未顯著改善 Sharpe ratio。",
+        "problem": "傳統階層式資產配置採用相關性矩陣作為輸入，但相關性缺乏方向性與因果關係，本論文探討改用因果圖能否提升績效。",
+        "method": "使用 S&P 500 的 99 檔資產資料，時間涵蓋 2007 至 2024 年，採用 DYNOTEARS 與 VARLiNGAM 演算法進行因果發現，並測試四種 9 個月到 2 年不等的估計窗口。",
+        "findings": "取代相關性矩陣並未改善 Sharpe ratio。骨架結構降低了各窗口的績效，而邊的方向性則抵消了部分或全部的負面影響，整體效果與零無異，且在校正搜尋偏差後均無統計顯著性。",
+        "implication": "實證顯示傳統的 Hierarchical Risk Parity 表現甚至更好或相當，若要使用因果圖需審慎評估其邊方向性帶來的補償效果是否值得。",
+        "caveats": "所有 Sharpe ratio 的比較在校正多重測試後皆不具統計顯著性。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "因果發現",
+          "資產配置",
+          "Sharpe ratio"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.00998",
+      "title": "Portfolio Choice under General Utility with Transaction Costs and Search Frictions",
+      "authors": [
+        "Tae Ung Gang",
+        "Donghan Kim"
+      ],
+      "abstract": "We study finite-horizon portfolio optimization with proportional transaction costs and trading opportunities arriving at the jump times of a Cox process. Borrowing and short-selling are prohibited, while utility functions need not be concave, increasing, or differentiable. The admissible class includes differentiable utilities with asymptotic elasticity greater than or equal to one. The associated Hamilton--Jacobi--Bellman equation is semi-linear and nonlocal, with control entering only through a zeroth-order term. We show that the normalized equation admits a unique bounded solution that is continuous in all state variables and classical in time and log-price. The proof combines a contraction argument with interior Schauder estimates, and verification identifies the value function and yields an optimal Markovian feedback strategy. Numerical examples with non-concave utilities exhibit, at fixed time and pre-trade wealth, multiple intervals associated with the same trading action, departures from the usual buy--no-trade--sell ordering, and abrupt switches in the optimal post-trade risky weight.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-10-01T03:37:15Z",
+      "updated": "2026-10-01T03:37:15Z",
+      "abs_url": "https://arxiv.org/abs/2610.00998",
+      "pdf_url": "https://arxiv.org/pdf/2610.00998v1",
+      "comment": "39 pages",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "portfolio optimization",
+        "transaction cost"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance_reason": "探討具交易成本與搜尋摩擦的有限期投資組合，理論嚴謹。",
+      "summary": {
+        "title_zh": "考慮交易成本與搜尋摩擦下具一般效用函數的投資組合選擇",
+        "verdict": "探討具備交易成本與非同步交易機會的有限期投資組合最佳化，證明了 HJB 方程式解的存在唯一性。",
+        "problem": "在存在比例交易成本、不連續交易機會以及非凹、非單調或不可微等一般效用函數的情況下，如何求解有限期投資組合最佳化問題。",
+        "method": "使用半線性且非局部的 Hamilton--Jacobi--Bellman 方程式，結合壓縮映射與內部 Schauder 估計進行數學證明，並透過數值範例展示非凹效用下的策略。",
+        "findings": "研究證明正規化方程式存在唯一的有界解，在所有狀態變數下連續且在時間與對數價格上為傳統解。數值範例顯示非凹效用下會出現多個對應相同交易動作的區間、偏離常見的買進-不交易-賣出順序，以及最佳風險權重的水準劇烈切換，論文未報告具體績效數字。",
+        "implication": "為處理非典型效用函數與摩擦的投資組合問題提供了嚴謹的數學解法與 Markov 式回饋策略。實際應用時需要實作對應的數值求解演算法。",
+        "caveats": "論文主要為理論與數學性質的推導，數值範例未提供真實市場資料的績效回測。",
+        "practicality": 2,
+        "tags": [
+          "投資組合最佳化",
+          "交易成本",
+          "Hamilton-Jacobi-Bellman方程式",
+          "效用函數"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.17628",
+      "title": "A Penalty-Free Pipeline for Direct Quantum-Annealer Portfolio Optimization",
+      "authors": [
+        "Luis Lozano"
+      ],
+      "abstract": "Cardinality-constrained portfolio selection is routinely cast as a quadratic unconstrained binary optimization (QUBO) and submitted to a quantum processing unit (QPU) for direct annealing. We show that this standard penalty encoding is the binding constraint for direct-QPU execution on current D-Wave Pegasus and Zephyr hardware. Expanding the exact cardinality penalty contributes a dense rank-one term that makes the logical interaction graph complete regardless of the covariance, producing chain-break fractions from 83% at small universes up to 92% at the full forty-nine-industry Fama--French universe, and zero feasible raw samples at every tested scale. Topology-aware sparsification reduces chain breaks to near zero, but any sparsifier that removes off-diagonal entries also dilutes the cardinality constraint; an ablation reveals that this sparsify-and-project pipeline is dominated by the classical projector, not the QPU. We propose removing the penalty entirely: sample an objective-only QUBO built from expected returns and the risk-scaled covariance on hardware, and enforce cardinality classically through a deterministic feasibility projector. Across 4,468 saved embedding records on live Pegasus and Zephyr hardware, spanning equities up to forty-nine assets and football-betting instances up to forty-eight, this penalty-free pipeline reduces mean chain-break fractions from 71%--92% down to at most 0.04%, and post-processed regret is at most 0.03% relative to greedy classical references at every tested scale. We do not claim quantum advantage; the penalty encoding, not the sparse hardware topology, is the limiting factor for direct-QPU portfolio optimization at currently accessible scales.",
+      "primary_category": "quant-ph",
+      "categories": [
+        "quant-ph",
+        "math.OC",
+        "q-fin.PM"
+      ],
+      "published": "2026-05-17T19:50:04Z",
+      "updated": "2026-05-31T08:51:45Z",
+      "abs_url": "https://arxiv.org/abs/2605.17628",
+      "pdf_url": "https://arxiv.org/pdf/2605.17628v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "portfolio optimization",
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用真實 D-Wave 量子硬體測試無懲罰項投組最佳化，實證扎實。",
+      "summary": {
+        "title_zh": "無懲罰項的直接量子退火投組最佳化管道",
+        "verdict": "提出移除 QUBO 懲罰項的直接量子退火投組最佳化管道，透過傳統投影器強制達成基數限制，將斷鏈率降至 0.04% 以下。",
+        "problem": "標準的基數限制投組選擇會產生稠密的秩一項，導致邏輯互動圖完全連接，在現有量子處理器硬體上產生高達 83% 至 92% 的斷鏈率且無法產生可行樣本。",
+        "method": "使用 D-Wave Pegasus 與 Zephyr 硬體，針對最高 49 檔股票與 48 場足球投注實例進行 4,468 筆即時硬體嵌入紀錄測試，比較有懲罰項與無懲罰項的管道。",
+        "findings": "無懲罰項管道將平均斷鏈率從 71%--92% 大幅降低至最高 0.04%，且在所有測試規模下，後處理的後悔值（regret）相較於貪婪傳統參考基準最高僅 0.03%。",
+        "implication": "實務上可捨棄傳統的懲罰項編碼，改用硬體採樣目標函數、古典決定性投影器處理限制，藉此繞過現行量子硬體的拓撲限制。",
+        "caveats": "本研究並未聲稱取得量子優勢，且限制條件的滿足最終仍高度依賴古典投影器而非 QPU 本身。",
+        "practicality": 3,
+        "tags": [
+          "量子退火",
+          "投組最佳化",
+          "QUBO",
+          "硬體限制"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.23034",
+      "title": "Completed Price Tapes Reduce Decision Complexity in AMM Execution",
+      "authors": [
+        "Jinrui Yang"
+      ],
+      "abstract": "Execution through an automated market maker displaces the pool price, and its recovery affects the cost of later trades. We study how a completed price tape reduces the calibration required to choose an accurate bounded rate execution schedule. The recovery law belongs to a known one parameter family of positive exponential mixtures. Each calibration episode produces a price tape covering execution and recovery, together with its realized cost, under the same integrated Gaussian price noise. The price contribution to realized cost is a weighted summary of the trajectory. The recovery response carries additional information for every admissible calibration schedule, so the tape retains a strict Fisher information advantage after each observation model chooses its own optimal calibration schedule. This comparison holds even when realized cost has no additional independent disturbance. For regular recovery models, we connect optimized information to execution regret through the local variation of the optimal schedule. We derive matching minimax constants for the number of episodes budgeted in advance and obtain the same constants for the worst case expected count under adaptive stopping. The ratio of tape to cost episode counts converges to the optimized cost to tape information ratio, strictly below one. Longer recovery windows increase tape information, while sufficiently fine sampling and small known covariance perturbations preserve the advantage. Completed price tapes thereby reduce the calibration needed for accurate execution decisions.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.GT",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "published": "2026-10-09T08:09:02Z",
+      "updated": "2026-10-09T08:09:02Z",
+      "abs_url": "https://arxiv.org/abs/2612.23034",
+      "pdf_url": "https://arxiv.org/pdf/2612.23034v1",
+      "comment": "34 pages, 1 figure",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "market maker"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance_reason": "分析 AMM 執行中的價格磁帶資訊，偏理論推導。",
+      "summary": {
+        "title_zh": "完整價格軌跡降低自動造市商執行的決策複雜度",
+        "verdict": "研究顯示完整的價格軌跡能降低自動造市商執行排程的校準需求，並透過費雪資訊優勢減少執行遺憾。",
+        "problem": "自動造市商交易會推移池價格，其恢復過程會影響後續交易成本，而如何選擇準確的有界速率執行排程需要繁複的校準。",
+        "method": "建構包含執行與恢復的價格軌跡模型，在已知單參數正指數混合族與整合 Gaussian 價格噪音下進行理論分析，探討自動造市商執行的最佳化排程。",
+        "findings": "論文未報告具體績效數字。主要發現價格恢復反應攜帶額外資訊，使價格軌跡在每次觀察模型選擇最佳校準排程後，仍保持嚴格的 Fisher 資訊優勢，且其資訊比率嚴格小於一。",
+        "implication": "交易員在設計自動造市商執行演算法時，應納入完整的價格恢復軌跡以降低校準成本。延長恢復窗口與精細採樣有助於保留此資訊優勢。",
+        "caveats": "本研究為理論推導與數學建模，缺乏真實市場資料的實證檢驗。",
+        "practicality": 2,
+        "tags": [
+          "自動造市商",
+          "訂單執行",
+          "市場微結構",
+          "最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.10812",
+      "title": "Optimal Liquidation of Perpetual Contracts",
+      "authors": [
+        "Ryan Donnelly",
+        "Junhan Lin",
+        "Matthew Lorig"
+      ],
+      "abstract": "An agent holds a position in a perpetual contract with payoff function $ψ$ and attempts to liquidate the position while managing transaction costs, inventory risk, and funding rate payments. By solving the agent's stochastic control problem we obtain a closed-form expression for the optimal trading strategy when the payoff function is given by $ψ(s) = s$. When the payoff function is non-linear we provide approximations to the optimal strategy which apply when the funding rate parameter is small or when the length of the trading interval is small. We further prove that when $ψ$ is non-linear, the short time approximation can be written in terms of the closed-form trading strategy corresponding to the case of the identity payoff function.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-01-15T19:24:16Z",
+      "updated": "2026-01-15T19:24:16Z",
+      "abs_url": "https://arxiv.org/abs/2601.10812",
+      "pdf_url": "https://arxiv.org/pdf/2601.10812v1",
+      "comment": "36 pages, 5 figures",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "trading strategy",
+        "transaction cost"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance_reason": "推導永續合約的最佳清算策略與封閉解，數學推導扎實但缺乏實證回測。",
+      "summary": {
+        "title_zh": "永續合約的最佳清算",
+        "verdict": "推導出永續合約在線性與非線性報酬函數下的最佳清算策略與近似解。",
+        "problem": "投資人持有永續合約部位，需要在管理交易成本、庫存風險與資金費率的同時，找出最佳的清算路徑。",
+        "method": "透過求解隨機控制問題，針對線性報酬函數推導出封閉形式的最佳交易策略；當報酬函數為非線性時，則提供基於小資金費率或短交易區間的近似解。",
+        "findings": "未報告具體績效數字。理論上證明了非線性報酬函數的短期近似解，可以透過線性報酬函數的封閉形式策略來表達。",
+        "implication": "可為永續合約市場的大部位出場提供理論依據，實際應用時需考量市場衝擊與動態資金費率。",
+        "caveats": "本研究為純理論推導與數學證明，缺乏真實市場資料的實證檢驗。",
+        "practicality": 2,
+        "tags": [
+          "永續合約",
+          "最佳清算",
+          "隨機控制",
+          "演算法交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.01659",
+      "title": "Exact finite superhedging on conditional return supports under trading constraints",
+      "authors": [
+        "Wenqing Zhang"
+      ],
+      "abstract": "We study robust superhedging of physically settled puts in a discrete-time market with proportional transaction costs and bounded stock positions. Successive gross returns take values in a finite union of closed boxes. We prove an exact finite endpoint representation: at each observed history, one common position must cover every box still compatible with that history, and a finite-tree hedge extends to intermediate prices by interpolating the monetary value of the stock position. We also derive a finite-horizon recursion, a dual formula for bounded positions, and a bound on shortfall after a conditional-range exit. We apply the method to 361 near-at-the-money SPY, QQQ and IWM put observations and to separate historical ETF-path exercises. In the option sample, replacing paired marginal ranges by ranges conditional on the sign of the first return reduces mean superhedging capital by 24.83 basis points with bounded short positions and 58.33 basis points without short sales. The path exercises show that lower capital need not mean lower losses after a support exit. The empirical comparisons are retrospective and conditional on the stated trading rules; they do not identify market prices or provide statistical coverage guarantees.",
+      "primary_category": "q-fin.PR",
+      "categories": [
+        "q-fin.PR",
+        "q-fin.MF"
+      ],
+      "published": "2026-12-01T12:12:23Z",
+      "updated": "2026-12-01T12:12:23Z",
+      "abs_url": "https://arxiv.org/abs/2612.01659",
+      "pdf_url": "https://arxiv.org/pdf/2612.01659v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "transaction cost",
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究條件報酬支撐下的穩健超額避險，結合歷史選擇權資料實證",
+      "summary": {
+        "title_zh": "交易限制下條件報酬支援的精確有限超避險",
+        "verdict": "透過條件報酬支援進行賣權強健超避險，能有效減少所需資本但伴隨尾部風險。",
+        "problem": "在存在比例交易成本與部位限制的離散時間市場中，如何對實體交割賣權進行強健超避險並給出精確的有限端點表示。",
+        "method": "建構有限樹狀避險插值與有限地平線遞迴模型，應用於 361 筆近平價 SPY、QQQ 與 IWM 賣權觀察值以及歷史 ETF 路徑回測。",
+        "findings": "將範圍改為基於第一筆報酬正負號的條件報酬支援後，無放空時平均超避險資本減少 58.33 個基點，限制短倉時則減少 24.83 個基點。歷史路徑顯示資本需求降低不代表支援範圍退出後的損失較小。",
+        "implication": "可用於實際選擇權避險資本的最佳化計算，但實務操作時必須防範超出支援範圍的潛在損失。",
+        "caveats": "經驗比較屬於回顧性質且依賴特定交易規則，不具備統計覆蓋保證。",
+        "practicality": 4,
+        "tags": [
+          "強健超避險",
+          "選擇權定價",
+          "交易成本",
+          "交易限制"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.13616",
+      "title": "Optimal Trading Speed on Blockchain",
+      "authors": [
+        "Ruizhe Jia",
+        "Shihao Yu"
+      ],
+      "abstract": "On blockchain-based exchanges, faster blocks weaken the priority-fee competition among arbitrageurs and shift rents from the block producer to them. Equilibrium liquidity peaks at an interior block speed; beyond a threshold, an active liquidity provider cream-skims and passive capital shrinks. Evidence from the Base Flashblocks upgrade, a tenfold block-speed increase, confirms the predictions. Priority-fee bids decrease sharply and arbitrageurs' net profit rises. The active liquidity provider rebalances faster, avoids toxic flow, and earns a higher profit. Pool depth falls and effective spreads widen despite closer tracking of external prices.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "econ.GN"
+      ],
+      "published": "2026-11-10T05:52:22Z",
+      "updated": "2026-11-12T03:52:01Z",
+      "abs_url": "https://arxiv.org/abs/2611.13616",
+      "pdf_url": "https://arxiv.org/pdf/2611.13616v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "分析區塊鏈升級前後的流動性與費率，實證扎實。",
+      "summary": {
+        "title_zh": "區塊鏈上的最佳交易速度",
+        "verdict": "分析區塊鏈出塊速度對套利與流動性的影響，證實過快出塊會使流動性池變淺、有效價差擴大。",
+        "problem": "區塊鏈交易所的出塊速度如何影響套利者間的優先費競爭及整體市場的均衡流動性？過快的出塊速度對造市商與被動資本會造成什麼衝擊？",
+        "method": "透過理論模型推導，並結合 Base 網路進行 Flashblocks 升級（出塊速度提升十倍）的實際資料進行實證檢驗。",
+        "findings": "實證顯示出塊速度提升十倍後，優先費競標大幅下降且套利者淨利上升，主動造市商利潤增加。然而，流動性池深度下降，且有效價差擴大，論文未報告具體績效數字。",
+        "implication": "高頻區塊鏈設計會深刻改變鏈上流動性結構與套利空間，造市商在制定自動造市策略時必須將出塊速度納入評估。",
+        "caveats": "研究結論高度依賴 Base 網路升級的特定情境，其推論未必能完全類推至其他區塊鏈架構。",
+        "practicality": 3,
+        "tags": [
+          "區塊鏈",
+          "造市",
+          "套利",
+          "流動性",
+          "高頻交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}

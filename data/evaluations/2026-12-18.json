@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-18",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.26674",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "從幾何角度統一多種訊號驅動的投資組合配置，推導嚴謹但無實證。"
+    },
+    {
+      "arxiv_id": "2612.26659",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "探討變異數索賠的強健避險，數學推導完整但未見真實市場回測。"
+    },
+    {
+      "arxiv_id": "2612.26498",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "推導百慕達賣權的尖銳上限，具理論價值但缺乏實證檢驗。"
+    },
+    {
+      "arxiv_id": "2612.27535",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "解決逆向投資問題的數學可解性與正規化，推導嚴謹。"
+    },
+    {
+      "arxiv_id": "2609.06214",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出傅立葉餘弦張量鐵路法以解決維數詛咒，數值實驗僅為示意。"
+    },
+    {
+      "arxiv_id": "2609.05883",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "發展時間序列量化迴歸的固定平滑推斷，並以股票報酬預測作實證。"
+    },
+    {
+      "arxiv_id": "2609.02797",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "評估大型語言模型在股票報酬資料上的機率預測一致性，角度新穎。"
+    },
+    {
+      "arxiv_id": "2608.23761",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "探討權益報酬預測中的良性過擬合現象，實證發現模型無法打敗歷史均值。"
+    },
+    {
+      "arxiv_id": "2608.11544",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "運用 CVaR 懲罰的 Wasserstein 梯度流微調生成模型以捕捉極端事件。"
+    },
+    {
+      "arxiv_id": "2608.02651",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討補貼信貸計畫的機制設計模型，偏總經與信用政策。"
+    },
+    {
+      "arxiv_id": "2607.28577",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "提出前向閘控模型替換策略，歷史回測完整且已獲 ICAIF 接受。"
+    },
+    {
+      "arxiv_id": "2607.24114",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "研究帶有期望約束的最佳控制問題，數值範例僅為玩具範例。"
+    },
+    {
+      "arxiv_id": "2607.13112",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出錨定測地線分析法處理多變量極值與組合尾部風險，實證扎實。"
+    },
+    {
+      "arxiv_id": "2606.23631",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 0,
+      "value": 5,
+      "reason": "應用於遠端病人監測的問卷最佳化，與交易無關。"
+    },
+    {
+      "arxiv_id": "2606.23337",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "分析以太坊升級對質押獎勵與複利之影響，屬加密貨幣協議研究。"
+    },
+    {
+      "arxiv_id": "2606.22615",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出具備厚尾特徵的隨機波動率均值模型之快速近似貝氏推斷。"
+    },
+    {
+      "arxiv_id": "2606.18545",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "探討累計準確度曲線與貝氏定理的連結，具備理論貢獻與程式碼開源。"
+    },
+    {
+      "arxiv_id": "2606.16326",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "針對自主 AI 代理設計防作弊保險合約，非直接交易策略。"
+    },
+    {
+      "arxiv_id": "2606.14050",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "建立電力市場中電池競標的資產級模型，解釋定價行為與風險管理。"
+    },
+    {
+      "arxiv_id": "2609.10544",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "回顧英格蘭銀行 1870-1913 年利率決策的規則與裁量權之辯。"
+    },
+    {
+      "arxiv_id": "2606.11962",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "使用複合概似然推斷分數高斯過程，並應用於波動度資料。"
+    },
+    {
+      "arxiv_id": "2606.09820",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "將函數輸入神經網路的通用近似定理推廣至可微映射與路徑簽名。"
+    },
+    {
+      "arxiv_id": "2605.29541",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "研究威布爾時間序列的變點估計，並以 VIX 指數進行實證檢驗。"
+    },
+    {
+      "arxiv_id": "2605.28327",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "透過離政策評估研究保險定價最佳化，僅在模擬環境中驗證。"
+    },
+    {
+      "arxiv_id": "2605.27113",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "結合 GAN 與擴散模型生成高品質金融時間序列與相關結構。"
+    },
+    {
+      "arxiv_id": "2605.25632",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "提出自主 AI 代理的執行期精算控制框架，偏系統架構而非交易。"
+    },
+    {
+      "arxiv_id": "2605.20142",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "提出鏡像威布爾分佈混合模型以估計 S&P500 股票的 VaR。"
+    },
+    {
+      "arxiv_id": "2605.19391",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "將特威迪公式推廣至非高斯擴散過程，並應用於金融時間序列生成。"
+    },
+    {
+      "arxiv_id": "2605.18019",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出資料驅動的傅立葉混合神經網路方法進行密度估計。"
+    },
+    {
+      "arxiv_id": "2605.12189",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "運用深度學習對具備路徑相依條款的可轉換債券進行定價與實證。"
+    },
+    {
+      "arxiv_id": "2605.06281",
+      "topic": "回測與研究方法",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出高維 PIDE 的無網格迭代神經求解器，僅透過數值範例驗證。"
+    },
+    {
+      "arxiv_id": "2604.24147",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討預測市場作為協調機制的角色與訊號可信度指數。"
+    },
+    {
+      "arxiv_id": "2604.22976",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "從企業動態推導家庭所得與財富的統計力學分佈。"
+    },
+    {
+      "arxiv_id": "2604.21297",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "應用動態網路標記理論識別東京證券交易所之市場不穩定早期預警信號。"
+    },
+    {
+      "arxiv_id": "2604.19604",
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "探討選擇權賣權買權平價關係的路徑相依實施成本與利差缺口。"
+    },
+    {
+      "arxiv_id": "2604.14619",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "實證研究發現財報電話會議中的語音特徵整合反而降低預測尾部風險效能。"
+    },
+    {
+      "arxiv_id": "2603.26309",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出半結構化多狀態違約模型分析房貸違約轉換，實證完整。"
+    },
+    {
+      "arxiv_id": "2603.25405",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 0,
+      "value": 5,
+      "reason": "長期機器人桌遊系統設計與內部狀態一致性維持，與金融無關。"
+    },
+    {
+      "arxiv_id": "2603.21797",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "調查鏈上金融跨鏈互通性解決方案，已被 Financial Innovation 接受。"
+    },
+    {
+      "arxiv_id": "2603.17463",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "評估預測協調技術對多元 GARCH 與投資組合變異數預測的改進效果。"
+    }
+  ]
+}
