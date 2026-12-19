@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:15:32+08:00",
+  "scanned": 2619,
+  "eligible": 2030,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2611.00958",
+      "title": "Quantifying Repair Risk in Crypto Option Surfaces",
+      "authors": [
+        "Tenghan Zhong"
+      ],
+      "abstract": "Option desks adjust crypto option quotes into price surfaces that remain within bid-ask intervals and satisfy standard no-arbitrage restrictions across strikes before computing Greeks, hedge quantities, or risk measures. For the same quote panel, however, these constraints may admit multiple such surfaces, which we call admissible repairs, with different downstream outputs. We define the resulting variation as repair risk and propose repair-risk validation, a matched framework for quantifying dispersion in Greeks, hedge quantities, and risk measures. The mechanism is finite-difference amplification: two admissible repairs within price distance $\\varepsilon$ can differ in local normalized-strike curvature by $4\\varepsilon/h^2$, where $h$ is local normalized-strike spacing. We evaluate repair risk on Deribit BTC and ETH option chains, using $L_1$ and $L_2$ projections of midpoint prices onto the same admissible set as matched controls. Across 108 matched evaluations spanning 18 sampled calendar months, the median 90th percentile of the scaled spot-gamma gap for $L_2$ versus the $ρ=10$ smoothness-penalized repair is nearly twenty times the matched $L_1$--$L_2$ control. We also instantiate NN-Proj, a neural-projection repair, to test whether learned repairs exhibit repair risk. Despite good held-out fit, its downstream outputs remain distinct from those of classical repairs. Across five seeds with the same training window and architecture, its curvature dispersion exceeds the matched $L_1$--$L_2$ control in 17 of 18 months ($p=1.45\\times10^{-4}$). For a USD 1 million risk reversal, switching from $L_2$ to the $ρ=10$ repair shifts the median 90th-percentile hedge notional by 18.62 basis points of gross spot notional. VaR-style estimates also exhibit greater dispersion across repairs. The repair rule is therefore part of the risk model, not merely a feasibility check.",
+      "primary_category": "q-fin.PR",
+      "categories": [
+        "q-fin.PR",
+        "q-fin.RM"
+      ],
+      "published": "2026-10-31T14:00:39Z",
+      "updated": "2026-11-17T10:01:17Z",
+      "abs_url": "https://arxiv.org/abs/2611.00958",
+      "pdf_url": "https://arxiv.org/pdf/2611.00958v3",
+      "comment": "9 pages, 6 figures. Accepted for oral presentation at ACM ICAIF 2026. Contributions: quantifies uncertainty from choosing among admissible option price curves, provides approaches for identifying option chains with potentially large curvature differences, and evaluates the effects on Greeks, hedges, and risk estimates using Deribit BTC and ETH option data",
+      "journal_ref": "In 7th ACM International Conference on AI in Finance (ICAIF '26), November 14-17, 2026, Milan, Italy. ACM, New York, NY, USA, 9 pages",
+      "keyword_score": 2,
+      "matched_keywords": [],
+      "relevance": 9,
+      "value": 9,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "已獲 ICAIF 2026 接受，量化加密貨幣期權曲面的修復風險，實證嚴謹且具實務價值。",
+      "summary": {
+        "title_zh": "加密貨幣選擇權曲面的修補風險量化",
+        "verdict": "選擇權曲面的修補規則會顯著影響 Greeks 與避險部位，修補選擇為風險模型的一部分。",
+        "problem": "當選擇權報價被調整為符合無套利限制的曲面時，同一組報價可能對應多種合法的修補結果。這會導致下游的 Greeks、避險數量與風險衡量指標出現差異，形成所謂的修補風險。",
+        "method": "提出修補風險驗證框架來分析有限差分放大機制。以 Deribit 的 BTC 與 ETH 選擇權鏈資料進行 108 次配對評估，樣本涵蓋 18 個取樣日曆月。",
+        "findings": "L2 與平滑度懲罰修補法的 spot-gamma 差距中位數 90 百分位數約為對照組的 20 倍。對於 100 萬美元的風險反轉，切換修補規則會使避險名目金額中位數 90 百分位數變動 18.62 個基點。",
+        "implication": "交易團隊必須將修補規則視為風險模型的一部分，而非僅是可行性檢查。即使採用學習型修補，下游輸出仍與傳統修補存在顯著差異。",
+        "caveats": "樣本主要集中於 Deribit 的比特幣與以太幣選擇權鏈，其結果未必能完全類推至其他流動性較差的市場。",
+        "practicality": 4,
+        "tags": [
+          "選擇權曲面",
+          "無套利限制",
+          "Greeks",
+          "避險部位",
+          "風險模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.15182",
+      "title": "Autodeleveraging as Online Learning",
+      "authors": [
+        "Tarun Chitra",
+        "Nagu Thogiti",
+        "Mauricio Jean Pieer Trujillo Ramirez",
+        "Victor Xu"
+      ],
+      "abstract": "Autodeleveraging (ADL) is a last-resort loss socialization mechanism used by perpetual futures venues when liquidation and insurance buffers are insufficient to restore solvency. Despite the scale of perpetual futures markets, ADL has received limited formal treatment as a sequential control problem. This paper provides a concise formalization of ADL as online learning on a PNL-haircut domain: at each round, the venue selects a solvency budget and a set of profitable trader accounts. The profitable accounts are liquidated to cover shortfalls up to the solvency budget, with the aim of recovering exchange-wide solvency. In this model, ADL haircuts apply to positive PNL (unrealized gains), not to posted collateral principal. Using our online learning model, we provide robustness results and theoretical upper bounds on how poorly a mechanism can perform at recovering solvency. We apply our model to the October 10, 2025 Hyperliquid stress episode. The regret caused by Hyperliquid's production ADL queue is about 50\\% of an upper bound on regret, calibrated to this event, while our optimized algorithm achieves about 2.6\\% of the same bound. In dollar terms, the production ADL model over liquidates trader profits by up to \\$51.7M. We also counterfactually evaluated algorithms inspired by our online learning framework that perform better and found that the best algorithm reduces overshoot to \\$3M. Our results provide simple, implementable mechanisms for improving ADL in live perpetuals exchanges.",
+      "primary_category": "cs.GT",
+      "categories": [
+        "cs.GT",
+        "q-fin.RM",
+        "q-fin.TR"
+      ],
+      "published": "2026-02-16T20:42:34Z",
+      "updated": "2026-02-16T20:42:34Z",
+      "abs_url": "https://arxiv.org/abs/2602.15182",
+      "pdf_url": "https://arxiv.org/pdf/2602.15182v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 3,
+      "matched_keywords": [
+        "futures"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "將自動減倉（ADL）形式化為線上學習問題，並以真實加密貨幣事件進行反事實評估。",
+      "summary": {
+        "title_zh": "自動減倉作為線上學習",
+        "verdict": "將永續合約的自動減倉視為線上學習問題，提出最佳化演算法大幅降低獲利帳戶的過度清算金額。",
+        "problem": "當永續合約交易所的清算與保險準備金不足以維持償付能力時，自動減倉（ADL）作為最後防線缺乏形式化處理與序列控制模型的探討。",
+        "method": "使用線上學習模型在盈虧理賠領域進行形式化，分析償付預算與獲利帳戶選取。應用於 2025 年 10 月 10 日 Hyperliquid 的壓力事件進行實證。",
+        "findings": "Hyperliquid 實際生產環境的 ADL 佇列產生的遺憾值約為上限的 50%，而最佳化演算法僅約 2.6%。以美元計算，生產環境模型過度清算交易員獲利高達 5170 萬美元，最佳演算法可將超額清算降至 300 萬美元。",
+        "implication": "此方法提供簡單且可實作的機制，能直接改善真實永續合約交易所的 ADL 表現，減少不必要的獲利帳戶扣減。",
+        "caveats": "模型效果受限於特定壓力事件（如 2025 年 10 月 10 日 Hyperliquid 事件）的歷史資料校準。",
+        "practicality": 4,
+        "tags": [
+          "自動減倉",
+          "線上學習",
+          "永續合約",
+          "風險管理",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.28838",
+      "title": "Undated but Datable: Masked Bond-Market News and the Limits of LLM Backtests",
+      "authors": [
+        "Yuki Oda",
+        "Kiyoshi Izumi"
+      ],
+      "abstract": "A common way to limit look-ahead bias in financial news backtests is to remove explicit dates, but even with dates removed, Claude Opus 5.5 predicts the 20-day direction of the 10-year Japanese government bond yield with 77.2% balanced accuracy on 300 market commentaries. To see which articles account for this score, we ask the same model in a separate request to estimate when each masked article was published. For Claude Opus 5.5, balanced accuracy is 81.2% on articles it places in the correct year and 50.4% on those it places in the wrong year; GPT-5.5 shows the same pattern, and both models show it on 221 held-out U.S. Treasury commentaries under a stronger mask. We therefore recommend reporting forecast accuracy by whether the model identifies the publication year correctly, alongside the overall score.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "cs.CL"
+      ],
+      "published": "2026-12-17T14:50:17Z",
+      "updated": "2026-12-17T14:50:17Z",
+      "abs_url": "https://arxiv.org/abs/2612.28838",
+      "pdf_url": "https://arxiv.org/pdf/2612.28838v1",
+      "comment": "66 pages, 4 figures, 31 tables. Includes supplementary information",
+      "journal_ref": "",
+      "keyword_score": 33,
+      "matched_keywords": [
+        "backtest",
+        "llm"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "實證檢驗日本政府債與美債評論，發現前視偏誤來源並提出改進建議。",
+      "summary": {
+        "title_zh": "去除日期但仍可預測：遮罩債券市場新聞與 LLM 回測的極限",
+        "verdict": "即使移除明確日期，LLM 仍能透過文本內容推斷年份並影響預測準確度，回測時需分層檢視。",
+        "problem": "金融新聞回測常透過移除明確日期來限制前視偏差，但此方法是否能真正消除時間資訊仍有疑問。",
+        "method": "使用 Claude Opus 5.5 與 GPT-5.5 模型，針對 300 篇日本公債市場評論與 221 篇美國公債保留評論進行日期間接推斷與 20 天殖利率方向預測。",
+        "findings": "Claude Opus 5.5 在預測 10 年期日本公債殖利率方向時達到 77.2% 的平衡準確率；當模型正確推斷文章發表年份時，平衡準確率高達 81.2%，但在錯誤推斷年份時則降至 50.4%。",
+        "implication": "實務回測中應依據模型是否能正確辨識發表年份來分別報告預測準確度，避免遭文本內隱含的時間特徵誤導。",
+        "caveats": "本研究主要針對債券市場評論，未完全涵蓋所有資產類別的新聞文本。",
+        "practicality": 4,
+        "tags": [
+          "LLM",
+          "前視偏差",
+          "債券市場",
+          "自然語言處理",
+          "回測"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.18797",
+      "title": "What Can Machine Learning Learn About Bitcoin's Next-Day Direction?",
+      "authors": [
+        "Wirachapong Suwanphibun",
+        "Shivesh Prakash",
+        "Xin Yang Soo"
+      ],
+      "abstract": "We forecast the sign of Bitcoin's next-24-hour return every hour, using 25 causal price, volatility and order-flow features from Binance spot data. We compare 20 supervised learners from eight families: penalised logistic regression, discriminant analysis, nearest neighbours, linear and kernel SVMs, a single tree, bagged and boosted trees, multilayer perceptrons and a GRU. We also include AR, Kalman-filter, $k$-means and momentum baselines. Every model is tuned with the same budget inside a purged quarterly walk-forward over 2019--2022 (development). The frozen protocol is then run once on 2023--2026 (final out-of-sample). Directional skill is small and fragile. Pooled test AUCs lie between 0.49 and 0.54, accuracy is at most 52%, and no model beats a constant forecast in log loss. The best development model, an RBF SVM (AUC 0.539), falls to 0.503 out of sample. Flexible learners reach in-sample AUCs of 0.7--1.0 yet do no better than a ridge logit or a one-variable momentum rule. Diagnostics locate the problem. Out-of-sample AUC is flat in model complexity once trees are averaged, and validation blocks are too noisy for hyperparameter search to help. Most remaining error comes from a drifting share of up-days that no model forecasts. A weak within-quarter ranking signal is nevertheless real: ridge and extra-trees AUCs each exceed 0.5 in 28 of 32 quarters. An expanding training window raises out-of-sample AUC by 0.02--0.03 by fixing the level. The same features predict 1- and 4-hour direction much better (AUC 0.54--0.56, above 0.5 in every quarter), so the learners work and the 24-hour signal is faint. Funding-rate, ETH and open-interest data add nothing. Features from a neural change-point detector trained on simulated breaks add nothing either, as inputs or inside a meta-labeling gate, where they perform like five columns of random noise.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-11T16:34:48Z",
+      "updated": "2026-12-11T16:34:48Z",
+      "abs_url": "https://arxiv.org/abs/2612.18797",
+      "pdf_url": "https://arxiv.org/pdf/2612.18797v1",
+      "comment": "26 pages, 9 figures, 5 tables. Code and data: https://github.com/Shivesh777/MFE230P",
+      "journal_ref": "",
+      "keyword_score": 19,
+      "matched_keywords": [
+        "out-of-sample",
+        "momentum",
+        "bitcoin"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "對比特幣次日方向預測進行嚴格的機器學習基準測試，指出訊號微弱與易碎性。",
+      "summary": {
+        "title_zh": "機器學習能從比特幣次日方向學到什麼？",
+        "verdict": "使用機器學習預測比特幣 24 小時報酬方向的訊號極度微弱且脆弱，AUC 最高僅 0.54。",
+        "problem": "高頻幣安現貨資料與多種特徵能否有效預測比特幣未來 24 小時的報酬正負方向？",
+        "method": "測試 20 種監督式學習模型與基準模型，使用 2019 至 2022 年進行 Purged Walk-Forward 開發與調參，並在 2023 至 2026 年進行最終樣本外測試。",
+        "findings": "彙整後測試 AUC 介於 0.49 至 0.54 之間，準確率最高 52%，且沒有模型能在對數損失上擊敗常數預測；表現最好的 RBF SVM 在樣本外 AUC 跌至 0.503。不過，相同特徵在預測 1 小時與 4 小時方向時表現較好，AUC 達 0.54 至 0.56。",
+        "implication": "24 小時的預測方向訊號過於微弱，不建議直接用於日頻交易策略，但較短期的 1 至 4 小時預測具備一定的可行性。",
+        "caveats": "驗證區塊雜訊過高，且模型容易過擬合，無法解決隨時間飄移的漲跌比例問題。",
+        "practicality": 2,
+        "tags": [
+          "機器學習",
+          "比特幣",
+          "方向預測",
+          "量化研究",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.23036",
+      "title": "Lead-Lag Origination for Prioritizing Financial KOL Narratives",
+      "authors": [
+        "Yuncong Liu",
+        "Yao Lu"
+      ],
+      "abstract": "LLM-based financial agents increasingly use external information streams for forecasts, alerts, and trading decisions. Financial social media often reacts before slower channels, but its value is concentrated in the brief window before cascades, resharing, or popularity become observable. Raw-feed ingestion uses that window poorly: LLMs must choose among many weakly separated candidates, raising cost and often lowering selection quality. Across an approximately 20-million-post financial KOL archive, we identify a stable lead-lag origination structure. Its account roles persist across time and symbols yet are nearly orthogonal to audience size, consistent with distinct roles in financial information production: narrative originators and amplifiers. This structure captures a pre-cascade layer of information intermediation before collective attention becomes visible. We encode posting-time-adjusted account roles and the divergence of temporal-precedence flow in the Lead-Lag Router (LLR), a lightweight point-in-time router for newly originated narratives. LLR consistently prioritizes future high-reach narratives at origination and provides a near-free front end for downstream agents, improving narrative triage and early detection with microsecond-level latency and no token cost.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "physics.soc-ph"
+      ],
+      "published": "2026-10-09T12:24:41Z",
+      "updated": "2026-10-09T12:24:41Z",
+      "abs_url": "https://arxiv.org/abs/2612.23036",
+      "pdf_url": "https://arxiv.org/pdf/2612.23036v1",
+      "comment": "Accepted at the 7th ACM International Conference on AI in Finance (ICAIF 2026)",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [
+        "llm"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "已獲 ICAIF 2026 接受，提出金融 KOL 敘事 Lead-Lag 路由。",
+      "summary": {
+        "title_zh": "金融 KOL 敘事的領先－滯後源頭識別與優先級排序",
+        "verdict": "利用 Lead-Lag Router 在零 token 成本下預先識別高影響力 KOL 敘事源頭。",
+        "problem": "LLM 金融代理人直接處理原始社群媒體 feeds 時，面臨候選訊息過多且雜訊高、成本高昂的問題，錯失瀑布效應前的關鍵預測窗口。",
+        "method": "分析約 2000 萬篇金融 KOL 貼文檔案，建構 Lead-Lag Router（LLR），結合發文時間調整的帳戶角色與時間先後流動分歧。",
+        "findings": "發現穩定的領先－滯後源頭結構，帳戶角色具備跨時間與資產符號的持續性，且與受眾規模正交。論文未報告具體績效數字。",
+        "implication": "可作為下游 LLM 代理人的輕量級前端過濾器，以微秒級延遲實現精準的敘事分流與早期檢測。",
+        "caveats": "實證上未報告具體的交易報酬或勝率數字。",
+        "practicality": 4,
+        "tags": [
+          "LLM",
+          "市場微結構",
+          "自然語言處理",
+          "高頻交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.15545",
+      "title": "Herd Immunity and Learning Externalities in Markets of Shared Foundation Models",
+      "authors": [
+        "Vignesh Nagarajan",
+        "Shriraghav Ashok"
+      ],
+      "abstract": "Machine learning models now quote prices, approve loans and rank content, and the firms deploying them retrain continuously on the data they produce. As more of them fine-tune the same foundation models they stop learning independently: each firm's retraining reshapes the data every other firm learns from next, and none internalizes that effect. We call this a learning externality, and give the market a closed-form stability condition governed by one quantity, the feedback reproduction number $m_N$: the market converges if and only if $m_N < 1$. What sets $m_N$ is not the number of firms but their effective crowding, the leading eigenvalue of the correlation matrix of their response Jacobians, counting firms per independent model. Fifty firms fine-tuning one vendor's model behave like one learner fifty times larger, so model provenance, not market concentration, enters the stability condition. Three levers follow. Moving less per retraining round buys stability only below a critical crowding level, past which no cadence is safe. Feedback-aware correction reproduces the epidemiological imperfect-vaccine coverage law, stabilizing the market once the corrected fraction exceeds $(1-1/m_N)/e$ at efficacy $e$, exact in the fully shared limit, with a critical efficacy below which correction fails at any coverage. A Pigouvian wedge prices the externality, every market of two or more firms over-adapts, and correction and model diversity are substitutes along a frontier we compute. In a shared-pool order-flow market the mechanism reproduces our earlier REFLEX preprint's $1.74\\times$ and $3.16\\times$ amplification, bit for bit. This moves stability assessment from certifying models one at a time to monitoring one market-level quantity.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.GT"
+      ],
+      "published": "2026-09-01T23:51:01Z",
+      "updated": "2026-09-01T23:51:01Z",
+      "abs_url": "https://arxiv.org/abs/2612.15545",
+      "pdf_url": "https://arxiv.org/pdf/2612.15545v1",
+      "comment": "32 pages, 3 figures (5 panels), 27 references. Extends arXiv:2608.16155",
+      "journal_ref": "",
+      "keyword_score": 2,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "探討共享基礎模型的市場學習外部性與穩定性條件，具備深刻的市場結構洞察。",
+      "summary": {
+        "title_zh": "共用基礎模型市場中的群體免疫與學習外部性",
+        "verdict": "探討多企業微調同一基礎模型產生的學習外部性，提出以回饋複製數 $m_N$ 判斷市場穩定性的閉式解。",
+        "problem": "當多家企業持續利用自身產生的資料微調相同的基礎模型時，會互相影響資料分佈且未將此效應內部化，導致市場可能失控。",
+        "method": "建構理論賽局與市場回饋模型，分析包含多家企業持續微調與反應雅可比矩陣相關性的系統穩定性，並透過訂單流市場進行實證。",
+        "findings": "當回饋複製數 $m_N < 1$ 時市場收斂，且在共用訂單流市場機制中復現了 1.74 倍與 3.16 倍的放大效應。",
+        "implication": "交易團隊可透過監控市場級別的回饋複製數來評估系統穩定性，並利用模型多樣性或回饋感知修正來避險過度適應的風險。",
+        "caveats": "模型基於理論推導與特定假設，對真實市況的參數估計可能存在落差。",
+        "practicality": 3,
+        "tags": [
+          "基礎模型",
+          "機器學習",
+          "市場微結構",
+          "外部性",
+          "量化交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.09854",
+      "title": "Modeling structure and credit risk of the economy: a multilayer bank-firm network approach",
+      "authors": [
+        "Soumen Majhi",
+        "Anna Mancini",
+        "Giulio Cimini"
+      ],
+      "abstract": "Assessing the resilience of the economy requires accounting for its intrinsic multi-layer nature, by assessing for instance how disruptions at the firm level spread through the production network and propagate to the banking sector. Methods exist to measure the reverberation of shocks over the multilayer network of supply-customer relations among firms, corporate loans of banks and their interbank market exposures. However, empirical network data are often privacy protected and thus inaccessible to researchers and regulators. In this work we develop an unified framework, combining state-of-the art techniques to reconstruct the whole multilayer structure of the economy from balance sheet information of banks and firms, as well as dynamics of shock propagation from the inter-firm to the interbank layers. We showcase application of our methodology using data of the Italian economy. We identify the most systemically important firms and industries, as well as the most vulnerable banks, further assessing the determinants of systemic risk -- obtaining results coherent with the empirical literature on network contagion. Overall, our framework allows performing detailed network-based stress tests on a digital twin of the economy, without requiring detailed network information that is difficult to acquire.",
+      "primary_category": "physics.soc-ph",
+      "categories": [
+        "physics.soc-ph",
+        "q-fin.RM"
+      ],
+      "published": "2026-03-10T16:15:17Z",
+      "updated": "2026-03-10T16:15:17Z",
+      "abs_url": "https://arxiv.org/abs/2603.09854",
+      "pdf_url": "https://arxiv.org/pdf/2603.09854v1",
+      "comment": "",
+      "journal_ref": "Proc. R. Soc. A (2026) 482 (2350): 20260271",
+      "keyword_score": 3,
+      "matched_keywords": [
+        "empirical"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "已刊登於 Proc. R. Soc. A，以義大利經濟資料重建銀行-企業網路並進行壓力測試。",
+      "summary": {
+        "title_zh": "利用多層銀行-企業網路方法建模經濟結構與信用風險",
+        "verdict": "開發基於資產負債表的經濟多層網路重建與壓力測試框架，無需取得隱私保護的詳細網路資料。",
+        "problem": "評估經濟韌性需要考慮多層網路特性，但企業間供應鏈、銀行企業貸款與同業拆借等經驗網路資料常受隱私保護而難以取得。",
+        "method": "結合最先進技術建立統一框架，利用銀行與企業的資產負債表資訊重建經濟的全體多層結構，並模擬衝擊從企業層傳遞至銀行層的動態。使用義大利經濟資料進行實證。",
+        "findings": "論文識別出系統性重要的企業與產業以及最脆弱的銀行，並進一步評估系統性風險的決定因素，所得結果與網路傳染的實證文獻一致，未報告具體的報酬或績效數字。",
+        "implication": "可用於建構經濟的數位雙生並進行詳細的網路基礎壓力測試，前提是必須具備足夠品質的銀行與企業資產負債表資料。",
+        "caveats": "重建多層網路的方法依賴資產負債表資訊，可能無法完全捕捉真實網路中的所有微觀結構細節。",
+        "practicality": 3,
+        "tags": [
+          "信用風險",
+          "網路模型",
+          "系統性風險",
+          "壓力測試",
+          "資產負債表"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.02326",
+      "title": "Large-Scale Asset Selection via Metric Dependence with Enriched High Frequency Information",
+      "authors": [
+        "Yangzhou Chen",
+        "Shuaida He",
+        "Xin Chen"
+      ],
+      "abstract": "Large-scale portfolio choice is highly sensitive to estimation error, making the preliminary asset selection essential in empirical implementation. Existing selection rules typically rely on scalar returns or low dimensional high frequency summaries, and thus discard intraday risk dynamics that may be relevant for risk adjusted allocation. We propose Metric Dependence Screening (MDS), an asset selection procedure that incorporates high frequency information as object valued data. Each asset day observation is represented as a point-curve object combining daily return with an intraday risk state curve, equipped with a weighted product metric that preserves both reward information and within day risk dynamics. MDS ranks assets by a Fréchet variation based dependence score, measuring how much a risk adjusted target explains the metric dispersion of the asset representations. This yields a simple two stage portfolio procedure: MDS first reduces the investable universe, and standard mean-variance or minimum variance allocation is then applied. We develop a target slicing estimator and establish concentration, sure selection, and rank consistency guarantees under $α$-mixing time series dependence and ultrahigh dimensionality. Simulations show that MDS performs well across both Euclidean and non-Euclidean settings. Using high frequency data for $2938$ Chinese A-share stocks from July 2023 to December 2025, we demonstrate that MDS improves out of sample portfolio performance over return based and scalar dependence based benchmarks, highlighting the value of preserving intraday risk dynamics.",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-fin.PM"
+      ],
+      "published": "2026-05-04T08:26:39Z",
+      "updated": "2026-05-10T11:29:59Z",
+      "abs_url": "https://arxiv.org/abs/2605.02326",
+      "pdf_url": "https://arxiv.org/pdf/2605.02326v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "high frequency",
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "使用大量中國 A 股高頻資料進行資產篩選與投組回測，實證完整。",
+      "summary": {
+        "title_zh": "透過豐富高頻資訊與度量相依性進行大規模資產選擇",
+        "verdict": "提出基於度量相依性的資產選擇方法，利用高頻日內風險動態提升投資組合表現。",
+        "problem": "大規模投資組合選擇對估計誤差高度敏感，現有選擇規則多依賴標量報酬或低維高頻摘要，丟失了重要的日內風險動態。",
+        "method": "結合日報酬與日內風險狀態曲線為點曲線物件，提出度量相依性篩選（MDS），應用於中國 A 股 2938 檔股票（2023 年 7 月至 2025 年 12 月）的高頻資料進行兩階段投資組合配置。",
+        "findings": "實證結果顯示 MDS 在樣本外投資組合績效上優於基於報酬與標量相依性的基準，證實保留日內風險動態的價值，但摘要中未報告具體的報酬率或夏普值數字。",
+        "implication": "可作為大規模資產池降維的前置步驟，結合標準均異異質或最小變異數配置使用，有助於降低估計誤差。",
+        "caveats": "論文摘要中未提供具體的交易成本考量與實際報酬改善幅度數字。",
+        "practicality": 4,
+        "tags": [
+          "資產選擇",
+          "高頻資料",
+          "投資組合配置",
+          "度量相依性"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.14439",
+      "title": "Multi periods mean-DCVaR optimization: a Recursive Neural Network resolution",
+      "authors": [
+        "Jérôme Lelong",
+        "Véronique Maume-Deschamps",
+        "William Thevenot"
+      ],
+      "abstract": "We study a discrete-time multi-period portfolio optimization problem under an explicit constraint on the Deviation Conditional Value-at-Risk (DCVaR), defined as the excess of Conditional Value-at-Risk over expected terminal wealth. The objective is to maximize expected return subject to a global tail-risk constraint, leading to a time-inconsistent precommitment problem. We propose a recurrent neural-network-based approach to approximate the optimal precommitment policy, which accommodates path-dependent risk constraints and highdimensional state dynamics without relying on dynamic programming. The explicit constraint formulation allows for exact penalty methods and provides a transparent notion of feasibility. The methodology is validated in a classical complete-market financial model and extended to a multi-period portfolio allocation problem in (re)insurance, capturing the long-term risk dynamics of insurance liabilities.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-04-09T13:45:50Z",
+      "updated": "2026-04-09T13:45:50Z",
+      "abs_url": "https://arxiv.org/abs/2604.14439",
+      "pdf_url": "https://arxiv.org/pdf/2604.14439v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "portfolio optimization",
+        "neural network"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以循環神經網路求解多期均值 DCVaR 最佳化，具備完整驗證。",
+      "summary": {
+        "title_zh": "多期均值與偏差條件風險值最佳化：遞歸神經網路解法",
+        "verdict": "提出以遞歸神經網路求解多期均值與 DCVaR 最佳化問題，有效處理路徑依賴風險限制。",
+        "problem": "在具備明確偏差條件風險值（DCVaR）限制的多期投資組合最佳化中，目標函數與尾端風險限制導致時間不一致的前承諾問題。高維度狀態動態與路徑依賴性使得動態規劃難以應用。",
+        "method": "採用遞歸神經網路方法來近似最佳前承諾策略，並利用明確的限制公式進行精確懲罰法求解。在古典完備市場金融模型中進行驗證，並延伸至再保險的多期投資組合配置問題。",
+        "findings": "論文成功將方法應用於金融市場模型與保險負債的長期風險動態捕捉，但摘要中未報告具體的報酬率或夏普值等具體績效數字。",
+        "implication": "可用於需要嚴格控制多期尾端風險與考慮路徑依賴的投資組合配置，特別適合資產負債管理的場景。前提是需要實作遞歸神經網路架構並處理其訓練穩定性。",
+        "caveats": "實證部分未提供扣除交易成本後的具體回測績效與運算時間成本。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "遞歸神經網路",
+          "風險管理",
+          "條件風險值"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.23048",
+      "title": "PEG-Bench: Auditing Predictive Rankings Against Post-Cost Performance",
+      "authors": [
+        "Ke Wang",
+        "Yangyang Liang"
+      ],
+      "abstract": "Forecasting leaderboards rank predictive performance, but model selection for cost-bearing decisions also depends on how predictions become actions. We introduce PEG-Bench, a protocol that compares predictive rankings with post-cost proxy performance and evaluates action mappings while holding forecasts fixed. We study 90 days of cryptocurrency limit-order-book data from two assets and two venues, using a chronological 60/15/15-day split, three forecast horizons, and two sampling views. The one-second view is primary; the book-depletion view is exploratory. LightGBM leads the predictive comparisons in all six settings. At 3 bps, the highest-scoring active method changes in four settings (two in each view) and the two unchanged settings have negative scores. All three positive leading estimates have day-level 95% intervals spanning zero. In the one-second mapping analysis, a validation-selected combination of thresholding and smoothing substantially reduces LightGBM's turnover, although its post-cost proxy scores remain negative. Smoothing changes Kairos-64's h20 score from -1.331 to 0.927. The ranking and mapping analyses use different aggregation, and ranking differences remain descriptive without paired inference. The scores apply exposures to forward-return labels rather than a portfolio return series, so the findings concern proxy performance rather than realized profitability. PEG-Bench makes the action rule, cost accounting, trading activity, and uncertainty explicit when assessing what a predictive improvement supports.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG"
+      ],
+      "published": "2026-10-13T16:07:50Z",
+      "updated": "2026-10-13T16:07:50Z",
+      "abs_url": "https://arxiv.org/abs/2612.23048",
+      "pdf_url": "https://arxiv.org/pdf/2612.23048v1",
+      "comment": "Code and results: https://github.com/computational-decision-lab/peg-bench",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "cryptocurrency"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出評估預測排名與成本後績效的協議，有開源程式碼。",
+      "summary": {
+        "title_zh": "PEG-Bench：針對扣除成本後績效審查預測排名",
+        "verdict": "提出 PEG-Bench 評估協議，發現預測表現領先的模型在計入交易成本與動作映射後，其後績效常大幅變動。",
+        "problem": "預測排行榜僅評估預測表現，但實際交易決策的模型選擇更取決於預測如何轉換為實際動作及成本考量。",
+        "method": "使用 LightGBM 等模型與 90 天加密貨幣限價單簿資料（含兩項資產與兩個交易所），採用 60/15/15 天的時間序列分割、三種預測期界及兩種取樣視角。",
+        "findings": "LightGBM 在所有六種預測設定中皆領先，但在 3 個基點的成本下，最高得分的主動式方法在四種設定中發生改變，且所有三個正向領先估計值的日層級 95% 區間皆跨越零。",
+        "implication": "在實際交易中，透過驗證集選擇的閾值與平滑化處理能顯著降低換手率，但對成本後的代理評分仍需審慎評估。",
+        "caveats": "評分採用未來報酬標籤的曝險而非投資組合報酬序列，因此研究結果關乎代理績效而非實際實現的獲利能力。",
+        "practicality": 3,
+        "tags": [
+          "限價單簿",
+          "模型評估",
+          "交易成本",
+          "LightGBM",
+          "加密貨幣"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}

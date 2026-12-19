@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-19",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.28838",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "實證檢驗日本政府債與美債評論，發現前視偏誤來源並提出改進建議。"
+    },
+    {
+      "arxiv_id": "2612.28139",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 5,
+      "reason": "使用模擬報價校準區域隨機波動率模型，實證基礎僅限模擬資料。"
+    },
+    {
+      "arxiv_id": "2612.28464",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "推導基於 Pólya 甕模型的期權定價公式，偏向理論與數學推導。"
+    },
+    {
+      "arxiv_id": "2612.29093",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "提出碳權定價演算法，但數值實驗僅基於模擬，缺乏真實市場檢驗。"
+    },
+    {
+      "arxiv_id": "2612.28862",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "研究依賴模糊性下的最適保險設計，純理論分析無實證。"
+    },
+    {
+      "arxiv_id": "2612.28446",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "結合錐形規劃與真實零售資料進行新報員問題求解，實證完整。"
+    },
+    {
+      "arxiv_id": "2603.09854",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "已刊登於 Proc. R. Soc. A，以義大利經濟資料重建銀行-企業網路並進行壓力測試。"
+    },
+    {
+      "arxiv_id": "2603.04275",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "提出評分分解推論方法，並應用於通膨與波動度預測，實證扎實。"
+    },
+    {
+      "arxiv_id": "2602.20070",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "以核心方法取代類神經網路進行生成建模，應用於金融時間序列等資料。"
+    },
+    {
+      "arxiv_id": "2602.19740",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "分析中國房地產危機的波動溢出效應，實證完整但偏總體經濟與事件研究。"
+    },
+    {
+      "arxiv_id": "2602.15385",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出個體理賠準備金的新方法，並以真實資料與類神經網路進行驗證。"
+    },
+    {
+      "arxiv_id": "2602.15182",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "將自動減倉（ADL）形式化為線上學習問題，並以真實加密貨幣事件進行反事實評估。"
+    },
+    {
+      "arxiv_id": "2602.05898",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "建立非平穩粗糙路徑簽名的通用近似定理，並有數值範例與模型校準應用。"
+    },
+    {
+      "arxiv_id": "2601.16821",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "開發具結構性斷點介入的 Dirichlet ARMA 模型，配合模擬與真實資料檢驗。"
+    },
+    {
+      "arxiv_id": "2601.12896",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "量化金融講義，涵蓋基礎工具與 Python 實作，適合作為參考工具書。"
+    },
+    {
+      "arxiv_id": "2601.06392",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出量子架構搜尋並應用於金融時間序列預測，有理論推導與實驗。"
+    },
+    {
+      "arxiv_id": "2512.25017",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "為偏微分方程式的深度梯度流方法提供數學基礎，純理論證明。"
+    },
+    {
+      "arxiv_id": "2612.06837",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "針對區域累計期權開發頻譜方法，數值效率佳但偏定價工具。"
+    },
+    {
+      "arxiv_id": "2611.39031",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "研究美式賣權定價的自適應時間步長演算法，主要進行數值效能比較。"
+    },
+    {
+      "arxiv_id": "2611.33458",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "分解新聞嵌入的預測能力，揭示前視偏誤與預訓練記憶的影響，實證深入。"
+    },
+    {
+      "arxiv_id": "2612.08100",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "建構 Athena 結構型商品的精算與定價框架，數值分析基於模擬。"
+    },
+    {
+      "arxiv_id": "2611.26670",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "基於 Solvency II 框架建立結構性長壽風險定價模型，以比利時資料實證。"
+    },
+    {
+      "arxiv_id": "2611.20746",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "使用高斯過程迴歸進行歐式衍生品定價，推導收斂性並與蒙地卡羅比較。"
+    },
+    {
+      "arxiv_id": "2611.00958",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 9,
+      "reason": "已獲 ICAIF 2026 接受，量化加密貨幣期權曲面的修復風險，實證嚴謹且具實務價值。"
+    },
+    {
+      "arxiv_id": "2610.38275",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "推導房貸擔保證券（MBS）負凸性機制的解析近似解，理論分析扎實。"
+    },
+    {
+      "arxiv_id": "2610.37171",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "以黎曼幾何最佳化金融熵來定價災難債券，結合實際市場利差校準。"
+    },
+    {
+      "arxiv_id": "2610.36274",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "實證探討生態系活動指標是否能提升 TVL 的報酬預測能力，結論明確。"
+    },
+    {
+      "arxiv_id": "2610.30637",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "研究具多次行權權利的美式賣權與行權邊界，純數學與定價理論推導。"
+    },
+    {
+      "arxiv_id": "2610.03793",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "最佳化災難債券設計並應用於氣候變遷風險，以美國風災資料校準。"
+    },
+    {
+      "arxiv_id": "2610.00340",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "推導短期障礙期權價格展開式，數值實驗驗證近似效果。"
+    },
+    {
+      "arxiv_id": "2609.22052",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "設計透明的參數化模組化損失災難債券，以德國風災歷史資料進行案例研究。"
+    },
+    {
+      "arxiv_id": "2609.03115",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "建立具備市場衝擊的異質代理人均場均衡模型，推導嚴謹但無實證。"
+    },
+    {
+      "arxiv_id": "2612.15545",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 8,
+      "reason": "探討共享基礎模型的市場學習外部性與穩定性條件，具備深刻的市場結構洞察。"
+    },
+    {
+      "arxiv_id": "2608.04929",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出開放資訊概念並以碳權價格及 GDELT 網路資料進行 VAR/GARCH 實證。"
+    },
+    {
+      "arxiv_id": "2607.29583",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "建立基金在衝突 ESG 評級方法下的競局模型，純理論經濟分析。"
+    },
+    {
+      "arxiv_id": "2607.04781",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "建立再生能源購電協議的定價與信用風險調整（CVA/DVA）框架。"
+    },
+    {
+      "arxiv_id": "2606.09564",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "從營運時間馬可夫晶格推導期權定價方程式，理論架構完整。"
+    },
+    {
+      "arxiv_id": "2606.00800",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "證明乘法朗之萬過程可產生觀察到的 Q-變異數規律，短篇理論推導。"
+    },
+    {
+      "arxiv_id": "2605.30567",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "開發 GLWB-LTC 年金評價框架，結合樹狀圖與有限差分法，以模擬為基準。"
+    },
+    {
+      "arxiv_id": "2604.13798",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "僅使用特徵函數推導 CGMY 模型的短期 ATM 漸近展開式，數學推導嚴謹。"
+    }
+  ]
+}
