@@ -1,0 +1,486 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:57:51+08:00",
+  "scanned": 2613,
+  "eligible": 2014,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2611.33458",
+      "title": "The Information Content of News Embeddings",
+      "authors": [
+        "Chun He"
+      ],
+      "abstract": "Does the predictive success of news embeddings reflect a better measure of news surprises or other sources of return predictability in text? We decompose news embeddings by content into event-category, firm-identity, and idiosyncratic components, and by timing into historical levels and current deviations. At short horizons, event categories account for most of the predictive power of embedding forecasts, and simple forecasts based on historical average returns after news in each event category outperform them. At longer horizons, firm information already present in earlier news coverage accounts for a substantial share of return predictability, even after residualization on firm characteristics. The dominance of event categories persists, and historical levels still contribute in the first months, when using a language model pretrained entirely before our sample period. For Llama-2, even embeddings constructed from news more than three years old predict returns at long horizons. However, its predictive advantage over RoBERTa is concentrated in firm identity and the historical level, and its advantage in these components largely disappears by its pretraining cutoff. A calibration shows that pretraining memory, a source of look-ahead bias, can account for this pattern. Describing news more fully is not the same as measuring news surprises, and persistent return predictability from news text does not by itself establish slow incorporation of news into prices.",
+      "primary_category": "q-fin.PR",
+      "categories": [
+        "q-fin.PR"
+      ],
+      "published": "2026-11-24T21:31:59Z",
+      "updated": "2026-12-02T20:23:46Z",
+      "abs_url": "https://arxiv.org/abs/2611.33458",
+      "pdf_url": "https://arxiv.org/pdf/2611.33458v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 2,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "分解新聞嵌入的預測能力，揭示前視偏誤與預訓練記憶的影響，實證深入。",
+      "summary": {
+        "title_zh": "新聞嵌入的資訊內容",
+        "verdict": "拆解新聞嵌入的預測力來源，指出長天期預測優勢多源自預訓練記憶的前瞻偏差。",
+        "problem": "新聞嵌入的預測成功究竟是反映了更好的新聞驚奇衡量，還是文本中的其他報酬預測來源？文本預測力的確切組成結構過去並未被充分釐清。",
+        "method": "將新聞嵌入按內容（事件類別、公司身分、特異成分）與時間（歷史水準、當前偏差）分解，比較 Llama-2 與 RoBERTa 等語言模型在不同時間跨度下的預測表現。",
+        "findings": "短天期下事件類別占多數預測力且簡單歷史平均報酬表現較佳，長天期下早期新聞的公司資訊具預測力，且 Llama-2 的長天期優勢主要來自預訓練記憶所產生的前瞻偏差。未報告具體績效數字。",
+        "implication": "交易員在利用大型語言模型進行新聞文本預測時須警惕前瞻偏差與預訓練記憶的影響，不能直接將其視為即時的新聞驚奇反應。",
+        "caveats": "語言模型的預訓練記憶會引入前瞻偏差，導致長天期預測效果被顯著高估。",
+        "practicality": 2,
+        "tags": [
+          "自然語言處理",
+          "另類資料",
+          "機器學習",
+          "市場效率"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.17441",
+      "title": "RRST: Recurrent Relational Stock Transformer for Cross-Sectional Stock Ranking",
+      "authors": [
+        "Xu Ouyang"
+      ],
+      "abstract": "Cross-sectional stock ranking orders hundreds of stocks by their next-day return, and the public benchmarks judge the order two ways: by the correlation of scores with returns over the whole universe, and by the return of the few stocks at the top. We present the Recurrent Relational Stock Transformer (RRST), one recurrent cell that steps over the last days of a window and carries two states per stock: a stock state that carries each stock's representation from one day to the next through a per-channel retention spread over timescales, so that recent days dominate while longer memory is kept, and a relation state holding each stock's loadings on latent factors, trained by an auxiliary loss to explain the next day's cross-section and consumed by the scoring layer as risk exposures. A scoring layer assembles one score for both kinds of metrics. On the two public benchmark families, RRST is above all 24 methods reported on NASDAQ and NYSE in cumulative return and Sharpe ratio (SR 4.48 and 7.02 against the best published 2.32 and 2.35) and above StockMixer on all four of its metrics on the same markets, with every hyperparameter chosen by a validation-only rule; the ablation locates the consistent top-of-ranking gain in the relation state used as exposures. We also prove that the benchmarks' price normalisation, by each stock's maximum over the whole series, encodes the future, measure what that column is worth, and report every result with and without the level inputs: NASDAQ and NYSE stay above every published top-of-ranking result in both settings, and S&P500 gains in IC and ICIR with the level inputs.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "published": "2026-09-25T04:40:16Z",
+      "updated": "2026-09-25T04:40:16Z",
+      "abs_url": "https://arxiv.org/abs/2612.17441",
+      "pdf_url": "https://arxiv.org/pdf/2612.17441v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 37,
+      "matched_keywords": [
+        "sharpe ratio",
+        "transformer",
+        "cross-sectional",
+        "stock"
+      ],
+      "relevance": 9,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出循環關聯股票轉換器進行截面選股，績效極佳但包含價格標準化細節檢驗。",
+      "summary": {
+        "title_zh": "RRST：用於橫截面股票排名的循環關聯式股票 Transformer",
+        "verdict": "提出 RRST 模型進行橫截面股票排名，在 NASDAQ 與 NYSE 實測中大幅超越現有方法的夏普值與報酬率。",
+        "problem": "現有公開基準如何有效對數百檔股票進行次日報酬排名，以及評估指標（整體相關性與頂部股票報酬）的兼顧問題。",
+        "method": "使用 Recurrent Relational Stock Transformer (RRST) 模型，結合股票狀態與隱含因子載荷的關聯狀態。資料涵蓋 NASDAQ、NYSE 與 S&P500 的公開基準資料集。",
+        "findings": "在 NASDAQ 與 NYSE 的夏普值分別達到 4.48 與 7.02（優於先前最佳的 2.32 與 2.35），且累積報酬表現優於所有 24 種已發表的方法。",
+        "implication": "此模型可直接用於實際的橫截面股票排名與投資組合建構，其關聯狀態作為風險暴露能有效提升頂部排名的表現。",
+        "caveats": "論文中指出公開基準的價格標準化方法存在編碼未來資訊的問題，需謹慎處理價格水準輸入。",
+        "practicality": 5,
+        "tags": [
+          "Transformer",
+          "股票排名",
+          "橫截面",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.19068",
+      "title": "Sorting, Not Calibration: A Price-Blind Comparison of Language Models and Prediction Markets",
+      "authors": [
+        "Adithyan Krishnan",
+        "Ritu Rajesh Kanchi",
+        "Mukunda NS",
+        "Ishaan Bhola"
+      ],
+      "abstract": "We compare eight language models with prediction-market prices on Polymarket and Kalshi. The benchmark has 10,536 market moments, and the headline results use the 4,865 held-out primary rows. The models never see a price or order book, and most rows carry no news, so they work with less information than the market. The market beats every model. The gap is in sorting, not calibration: the models separate likely from unlikely outcomes less well than the crowd does. Resolution accounts for 79 to 99 per cent of each model's shortfall, and no monotone rescaling recovers more than about a fifth of it, or two fifths on the non-sports rows, where the gap is widest. News improves sorting for nearly every model, significantly only on the window whose news carries a leakage caveat, and never to the market's level. The models are also wrong together. On rows the market got right, two models land on the same wrong side 2.7 to 4.3 times as often as independent forecasters would. Simulated forecasters that share only each model's fitted line to the price reach 1.4 to 2.2. Adding each row's features or its event still leaves them below the real rate. News reduces this agreement only slightly, and we cannot tell missing information apart from shared training or the shared prompt. No combination of the models, equal-weighted or learned, matches the market. Returns are no worse in thin markets, though the accuracy gap narrows in deeper order books, clearly on one window and less robustly on another. These results are exploratory. We release the benchmark, model outputs and code, except one window's market data, which cannot be redistributed.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.CL"
+      ],
+      "published": "2026-09-30T09:07:14Z",
+      "updated": "2026-09-30T09:07:14Z",
+      "abs_url": "https://arxiv.org/abs/2612.19068",
+      "pdf_url": "https://arxiv.org/pdf/2612.19068v1",
+      "comment": "17 pages, 7 figures, 5 tables. Code: https://github.com/TransformerOptimus/llm-vs-prediction-markets. Data: https://huggingface.co/datasets/SuperAGI/llm-vs-prediction-markets",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "order book"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "比較LLM與預測市場價格，發現市場在排序能力上全面勝出，分析深入。",
+      "summary": {
+        "title_zh": "排序而非校準：語言模型與預測市場的價格盲測比較",
+        "verdict": "比較八個 LLM 與預測市場價格，發現市場表現全面勝過模型，差距在於排序而非校準。",
+        "problem": "LLM 在缺乏市場價格或訂單簿資訊的情況下，預測真實世界事件的準確度與預測市場群眾相比如何？",
+        "method": "使用 Polymarket 與 Kalshi 上的 10,536 個市場時刻（包含 4,865 個保留的主要樣本），測試八個 LLM 在價格盲測下的表現。",
+        "findings": "預測市場在每個模型上都取得勝利，模型的不足有 79% 至 99% 來自於排序能力不足，且模型之間存在高度同質的錯誤傾向。新聞能稍微改善排序，但無法達到市場水準，且任何模型組合皆無法超越市場。",
+        "implication": "純粹依賴 LLM 進行事件預測無法直接擊敗預測市場，必須結合市場價格資訊或更強的特徵工程才有應用價值。",
+        "caveats": "本研究結果屬於探索性質，且部分市場資料無法重新散布。",
+        "practicality": 2,
+        "tags": [
+          "預測市場",
+          "LLM",
+          "市場微結構",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.15652",
+      "title": "P vs NP Problem in Portfolio Optimization: Integrating the Markowitz-CAPM Framework with Cardinality Constraints and Black-Scholes Derivative Pricing",
+      "authors": [
+        "Davit Gondauri"
+      ],
+      "abstract": "This paper makes the Millennium Prize problem P vs NP operational in quantitative finance by studying cardinality-constrained portfolio selection. Starting from the convex Markowitz mean-variance program with CAPM-based expected returns (Rf plus beta times ERP), we impose a hard sparsity rule that limits the portfolio to K assets out of approximately 94 industry portfolios (Damodaran). The constraint couples discrete subset selection with continuous weight optimization, yielding a mixed-integer quadratic program and an NP-hard search space that grows combinatorially with n and K. We therefore evaluate scalable approximation schemes (greedy screening, Monte Carlo sampling, and genetic algorithms) under a replication-oriented protocol with random-seed control, distributional performance summaries (median and quantiles), runtime profiling, and convergence diagnostics. Dependence structure is documented via correlation and covariance diagnostics and positive-semidefinite checks to link algorithm behavior to the geometry implied by the risk matrix. To support the title's derivatives component, we add a European call option priced by the Black-Scholes model and map it into CAPM-consistent moments using delta-based linearization, validated with a bump test and moneyness/maturity sensitivity. Results highlight how the cardinality constraint reshapes the attainable efficient frontier, why stability and computational-cost trade-offs matter more than single-best runs, and how common-factor dependence can limit diversification in K-sparse solutions. The study provides a reproducible template for NP-hard portfolio optimization with transparent inputs and extensible derivative overlays.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "q-fin.PM"
+      ],
+      "published": "2026-03-06T09:53:33Z",
+      "updated": "2026-03-06T09:53:33Z",
+      "abs_url": "https://arxiv.org/abs/2603.15652",
+      "pdf_url": "https://arxiv.org/pdf/2603.15652v1",
+      "comment": "Working paper (preprint). Uses ~94 Damodaran industry portfolios to study cardinality-constrained Markowitz-CAPM portfolio optimization (MIQP/NP-hard) with Monte Carlo and genetic algorithm approximations. Includes correlation/covariance diagnostics, efficient frontier and Sharpe summaries, runtime/seed reproducibility, and a Black-Scholes option overlay with a delta bump-test check",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "portfolio optimization",
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討基數限制與黑期爾選擇權的 NP 難題，實證與效能分析完整。",
+      "summary": {
+        "title_zh": "投資組合最佳化中的 P 對 NP 問題：整合 Markowitz-CAPM 架構與齊數限制及 Black-Scholes 衍生性商品訂價",
+        "verdict": "評估含齊數限制投資組合的近似演算法，強調計算成本與穩健性的權衡。",
+        "problem": "將 P 對 NP 問題引入資產配置，解決具備齊數限制與組合爆炸特性的混合整數二次規劃難題。",
+        "method": "結合 Markowitz 均異異質與 CAPM，使用 Damodaran 約 94 個產業投資組合資料，測試貪婪篩選、蒙地卡羅與基因演算法，並加入 Black-Scholes 歐式買權進行 Delta 線性化。",
+        "findings": "文中未報告具體績效數字。主要發現為齊數限制會重塑效率前緣，演算法的穩定性與計算成本權衡至關重要，且共同因子依賴會限制稀疏解的多元分散效果。",
+        "implication": "提供處理資產檔數受限之投資組合配置的重現性框架，實務上需考量演算法運算時間與收斂穩定性。",
+        "caveats": "未提供扣除交易成本後的實際操盤績效或損益資料。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "齊數限制",
+          "混合整數規劃",
+          "基因演算法",
+          "CAPM"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.21362",
+      "title": "Signed network models for dimensionality reduction of portfolio optimization",
+      "authors": [
+        "Bibhas Adhikari"
+      ],
+      "abstract": "In this paper, we develop a time-series-based signed network model for dimensionality reduction in portfolio optimization, grounded in Markowitz's portfolio theory and extended to incorporate higher-order moments of asset return distributions. Unlike traditional correlation-based approaches, we construct a complete signed graph for each trading day within a specified time window, where the sign of an edge between a pair of assets is determined by the relative behavior of their log returns with respect to their mean returns. Within this framework, we introduce a combinatorial interpretation of higher-order moments, showing that maximizing skewness and minimizing kurtosis correspond to maximizing balanced triangles and balanced 4-cliques with specific signed edge configurations respectively. We establish that the latter leads to an NP-hard combinatorial optimization problem, while the former is naturally guaranteed by the structural properties of the signed graph model. Based on this interpretation, we propose a dimensionality reduction method using a combinatorial formulation of the mean-variance optimization problem through a combinatorial hedge score metric for assets. The proposed framework is validated through extensive backtesting on 199 S\\&P 500 assets over a 16-year period (2006 - 2021), demonstrating the effectiveness of reduced asset universes for portfolio construction using both Markowitz optimization and equally weighted strategy.",
+      "primary_category": "math.CO",
+      "categories": [
+        "math.CO",
+        "cs.CE"
+      ],
+      "published": "2026-02-24T20:46:46Z",
+      "updated": "2026-05-26T19:02:56Z",
+      "abs_url": "https://arxiv.org/abs/2602.21362",
+      "pdf_url": "https://arxiv.org/pdf/2602.21362v2",
+      "comment": "extension of arXiv:2510.05377",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "portfolio optimization",
+        "backtesting"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以標普 500 長期資料進行有號網路降維與回測，實證扎實。",
+      "summary": {
+        "title_zh": "利用帶號網路模型進行投資組合最佳化的降維",
+        "verdict": "建構基於時間序列的帶號網路模型，利用高階動差的組合最佳化進行資產降維，在 SPX 資料集上驗證有效性。",
+        "problem": "傳統基於相關係數的方法在處理投資組合最佳化時，忽略了報酬率分配的高階動差，且資產維度過高導致計算困難。",
+        "method": "結合 Markowitz 投資組合理論與資產報酬率高階動差，建構每日帶號圖形模型。利用組合避險評分指標進行資產降維，並在 199 個 SPX 資產、2006 至 2021 年共 16 年的資料進行回測。",
+        "findings": "研究表明，最大化偏態對應於最大化平衡三角形，而最小化峰態則對應於最大化平衡 4-clique，且後者會導致 NP-hard 問題。論文透過降維後的資產空間進行投資組合建構，但未在此摘要中報告具體的夏普值或報酬率等具體績效數字。",
+        "implication": "此方法可用於資產池的降維與篩選，在套用 Markowitz 最佳化或等權重策略前減少計算複雜度。",
+        "caveats": "最小化峰態對應的組合最佳化問題屬於 NP-hard，實際求解時可能面臨顯著的計算瓶頸。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "降維",
+          "圖論",
+          "高階動差",
+          "資產配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.03974",
+      "title": "Class of topological portfolios: Are they better than classical portfolios?",
+      "authors": [
+        "Anubha Goel",
+        "Amita Sharma",
+        "Juho Kanniainen"
+      ],
+      "abstract": "Topological Data Analysis (TDA), an emerging field in investment sciences, harnesses mathematical methods to extract data features based on shape, offering a promising alternative to classical portfolio selection methodologies. We utilize persistence landscapes, a type of summary statistics for persistent homology, to capture the topological variation of returns, blossoming a novel concept of ``Topological Risk\". Our proposed topological risk then quantifies portfolio risk by tracking time-varying topological properties of assets through the $L_p$ norm of the persistence landscape. Through optimization, we derive an optimal portfolio that minimizes this topological risk. Numerical experiments conducted using nearly a decade long S\\&P 500 data demonstrate the superior performance of our TDA-based portfolios in comparison to the seven popular portfolio optimization models and two benchmark portfolio strategies, the naive $1/N$ portfolio and the S\\&P 500 market index, in terms of excess mean return, and several financial ratios. The outcome remains consistent through out the computational analysis conducted for the varying size of holding and investment time horizon. These results underscore the potential of our TDA-based topological risk metric in providing a more comprehensive understanding of portfolio dynamics than traditional statistical measures. As such, it holds significant relevance for modern portfolio management practices.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM"
+      ],
+      "published": "2026-01-07T14:41:51Z",
+      "updated": "2026-01-07T14:41:51Z",
+      "abs_url": "https://arxiv.org/abs/2601.03974",
+      "pdf_url": "https://arxiv.org/pdf/2601.03974v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 20,
+      "matched_keywords": [
+        "portfolio optimization",
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用拓撲資料分析建構投資組合風險指標，實證表現優於傳統模型。",
+      "summary": {
+        "title_zh": "拓撲投資組合類別：它們比傳統投資組合更好嗎？",
+        "verdict": "提出基於拓撲資料分析的「拓撲風險」來建構投資組合，實證顯示績效優於多個傳統模型。",
+        "problem": "傳統投資組合選擇方法可能無法完整捕捉資產報酬的動態形狀與結構變化，需要更全面的風險衡量指標。",
+        "method": "利用持久同調的摘要統計量持久景觀來捕捉報酬的拓撲變異，透過 $L_p$ 範數定義拓撲風險並進行最佳化。使用近十年 S&P 500 資料進行數值實驗，比較七個熱門投資組合最佳化模型與兩個基準策略。",
+        "findings": "在超額平均報酬與多項財務比率上，基於拓撲資料分析的投資組合表現優於七個流行模型以及 $1/N$ 投資組合與 S&P 500 市場指數，且在不同持倉規模與投資時間 horizonte 下結果一致。論文未報告具體的夏普值或報酬數字。",
+        "implication": "此拓撲風險指標能提供比傳統統計測度更全面的投資組合動態理解，對現代資產配置實務具備顯著相關性。",
+        "caveats": "未在研究中討論並扣除實際交易成本對此策略績效的影響。",
+        "practicality": 4,
+        "tags": [
+          "拓撲資料分析",
+          "投資組合最佳化",
+          "風險衡量",
+          "資產配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.27989",
+      "title": "Ethereum as a Relative Asset-Pricing Problem Across Numeraires: Baseline Evidence from Triangular Pricing Consistency",
+      "authors": [
+        "Hongzhe Wen"
+      ],
+      "abstract": "This paper studies Ethereum pricing as a relative asset-pricing problem across numeraires. The core restriction is triangular consistency among ETH/USD, ETH/BTC, and BTC/USD: the direct ETH/USD price should equal the synthetic price implied by the other two legs. Using a single-venue Coinbase true-USD triangle at hourly frequency from January 2022 through June 2023, I measure the log wedge between direct and synthetic prices. The wedge is close to zero on average, ADF diagnostics reject the unit-root null, and first-order persistence is low, while its absolute magnitude rises during stress episodes, especially around the FTX collapse. Supporting evidence from a Binance USDT triangle shows a tighter unconditional wedge, suggesting that venue liquidity and arbitrage efficiency also matter for wedge magnitudes in this sample. A Gate.io order-book extension for the Terra/Luna, FTX, and USDC-SVB windows uses hourly bid and ask snapshots to construct executable triangular round trips; across 524 common event-hour observations, no positive after-fee executable breach is observed. The results support a conservative interpretation: Ethereum prices generally align closely with triangular consistency, while stress-state deviations are best understood as relative pricing wedges within market frictions rather than as persistent intrinsic misvaluation.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-06-03T18:57:16Z",
+      "updated": "2026-06-03T18:57:16Z",
+      "abs_url": "https://arxiv.org/abs/2611.27989",
+      "pdf_url": "https://arxiv.org/pdf/2611.27989v1",
+      "comment": "26 pages, 7 tables, 5 figures; empirical asset-pricing and market microstructure analysis of Ethereum triangular pricing consistency",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以三角定價一致性檢驗以太坊跨 numeraire 的相對定價效率。",
+      "summary": {
+        "title_zh": "以計價單位跨域的乙太幣相對資產定價問題：三角定價一致性之基準實證",
+        "verdict": "乙太幣價格大致符合三角定價一致性，壓力期間價差擴大但扣除手續費後無法套利。",
+        "problem": "探討不同計價單位下的乙太幣相對定價問題，檢驗直接價格與透過比特幣合成的價格間是否存在持續性偏差。",
+        "method": "使用 Coinbase 與 Binance 在 2022 年 1 月至 2023 年 6 月間的小時級別資料計算對數價差，並以 Gate.io 限價單簿快照檢驗極端事件中的可執行三角套利。",
+        "findings": "平均價差接近零且具均值回歸特性，在 FTX 等壓力事件中絕對價差擴大；但在 524 個事件小時的訂單簿檢驗中，未觀察到任何扣除手續費後的正向可執行套利空間。",
+        "implication": "顯示加密貨幣市場的三角定價效率極高，價差多屬市場摩擦，實務上難以單靠此機制獲取超額報酬。",
+        "caveats": "實證結果僅反映特定交易所與少數極端事件窗口，未能涵蓋全市場流動性。",
+        "practicality": 2,
+        "tags": [
+          "加密貨幣",
+          "三角套利",
+          "資產定價",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.00073",
+      "title": "Test-Time Adaptation for Non-stationary Time Series: From Synthetic Regime Shifts to Financial Markets",
+      "authors": [
+        "Yurui Wu",
+        "Qingying Deng",
+        "Wonou Chung",
+        "Mairui Li"
+      ],
+      "abstract": "Time series encountered in practice are rarely stationary. When the data distribution changes, a forecasting model trained on past observations can lose accuracy. We study a small-footprint test-time adaptation (TTA) framework for causal timeseries forecasting and direction classification. The backbone is frozen, and only normalization affine parameters are updated using recent unlabeled windows. For classification we minimize entropy and enforce temporal consistency; for regression we minimize prediction variance across weak time-preserving augmentations and optionally distill from an EMA teacher. A quadratic drift penalty and an uncertainty triggered fallback keep updates stable. We evaluate this framework in two stages: synthetic regime shifts on ETT benchmarks, and daily equity and FX series (SPY, QQQ, EUR/USD) across pandemic, high-inflation, and recovery regimes. On synthetic gradual drift, normalization-based TTA improves forecasting error, while in financial markets a simple batch-normalization statistics update is a robust default and more aggressive norm-only adaptation can even hurt. Our results provide practical guidance for deploying TTA on non-stationary time series.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "published": "2026-01-20T22:30:23Z",
+      "updated": "2026-01-20T22:30:23Z",
+      "abs_url": "https://arxiv.org/abs/2602.00073",
+      "pdf_url": "https://arxiv.org/pdf/2602.00073v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討非平穩時間序列的測試期調適，實證貼近實務。",
+      "summary": {
+        "title_zh": "非平穩時間序列的測試期調適：從合成體制轉換到金融市場",
+        "verdict": "研究測試期調適在金融市場的應用，發現簡單的批次正規化統計量更新最為穩健，積極的參數調適反而可能有害。",
+        "problem": "實務上的時間序列資料鮮少為平穩，當資料分佈改變時，過去訓練的預測模型會失去準確度。",
+        "method": "採用輕量級的測試期調適框架，骨幹模型凍結，僅利用近期無標記資料窗格更新正規化仿射參數。評估涵蓋合成體制轉換的 ETT 基準測試，以及涵蓋疫情、高通膨與復甦體制的 SPY、QQQ、EUR/USD 等日頻股票與外匯資料。",
+        "findings": "在合成漸進式漂移中，基於正規化的測試期調適改善了預測誤差；但在金融市場中，簡單的批次正規化統計量更新是穩健的預設作法，更具侵略性的純正規化調適甚至會損害績效，論文未報告具體績效數字。",
+        "implication": "在部署測試期調適至金融市場時，應保持保守，優先使用簡單的統計量更新，避免過度擬合近期雜訊。",
+        "caveats": "積極的參數調適在金融市場中可能適得其反，且未報告具體的報酬改善數字。",
+        "practicality": 3,
+        "tags": [
+          "非平穩時間序列",
+          "測試期調適",
+          "機器學習",
+          "體制轉換"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.07991",
+      "title": "Optimal Option Portfolios for Skew-Elliptical t Returns",
+      "authors": [
+        "Kyle Sung",
+        "Traian A. Pirvu"
+      ],
+      "abstract": "This paper explores option portfolio optimization when the underlying returns are skew-elliptical t-distributed. We use the variance and value at risk (VaR) to measure portfolio risk. The novelty of our work is the departure from the traditional normal returns setting, allowing investors to capture both heavy-tailed and skewed market dynamics. We provide explicit portfolio weights for the variance and VaR approximation. Our second contribution is the numerical representation of portfolio weights, obtained from numerical optimization for better VaR approximations. The effect of skewness on the portfolio weights is quantified by comparing our optimal skew t weights with those generated in the Student t setting. We also find that, as expected, a better VaR approximation risk measure yields optimal portfolio weights which are more different than the variance optimal weights.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-01-12T20:43:18Z",
+      "updated": "2026-04-29T21:46:26Z",
+      "abs_url": "https://arxiv.org/abs/2601.07991",
+      "pdf_url": "https://arxiv.org/pdf/2601.07991v2",
+      "comment": "Keywords. Options, Optimal Portfolios, Value at Risk, Skew-Elliptical t Returns 18 pages, 4 figures",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討偏斜橢圓分佈下的選擇權投組最佳化，數學推導完整。",
+      "summary": {
+        "title_zh": "偏斜橢圓 t 分布報酬下的選擇權投資組合最佳化",
+        "verdict": "探討偏斜 t 分布下的選擇權投資組合最佳化，提供變異數與 VaR 最佳權重解析解與數值解。",
+        "problem": "傳統選擇權投資組合最佳化多假設報酬呈常態分布，無法有效捕捉市場的厚尾與偏斜特性。",
+        "method": "採用偏斜橢圓 t 分布作為底層資產報酬模型，以變異數與 VaR 作為風險衡量指標，推導出解析權重並透過數值最佳化求解。",
+        "findings": "論文量化了偏斜度對投資組合權重的影響，比較偏斜 t 分布與傳統 Student t 設定下的最佳權重差異，並發現較佳的 VaR 近似風險衡量會使最佳權重與變異數最佳權重產生顯著差異。未報告具體績效數字。",
+        "implication": "適合在具備厚尾與偏斜特徵的市場中調整選擇權配置，能更精準反映尾部風險。",
+        "caveats": "文中主要偏向理論推導與數值特徵分析，未提供實際歷史回測的交易績效與成本扣除結果。",
+        "practicality": 3,
+        "tags": [
+          "選擇權投資組合",
+          "VaR",
+          "風險管理",
+          "偏斜 t 分布"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.13543",
+      "title": "Three options are roughly enough - Variance-optimal semi-static hedging in the rough Heston model",
+      "authors": [
+        "Paolo Di Tella",
+        "Martin Keller-Ressel",
+        "Beatrice Ongarato"
+      ],
+      "abstract": "This paper studies semi-static variance-optimal hedging of variance swaps in the rough Heston model under a risk-neutral measure. We combine dynamic trading in the underlying asset with static positions in a finite basket of European options, with the aim of minimizing the variance of the residual hedging error. Exploiting the Markovian lift provided by the forward variance curve, the Fourier representations of the claims and the Laplace transform characterization of the log-price, we derive semi-explicit formulas for the optimal strategies and the hedging error. We then study the optimal claim selection problem, investigating numerically how the choice of static instruments depends on the Hurst index. Under standard parametrization, we discover that \"three options are roughly enough\", i.e. adding three static vanilla options reduces the hedging error by more than 95% relative to the purely dynamic hedge for all considered roughness regimes H= 0.1, 0.3, 0.5.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-10-09T13:01:43Z",
+      "updated": "2026-10-09T13:01:43Z",
+      "abs_url": "https://arxiv.org/abs/2610.13543",
+      "pdf_url": "https://arxiv.org/pdf/2610.13543v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "regime",
+        "hedging"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討粗糙海斯頓模型下的變異數交換避險，數學推導與數值範例俱全。",
+      "summary": {
+        "title_zh": "大約三個選擇就足夠：粗糙 Heston 模型中的變異數最佳半靜態避險",
+        "verdict": "在粗糙 Heston 模型中結合動態標的資產與三個歐式選擇權的半靜態避險，可減少超過 95% 的避險誤差。",
+        "problem": "如何在風險中立機率衡量下，於粗糙 Heston 模型中對變異數交換合約進行變異數最佳化的半靜態避險。",
+        "method": "結合標的資產的動態交易與有限一籃子歐式選擇權的靜態部位，利用前瞻變異數曲線的馬可夫提升、宣告的傅立葉表示法及對數價格的拉普拉斯轉換。研究 Hurst 指數為 0.1、0.3、0.5 的不同粗糙體制下的最佳化宣告選擇問題。",
+        "findings": "研究發現「大約三個選擇就足夠」，亦即在考慮的所有粗糙體制下，加入三個靜態 vanilla 選擇權相較於純動態避險，可將避險誤差減少超過 95%。",
+        "implication": "實務上只需極少數的歐式選擇權即可顯著降低波動率衍生性商品的避險殘差，適用於需要精確控管變異數風險的造市商。",
+        "caveats": "模型建構在特定的粗糙 Heston 架構與標準參數設定下，未考慮流動性成本與市場衝擊。",
+        "practicality": 4,
+        "tags": [
+          "選擇權定價",
+          "避險策略",
+          "波動率模型",
+          "衍生性商品"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}

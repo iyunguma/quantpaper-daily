@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-20",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2602.04791",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 1,
+      "value": 5,
+      "reason": "保險精算與公平訂價，與金融市場交易無直接幫助。"
+    },
+    {
+      "arxiv_id": "2512.19821",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "探討隨機波動度模型參數選擇，偏向綜述性質，無實證。"
+    },
+    {
+      "arxiv_id": "2512.19625",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "外匯選擇權插值法之反例分析，對衍生品風險管理具參考價值。"
+    },
+    {
+      "arxiv_id": "2512.19621",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "外匯選擇權插值法失效反例，助於衍生品定價與風險控管。"
+    },
+    {
+      "arxiv_id": "2512.19611",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "探討Heston模型變異數之波動度與VVIX關係，改進校準穩定性。"
+    },
+    {
+      "arxiv_id": "2612.19698",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "研究含消費標準調整的最佳消費與投資問題，屬數學推導。"
+    },
+    {
+      "arxiv_id": "2612.18024",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "連續時間Kyle-Back模型中back-running之均衡分析，偏理論。"
+    },
+    {
+      "arxiv_id": "2612.02801",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "保險合作定價與違約風險分配之理論框架，應用間接。"
+    },
+    {
+      "arxiv_id": "2611.39372",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "研究順序統計量之最佳傳輸與風險度量，輔以機場航班中斷資料。"
+    },
+    {
+      "arxiv_id": "2611.38922",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "推導百慕達選擇權之模型無關下界，數學推導嚴謹但無交易回測。"
+    },
+    {
+      "arxiv_id": "2611.35922",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "以接受集刻畫BSDE引發的動態風險度量，純理論分析。"
+    },
+    {
+      "arxiv_id": "2611.33603",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "研究借貸限制與所得支持下之退休規劃，偏總經與生命週期模型。"
+    },
+    {
+      "arxiv_id": "2611.25881",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "延伸Vasicek分佈計算信用投組損失，使用模擬驗證。"
+    },
+    {
+      "arxiv_id": "2611.23495",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "建立美式選擇權TP2性質，並以實證檢驗違規頻率與獲利。"
+    },
+    {
+      "arxiv_id": "2611.19870",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "提出阿哈羅諾夫-玻姆式套利的可容許性框架，高度抽象。"
+    },
+    {
+      "arxiv_id": "2611.15391",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "給出齊塔爾猜想反例的充分條件，粗糙波動度理論推導。"
+    },
+    {
+      "arxiv_id": "2611.11652",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "推導粗糙Heston特徵指數的伴隨核敏感度，數學推導完整。"
+    },
+    {
+      "arxiv_id": "2611.09751",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "研究貼現曲線模型的漂移不變核函數，助於建構無套利模型。"
+    },
+    {
+      "arxiv_id": "2610.35022",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "建立EFM簽名波動度模型的鞅性質準則，純理論探討。"
+    },
+    {
+      "arxiv_id": "2610.32350",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "發展 shortfall aversion 之對偶框架，避免HJB方程。"
+    },
+    {
+      "arxiv_id": "2610.31825",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "利用q_x-Bass鞅進行動態鞅最佳傳輸與衍生品定價校準。"
+    },
+    {
+      "arxiv_id": "2610.26746",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "建構常態修正穩定分佈的機率加權函數，並以S&P500實證。"
+    },
+    {
+      "arxiv_id": "2610.23488",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "探討隨機波動度模型中跳躍與粗糙特性的冪次律關係，有數值模擬。"
+    },
+    {
+      "arxiv_id": "2610.21841",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "分析廣義粗糙SABR模型在原點附近之行為，偏理論。"
+    },
+    {
+      "arxiv_id": "2610.21442",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "建立離散資產定價的基本定理，嚴謹推導無套利條件。"
+    },
+    {
+      "arxiv_id": "2610.16732",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "提出生成式風險中立選擇權市場模型，以S&P選擇權實證且無套利。"
+    },
+    {
+      "arxiv_id": "2609.37881",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "研究超越唯一性的次線性馬可夫半群，純數學與機率論理論。"
+    },
+    {
+      "arxiv_id": "2609.36405",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "研究多因子動態下之有限期可逆投資問題，數值範例為輔。"
+    },
+    {
+      "arxiv_id": "2609.33913",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "推導變異數與伽瑪合約的固定點近似公式，以Heston模型測試。"
+    },
+    {
+      "arxiv_id": "2609.28463",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討受限資訊下的市場完備性與選擇性投影，偏理論推導。"
+    },
+    {
+      "arxiv_id": "2609.23571",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "刻畫Wasserstein球上均異變異數泛函的極端值，應用於風險共享。"
+    },
+    {
+      "arxiv_id": "2609.21271",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "探討巢狀分群最佳化與Schur補集之關係，對資產配置具啟發性。"
+    },
+    {
+      "arxiv_id": "2609.19094",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "研究具內生短期利率回饋之二次G-BSDE債券定價模型。"
+    },
+    {
+      "arxiv_id": "2609.17869",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "化解Bergomi-Guyon展開式的非線性熱方程式遞迴，推導漂亮。"
+    },
+    {
+      "arxiv_id": "2609.15306",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "指出偏斜布朗運動用於風險中立報酬過程的謬誤並提出替代方案。"
+    },
+    {
+      "arxiv_id": "2609.14212",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 4,
+      "reason": "探討高斯正規化坐標與風險中立CDF變形，摘要過短僅具概念性。"
+    },
+    {
+      "arxiv_id": "2609.12666",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "透過時間變換精確校準結構型違約模型，具備良好易 tractable 性。"
+    },
+    {
+      "arxiv_id": "2609.12515",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "提供後驗權重定價規則的套利反例，凸顯理論漏洞。"
+    },
+    {
+      "arxiv_id": "2609.09470",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "研究具異質波動度之擴散模型的幾何與算術概似聚合。"
+    },
+    {
+      "arxiv_id": "2609.08605",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "證明熵投影鞅測度之計價單位不變性，凸顯不同導向之差異。"
+    }
+  ]
+}
