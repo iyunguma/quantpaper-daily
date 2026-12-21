@@ -1,0 +1,513 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:13:35+08:00",
+  "scanned": 556,
+  "eligible": 365,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2608.00666",
+      "title": "Executable Arbitrage and Market Efficiency in Prediction Markets",
+      "authors": [
+        "Jonas Gebele",
+        "Timm Mutzel",
+        "Florian Matthes"
+      ],
+      "abstract": "Deterministic payoff identities imply no-arbitrage bounds in winner-takes-all prediction markets, but violations of these bounds need not be exploitable before settlement. We distinguish payoff-space no-arbitrage, which follows from terminal payoffs, from protocol-executable no-arbitrage, which depends on the position transformations available to traders. Polymarket's negative-risk markets make this distinction observable: linked binary markets represent mutually exclusive outcomes, while the NegRisk Adapter operationalizes only the NO-to-YES direction before settlement. We reconstruct depth-aware executable portfolio values and combine them with actor-level transaction histories and on-chain conversion traces to measure payoff-bound violations and exploitation. Our reconstruction estimates \\$1.12 million in arbitrage profit across two realization channels: \\$1.086 million from converter-enabled strategies and \\$32 thousand from settlement-based basket formation. In the CLOB sample, positive violations concentrate on the unsupported YES side, whereas adapter-supported NO-side violations are substantially less frequent and shorter-lived. These patterns are consistent with the view that pre-settlement conversion strengthens enforcement by reducing capital lock-up and enabling inventory recycling. Finally, we implement a prototype bidirectional extension of the NegRisk Adapter that makes the reverse path executable before settlement. Together, our findings show that market efficiency depends not only on payoff structure, but also on whether protocols expose payoff equivalences as executable primitives.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE"
+      ],
+      "published": "2026-08-01T13:42:28Z",
+      "updated": "2026-08-01T13:42:28Z",
+      "abs_url": "https://arxiv.org/abs/2608.00666",
+      "pdf_url": "https://arxiv.org/pdf/2608.00666v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "鏈上實證預測市場之可執行套利，分析扎實。",
+      "summary": {
+        "title_zh": "預測市場中的可執行套利與市場效率",
+        "verdict": "Polymarket 的負風險機制展示了協議層級的轉換功能如何影響套利機會與市場效率。",
+        "problem": "預測市場中確定性報酬恆等式隱含了無套利界線，但這些違背情形在結算前是否真能被利用，取決於交易者可用的部位轉換方式。",
+        "method": "結合 Polymarket 的深度感知可執行投資組合價值、交易者層級的交易歷史以及鏈上轉換軌跡來衡量套利界線違背與開採情形。",
+        "findings": "估計有 112 萬美元的套利利潤，其中 108.6 萬美元來自轉換器啟用的策略，3.2 萬.美元來自基於結算的組合建構。研究發現正向違背集中在未支援的 YES 端，而轉接器支援的 NO 端違背則較少且短暫。",
+        "implication": "預先結算轉換能透過減少資金鎖定與實現庫存循環來強化套利執行，開發雙向轉接器原型可使反向路徑在結算前即可執行。",
+        "caveats": "本研究僅針對 Polymarket 的特定市場架構進行分析。",
+        "practicality": 4,
+        "tags": [
+          "預測市場",
+          "套利",
+          "市場微結構",
+          "區塊鏈"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.05733",
+      "title": "Zero-Copy Semantic Contagion: An In-Memory Streaming Architecture for Evolving Attention Graphs",
+      "authors": [
+        "Kabir Murjani"
+      ],
+      "abstract": "Per-ticker forecasting models dominate financial time-series work yet remain blind to cross-company propagation: a foundry disruption in Taiwan does not register in a single-asset model until Apple's own price has already moved. To address this limitation, we introduce a heterogeneous Rust-Python streaming architecture that maps cross-company attention as a continuous-time graph driven directly from text. We show that on the ingestion side, a zero-copy Rust edge parses news records in $\\sim$100 ns and scans the target equity universe in $\\sim$1.2 $μ$s. On the inference end, a multivariate Neural Hawkes Process featuring per-node continuous-time LSTM states and a bilinear latent projection propagates directed excitation, while an adaptive pruning rule bounds the computational cost of dynamic neighborhood updates. Combining these stages, we demonstrate an end-to-end processing latency of $\\sim$13 ms per incoming news record on a single commodity CPU. Evaluated on a one-month temporal holdout of the FNSPID corpus (638 articles across 47 tickers), the system delivers a $1.70\\times$ precision lift over random at the 90th-percentile next-day return threshold, and $3.36\\times$ over a same-sector baseline. Crucially, removing the graph topology collapses precision to zero, confirming that the dynamic attention network is the sole driver of cross-company signal in this architecture.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "published": "2026-06-04T05:48:56Z",
+      "updated": "2026-06-04T05:48:56Z",
+      "abs_url": "https://arxiv.org/abs/2606.05733",
+      "pdf_url": "https://arxiv.org/pdf/2606.05733v1",
+      "comment": "Accepted to the 2026 ACM SIGMOD Workshop on Data Management for the Modern Financial Systems (FinDS). 10 pages, 4 figures",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "跨公司注意力串流架構，低延遲且實證精準度高。",
+      "summary": {
+        "title_zh": "零複製語意感染：用於演化注意力圖的記憶體內串流架構",
+        "verdict": "提出結合 Rust 與 Python 的即時跨公司注意力圖架構，以微秒級邊緣解析新聞並透過神經 Hawkes Process 捕捉跨資產連鎖反應。",
+        "problem": "單一資產預測模型無法捕捉跨公司的衝擊傳遞，導致重大供應鏈事件發生時反應遲緩。",
+        "method": "採用異質 Rust-Python 串流架構，結合零複製邊緣解析與具備連續時間 LSTM 狀態及雙線性潛在投影的多變量 Neural Hawkes Process 模型，評估樣本為 FNSPID 資料集的一個月樣本期。",
+        "findings": "系統在單一一般 CPU 上實現約 13 毫秒的端到端處理延遲。在 90 百分位次日報酬閾值下，精確度相較隨機基準提升 1.70 倍，相較同產業基準提升 3.36 倍，且移除圖形拓撲會使精確度歸零。",
+        "implication": "此架構適合用於需要極低延遲捕捉跨資產新聞連鎖反應的即時 Alpha 因子挖掘與事件驅動交易策略。",
+        "caveats": "僅在一個月的 FNSPID 測試集（47 檔標的）進行評估，長期與更廣泛市場的穩健性仍待驗證。",
+        "practicality": 4,
+        "tags": [
+          "圖神經網路",
+          "另類資料",
+          "高頻交易",
+          "自然語言處理",
+          "事件驅動"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.29770",
+      "title": "The Verified Limit Order Book: Formal Proofs, New-Zero Extraction Tax, and Asynchronous Shells for Market Simulation",
+      "authors": [
+        "Alexander Litchev",
+        "Michael Okeke",
+        "Maksymilian Sieklinksi",
+        "Nick Firoozye",
+        "Philip Treleaven"
+      ],
+      "abstract": "Errors in limit order book reconstruction, such as stale queue positions or incorrect cached volumes, can distort simulated fills. We present the Verified Market Simulator (VMS), a formally verified engine that reconstructs the book and tracks the queue position of every resting order from historical order-by-order data. The engine is developed in Rocq and extracted to OCaml 5. We prove that its size-augmented AVL queues refine a functional list specification over whole message traces, with identical queue-position deltas. The proofs establish book-invariant preservation and price-level time priority. A verified runtime guard rejects invalid messages. The Rocq proofs are axiom-free. Extraction relies on trusted mappings to native OCaml primitives. On a full-depth AAPL trace of 5.58 million messages, the extracted tree engine produced bit-for-bit identical books and used 0.98 times the CPU time of a hand-written OCaml engine with the same design. Extraction added 6-8% to the list engine's CPU time, and the runtime guard added 29% to the extracted tree engine's CPU time. The unguarded extracted tree engine used 0.88 times the CPU time of the fastest correct hand-written list engine on the same trace. The results distinguish code-generation overhead from the costs of input validation and the gains from replacing linear queue scans with logarithmic tree operations.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "cs.LO"
+      ],
+      "published": "2026-12-17T23:07:53Z",
+      "updated": "2026-12-17T23:07:53Z",
+      "abs_url": "https://arxiv.org/abs/2612.29770",
+      "pdf_url": "https://arxiv.org/pdf/2612.29770v1",
+      "comment": "54 pages, 8 figures, 11 tables. Includes a 31-page main paper and two supplements on systems architecture (13 pages) and formal proofs (10 pages)",
+      "journal_ref": "",
+      "keyword_score": 42,
+      "matched_keywords": [
+        "limit order book",
+        "order book"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "形式化驗證引擎與效能測試，證明嚴謹但未測策略。",
+      "summary": {
+        "title_zh": "已驗證的限價單簿：形式化證明、零提取稅與市場模擬非同步外殼",
+        "verdict": "提出形式化驗證的限價單簿模擬引擎，確保正確性且效能與手寫 OCaml 相當。",
+        "problem": "限價單簿重建錯誤（如過時佇列位置或錯誤快取數量）會扭曲模擬成交。現有系統缺乏數學形式的正確性保證。",
+        "method": "使用 Rocq 開發 Verified Market Simulator 引擎並提取至 OCaml 5，以大小擴充的 AVL 佇列處理歷史逐筆訊息資料，並在 558 萬筆 AAPL 歷史資料上進行實證。",
+        "findings": "在 558 萬筆 AAPL 資料上，提取後的樹狀引擎產生位元級完全相同的單簿，CPU 時間為手寫 OCaml 引擎的 0.98 倍；未加防護的提取樹狀引擎達到 0.88 倍，而執行期防護機制額外增加了 29% 的 CPU 時間。",
+        "implication": "此方法提供具備數學保證的限價單簿模擬，適合對回測準確度要求極高的團隊使用。前提是團隊需具備 Rocq 與 OCaml 的工程開發能力。",
+        "caveats": "程式碼提取依賴對原生 OCaml 原語的信任對應。",
+        "practicality": 4,
+        "tags": [
+          "限價單簿",
+          "市場模擬",
+          "形式化證明",
+          "高效能運算"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.01377",
+      "title": "Liquidity Premium and Investment Horizons",
+      "authors": [
+        "Irene Aldridge"
+      ],
+      "abstract": "We estimate Kyle's (1985) price-impact coefficient $λ$ directly from daily equity order flow and test its ability to forecast the cross-section of subsequent stock returns. Using CRSP data from 2020 to 2025, we construct firm-month measures of signed order flow and two estimators of $\\hatλ_{it}$: a within-month price-impact regression and an Amihud-style ratio. Signed order flow strongly predicts contemporaneous and one-month-ahead returns, while volume volatility predicts lower subsequent returns, consistent with widening price impact degrading price discovery. Fama-MacBeth regressions confirm that our order-flow signal carries significant cross-sectional return information after Newey--West adjustment. Theoretically, we resolve the liquidity premium puzzle of Constantinides (1986) through an adverse-selection mechanism: low order flow widens $λ$ and depresses prices today; subsequent normalization restores prices, generating the illiquidity premium without risk-based compensation.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "q-fin.PR",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "published": "2026-07-01T18:41:20Z",
+      "updated": "2026-07-01T18:41:20Z",
+      "abs_url": "https://arxiv.org/abs/2607.01377",
+      "pdf_url": "https://arxiv.org/pdf/2607.01377v1",
+      "comment": "20 pages",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "order flow",
+        "price impact",
+        "liquidity",
+        "cross-sectional",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "直接估計訂單流價格衝擊係數，實證扎實。",
+      "summary": {
+        "title_zh": "流動性溢酬與投資期",
+        "verdict": "利用每日訂單流估計價格衝擊係數 lambda，發現其能有效預測截面報酬並解析流動性溢酬。",
+        "problem": "現有文獻對流動性成本的直接估計不足，且流動性溢酬是否源自風險補償存在學理爭議。本研究旨在透過訂單流直接估計價格衝擊來釐清此一謎題。",
+        "method": "使用 2020 至 2025 年的 CRSP 日頻資料，建構公司-月份的附號訂單流與兩種 lambda 估計量（月內價格衝擊迴歸與 Amihud 比率）。透過 Fama-MacBeth 迴歸並進行 Newey-West 調整來檢驗報酬預測力。",
+        "findings": "附號訂單流能顯著預測當期與未來一個月的報酬，成交量波動度則預示較低的後續報酬。論文未報告具體報酬或夏普值等績效數字。",
+        "implication": "交易員可利用訂單流與價格衝擊指標來捕捉截面超額報酬。此架構有助於理解逆向選擇對價格動態的影響，適於整合至 Alpha 模型中。",
+        "caveats": "本研究未報告扣除交易成本後的實際執行績效，其實際落地的獲利能力仍受滑價與成本侵蝕。",
+        "practicality": 3,
+        "tags": [
+          "流動性溢酬",
+          "訂單流",
+          "市場微結構",
+          "價格衝擊",
+          "截面報酬"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.23952",
+      "title": "Exploiting Common Volatility Dynamics in High-Dimensional Portfolio Selection",
+      "authors": [
+        "Dominik Ammon",
+        "Julian Heinz"
+      ],
+      "abstract": "We study how commonalities in monthly realized stock volatilities can be exploited for high-dimensional covariance forecasting and portfolio selection. We compare latent factor models with ARMA models that pool dynamic parameters within pre-specified groups of stocks. We show that pooled ARMA models admit an exact dynamic factor representation with group-specific dynamics and stock-specific loadings. The implied static factor representation involves group-specific factors that need not be pervasive. Combining volatility forecasts with realized dynamic conditional correlations and nonlinear shrinkage, we evaluate out-of-sample minimum variance portfolios of S&P 500 constituents. Pooling-based approaches consistently outperform the alternatives across portfolio constraints and model specifications.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM"
+      ],
+      "published": "2026-11-18T06:41:37Z",
+      "updated": "2026-11-18T06:41:37Z",
+      "abs_url": "https://arxiv.org/abs/2611.23952",
+      "pdf_url": "https://arxiv.org/pdf/2611.23952v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 28,
+      "matched_keywords": [
+        "factor model",
+        "portfolio selection",
+        "out-of-sample",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用共同波動率動態進行高維度共變異數預測與投組選擇，實證完整。",
+      "summary": {
+        "title_zh": "利用高維度投資組合選股中的共同波動率動態",
+        "verdict": "結合分組 ARMA 與動態條件相關係數進行共變異數預測，能穩定提升最小變異數投資組合的out-of-sample表現。",
+        "problem": "在高維度投資組合選擇中，如何有效預測複雜的共變異數矩陣一直是個難題。傳統方法在處理大量資產時容易產生雜訊與估計誤差。",
+        "method": "使用潛在因子模型與分組 ARMA 模型對 S&P 500 成分股的月度實現波動率進行動態參數共用。結合實現動態條件相關與非線性縮減，評估樣本外最小變異數投資組合。",
+        "findings": "以分組為基礎的預測方法在各種投資組合限制與模型規格下，表現皆持續優於其他替代方案。論文未報告具體績效數字。",
+        "implication": "實務上可利用分組 ARMA 模型捕捉股票間的共同波動率動態，藉此改善共變異數矩陣的估計品質。這有助於降低高維度最小變異數投資組合的配置風險。",
+        "caveats": "模型依賴於預先指定的分組或潛在因子的假設，若分組邏輯失效可能影響預測效果。",
+        "practicality": 4,
+        "tags": [
+          "波動率預測",
+          "投資組合最佳化",
+          "共變異數矩陣",
+          "動態條件相關"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.09310",
+      "title": "Beyond ESG Scores: Learning Dynamic Constraints for Sequential Portfolio Optimization",
+      "authors": [
+        "Xin Li",
+        "Yan Ke",
+        "Longbing Cao"
+      ],
+      "abstract": "ESG-aware portfolio optimization is increasingly important for sustainable capital allocation, yet most learning-based methods still operationalize ESG by appending static scores to the policy observation or reward. This creates a mismatch for sequential control: ESG scores are noisy, provider-dependent, low-frequency, and temporally misaligned with sequential portfolio decisions, while financial evidence suggests that ESG is better treated as a portfolio preference, risk-exposure, or hedge dimension than as a robust alpha factor. We propose to impose ESG constraints without modifying the financial policy's observation or reward, using a Multimodal Action-Conditioned Constraint Field (MACF) that learns mechanism-specific ESG costs from point-in-time multimodal evidence and contemplated portfolio transitions. We then introduce MACF-X, a family of optimizer-specific adapters that converts MACF costs and uncertainties into native constrained-optimization interfaces through a shared slack- and uncertainty-aware pressure layer. Across multiple constraint-integration interfaces, MACF-X reduces tail ESG budget pressure while maintaining competitive financial performance. Ablations show that this improvement depends on dynamic evidence inputs and three-head decomposition, while static ESG-score proxies are nearly indistinguishable from score-shuffled noise baselines.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-fin.PM"
+      ],
+      "published": "2026-05-10T04:06:48Z",
+      "updated": "2026-05-10T04:06:48Z",
+      "abs_url": "https://arxiv.org/abs/2605.09310",
+      "pdf_url": "https://arxiv.org/pdf/2605.09310v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "portfolio optimization",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出動態限制條件學習來最佳化 ESG 投組，多介面整合與消融實驗完整。",
+      "summary": {
+        "title_zh": "超越ESG評分：為序列投資組合最佳化學習動態約束",
+        "verdict": "提出 MACF 與 MACF-X 架構，將 ESG 視為動態約束而非靜態評分，在維持財務績效的同時降低尾端 ESG 預算壓力。",
+        "problem": "多數機器學習方法將 ESG 靜態評分直接加入觀察或獎勵中，造成與序列投資決策在頻率、雜訊與時間上的錯配。金融證據也顯示 ESG 更適合作為偏好、風險曝險或避險維度，而非穩健的 Alpha。",
+        "method": "使用多模態行動條件約束場（MACF）與最佳化器專屬配接器（MACF-X），結合點對點多模態證據與預期的投資組合轉移來學習機制特定的 ESG 成本。未報告具體資料頻率與樣本期間。",
+        "findings": "MACF-X 在多種約束整合介面下，能降低尾端 ESG 預算壓力並維持競爭力的財務績效。消融實驗顯示動態證據輸入與三頭分解至關重要，而靜態 ESG 評分代理指標幾乎與評分打亂的雜訊基準無異。",
+        "implication": "實務上可透過 MACF-X 將 ESG 納入原生受約束的最佳化介面中，前提是需要具備處理多模態證據與不確定性的工程能力。",
+        "caveats": "論文未提供具體的財務績效數字與詳細的實證樣本期間。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "動態約束",
+          "機器學習",
+          "序列控制"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.13446",
+      "title": "Realized Tail-Risk Conditional Autoregressive Expectile Models: Accurate and Stable Forecasting Performance",
+      "authors": [
+        "Keisuke Sasaki",
+        "Yasuhiro Omori"
+      ],
+      "abstract": "A realized tail-risk conditional autoregressive expectile (RTCARE) model is proposed for joint forecasting of value-at-risk (VaR) and expected shortfall (ES). Realized tail measures such as the realized quantile and the realized ES, constructed from intraday high-frequency returns, are incorporated into the dynamics and measurement equations of the conditional expectile, allowing information about lower-tail risk to enter the forecasts. The parameters are estimated by Markov chain Monte Carlo, and we evaluate the resulting VaR-ES forecasts in numerical examples and in an empirical application using U.S. stock-return data. Across the considered tail levels, the RTCARE models deliver competitive and often superior forecasting performance relative to existing alternatives, with stable results across Monte Carlo replications and rolling forecast evaluations.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "q-fin.RM",
+        "stat.AP"
+      ],
+      "published": "2026-10-09T11:45:37Z",
+      "updated": "2026-10-09T11:45:37Z",
+      "abs_url": "https://arxiv.org/abs/2610.13446",
+      "pdf_url": "https://arxiv.org/pdf/2610.13446v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "high-frequency",
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出已實現尾部風險條件期望模型進行聯合預測，實證穩定。",
+      "summary": {
+        "title_zh": "實現型尾端風險條件自我迴歸期望分位數模型：精準且穩健的預測效能",
+        "verdict": "提出納入高頻尾端量測的 RTCARE 模型，能精準且穩健地聯合預測 VaR 與 ES。",
+        "problem": "傳統模型在聯合預測 Value-at-Risk (VaR) 與 Expected Shortfall (ES) 時，未能充分利用日內高頻資料所包含的下行尾端風險資訊。",
+        "method": "提出實現型尾端風險條件自我迴歸期望分位數 (RTCARE) 模型，結合日內高頻報酬建構的 realized quantile 與 realized ES；使用 Markov chain Monte Carlo (MCMC) 進行參數估計，並以美國股票報酬資料進行實證評估。",
+        "findings": "在各個尾端水準下，RTCARE 模型展現出具競爭力且通常更優異的預測表現，在蒙地卡羅模擬與滾動預測評估中皆維持穩健結果（論文未報告具體績效數字）。",
+        "implication": "可用於強化風險管理系統中的尾端風險預測，前提是需要具備高品質的日內高頻資料來計算 realized 量測指標。",
+        "caveats": "採用 MCMC 進行參數估計的計算成本較高，且論文僅評估預測準確度而未涉及實際交易策略與成本模擬。",
+        "practicality": 3,
+        "tags": [
+          "風險管理",
+          "高頻資料",
+          "Value-at-Risk",
+          "Expected Shortfall",
+          "計量經濟"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.07701",
+      "title": "On the Boundary of Admission Gates: An Injected-Truth Study of Falsification-First Selection in Quantitative Strategy Research",
+      "authors": [
+        "Tianlun Zheng"
+      ],
+      "abstract": "Strategy research conflates two problems: finding a profitable rule, and establishing that the finding is not search luck. The latter calls for admission gates -- statistical criteria that must be satisfied before a conclusion is adopted -- yet whether gates work, and at what cost, remains untested. We introduce an injected-truth protocol with a random-admission control that adopts at the same rate as the gate; only if the gate beats this control does it carry information rather than merely raise a threshold. Across synthetic and real-calibrated panels, gates eliminate false discoveries in the weak-signal regime but cut adoption to 1--7%, and add nothing when signals are strong. Most importantly, criteria computed on absolute rather than excess returns silently reject every candidate, including true signals. Keywords: multiple testing, backtest overfitting, strategy admission, injected-truth validation, excess returns, false discovery rate",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.CE"
+      ],
+      "published": "2026-10-06T03:47:27Z",
+      "updated": "2026-10-06T03:47:27Z",
+      "abs_url": "https://arxiv.org/abs/2610.07701",
+      "pdf_url": "https://arxiv.org/pdf/2610.07701v1",
+      "comment": "12 pages, 3 figures, 7 tables. Code and data to reproduce every result: https://github.com/simplify23/quant-trading-agent",
+      "journal_ref": "",
+      "keyword_score": 10,
+      "matched_keywords": [
+        "backtest",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用注入真實協定評估量化策略研究中的準入閘門機制。",
+      "summary": {
+        "title_zh": "入學閘門的邊界：量化策略研究中偽造優先選擇的注入真實研究",
+        "verdict": "探討量化策略篩選機制在不同訊號強度下的有效性，發現嚴格閘門在弱訊號下能消除假發現，但會大幅降低採用率且對強訊號無助。",
+        "problem": "策略研究往往混淆了尋找獲利規則與排除搜尋運氣這兩個問題，然而統計入學閘門是否真正有效及其代價尚未經過檢驗。",
+        "method": "引入帶有隨機入學控制的注入真實協議，在合成與真實校準面板資料中評估多重檢定與回測過度擬合。",
+        "findings": "閘門在弱訊號下能消除假發現但使採用率降至 1 至 7%，在強訊號下則無額外幫助；以絕對報酬而非超額報酬計算的標準會默默拒絕所有候選策略。",
+        "implication": "研究人員在設計策略篩選機制時，應採用超額報酬而非絕對報酬，並評估閘門是否過度抑制了真實訊號的採用。",
+        "caveats": "實證結果高度依賴所設定的合成與校準面板資料特性。",
+        "practicality": 4,
+        "tags": [
+          "多重檢定",
+          "回測過度擬合",
+          "策略篩選",
+          "超額報酬",
+          "假發現率"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.09949",
+      "title": "Kinematic Tokenization: Optimization-Based Continuous-Time Tokens for Learnable Decision Policies in Noisy Time Series",
+      "authors": [
+        "Griffin Kearney"
+      ],
+      "abstract": "Transformers are designed for discrete tokens, yet many real-world signals are continuous processes observed through noisy sampling. Discrete tokenizations (raw values, patches, finite differences) can be brittle in low signal-to-noise regimes, especially when downstream objectives impose asymmetric penalties that rationally encourage abstention. We introduce Kinematic Tokenization, an optimization-based continuous-time representation that reconstructs an explicit spline from noisy measurements and tokenizes local spline coefficients (position, velocity, acceleration, jerk). This is applied to financial time series data in the form of asset prices in conjunction with trading volume profiles. Across a multi-asset daily-equity testbed, we use a risk-averse asymmetric classification objective as a stress test for learnability. Under this objective, several discrete baselines collapse to an absorbing cash policy (the Liquidation Equilibrium), whereas the continuous spline tokens sustain calibrated, non-trivial action distributions and stable policies. These results suggest that explicit continuous-time tokens can improve the learnability and calibration of selective decision policies in noisy time series under abstention-inducing losses.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "math.OC"
+      ],
+      "published": "2026-01-15T00:21:02Z",
+      "updated": "2026-01-18T15:10:01Z",
+      "abs_url": "https://arxiv.org/abs/2601.09949",
+      "pdf_url": "https://arxiv.org/pdf/2601.09949v2",
+      "comment": "Pre-print, 19 pages",
+      "journal_ref": "",
+      "keyword_score": 9,
+      "matched_keywords": [
+        "transformer",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出運動學代幣化處理連續時間訊號，降低雜訊影響。",
+      "summary": {
+        "title_zh": "運動學標記化：基於最佳化的連續時間標記，用於雜訊時間序列中的可學習決策策略",
+        "verdict": "提出基於 spline 的連續時間標記化方法，在雜訊金融時間序列中避免策略崩潰至現金，維持穩定決策。",
+        "problem": "傳統 Transformer 的離散標記在低訊噪比且帶有非對稱懲罰的環境下容易失效，導致下游模型傾向放棄交易並收斂至現金政策。",
+        "method": "使用基於最佳化的連續時間標記化方法，從帶雜訊的測量值重建明確的 spline，並將區域 spline 係數（位置、速度、加速度、急動度）作為標記。應用於多資產日頻股票資料與交易量分佈，並採用風險趨避的非對稱分類目標函數。",
+        "findings": "在壓力測試下，數個離散基準模型崩潰為吸收態的現金政策（清算均衡），而連續 spline 標記則能維持校準良好、非trivial 的動作分佈與穩定策略。論文未報告具體績效數字。",
+        "implication": "當交易策略需要處理高雜訊資料並考量放棄交易的損失時，採用連續時間的 spline 特徵能顯著改善模型的學習能力與校準表現，可用於高頻或低訊噪比的訊號處理。",
+        "caveats": "論文未提供實際的夏普值或報酬率等具體績效數字，其實際獲利能力仍需進一步以回測驗證。",
+        "practicality": 3,
+        "tags": [
+          "時間序列",
+          "Transformer",
+          "特徵工程",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.04239",
+      "title": "EXAONE Finance 1.0: An Attention-free Time Series Foundation Model for Financial Time Series",
+      "authors": [
+        "Seunghan Lee",
+        "Jaehoon Lee",
+        "Jun Seo",
+        "Tae Yoon Lim",
+        "Dongwan Kang",
+        "Hwanil Choi",
+        "Minjae Kim",
+        "Sungdong Yoo",
+        "Junhyeok Kang",
+        "Sangjun Han",
+        "Soonyoung Lee",
+        "Wonbin Ahn"
+      ],
+      "abstract": "This technical report presents EXAONE Forecast for Finance (EXAONE Finance), a financial time series foundation model (TSFM) tailored to financial forecasting. While recent TSFMs achieve strong zero-shot performance through large-scale pretraining, they are primarily developed for general-domain time series and largely rely on self-attention backbones whose computational cost grows quadratically with sequence length and variate count. Moreover, they assume fully observed inputs and are pretrained on corpora that fail to adequately capture the unique dynamics of financial markets. These limitations hinder their applicability to finance, where long, many-channel, intermittently observed panels are common. To address these challenges, EXAONE Finance adopts an attention-free architecture, replacing self-attention with two simple yet effective linear-time operators: (1) a causal 1D convolution for temporal mixing and (2) a group-aware pooling multi-layer perceptron (MLP) for variate mixing. Furthermore, a masked-context augmentation exposes the model to contiguous missing spans during training, improving robustness to the missingness pervasive in financial markets. EXAONE Finance is pretrained on a synthetic financial corpus whose generative process is designed to reproduce the properties of financial series such as heavy tails, volatility clustering, jumps, regime shifts, and cross-asset dependence, combined with a domain-agnostic synthetic source. On FinVerse, a financial forecasting benchmark covering diverse asset classes, EXAONE Finance attains state-of-the-art performance, ranking first across all three evaluation tiers: point-forecast accuracy, cross-sectional asset ranking, and portfolio profitability.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-08-04T06:43:10Z",
+      "updated": "2026-09-07T06:41:24Z",
+      "abs_url": "https://arxiv.org/abs/2609.04239",
+      "pdf_url": "https://arxiv.org/pdf/2609.04239v2",
+      "comment": "Technical report of EXAONE Finance 1.0",
+      "journal_ref": "",
+      "keyword_score": 8,
+      "matched_keywords": [
+        "regime",
+        "cross-sectional"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出專為金融時間序列設計的免注意力機制基礎模型，架構具參考價值。",
+      "summary": {
+        "title_zh": "EXAONE Finance 1.0：專為金融時間序列設計的無注意力機制基礎模型",
+        "verdict": "提出無注意力機制的金融基礎模型，在 FinVerse 基準測試中奪得三項評估指標的第一名。",
+        "problem": "現有通用時間序列基礎模型多依賴自注意力機制，其計算成本隨序列長度與變數呈二次方成長，且無法妥善處理金融市場常見的間斷觀察與獨特動態。",
+        "method": "採用無注意力機制架構，以因果一維卷積進行時間混合，並以群組感知池化 MLP 進行變數混合。模型在模擬金融語料庫與通用來源上進行預訓練，並引入遮罩上下文增強技術。",
+        "findings": "在涵蓋多種資產類別的 FinVerse 金融預測基準上達到 SOTA 表現，在點預測準確度、橫斷面資產排序及連接埠投組獲利能力這三個評估層級均排名第一，但論文未報告具體績效數字。",
+        "implication": "此模型可直接應用於長序列、多變數且充滿缺失值的金融面板資料預測。若能成功將其預訓練方法復現，有助於提升整體資產配置與獲利能力。",
+        "caveats": "模型預訓練依賴大量合成資料，其真實市場的泛化能力仍需實際驗證。",
+        "practicality": 4,
+        "tags": [
+          "基礎模型",
+          "時間序列",
+          "機器學習",
+          "資產配置",
+          "量化預測"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "date": "2026-12-21",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.29770",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "形式化驗證引擎與效能測試，證明嚴謹但未測策略。"
+    },
+    {
+      "arxiv_id": "2603.20582",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "擴散模型應用於風險中立訂價，在模擬標的下驗證。"
+    },
+    {
+      "arxiv_id": "2612.01811",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 5,
+      "reason": "用 NAS 最佳化 LSTM 預測，實證完整但為常見框架。"
+    },
+    {
+      "arxiv_id": "2611.39245",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "提出多尺度型態字典，在真實市場資料上驗證。"
+    },
+    {
+      "arxiv_id": "2610.41405",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "殘差錨定神經 SDE 生成時間序列，實證合理。"
+    },
+    {
+      "arxiv_id": "2610.14376",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 6,
+      "reason": "提出測試期調適損失函數，降低重建價格誤差。"
+    },
+    {
+      "arxiv_id": "2609.21926",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "證明非線性獨立分量分析可識別性，偏數學理論。"
+    },
+    {
+      "arxiv_id": "2609.38197",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "結合財經語言模型的雙路徑預測，零樣本表現佳。"
+    },
+    {
+      "arxiv_id": "2609.15479",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "高維度變點偵測，群組 LASSO 推導嚴謹。"
+    },
+    {
+      "arxiv_id": "2609.13247",
+      "topic": "回測與研究方法",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "機器學習輔助代理人模型校準，僅在模擬中驗證。"
+    },
+    {
+      "arxiv_id": "2608.28803",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "從計算效率重構市場效率，純理論探討無實證。"
+    },
+    {
+      "arxiv_id": "2608.01615",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "隨機程式對應到熱力學硬體，應用於市場模擬。"
+    },
+    {
+      "arxiv_id": "2608.00666",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "鏈上實證預測市場之可執行套利，分析扎實。"
+    },
+    {
+      "arxiv_id": "2607.04627",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "代理人蒙地卡羅之統計理論推導，純理論無實證。"
+    },
+    {
+      "arxiv_id": "2606.05733",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "跨公司注意力串流架構，低延遲且實證精準度高。"
+    },
+    {
+      "arxiv_id": "2606.05138",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "隨機卷積特徵生成時間序列，克服小樣本過擬合。"
+    },
+    {
+      "arxiv_id": "2605.29082",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "自主代理人的帶外元資料架構，偏系統與資安。"
+    },
+    {
+      "arxiv_id": "2605.13900",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "大規模多代理人協調，僅在供應鏈模擬中驗證。"
+    },
+    {
+      "arxiv_id": "2604.08935",
+      "topic": "Alpha 與因子",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "正值資料因果發現，僅在合成資料上驗證。"
+    },
+    {
+      "arxiv_id": "2603.23710",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 7,
+      "reason": "PostgreSQL 向量搜尋效能分析，實證扎實。"
+    },
+    {
+      "arxiv_id": "2602.17211",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "動差引導擴散模型生成最大熵分佈，實證完整。"
+    },
+    {
+      "arxiv_id": "2601.03794",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 1,
+      "value": 4,
+      "reason": "系統化文獻回顧的演算法框架，非交易策略研究。"
+    }
+  ]
+}
