@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:57:30+08:00",
+  "scanned": 2629,
+  "eligible": 2011,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.31420",
+      "title": "APS: Multi-Resolution Neural and Linear Price-Path Signals Beyond Momentum in Large U.S. Stocks",
+      "authors": [
+        "Sparsh Sumani",
+        "Shreya Jain",
+        "Divya Agrawal",
+        "Paridhi Ramtani"
+      ],
+      "abstract": "We develop APS, a cross-sectional stock-ranking signal based solely on past prices and trading volume, in two forms: APS-Linear, a regularized linear model using 69 monthly price-path features, and APS-MRCR, a multi-resolution convolutional-recurrent network that also processes daily trading data. APS-MRCR uses two encoders for the past 60 trading days and stock-market co-movement, plus a feed-forward encoder for monthly features. Each branch estimates next-month return rank and predictive variance; an uncertainty-aware gate combines their forecasts at the stock level. Forecasts and portfolios are monthly. Across 501 large U.S. stocks from January 2017 to June 2026, one pre-specified APS-MRCR more than doubles APS-Linear's rank correlation with next-month returns (0.032 vs. 0.014). In Fama-MacBeth regressions controlling for APS-Linear, momentum, short-term reversal, and size, APS-MRCR has a positive, significant coefficient in all six evaluation windows under both value and equal weighting (t = 2.0 to 3.6), while APS-Linear does not. The incremental signal persists across weighting schemes and within the largest third of the index, unlike tree-based models. Its stronger equal-weighted portfolio effect is consistent with greater exposure to smaller firms, where the signal is strongest. The result also survives controls for a nonlinear monthly benchmark and a monthly-input version of the same network, at the 5% level in every equal-weighted window and 10% in every value-weighted window, suggesting that daily input resolution contributes distinct information. In all 48 portfolio categories, the best fixed-weight APS-MRCR/APS-Linear combination improves on the linear component and beats the best linear and momentum strategies. Results indicate predictive, not causal, relationships.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.LG"
+      ],
+      "published": "2026-11-01T09:59:17Z",
+      "updated": "2026-11-01T09:59:17Z",
+      "abs_url": "https://arxiv.org/abs/2612.31420",
+      "pdf_url": "https://arxiv.org/pdf/2612.31420v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "momentum",
+        "cross-sectional",
+        "stock"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "美股大市值實證，結合多解析度特徵，跨期與控制變數檢驗完整",
+      "summary": {
+        "title_zh": "APS：大型美股中超越動能的多解析度神經與線性價格路徑訊號",
+        "verdict": "結合日頻與月頻資料的多解析度神經網路 APS-MRCR，在預測美股下月報酬排名上顯著優於線性模型與傳統動能。",
+        "problem": "如何僅利用過去價格與交易資訊，建構出超越傳統動能與線性模型的強大橫斷面股票排名訊號。",
+        "method": "提出 APS-Linear（線性模型）與 APS-MRCR（多解析度卷積遞歸網路），使用美國 501 檔大型股自 2017 年 1 月至 2026 年 6 月的月頻與日頻資料進行月度預測。",
+        "findings": "APS-MRCR 的下月報酬排名相關係數較 APS-Linear 增加超過一倍（0.032 對 0.014）。在控制動能、規模與短期反轉後，Fama-MacBeth 迴歸顯示 APS-MRCR 具備顯著的正係數（t 值為 2.0 至 3.6）。",
+        "implication": "日頻資料能提供月頻模型所沒有的額外預測資訊，且組合策略表現優於最佳線性與動能策略，適合應用於量化選股。",
+        "caveats": "實證結果顯示僅具預測性而非因果關係，且訊號在市值較小的公司中最強，可能伴隨較高的實施成本。",
+        "practicality": 4,
+        "tags": [
+          "Alpha 因子挖掘",
+          "機器學習",
+          "動能策略",
+          "橫斷面預測"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.30542",
+      "title": "FNUG: Factor-Neutral Update Gating for Anchored Option Hedging",
+      "authors": [
+        "Tenghan Zhong",
+        "Yuxuan Ouyang",
+        "Keyuan Wu"
+      ],
+      "abstract": "Daily option chains contain rich cross-sectional information, but classical delta-vega hedges summarize the market through only a few local sensitivities. Neural policies can exploit the broader quote set, but unconstrained policies may overtrade and depart from classical delta-vega controls. We propose Factor-Neutral Update Gating (FNUG), which learns controlled hedge-set updates around a least-squares delta-vega hedge (LSDeltaVega) from irregular sets of observed option-chain quotes. The learned quote-set state enters only through a bounded adjustment, projected toward the delta-vega null space and scaled by a trust gate. The objective penalizes both tail loss and anchor-relative underperformance, keeping the learned update accountable to the classical hedge. We evaluate FNUG on daily S&P 500 Index (SPX) option data from 2018-2025, using observed marks, spreads, and transaction costs across three liability families, cost levels, and random seeds. In the primary at-the-money (ATM) call setting, FNUG reduces $\\mathrm{CVaR}_{95}$ relative to LSDeltaVega by 16.9%, a gain that remains significant under a paired moving-block bootstrap. The same bootstrap test supports improvement over the plain anchored-residual QiaoResidual-LS baseline. Across all 27 liability-cost-seed settings, FNUG has lower $\\mathrm{CVaR}_{95}$ than LSDeltaVega. Against the strongest fixed implied-volatility (IV) grid comparator, IVGrid-HedgeSet, FNUG has lower $\\mathrm{CVaR}_{95}$ in 22/27 matched evaluations, with an average $\\mathrm{CVaR}_{95}$ difference of -0.0064 across matched settings. In the primary setting, FNUG also has lower trading cost and turnover than IVGrid-HedgeSet. Overall, the results support factor-neutral gated updating as a way to reduce hedging tail risk without relaxing classical delta-vega control.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.CP",
+        "stat.ML"
+      ],
+      "published": "2026-12-18T11:33:37Z",
+      "updated": "2026-12-18T11:33:37Z",
+      "abs_url": "https://arxiv.org/abs/2612.30542",
+      "pdf_url": "https://arxiv.org/pdf/2612.30542v1",
+      "comment": "9 pages, 3 figures, 5 tables. Published in ACM ICAIF '26. Code available at https://github.com/TenghanZhong/Fnug_code",
+      "journal_ref": "Proceedings of the 7th ACM International Conference on AI in Finance (ICAIF '26), November 14-17, 2026, Milan, Italy, pp. 665-673",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "transaction cost",
+        "hedging",
+        "cross-sectional"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "SPX 選擇權真實資料，ICAIF 已接受，顯著降低尾部風險 CVaR",
+      "summary": {
+        "title_zh": "FNUG：錨定選擇權避險的因子中立更新閘門",
+        "verdict": "提出 FNUG 模型在維持傳統 Delta-Vega 控制下降低尾部風險。",
+        "problem": "傳統 Delta-Vega 避險無法充分利用選擇權鏈的橫斷面資訊，而無限制的神經網路策略則容易過度交易並偏離傳統控制。",
+        "method": "結合最小平方法 Delta-Vega 避險與神經網路，透過因子中立更新閘門（FNUG）對不規則觀察到的選擇權鏈報價進行有控制的調整。使用 2018-2025 年每日 SPX 選擇權資料進行實證。",
+        "findings": "在主要價平買權設定中，FNUG 將 $\\mathrm{CVaR}_{95}$ 相較於傳統 LSDeltaVega 降低了 16.9%。在全部 27 種負債、成本與隨機亂數種子設定中，FNUG 的 $\\mathrm{CVaR}_{95}$ 皆低於 LSDeltaVega。",
+        "implication": "可用於改善選擇權動態避險的尾部風險，且不需要放棄傳統的 Delta-Vega 基準控制，實務上具有高度可複製性。",
+        "caveats": "實證結果主要基於 SPX 選擇權資料，其表現在其他資產類別或流動性較差的選擇權市場上可能需要重新評估。",
+        "practicality": 5,
+        "tags": [
+          "選擇權避險",
+          "神經網路",
+          "尾部風險",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.29469",
+      "title": "Risk-Budgeted Mean-Variance Portfolios",
+      "authors": [
+        "Bernardo Freitas Paulo da Costa",
+        "Raul Riva",
+        "Rodrigo Targino"
+      ],
+      "abstract": "Mean-variance portfolios exploit expected returns but concentrate risk, while risk budgeting controls how risk is shared but ignores expected returns. We propose the Risk-Budgeted Mean-Variance (RBMV) portfolio, which adds a minimum expected return and a maximum volatility to the risk budgeting problem. The resulting program is convex, has a unique solution when feasible, and nests risk budgeting. The portfolio's distance to the risk budget traces a cost curve showing how much risk budgeting is given up for each extra unit of expected return. Out of sample, in U.S. stocks, industry portfolios, and multi-asset ETFs, RBMV earns higher average returns than risk parity, with much lower turnover and concentration than mean-variance portfolios.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "econ.GN"
+      ],
+      "published": "2026-10-30T18:41:43Z",
+      "updated": "2026-10-30T18:41:43Z",
+      "abs_url": "https://arxiv.org/abs/2612.29469",
+      "pdf_url": "https://arxiv.org/pdf/2612.29469v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [
+        "risk parity",
+        "stock"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出風險預算均異模型，利用多資產 ETF 與美股進行樣本外實證",
+      "summary": {
+        "title_zh": "風險預算均異投組",
+        "verdict": "結合風險預算與均異最佳化，在控制風險集中的同時納入預期報酬，提升樣本外表現。",
+        "problem": "傳統均異投組會利用預期報酬但導致風險過度集中，而風險預算能控制風險分配卻忽略了預期報酬。",
+        "method": "提出風險預算均異 (RBMV) 最佳化模型，在風險預算問題中加入最低預期報酬與最高波動度限制。使用美國股票、產業投組與多重資產 ETF 進行樣本外測試。",
+        "findings": "RBMV 相比於風險平價投組能獲得更高的平均報酬，且其換手率與集中度遠低於傳統均異投組。論文未報告具體績效數字。",
+        "implication": "實務上可在風險配置與報酬追求間取得更好平衡，適合需要控制風險集中的資產配置。前提是需要準確估計預期報酬與共變異數矩陣。",
+        "caveats": "模型的可行性取決於預期報酬與波動度限制的設定是否合理。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "風險平價",
+          "均異最佳化",
+          "投資組合最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.31148",
+      "title": "Beyond DeepLOB: Novel Deep Learning Architectures for Mid-Price Prediction of Limit Order Book",
+      "authors": [
+        "Sreraman Muralidharan"
+      ],
+      "abstract": "The prediction of short-term mid-price movements from the limit order book (LOB) data is a central problem in market microstructure. DeepLOB, a widely used reference architecture, processes LOB features through a shared convolutional pathway, without separate normalization of price and volume information, explicit conditioning on the instantaneous market state, or attention-based temporal aggregation. This paper investigates three novel architectures, each targeting one of these characteristics. Price volume separated LOB (PVSLOB) separates price, volume and derived features into independent streams with stream-specific normalization. Volatility gated LOB (VGLOB) conditions the learned representation on bid--ask spread and order book imbalance through feature-wise linear modulation. Sparse attention LOB (SAL) introduces sparse self-attention between the DeepLOB backbone and its recurrent layer. All models are evaluated on the FI-2010 dataset under a common protocol using seven training days, a three-day test set, prediction horizons of 10, 50 and 100 events, and three random seeds. We identify the models that perform the best across the three horizons. PVSLOB achieves the highest Macro-F1 of $92.41 \\pm 0.12$ at the 100-event horizon, compared with $89.18 \\pm 0.94$ for the baseline, while VGLOB achieves the largest improvement at the 10-event horizon.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.TR"
+      ],
+      "published": "2026-12-18T16:56:19Z",
+      "updated": "2026-12-18T16:56:19Z",
+      "abs_url": "https://arxiv.org/abs/2612.31148",
+      "pdf_url": "https://arxiv.org/pdf/2612.31148v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 50,
+      "matched_keywords": [
+        "limit order book",
+        "market microstructure",
+        "order book",
+        "deep learning"
+      ],
+      "relevance": 9,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "FI-2010 資料集實證，提出三種 LOB 架構改進並顯著提升 Macro-F1",
+      "summary": {
+        "title_zh": "超越 DeepLOB：限價單簿中間價預測之新型深度學習架構",
+        "verdict": "針對限價單簿資料提出三種新型深度學習架構，在不同預測時間跨度上顯著提升分類表現。",
+        "problem": "DeepLOB 作為基準模型未對價格與數量特徵進行獨立正規化、未明確對市場狀態進行條件化，且缺乏基於注意力的時間聚合機制。",
+        "method": "使用 FI-2010 資料集（包含 7 天訓練集與 3 天測試集），透過 10、50、100 事件等三個預測時間跨度與三組隨機亂數種子，評估 PVSLOB、VGLOB 與 SAL 三種新架構。",
+        "findings": "PVSLOB 在 100 事件跨度下達到最高 Macro-F1 為 92.41 ± 0.12，高於基準模型的 89.18 ± 0.94；VGLOB 則在 10 事件跨度下取得最大幅度的改善。",
+        "implication": "分離價格與數量特徵或對市場狀態進行條件化調節能有效提升短線中間價預測能力，可直接應用於高頻交易的訊號生成。",
+        "caveats": "僅在 FI-2010 此一特定資料集與有限的時間跨度下進行評估，泛化能力仍需更多資產類別驗證。",
+        "practicality": 4,
+        "tags": [
+          "限價單簿",
+          "深度學習",
+          "市場微結構",
+          "價格預測",
+          "注意力機制"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.30442",
+      "title": "LOBRE: Transferable Limit Order Book Representations for Low-Data Regimes",
+      "authors": [
+        "Eljas Linna",
+        "Kestutis Baltakys",
+        "Juho Kanniainen"
+      ],
+      "abstract": "Limit order book (LOB) forecasting models are often trained end to end for a single task, requiring substantial labeled data. We introduce LOBRE, a transformer encoder for irregular Nasdaq Level-3 message streams that represents each message as one token, and Aggregate Activity Forecasting (AAF), a label-free pretraining objective. AAF trains the pooled sequence representation used for frozen downstream adaptation to predict subsequent order-flow aggregates. We evaluate four short-horizon forecasting tasks with one and fifteen days of labels on six pretraining and six held-out assets. Our primary checkpoint combines AAF with BERT-style masked message modeling (MMM). With the encoder frozen and only a small task-specific head trained, LOBRE improves on the same transformer trained from scratch by a mean of 0.049 Macro-F1 across the twelve assets, with gains on every asset and the largest gain with one day of labels. It also matches gradient-boosted trees and logistic regression trained on 28 hand-crafted microstructure features, a level that no tuned end-to-end deep model in our study reaches. The advantage over training from scratch extends to six additional assets from other sectors, tested six months later (+0.049 Macro-F1). The choice of pretraining objective is crucial: MMM alone leaves the pooled representation untrained, yielding a frozen encoder no better than training from scratch and below the feature models even after its readout is trained on target labels. Adding AAF with the same pretraining data and schedule raises mean Macro-F1 by 0.055, with gains on all six pretraining assets. Retraining both encoders' readouts preserves 0.039 of that gain, indicating that AAF changes the representation itself. An encoder pretrained with AAF alone performs at least as well and, when frozen, exceeds both feature models on all six pretraining assets.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-12-18T10:11:29Z",
+      "updated": "2026-12-18T10:11:29Z",
+      "abs_url": "https://arxiv.org/abs/2612.30442",
+      "pdf_url": "https://arxiv.org/pdf/2612.30442v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 45,
+      "matched_keywords": [
+        "limit order book",
+        "order book",
+        "transformer",
+        "regime"
+      ],
+      "relevance": 9,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "Nasdaq LOB 訊息流資料，提出預訓練目標提升低資料量下的預測表現",
+      "summary": {
+        "title_zh": "LOBRE：適用於低資料狀態的可轉移限價單簿表徵",
+        "verdict": "提出 LOBRE 與 AAF 無標籤預訓練目標，在低資料狀態下大幅提升限價單簿預測表現。",
+        "problem": "限價單簿預測模型通常需要大量標記資料且針對單一任務端到端訓練，在低資料狀態下表現不佳。",
+        "method": "使用基於 Transformer 編碼器的 LOBRE 處理 Nasdaq Level-3 訊息串，結合聚合活動預測與遮罩訊息建模進行預訓練。評估六個預訓練資產與六個未見資產在短期預測任務上的表現。",
+        "findings": "在凍結編碼器並僅訓練小型任務特定頭部的設定下，LOBRE 較從頭訓練的 Transformer 平均提升 0.049 Macro-F1，且表現與使用 28 個手工微結構特徵的梯度提升樹與羅吉斯迴歸相當。加入 AAF 後，平均 Macro-F1 提高 0.055，在所有六個預訓練資產上皆有改善。",
+        "implication": "此方法能利用無標籤資料進行預訓練，在標記資料稀缺的資產上快速部署表現優異的深度學習模型，具備良好的可轉移性。",
+        "caveats": "預訓練目標的選擇至關重要，若僅使用遮罩訊息建模而無 AAF，則凍結的編碼器表現無法超越從頭訓練的模型。",
+        "practicality": 4,
+        "tags": [
+          "限價單簿",
+          "預訓練",
+          "Transformer",
+          "微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.13638",
+      "title": "Performance-Driven Causal Signal Engineering for Financial Markets under Non-Stationarity",
+      "authors": [
+        "Lucas A. Souza"
+      ],
+      "abstract": "We introduce a performance-driven framework for constructing strictly causal forward-oriented observables in strongly non-stationary time series. The method combines a robustly normalized composite of heterogeneous indicators with a causally computed derivative component, yielding a local phase-leading effect that is amplified near regime transitions while remaining fully causal. A hysteresis-based decision functional maps the observable into discrete system states, with execution delayed by one step to preserve strict temporal ordering. Adaptation is achieved through a walk-forward scheme, in which model parameters are selected using rolling train--validation windows and subsequently applied out-of-sample. In this setting, the validation segment acts as an internal performance screen rather than as a statistical validation set, and no claims of generalization are inferred from it alone. The framework is evaluated on high-frequency financial time series as an experimentally accessible realization of a non-stationary complex system. Under a controlled zero-cost setting, the resulting dynamics exhibit a pronounced risk-reshaping effect, characterized by smoother trajectories and reduced drawdowns relative to direct exposure, and should be interpreted as an upper bound on achievable performance. These results illustrate how causal signal engineering can generate anticipatory structure in non-stationary systems without relying on non-causal information, explicit horizon labeling, or high-capacity predictive models.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP"
+      ],
+      "published": "2026-03-13T22:44:26Z",
+      "updated": "2026-03-13T22:44:26Z",
+      "abs_url": "https://arxiv.org/abs/2603.13638",
+      "pdf_url": "https://arxiv.org/pdf/2603.13638v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 29,
+      "matched_keywords": [
+        "high-frequency",
+        "out-of-sample",
+        "drawdown",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建立因果訊號工程框架，無過度擬合宣稱，嚴謹。",
+      "summary": {
+        "title_zh": "非平穩市場下之效能驅動因果訊號工程",
+        "verdict": "提出非平穩市場的因果訊號工程框架，能有效平滑軌跡並降低回檔。",
+        "problem": "金融時間序列具強烈非平穩性，傳統模型難以在不使用未來資訊的前提下穩定捕捉體制轉換。",
+        "method": "結合異質指標與因果導數計算建構區域相位領先效果。透過遲滯決策函數與逐步調整機制，對高頻金融時間序列進行零成本控制設定下的實證評估。",
+        "findings": "在零交易成本的設定下，該動態展現出顯著的風險重塑效果，具備更平滑的軌跡與較低的回檔。然而，論文未報告具體的績效數字與報酬率。",
+        "implication": "此方法可在不依賴非因果資訊下產生前瞻性結構，適合作為高頻交易的風險控制依據。前提是必須先行評估真實市場的摩擦成本。",
+        "caveats": "實證假設為零交易成本且僅代表理論上的效能上限，真實交易中能否複製仍需考量滑價與手續費。",
+        "practicality": 3,
+        "tags": [
+          "訊號工程",
+          "高頻交易",
+          "風險管理",
+          "非平穩性"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.18150",
+      "title": "Who Should Be on the Panel? Task-Conditioned Persona Selection for LLM Trading Agents",
+      "authors": [
+        "Boming Yang",
+        "Yuquan Wang",
+        "Jiaxian Guo",
+        "Yusuke Iwasawa",
+        "Yutaka Matsuo"
+      ],
+      "abstract": "Multi-agent LLM systems are built by fixing a cast of roles and then designing how the cast coordinates. Which agents should make up the group for a given task is left to the designer, and the same cast is reused for every task. Financial trading makes the cost of that choice visible: stocks trade differently, and the trading styles suited to one need not suit another. We study task-conditioned persona selection, composing the group from the characteristics of the task it will face, and instantiate it with FinPanel, an LLM multi-agent trading system in which a recruiter selects a panel of named trader personas for each stock from a direction-blind statistical sketch of how the stock trades, each persona gives an independent daily call in its own style, and a manager commits the trade after reading the panel's arguments and their desk-kept, hierarchical track records. Because nothing is returned to the traders, the panel stays the panel that was selected, and it can trade a new stock from an empty record. On eight US stocks over the out-of-knowledge year 2025, against three prior LLM trading agents re-implemented in the same framework and against rule-based, predictive and reinforcement-learning baselines, the selected panel is ahead of a fixed panel of the same size and of the prior agents run as their papers prescribe, with a shallower drawdown than buy-and-hold on every stock; it keeps its performance with no warm-up and with no record at all, whereas the memory-augmented agents' returns swing with their warm-up; and neither more seats nor the manager's reading of the arguments substitutes for selecting the right ones. Who is in the group is a design decision to be made per task, before how the group coordinates.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI"
+      ],
+      "published": "2026-11-13T13:25:31Z",
+      "updated": "2026-11-13T13:25:31Z",
+      "abs_url": "https://arxiv.org/abs/2611.18150",
+      "pdf_url": "https://arxiv.org/pdf/2611.18150v1",
+      "comment": "Accepted at the AI4F workshop, ICAIF 2026. Code: https://github.com/tinyrolls/FinPanel",
+      "journal_ref": "",
+      "keyword_score": 28,
+      "matched_keywords": [
+        "llm",
+        "drawdown",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "ICAIF 2026發表，提出任務條件化選角機制",
+      "summary": {
+        "title_zh": "誰應該在小組中？LLM 交易代理人的任務條件式角色選擇",
+        "verdict": "針對不同股票動態指派 LLM 交易角色，實測在 2025 年美股表現優於固定角色與多種基準。",
+        "problem": "傳統多代理人 LLM 系統對所有任務重複使用相同的角色組合，忽略了不同股票需要不同的交易風格。",
+        "method": "提出 FinPanel 系統，利用招募人員根據股票的統計特徵為每檔股票選擇一組交易員角色，並由經理綜合評估進行交易。使用 2025 年美股 out-of-knowledge 資料進行實測。",
+        "findings": "動態選擇的交易小組表現優於固定小組與先前發表的 LLM 代理人，在每檔股票上皆展現出比買入並持有更淺的回檔，且無需熱身期即可維持績效。",
+        "implication": "在建構多代理人交易系統時，任務導向的角色選擇比固定陣容或複雜的協調機制更為關鍵，可直接應用於選股與策略配置。",
+        "caveats": "模型依賴招募人員對股票統計特徵的判斷，且未充分探討交易成本與實際滑價的影響。",
+        "practicality": 3,
+        "tags": [
+          "LLM",
+          "多代理人",
+          "交易策略",
+          "代理人模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.34171",
+      "title": "Rank-size analysis of optimal portfolio weights with a reverse-engineering application",
+      "authors": [
+        "Roy Cerqueti",
+        "Francesco Cesarone",
+        "Alessio Di Paolo",
+        "Valerio Ficcadenti"
+      ],
+      "abstract": "This paper investigates the shape of optimal portfolio weights using rank-size analysis. We consider four portfolio selection models: Global Minimum-Variance (GMV), minimum-CVaR, Risk Parity (RP), and the Most Diversified Portfolio (MDP). For each model, we fit seven rank-size specifications to the sorted portfolio weights generated over rolling windows. To compare the fitted specifications, we combine standard goodness-of-fit measures with Cumulative Second-order $\\varepsilon$-Stochastic Dominance, an $\\varepsilon$-parameterized generalization of Second-order Stochastic Dominance that quantifies the extent to which the exact dominance conditions are satisfied or violated. Empirically applied to major equity indices, this approach provides a systematic criterion for identifying the optimal functional form across diverse market compositions. Furthermore, we address the inverse problem of identifying the generating model from the observed weight structure. We use the calibrated rank-size parameters as inputs to a Random Forest classifier, evaluated by a blocked cross-validation that accounts for the overlap between estimation windows. The parameters separate minimum-risk from risk-diversification strategies and identify the RP and MDP portfolios, whereas the GMV and minimum-CVaR portfolios are difficult to distinguish. These results indicate that rank-size parameters provide a compact and informative description of portfolio allocation geometries.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-11-25T11:02:16Z",
+      "updated": "2026-11-25T11:02:16Z",
+      "abs_url": "https://arxiv.org/abs/2611.34171",
+      "pdf_url": "https://arxiv.org/pdf/2611.34171v1",
+      "comment": "30 pages",
+      "journal_ref": "",
+      "keyword_score": 19,
+      "matched_keywords": [
+        "risk parity",
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "對四大投組權重進行等級規模分析，方法扎實。",
+      "summary": {
+        "title_zh": "最佳化投資組合權重的排名規模分析與逆向工程應用",
+        "verdict": "透過排名規模分析檢視投資組合權重分布，並利用機器學習分類器從權重結構反推生成模型。",
+        "problem": "傳統投資組合配置模型（如最小變異數、風險平價等）產生的權重幾何結構缺乏系統性的函數形式分析與逆向辨識方法。",
+        "method": "考慮全域最小變異數、最小 CVaR、風險平價與最多元化投資組合四種模型，對滾動視窗產生的權重進行七種排名規模規格擬合；實證應用於主要股票指數。",
+        "findings": "結合配適度指標與隨機優勢檢定找出最佳函數形式，並以隨機森林分類器透過校準後的排名規模參數來辨識生成模型，發現能有效區分風險最小化與風險分散策略，但 GMV 與最小 CVaR 較難區分，論文未報告具體績效數字。",
+        "implication": "排名規模參數能提供精煉且具資訊量的投資組合配置幾何描述，可用於事後分析與模型逆向工程檢驗。",
+        "caveats": "全域最小變異數與最小 CVaR 策略在權重結構上的特徵相近，導致分類器較難將其清楚區分。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "CVaR",
+          "風險平價",
+          "機器學習",
+          "隨機優勢"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.11905",
+      "title": "Entropic Value-at-Risk parity for tempered stable returns",
+      "authors": [
+        "Jaehyung Choi"
+      ],
+      "abstract": "We develop Entropic Value-at-Risk (EVaR) parity for tempered stable returns. EVaR-based inverse risk parity (IRP) and equal risk contribution (ERC) portfolios are constructed using multivariate normal tempered stable models and independent component analysis with tempered stable components. We derive the corresponding asset-level EVaR and EVaR-deviation contributions and use the latter to separate the fitted location term from EVaR risk contributions. Under Gaussian returns, EVaR-deviation IRP and ERC recover conventional volatility IRP and ERC weights. We evaluate the resulting portfolios in three investment universes. Empirically, EVaR-based ERC portfolios achieve positive Sharpe differences relative to equal weight across the universes.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM"
+      ],
+      "published": "2026-09-10T17:56:21Z",
+      "updated": "2026-09-10T17:56:21Z",
+      "abs_url": "https://arxiv.org/abs/2609.11905",
+      "pdf_url": "https://arxiv.org/pdf/2609.11905v1",
+      "comment": "20 pages",
+      "journal_ref": "",
+      "keyword_score": 19,
+      "matched_keywords": [
+        "risk parity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "發展熵值風險價值平價投資組合，實證顯示能獲得正向夏普值差異。",
+      "summary": {
+        "title_zh": "溫和穩定報酬下的熵值風險值平價投資組合",
+        "verdict": "提出基於熵值風險值（EVaR）的平價投資組合，在多個投資範疇中實現了優於等權重的正夏普值差異。",
+        "problem": "傳統風險平價投資組合未能妥善處理金融資產報酬常見的厚尾與偏態特性，且標準 EVaR 包含定位項導致風險分配失真。",
+        "method": "使用多元常態溫和穩定模型與獨立成分分析建構 EVaR 逆風險平價與均等風險貢獻投資組合，並推導資產層級的 EVaR 與 EVaR 離差貢獻。評估三個投資範疇的實證表現。",
+        "findings": "在 Gaussian 報酬下，EVaR 離差平價能還原傳統波動率平價權重。實證顯示，基於 EVaR 的均等風險貢獻投資組合相較於等權重投資組合，在各個投資範疇中皆達到正的夏普值差異，但論文未報告具體的報酬與夏普值數字。",
+        "implication": "此方法能改善厚尾資產的風險分配，適合用作非常態報酬分佈下的資產配置工具。",
+        "caveats": "論文未提供具體的績效資料與交易成本考量，其實際落地效果仍需進一步驗證。",
+        "practicality": 3,
+        "tags": [
+          "資產配置",
+          "風險平價",
+          "熵值風險值",
+          "獨立成分分析"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.30973",
+      "title": "A Kyle-Back mean-field model with a large population of insiders",
+      "authors": [
+        "Pierpaolo Armilio",
+        "Luciano Campi",
+        "Umut Çetin"
+      ],
+      "abstract": "In this paper, we study a continuous-time Kyle-Back model with a large number $N$ of insiders, who receive correlated private Gaussian signals and face quadratic trading costs. The demand from noise traders includes a common component related to the asset's fundamental value. By using Kalman-Bucy filtering techniques, we construct a mean-field equilibrium by reducing the problem to a two-dimensional system of ordinary differential equations. At equilibrium, the optimal trading strategy is linear in both the private signal and the price, whereas the pricing rule takes the form of a linear Volterra functional of the aggregate order flow. Furthermore, at maturity, the mean-field price converges, revealing the limiting fundamental value. Moving to the finite-player game, we show that, for sufficiently large $N$, the induced strategy profile constitutes an $\\varepsilon_N$-Nash equilibrium with respect to the identified pricing rule, and that the price induced by the limiting pricing rule is $δ_N$-rational with $\\varepsilon_N + δ_N \\to 0$ as $N \\to \\infty$. Convergence rates for the pair $(\\varepsilon_N,δ_N)$ have also been derived. When the signals are perfectly correlated, the rate for $\\varepsilon_N$ can be improved. Finally, we provide some numerics, focusing especially on market depth, residual uncertainty, trading intensity and insider's profit, and we compare our findings to the Back-Cao-Willard model (2000).",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "math.OC",
+        "math.PR",
+        "q-fin.TR"
+      ],
+      "published": "2026-12-18T15:28:16Z",
+      "updated": "2026-12-18T15:28:16Z",
+      "abs_url": "https://arxiv.org/abs/2612.30973",
+      "pdf_url": "https://arxiv.org/pdf/2612.30973v1",
+      "comment": "45 pages, 6 figures",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "trading strategy",
+        "order flow"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "推導帶有多位內部人的 Kyle-Back 平均場模型，並佐以數值分析",
+      "summary": {
+        "title_zh": "具備大量內線交易者的 Kyle-Back 平均場模型",
+        "verdict": "探討大量內線交易者下的 Kyle-Back 連續時間模型，透過平均場近似建構均衡並分析收斂性。",
+        "problem": "當市場存在大量接收相關私有訊號的內線交易者時，如何求解其連續時間均衡及極限行為。",
+        "method": "運用 Kalman-Bucy 過濾技術，建立包含二次交易成本與雜訊交易者的平均場模型，並透過常微分方程式系統求解。",
+        "findings": "在均衡狀態下，最佳交易策略對於私有訊號與價格呈線性關係，定價規則則為總委託單流的線性 Volterra 函數。隨著參與者數量趨近無限大，策略組合構成近似納許均衡（$\text{\textvarepsilon}_N$-Nash equilibrium），且數值分析顯示了市場深度與內線交易者利潤等特徵。",
+        "implication": "此模型可用於研究多數內線交易者競爭下的市場微結構與價格發現過程，前提是需接受模型中的常態分佈與二次成本假設。",
+        "caveats": "模型高度依賴高斯訊號與二次成本等理論假設，實際市場中的參數估計可能存在落差。",
+        "practicality": 2,
+        "tags": [
+          "市場微結構",
+          "平均場遊戲",
+          "內線交易",
+          "Kyle-Back 模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
