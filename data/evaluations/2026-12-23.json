@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-23",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.35567",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "配對交易變點偵測，實證完整且績效提升明確"
+    },
+    {
+      "arxiv_id": "2612.36065",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "L2 佇列位置線上估計，資料跨 71 檔美股與期貨，實證扎實"
+    },
+    {
+      "arxiv_id": "2612.33636",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "LLM 導引因子演化，樣本外回測涵蓋中國市場，實證完整"
+    },
+    {
+      "arxiv_id": "2612.32551",
+      "topic": "交易執行",
+      "evidence": "只有模擬資料",
+      "relevance": 8,
+      "value": 6,
+      "reason": "深度 FBSDE 求解偏資訊的最佳控制，僅有模擬資料"
+    },
+    {
+      "arxiv_id": "2612.35574",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "Polymarket 價差動態實證分析，觀察真實市場行為"
+    },
+    {
+      "arxiv_id": "2612.33918",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "變異數交換非母數估計，S&P 500 實證夏普值合理"
+    },
+    {
+      "arxiv_id": "2612.35397",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "金融壓力傳染網路模型，用真實日內資料檢驗"
+    },
+    {
+      "arxiv_id": "2612.34912",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "無套利 Bachelier SSVI 表面，推導嚴謹並有利率期權校準"
+    },
+    {
+      "arxiv_id": "2612.34895",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "分析造市商回扣與庫存風險，理論模型結合信用指數校準"
+    },
+    {
+      "arxiv_id": "2612.33508",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "用語言模型表示式萃取經濟因子，實證完整且跨期檢驗"
+    },
+    {
+      "arxiv_id": "2612.33933",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "AI 產生迴歸項的驗證設計，處理測量誤差，方法嚴謹"
+    },
+    {
+      "arxiv_id": "2612.34446",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "粗糙 Volterra 平方根過程的邊界極限推導，純理論"
+    },
+    {
+      "arxiv_id": "2612.33512",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "用語言模型表示式衡量企業多元化，實證分析美股"
+    },
+    {
+      "arxiv_id": "2612.34649",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "鏈上永續合約價格整合與週末休市行為實證"
+    },
+    {
+      "arxiv_id": "2612.36323",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "穩健隨機波動率模型分類與校準，實證範圍廣泛"
+    },
+    {
+      "arxiv_id": "2612.35512",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "分量混合模型應用於資產配置與消費資產定價"
+    },
+    {
+      "arxiv_id": "2612.32627",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "Gromov-Wasserstein 最佳耦合與神經網路近似，偏理論與模擬"
+    },
+    {
+      "arxiv_id": "2612.33680",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "Choquet 分量公理化與最差情況表示，純理論研究"
+    },
+    {
+      "arxiv_id": "2612.33632",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "P2P 保險的 Shapley 殘差共享與條件均值風險共享"
+    },
+    {
+      "arxiv_id": "2612.36160",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "次線性半群的無模型 Hansen-Scheinkman 分解，純理論"
+    },
+    {
+      "arxiv_id": "2612.34317",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "無套利約束下的高斯過程迴歸還原風險中立分佈"
+    },
+    {
+      "arxiv_id": "2612.35867",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "模型無關鞅的 Lenglart 支配與 BDG 不等式推導"
+    },
+    {
+      "arxiv_id": "2603.25350",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "模型不確定性下的保險最佳紅利與再保險策略，有數值範例"
+    },
+    {
+      "arxiv_id": "2612.33234",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "可轉移效用賽局的補貼與穩定性分析，應用於保險"
+    },
+    {
+      "arxiv_id": "2607.22085",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "累積前景理論的損失趨避定義與廣義效用函數"
+    },
+    {
+      "arxiv_id": "2607.19218",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "具備波動度群聚的降噪次協調概率模型，有實證檢驗"
+    },
+    {
+      "arxiv_id": "2607.18705",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "無概率考量的路徑式投資組合理論與市場可行性"
+    },
+    {
+      "arxiv_id": "2607.17020",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "脂普斯空間上的貨幣風險衡量理論，純理論推導"
+    },
+    {
+      "arxiv_id": "2607.15962",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "多層再保險鏈的動態賽局與均值變異數均衡分析"
+    },
+    {
+      "arxiv_id": "2607.15952",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "雙變量利率異國衍生品的一致性定價，有數值範例"
+    },
+    {
+      "arxiv_id": "2607.12479",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "伊藤-溫策爾公式與杜皮爾隨機偏微分方程推導"
+    },
+    {
+      "arxiv_id": "2607.10542",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "具備體制轉換與違約傳染的最佳信貸投資組合，數值模擬"
+    },
+    {
+      "arxiv_id": "2607.09132",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 4,
+      "reason": "階梯加權分佈的扭曲風險衡量短文，純理論"
+    },
+    {
+      "arxiv_id": "2607.08531",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "固定彈性變異數過程下的支撐與阻力位最佳預測"
+    },
+    {
+      "arxiv_id": "2607.03305",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "分歧偏好的現金不變外殼表示，純數學與決策理論"
+    },
+    {
+      "arxiv_id": "2606.30070",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "金融韌性評估與動態凸風險衡量，理論嚴謹"
+    },
+    {
+      "arxiv_id": "2606.29572",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "從動態次線性估值規則還原不確定性，理論推導"
+    },
+    {
+      "arxiv_id": "2606.28990",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 7,
+      "reason": "在 Lean 4 中形式化資產定價基本定理，電腦證明工具"
+    },
+    {
+      "arxiv_id": "2606.23873",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "利用梯度流估計非廣泛系統弛緩時間，應用於市場動態"
+    },
+    {
+      "arxiv_id": "2606.15089",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 7,
+      "reason": "布朗運動的機器檢驗伊藤 cálculo，純軟體與形式化數學"
+    }
+  ]
+}

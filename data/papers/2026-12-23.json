@@ -1,0 +1,526 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:21:29+08:00",
+  "scanned": 2643,
+  "eligible": 2017,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.36065",
+      "title": "Online Queue-Position Estimation from Level-2 Order Books Using Level-3 Supervision",
+      "authors": [
+        "Nick Firoozye",
+        "Philip Treleaven"
+      ],
+      "abstract": "Passive limit-order execution depends on the volume resting ahead in the price-level queue, which is exact in order-by-order (Level-3, L3) feeds but unobservable in aggregated depth-by-price (Level-2, L2) feeds. Existing L2 backtesters and execution engines either assume fixed heuristics based on queue fraction or ignore cancellations altogether. We cast L2 queue-position tracking as an online estimation problem supervised by L3 ground-truth labels via sequential imitation learning (DAgger), subject to an $O(1)$ per-event, sub-microsecond latency budget. Using the formally verified Rocq/OCaml matching engine of the Verified Market Simulator (Litchev et al., 2026) to reconstruct exact L3 queue states, we evaluate the approach across 71 US equities (balanced across large-, mid-, and small-tick regimes) and CME E-mini S&P 500 (ES) futures. We show that a single L2-observable signal---matching a cancellation's size against recent additions at the level, which identifies fleeting orders behind the resting order---drives most of the accuracy gain over fixed rules. Weighting the training loss by queue-position impact $d/(Q-s)$ resolves the misalignment between cancel classification and position tracking, cutting median position error across the 71-stock panel from 6.57% (best fixed rule) to 2.98%, with a 0.0550 Brier score on non-boundary interior cancellations. We also document how fixed-depth truncation (L10) induces spurious non-FIFO execution appearances when intraday range exceeds visible depth, and quantify how snapshot coalescing (1--100 ms) degrades size-matching accuracy.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.LG",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-22T00:54:34Z",
+      "updated": "2026-12-22T00:54:34Z",
+      "abs_url": "https://arxiv.org/abs/2612.36065",
+      "pdf_url": "https://arxiv.org/pdf/2612.36065v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 38,
+      "matched_keywords": [
+        "order book",
+        "regime",
+        "stock",
+        "futures"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "L2 佇列位置線上估計，資料跨 71 檔美股與期貨，實證扎實",
+      "summary": {
+        "title_zh": "利用 Level-3 監督從 Level-2 限價單簿進行線上排隊位置估計",
+        "verdict": "使用 DAgger 進行循序模仿學習，以 L2 資料即時估計 L3 排隊位置，中位數位置誤差降至 2.98%。",
+        "problem": "被動限價單執行依賴於價格水準佇列中前方累積的委託量，這在 L3 逐筆資料中明確，但在聚合的 L2 深度資料中無法直接觀察，現有回測引擎常採用固定啟發式規則或忽略撤單。",
+        "method": "將 L2 排隊位置追蹤轉化為線上估計問題，透過 L3 真實標籤進行序列模仿學習，並符合每事件 O(1)、小於微秒的延遲預算。使用驗證市場模擬器的 OCaml 匹配引擎重建精確 L3 佇列狀態，評估 71 檔美國股票與 CME E-mini S&P 500 期貨。",
+        "findings": "透過將訓練損失以佇列位置影響加權，將 71 檔股票面板的中位數位置誤差從最佳固定規則的 6.57% 降至 2.98%，非邊界內部撤單的 Brier 分數為 0.0550。同時量化了固定深度截斷與快照合併對大小匹配準確度的負面影響。",
+        "implication": "此方法能直接應用於 L2 資料的被動單執行與回測中，前提是需要有 L3 資料進行監督訓練並滿足嚴格的延遲限制。",
+        "caveats": "快照合併會顯著降低大小匹配的準確度，在實際低延遲串流資料中可能面臨挑戰。",
+        "practicality": 4,
+        "tags": [
+          "限價單簿",
+          "訂單流",
+          "機器學習",
+          "微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.33636",
+      "title": "LLM-Guided Factor Evolution via Fertility-Aware Selection and Structured Program Variation",
+      "authors": [
+        "Ruitao Feng",
+        "Qinhong Lin",
+        "Hongwei Mo",
+        "Yukun Chen",
+        "Zhongliang Yang",
+        "Linna Zhou",
+        "Binjie Fei",
+        "Jiaqi Liu",
+        "Yu Li"
+      ],
+      "abstract": "Large language models can discover alpha factors by translating financial hypotheses into executable programs and revising them under evaluation feedback. However, two fundamental limitations constrain this evolution: fitness-based parent selection ignores lineage stagnation, concentrating effort on parents whose offspring plateau, and single-implementation proposals force enumeration of alternatives that joint search could resolve. We address them with two components. Fertility-aware lineage selection combines a lineage-trajectory prior with Beta--Bernoulli estimates of offspring improvement and a recoverable reuse discount, allocating evolution to parents whose offspring improve. Joint VariantTree Search lets the language model declare code alternatives that a local optimizer resolves jointly with numerical parameters, and later generations inherit the winning program. Across 40 seed factors, the mean best IC-based score rises from 0.1377 to 0.4593, every endpoint improves, and removing either component lowers performance. In out-of-sample backtests over 2017--2024, our method attains 21.02\\% annualized return on CSI300 and 6.44\\% on CSI500, exceeding the strongest compared method by 3.83 and 0.88 percentage points.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.AI",
+        "cs.SE"
+      ],
+      "published": "2026-12-20T20:39:15Z",
+      "updated": "2026-12-20T20:39:15Z",
+      "abs_url": "https://arxiv.org/abs/2612.33636",
+      "pdf_url": "https://arxiv.org/pdf/2612.33636v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 32,
+      "matched_keywords": [
+        "out-of-sample",
+        "backtest",
+        "llm",
+        "large language model",
+        "alpha"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "LLM 導引因子演化，樣本外回測涵蓋中國市場，實證完整",
+      "summary": {
+        "title_zh": "透過生育感知選擇與結構化程式變異的 LLM 引導因子演化",
+        "verdict": "結合生育感知譜系選擇與聯合變異樹搜尋，大幅提升 LLM 自動挖掘 Alpha 因子的效能。",
+        "problem": "基於適應度的親代選擇忽略了譜系停滯，且單一實作提案限制了替代方案的聯合搜尋效率。",
+        "method": "使用大型語言模型與基因演化方法，在 2017 至 2024 年間對中國 CSI300 與 CSI500 指數進行日頻回測。",
+        "findings": "平均最佳 IC 分數從 0.1377 提升至 0.4593。在 out-of-sample 回測中，CSI300 達到 21.02% 年化報酬率，CSI500 達到 6.44%。",
+        "implication": "可直接應用於自動化 Alpha 因子挖掘流程，透過改進的演化機制提升因子品質。",
+        "caveats": "實驗僅針對特定市場指數進行回測，實際交易中仍需考量交易成本與過擬合風險。",
+        "practicality": 4,
+        "tags": [
+          "LLM",
+          "Alpha 因子挖掘",
+          "基因演化",
+          "量化投資"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.35567",
+      "title": "Pairs Trading: A Change Point Perspective",
+      "authors": [
+        "Baojun Dou",
+        "Shakeel Gavioli-Akilagun",
+        "Sudhir Tiwari",
+        "Qiwei Yao"
+      ],
+      "abstract": "The profitability of pairs trading relies fundamentally on the timely mean reversion of the spread between two historically cointegrated assets. However, financial crises, structural breaks, and regime shifts often cause these cointegrating relationships to break down temporarily, exposing traders to prolonged drawdowns. Additionally, these linkages can just as suddenly re-emerge during recovery periods. This paper addresses two critical operational questions in pairs trading: when to pause the strategy to avoid losses, and when to safely resume it. We formalize these dilemmas as an online change point detection problem and propose a sequential monitoring procedure that flags the earliest transition between states of strong and weak mean reversion in the spread. Our framework accommodates practical settings where the hedge ratio is either known a priori or unknown. For the latter it requires to be estimated from historical data. Theoretically, we derive strong guarantees on the expected detection delay of the procedure, and demonstrate that our procedure is unimprovable, up to logarithmic terms, from a minimax perspective. Empirically, we illustrate the practical value of the framework by incorporating our detector's signals into a live pairs trading strategy, and demonstrate substantial performance gains, evidenced by a marked improvement in the Sharpe ratio over the standard unmonitored implementation.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "stat.ME"
+      ],
+      "published": "2026-07-29T07:07:19Z",
+      "updated": "2026-07-29T07:07:19Z",
+      "abs_url": "https://arxiv.org/abs/2612.35567",
+      "pdf_url": "https://arxiv.org/pdf/2612.35567v1",
+      "comment": "56 pages, 12 figures, 15 tables",
+      "journal_ref": "",
+      "keyword_score": 54,
+      "matched_keywords": [
+        "trading strategy",
+        "sharpe ratio",
+        "pairs trading",
+        "mean reversion",
+        "drawdown",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "配對交易變點偵測，實證完整且績效提升明確",
+      "summary": {
+        "title_zh": "配對交易：變點檢視法",
+        "verdict": "利用線上變點檢偵測配對價差的均異迴歸狀態轉換，顯著提升夏普值。",
+        "problem": "金融危機與結構性斷裂常導致共整合關係暫時失效，使配對交易面臨長期回檔，且難以掌握何時該暫停與恢復策略。",
+        "method": "提出序列監控程序來檢測價差強弱均異迴歸狀態的最早轉換，適用於避險比例已知或未知的實際設定。",
+        "findings": "實證結果顯示將檢測器訊號納入實際配對交易策略後，能帶來實質的績效增長，夏普值較標準未監控實作有顯著提升。",
+        "implication": "可直接應用於動態調整配對交易的部位，透過即時過濾失效的共整合關係來規避風險。",
+        "caveats": "論文摘要未報告具體的夏普值改善數字與樣本期間細節。",
+        "practicality": 4,
+        "tags": [
+          "配對交易",
+          "變點檢測",
+          "共整合",
+          "統計套利"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.33918",
+      "title": "Optimal Variance Swaps",
+      "authors": [
+        "Emanuele Luzzi",
+        "Paul Schneider",
+        "Rohan Sen"
+      ],
+      "abstract": "This paper develops a nonparametric estimator of the generalized variance swap with maximal Sharpe ratio. A single convex contract function sets both the weights of the replicating option strip and the delta hedge in the forward, so that the data determine where variance exposure accrues. The investment problem is a projection of the unit payoff onto the closed convex cone of attainable swap payoffs. We estimate the contract function in a reproducing kernel Hilbert space and derive finite-sample bounds under temporal dependence. The estimated payoff and its Sharpe ratio are consistent, even if no contract function attains the optimum and convexity is imposed on a finite grid. In S&P 500 index options from 1997 to 2023, the gains accrue to the buyer of variance, and the monthly long contract earns an annualized out-of-sample Sharpe ratio of 0.81, against -0.41 for the VIX contract.",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "econ.EM",
+        "q-fin.PR"
+      ],
+      "published": "2026-12-21T03:22:09Z",
+      "updated": "2026-12-21T03:22:09Z",
+      "abs_url": "https://arxiv.org/abs/2612.33918",
+      "pdf_url": "https://arxiv.org/pdf/2612.33918v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "sharpe ratio",
+        "out-of-sample"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "變異數交換非母數估計，S&P 500 實證夏普值合理",
+      "summary": {
+        "title_zh": "最佳化變異數交換",
+        "verdict": "提出最大化 Sharpe ratio 的非參數廣義變異數交換，S&P 500 實證年化 Sharpe 達 0.81。",
+        "problem": "傳統變異數交換合約設計缺乏彈性，本研究旨在找出能達到最大 Sharpe ratio 的非參數廣義變異數交換合約。",
+        "method": "利用再生核心希爾伯特空間進行合約函數的非參數估計，並採用 1997 年至 2023 年的 S&P 500 指數選擇權與期貨資料進行樣本外測試。",
+        "findings": "實證顯示買方獲得超額報酬，月度做多合約的樣本外年化 Sharpe ratio 達到 0.81，優於 VIX 合約的 -0.41。",
+        "implication": "可用於建構更具效率的指數選擇權波動率交易策略，透過資料驅動方式最佳化變異數曝險。",
+        "caveats": "實證結果基於期權複製品假設，未充分納入實際交易成本與流動性摩擦。",
+        "practicality": 4,
+        "tags": [
+          "變異數交換",
+          "選擇權定價",
+          "非參數估計",
+          "波動率交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.02921",
+      "title": "Debiasing LLMs by Fine-tuning",
+      "authors": [
+        "Zhenyu Gao",
+        "Wenxi Jiang",
+        "Yutong Yan"
+      ],
+      "abstract": "Prior research shows that large language models (LLMs) exhibit systematic extrapolation bias when forming predictions from both experimental and real-world data, and that prompt-based approaches appear limited in alleviating this bias. We propose a supervised fine-tuning (SFT) approach that uses Low-Rank Adaptation (LoRA) to train off-the-shelf LLMs on instruction datasets constructed from rational benchmark forecasts. By intervening at the parameter level, SFT changes how LLMs map observed information into forecasts and thereby mitigates extrapolation bias. We evaluate the fine-tuned model in two settings: controlled forecasting experiments and cross-sectional stock return prediction. In both settings, fine-tuning corrects the extrapolative bias out-of-sample, establishing a low-cost and generalizable method for debiasing LLMs.",
+      "primary_category": "q-fin.GN",
+      "categories": [
+        "q-fin.GN",
+        "q-fin.TR"
+      ],
+      "published": "2026-04-03T09:37:07Z",
+      "updated": "2026-05-02T05:14:42Z",
+      "abs_url": "https://arxiv.org/abs/2604.02921",
+      "pdf_url": "https://arxiv.org/pdf/2604.02921v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 28,
+      "matched_keywords": [
+        "out-of-sample",
+        "llm",
+        "large language model",
+        "cross-sectional",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "透過監督式微調修正大型語言模型的報酬預測外推偏誤，實證完整。",
+      "summary": {
+        "title_zh": "透過微調消除LLM的偏差",
+        "verdict": "利用受監督微調與LoRA修正LLM的預測外推偏差，在控制實驗與跨期股票報酬預測中皆有效。",
+        "problem": "大型語言模型在處理實驗與真實資料進行預測時，會展現出系統性的外推偏差，且基於提示詞的方法對此改善有限。",
+        "method": "採用受監督微調（SFT）方法，透過低秩適應（LoRA）在建構自理性基準預測的指令資料集上訓練現成的LLM。評估設定包含控制預測實驗與跨期股票報酬預測。",
+        "findings": "微調能在樣本外成功修正外推偏差，在控制預測與跨期股票報酬預測兩種情境中皆建立了一個低成本且具泛用性的偏差消除方法，但未報告具體績效數字。",
+        "implication": "此方法能直接在參數層面介入，改變模型將觀察資訊對應至預測的方式，適合需要修正LLM預測偏差的量化研究員直接嘗試。",
+        "caveats": "論文未提供實際交易成本扣除後的具體報酬與夏普值改善幅度。",
+        "practicality": 4,
+        "tags": [
+          "LLM",
+          "LoRA",
+          "機器學習",
+          "報酬預測",
+          "模型偏差"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.07066",
+      "title": "Algorithmic Monitoring: Measuring Market Stress with Machine Learning",
+      "authors": [
+        "Marc Schmitt"
+      ],
+      "abstract": "I construct a Market Stress Probability Index (MSPI) that estimates the probability of high stress in the U.S. equity market one month ahead using information from the cross-section of individual stocks. Using CRSP daily data, each month is summarized by a set of interpretable cross-sectional fragility signals and mapped into a forward-looking stress probability via an L1-regularized logistic regression in a real-time expanding-window design. Out of sample, MSPI tracks major stress episodes and improves discrimination and accuracy relative to a parsimonious benchmark based on lagged market return and realized volatility, delivering calibrated stress probabilities on an economically meaningful scale. Further, I illustrate how MSPI can be used as a probability-based measurement object in financial econometrics. The resulting index provides a transparent and easily updated measure of near-term equity-market stress risk.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "published": "2026-02-05T14:54:43Z",
+      "updated": "2026-02-05T14:54:43Z",
+      "abs_url": "https://arxiv.org/abs/2602.07066",
+      "pdf_url": "https://arxiv.org/pdf/2602.07066v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 19,
+      "matched_keywords": [
+        "realized volatility",
+        "cross-sectional",
+        "stock",
+        "equity market"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建構市場壓力機率指數，樣本外表現良好且具解釋力。",
+      "summary": {
+        "title_zh": "演算法監控：用機器學習衡量市場壓力",
+        "verdict": "運用個股橫截面資訊與機器學習建構市場壓力指數，能有效預測未來一個月的市場壓力事件。",
+        "problem": "傳統市場壓力測量多依賴總體或總體市場指標，缺乏對個股橫截面脆弱性與前瞻性風險的捕捉。",
+        "method": "使用 CRSP 美國股市日資料，透過 L1 正規化羅吉斯迴歸與實時擴展視窗設計，將個股橫截面脆弱性訊號對應至未來一個月的壓力機率。",
+        "findings": "樣本外結果顯示，MSPI 能有效追蹤主要壓力事件，且在區辨力與準確度上優於以落後市場報酬與實現波動率組成的基準模型，論文未報告具體的績效數字改善幅度。",
+        "implication": "可作為資產配置或風險管理的動態調整依據，提供透明且易於即時更新的近端風險測量。",
+        "caveats": "僅驗證了指數對壓力事件的追蹤與預測準確度，未直接測試其在實際交易策略中的表現。",
+        "practicality": 3,
+        "tags": [
+          "機器學習",
+          "風險管理",
+          "市場壓力",
+          "羅吉斯迴歸",
+          "橫截面分析"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.16540",
+      "title": "Dynamic Scenario-Based Portfolio Optimization for Multi-Asset ETFs",
+      "authors": [
+        "Abigail A. Mensah",
+        "Ali M. Jaffri",
+        "Nicholas Appiah",
+        "W. Brent Lindquist",
+        "Svetlozar T. Rachev",
+        "Frank J. Fabozzi"
+      ],
+      "abstract": "Portfolio outcomes may depend as much on trading restrictions as on how returns are modeled. We compared historical moving-window returns with conditional scenarios from ARMA--GARCH models and a Student-$t$ copula for 30 U.S.-listed exchange-traded funds. Matched mean--variance and conditional value-at-risk portfolios were evaluated under long-only and limited long--short bounds over 946 sessions. Historical portfolios had higher observed reward--risk ratios in most comparisons, but no paired difference remained significant after multiple-testing adjustment. Conditional scenarios did not consistently reduce realized downside risk. We distinguished changes in target weights from trades required to rebalance holdings after market movements. Relaxing the target-adjustment limit changed exposures, turnover, and some returns more than varying scenario count or seed in the examined tests. These findings suggest that assessments of conditional return inputs should consider portfolio constraints and trading requirements.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.PM"
+      ],
+      "published": "2026-11-12T09:34:35Z",
+      "updated": "2026-11-18T02:25:12Z",
+      "abs_url": "https://arxiv.org/abs/2611.16540",
+      "pdf_url": "https://arxiv.org/pdf/2611.16540v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "比較多資產 ETF 的歷史與條件情境最佳化，考量交易限制與調整成本，實證嚴謹。",
+      "summary": {
+        "title_zh": "多資產 ETF 之動態情境式投資組合最佳化",
+        "verdict": "比較歷史滑動視窗與 ARMA-GARCH 結合 Student-t copula 的條件情境在 ETF 投資組合中的表現，發現考量交易限制與再平衡的要求比複雜的模型更具影響力。",
+        "problem": "投資組合的表現可能取決於交易限制，與報酬模型的建構同等重要，但條件情境是否能實質降低下檔風險並不明確。",
+        "method": "使用 30 檔美國掛牌 ETF 在 946 個交易日的資料，比較歷史滑動視窗報酬與 ARMA-GARCH 模型及 Student-t copula 的條件情境，並在僅做多與限制性多空界線下評估均異異與 CVaR 投資組合。",
+        "findings": "多數比較中歷史投資組合有較高的報酬風險比，但經多重檢定調整後，配對差異皆不顯著，且條件情境未一致降低實現的下檔風險。放寬目標調整限制對曝險、週轉率與報酬的影響，大於改變情境數量或隨機亂數種子的影響。",
+        "implication": "評估條件報酬輸入時，應同時考量投資組合限制與交易再平衡需求，實務上調整部位限制比複雜的模型更能顯著改變策略行為。",
+        "caveats": "未報告具體的超額報酬數字或扣除交易成本後的淨績效。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "GARCH",
+          "Copula",
+          "風險管理",
+          "交易限制"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2604.03946",
+      "title": "Asset allocation using a Markov process of clustered efficient frontier coefficients states",
+      "authors": [
+        "Nolan Alexander",
+        "William Scherer",
+        "Jamey Thompson"
+      ],
+      "abstract": "We propose a novel asset allocation model using a Markov process of states defined by clustered efficient frontier coefficients. While most research in Markov models of the market characterize regimes using return and volatility, we instead propose characterizing these states using efficient frontiers, which provide more information on the interactions of underlying assets that comprise the market. Efficient frontiers can be decomposed to their functional form, a square-root second-order polynomial defined by three coefficients, to provide a dimensionality reduction of the return vector and covariance matrix. Each month, the proposed model hierarchically clusters the monthly coefficients data up to the current month, to characterize the market states, then defines a Markov process on the sequence of states. To incorporate these states into portfolio optimization, for each state, we calculate the tangency portfolio using only return data in that state. We then take the expectation of these weights for each state, weighted by the probability of transitioning from the current state to each state. To empirically validate our proposed model, we employ three sets of assets that span the market, and show that our proposed model significantly outperforms benchmark portfolios.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "stat.AP"
+      ],
+      "published": "2026-04-05T03:40:52Z",
+      "updated": "2026-04-05T03:40:52Z",
+      "abs_url": "https://arxiv.org/abs/2604.03946",
+      "pdf_url": "https://arxiv.org/pdf/2604.03946v1",
+      "comment": "Code: https://github.com/nolanalexander/efficient-frontier-coefficients",
+      "journal_ref": "",
+      "keyword_score": 18,
+      "matched_keywords": [
+        "portfolio optimization",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用效率前緣係數狀態進行資產配置，實證完整",
+      "summary": {
+        "title_zh": "使用效率前緣係數群集的馬可夫過程進行資產配置",
+        "verdict": "利用效率前緣係數的馬可夫體制轉換進行資產配置，實證顯示顯著優於基準投資組合。",
+        "problem": "多數市場馬可夫模型僅透過報酬與波動度來特徵化體制，忽略了底層資產互動的豐富資訊。本研究旨在透過效率前緣的係數來捕捉市場狀態以改善資產配置。",
+        "method": "提出以效率前緣係數的馬可夫過程進行資產配置的模型。將效率前緣分解為三個係數組成的多項式以進行降維，每月進行階層式群集以特徵化市場狀態並定義馬可夫過程。使用跨市場的三組資產進行經驗實證檢驗。",
+        "findings": "實證結果顯示，所提出的模型在表現上顯著優於基準投資組合，但原文未報告具體的報酬率或夏普值數字。",
+        "implication": "此方法提供了一種從資產互動關係出發的動態資產配置框架，可直接應用於每月資產配置的動態調整中。",
+        "caveats": "論文摘要中未具體說明交易成本與換手率的影響。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "馬可夫過程",
+          "效率前緣",
+          "投資組合最佳化",
+          "體制轉換"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.34895",
+      "title": "What Maker Rebates Buy: Trading Volume, Inventory Risk, and the Price of Participation",
+      "authors": [
+        "Jintao Li",
+        "Yijiong Zhang"
+      ],
+      "abstract": "We study per-fill rebates for a risk-averse market maker facing both quote and inventory limits. The marginal certainty-equivalent value of a rebate is the expected fill count under a utility-tilted law, whereas the exchange pays for fills under the physical law. When quote limits fix the quotes, whether a fixed stipend or a per-fill rebate secures participation at lower cost depends on which trading paths generate executions. Under passive trading, price risk at full inventory and bounded unloading rates together impose a sharp ceiling on the long-run certainty equivalent attainable under any bounded per-fill rebate schedule. With a common quote cap, as the market maker's reservation value approaches this ceiling, trading volume approaches a finite limit while rebate expenditure diverges logarithmically. In passive credit-index calibrations, a rebate and a stipend that each match the value of a looser quoting contract induce identical quotes and volume at a tighter cap, and the stipend costs 96% less for CDX$.$NA$.$IG and 93% less for CDX$.$NA$.$HY in the long run. Allowing the market maker to unwind inventory through costly market orders raises the ceiling and substantially reduces the exchange's compensation expenditure.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-12-21T14:30:19Z",
+      "updated": "2026-12-22T07:47:33Z",
+      "abs_url": "https://arxiv.org/abs/2612.34895",
+      "pdf_url": "https://arxiv.org/pdf/2612.34895v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "market maker"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "分析造市商回扣與庫存風險，理論模型結合信用指數校準",
+      "summary": {
+        "title_zh": "造市商退費買到了什麼：交易量、庫存風險與參與成本",
+        "verdict": "分析風險趨避造市商在限價與庫存限制下的退費機制，發現固定津貼在特定條件下比每筆成交退費更具成本效益。",
+        "problem": "交易所提供每筆成交退費（per-fill rebates）時，如何影響風險趨避造市商的報價、交易量以及交易所的補貼成本？",
+        "method": "建構理論模型分析受限價與庫存限制的造市商，並進行信用指數（CDX.NA.IG 與 CDX.NA.HY）校準實證。",
+        "findings": "在被動交易下，價格風險與庫存卸載速率限制了長期確定性等價值的上限，且當預留價值逼近此上限時，退費支出會對數發散。在信用指數校準中，固定津貼在長期可比每筆退費節省 CDX.NA.IG 達 96% 且 CDX.NA.HY 達 93% 的成本。",
+        "implication": "交易所設計流動性補貼時，若造市商受限於嚴格的庫存卸載能力，採用固定津貼可能比成交退費大幅降低成本。",
+        "caveats": "模型高度依賴理論推導與特定信用指數的參數校準，實際市場中的動態博弈行為可能更為複雜。",
+        "practicality": 3,
+        "tags": [
+          "造市",
+          "市場微結構",
+          "庫存風險",
+          "流動性補貼"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.10053",
+      "title": "On Bonart's interpretation of the Square-Root Impact Law",
+      "authors": [
+        "J. -P. Bouchaud",
+        "I. Mastromatteo",
+        "B. Toth"
+      ],
+      "abstract": "The square-root impact law (SRIL), $I = Yσ\\sqrt{Q/V}$, bundles two facts that a single mechanism must explain at once: a shape (impact proportional to square-root of traded volume $Q$) and an amplitude ($Y=O(1)$, independent of the participation rate $\\varphi$). Bonart has recently proposed an elegant solution: if realized and counterfactual prices are both diffusive, information-neutral impact must have white increments and the SRIL follows without the wart. We reformulate and simplify his argument, and foreground the ingredient he himself regards as essential --- that the market whitens the stationary stream of each participant's metaorders, not any isolated one. The Lillo--Mike--Farmer model satisfies his premises, yet gives an isolated metaorder the super-square-root impact $\\varphi^{(1-γ)/2}Q^{(1+γ)/2}$, $γ\\in(0,1)$, because single metaorders (i.e. not part of a stream) are statistically invisible and thus priced mechanically. We then construct an explicit multi-agent propagator that realizes Bonart's whitening, and show it reproduces the clean SRIL precisely when the market can attribute trades to their issuer. But correct re-attribution of anonymous trades is a formidable task, which requires markets to behave as implausibly efficient signal processing machines. The stream hypothesis makes a sharp, falsifiable prediction --- isolated metaorders, well separated in time, should not obey the SRIL --- that does not seem agree with empirical data known to us. Independently, a volume-conservation argument singles out the square-root law and lays bare the step the diffusivity route must assume: diffusivity fixes the variance of impact --- an additive, stationary, age-blind quantity --- whereas the SRIL is a law for the mean impact, which marginally decays as $1/\\sqrt{\\text{age}}$ and therefore demands an origin of time.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cond-mat.stat-mech"
+      ],
+      "published": "2026-10-07T13:26:25Z",
+      "updated": "2026-10-07T13:26:25Z",
+      "abs_url": "https://arxiv.org/abs/2610.10053",
+      "pdf_url": "https://arxiv.org/pdf/2610.10053v1",
+      "comment": "19 pages, 1 figure, 30 references",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "探討平方根衝擊律的解釋與市場白化假說，理論分析深入。",
+      "summary": {
+        "title_zh": "評 Bonart 對平方根衝擊定律的詮釋",
+        "verdict": "探討 Bonart 解釋平方根衝擊定律的理論，指出其市場白化假設與實證資料不符。",
+        "problem": "平方根衝擊定律同時包含形狀（與交易量平方根成正比）與振幅（與參與率無關），單一機制難以同時解釋這兩個事實，而 Bonart 提出的擴散假設需要進一步檢驗。",
+        "method": "使用理論推導與多代理人傳遞模型，分析不同參與者與統合委託流的動態，檢視市場資訊處理與匿名交易對價格衝擊的影響。",
+        "findings": "Lillo-Mike-Farmer 模型會產生超平方根的衝擊，而 Bonart 的白化流假設需要市場具備難以置信的有效信號處理能力來正確歸因匿名交易，且孤立的統合委託流不遵守平方根定律的預測與已知實證資料不符。",
+        "implication": "交易員在設計基於平方根衝擊定律的執行策略時，不能依賴市場會自動白化匿名交易的假設，應注意單一或孤立委託的衝擊可能偏離理論預期。",
+        "caveats": "本研究為理論推導與批判，未進行大規模真實市場資料的實證回測。",
+        "practicality": 2,
+        "tags": [
+          "市場微結構",
+          "平方根衝擊定律",
+          "訂單流",
+          "價格衝擊"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
