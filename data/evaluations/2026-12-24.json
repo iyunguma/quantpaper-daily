@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-24",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.37698",
+      "topic": "造市與微結構",
+      "evidence": "只有模擬資料",
+      "relevance": 9,
+      "value": 6,
+      "reason": "零智能代理人模型重現市場定價與風格化事實，但全為模擬。"
+    },
+    {
+      "arxiv_id": "2612.37692",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "用 Transformer 做美式選擇權去美式化，樣本外回測扎實。"
+    },
+    {
+      "arxiv_id": "2612.38058",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出線上投資組合選擇演算法，理論推導嚴謹且通過 Lean 4 驗證。"
+    },
+    {
+      "arxiv_id": "2612.37911",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 7,
+      "reason": "多代理人 LLM 管道用於公司債定價，TRC 實證完整。"
+    },
+    {
+      "arxiv_id": "2612.37253",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討粗糙波動率模型的數值複雜度，純數學與數值分析推導。"
+    },
+    {
+      "arxiv_id": "2612.38230",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "修正高維預測與自我迴歸基準的樣本外檢定統計量，實證嚴謹。"
+    },
+    {
+      "arxiv_id": "2612.37011",
+      "topic": "回測與研究方法",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "探討合成市場回測中的遺傳編程過適與搜尋偏誤，純模擬驗證。"
+    },
+    {
+      "arxiv_id": "2612.37981",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出機會限制上下文最佳化的預訓練後校準框架，理論性高。"
+    },
+    {
+      "arxiv_id": "2612.37101",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "推導有限地平線下比例交易成本的投資組合選擇比較靜態。"
+    },
+    {
+      "arxiv_id": "2612.36754",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "綜述金融時間序列的熵與隨機性，文獻回顧性質居多。"
+    },
+    {
+      "arxiv_id": "2612.36993",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "離散區域波動率校準方法，利用 SPX 表面進行實證，速度快且結果合理。"
+    },
+    {
+      "arxiv_id": "2612.37585",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "分析擴展奧恩斯坦-烏倫貝克過程的隱蔽不穩定性，理論推導為主。"
+    },
+    {
+      "arxiv_id": "2612.37019",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "分析衛星與替代資料訊號的覆蓋偏誤與前視偏誤，實證警示明確。"
+    },
+    {
+      "arxiv_id": "2612.37664",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "研究律不變泛函的自動連續性與參考度量，純數學性質證明。"
+    },
+    {
+      "arxiv_id": "2612.37581",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出 S&P 500 與 VIX 聯合校準的加法混合模型，市場資料配適良好。"
+    },
+    {
+      "arxiv_id": "2612.36566",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "使用深度分佈迴歸改進洪水災害模型中的脆弱性評估。"
+    },
+    {
+      "arxiv_id": "2606.13981",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 1,
+      "value": 5,
+      "reason": "直升機緊急醫療服務的精算成本與營收模型，非金融交易。"
+    },
+    {
+      "arxiv_id": "2606.10337",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "研究累積前景理論賭徒在不公平賭局中的最佳退出策略。"
+    },
+    {
+      "arxiv_id": "2606.10191",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "利用偏微分方程證明赫斯頓模型中有限到期日美式賣權的正則性。"
+    },
+    {
+      "arxiv_id": "2606.08791",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "提出評估黑盒子演算法決策者的精確悔恨分解與協方差恆等式。"
+    },
+    {
+      "arxiv_id": "2606.06737",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "探討赫斯頓模型的快速遊走極限，理論推導為主並輔以模擬說明。"
+    },
+    {
+      "arxiv_id": "2606.01575",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "評估人工智慧資產是否處於金融泡沫的混合審查與診斷框架。"
+    },
+    {
+      "arxiv_id": "2605.21009",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "研究日本戰時經濟控制與財閥關聯對股票定價的影響。"
+    },
+    {
+      "arxiv_id": "2605.17142",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "建立路徑簽名波動率模型的四個結構性數學定理。"
+    },
+    {
+      "arxiv_id": "2605.15778",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "利用導向超圖上的層來處理責任網路中的清算問題，純理論。"
+    },
+    {
+      "arxiv_id": "2605.12698",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "研究 PAYG 系統中的最佳投資與養老金政策，含數值模擬分析。"
+    },
+    {
+      "arxiv_id": "2605.01370",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "引入分類過濾的運輸上同調框架與同調套利概念，純理論抽象。"
+    },
+    {
+      "arxiv_id": "2604.26811",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "比較新聞與社群媒體情感溢出網路的差異，實證分析科技股。"
+    },
+    {
+      "arxiv_id": "2604.11100",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "利用最佳控制理論研究群聚行為下的投資監管機制設計。"
+    },
+    {
+      "arxiv_id": "2604.10492",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "提出金融市場中阿哈羅諾夫-玻姆型套利與同調障礙的範疇論述。"
+    },
+    {
+      "arxiv_id": "2604.09342",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "推導面臨死亡震盪時的最佳年金化時間閉形式解。"
+    },
+    {
+      "arxiv_id": "2604.03961",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "提出金融相對論，利用資訊幾何學解釋資產定價。"
+    },
+    {
+      "arxiv_id": "2604.02862",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "在半鞅框架下研究代理人合作增加間接效用的必要充分條件。"
+    },
+    {
+      "arxiv_id": "2603.24349",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "發展支付不確定性下穩健風險測度的平均方法，純理論與數值驗證。"
+    },
+    {
+      "arxiv_id": "2603.16108",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "建立短視期杜森貝里均衡的連續時間一般均衡框架。"
+    },
+    {
+      "arxiv_id": "2603.14024",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "透過倒向隨機微分方程捕捉現金非可加性與地平線風險。"
+    },
+    {
+      "arxiv_id": "2603.13632",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "研究時間變動過程下凱利準則的長期模型風險與表現。"
+    },
+    {
+      "arxiv_id": "2603.13170",
+      "topic": "造市與微結構",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "建立粗糙對數常態波動率模型的微結構基礎，弱收斂證明與模擬。"
+    },
+    {
+      "arxiv_id": "2603.12602",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "考量自我激發動態下的衍生品定價，結合有限差分與轉換方法。"
+    },
+    {
+      "arxiv_id": "2603.02946",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "使用隨機傅立葉特徵快速模擬伏泰拉過程，純數值演算法效率驗證。"
+    }
+  ]
+}

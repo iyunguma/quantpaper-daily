@@ -1,0 +1,501 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T11:20:47+08:00",
+  "scanned": 2650,
+  "eligible": 2015,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.37692",
+      "title": "Neural De-Americanisation for Implied Volatility",
+      "authors": [
+        "Ruben Wiedemann",
+        "Antoine Jacquier",
+        "Lukas Gonon"
+      ],
+      "abstract": "De-Americanisation estimates the early-exercise premium in American option quotes to obtain pseudo-European prices for implied volatility surface construction. The classical procedure fits a separate constant volatility to each contract and requires repeated numerical American pricing within a carry estimation loop. In theory, a shared local volatility function accounts for the smile and term structure when valuing early exercise, but its calibration entails a coupled, computationally demanding, and ill-conditioned inverse problem. We propose a neural approach that directly learns the map from an American option chain to pseudo-European implied volatilities and residual carry under this local volatility assumption. We formulate a prior for American option chains by combining a generative volatility surface model learned from historical market data with samplers for interest rate and carry curves, discrete dividends, and bid-ask quotes. A transformer trained on this prior approximates marginal posterior quantiles of implied volatility and carry. After training, the transformer de-Americanises a real option chain in a single forward pass. On out-of-sample 2025 chains across nineteen US equities, over 99% of contracts reprice inside the quoted spread. On near-the-money Puts beyond three months, where assuming constant volatility introduces the largest bias, this share is 98%, compared with 88% under the classical procedure. At the same time, inference on CPU is more than an order of magnitude faster, by moving numerical American pricing to offline training data generation.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP"
+      ],
+      "published": "2026-12-22T18:41:58Z",
+      "updated": "2026-12-22T18:41:58Z",
+      "abs_url": "https://arxiv.org/abs/2612.37692",
+      "pdf_url": "https://arxiv.org/pdf/2612.37692v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "out-of-sample",
+        "transformer",
+        "implied volatility"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "用 Transformer 做美式選擇權去美式化，樣本外回測扎實。",
+      "summary": {
+        "title_zh": "以神經網路進行美式選擇權去美化以建構隱含波動率",
+        "verdict": "利用 Transformer 在單次前向傳遞中完成美式選擇權去美化，速度提升逾一個數量級且定價準確。",
+        "problem": "傳統美式選擇權去美化流程需針對每份合約擬合常數波動率並重複數值定價，而共用區域波動率則涉及計算複雜且不穩定的逆問題。",
+        "method": "提出神經網路方法直接學習美式選擇權鏈到擬歐式隱含波動率與剩餘持有成本的映射，使用基於歷史市場資料生成的先驗資料訓練 Transformer 模型，測試資料為 2025 年十九檔美國股票的樣本外選擇權鏈。",
+        "findings": "在 2025 年樣本外測試中，超過 99% 的合約重新定價落在報價價差內；對於三個月期外價平賣權，此比例達 98%，優於傳統方法的 88%，且 CPU 推論速度快了一個多數量級。",
+        "implication": "可將美式選擇權的高昂數值定價轉移至離線訓練，適合用於即時建構隱含波動率表面，前提是需建立精準的合成資料先驗模型。",
+        "caveats": "模型表現高度依賴離線生成的先驗資料品質是否能涵蓋真實市場的複雜度。",
+        "practicality": 4,
+        "tags": [
+          "選擇權定價",
+          "隱含波動率",
+          "Transformer",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.38058",
+      "title": "Online portfolio selection with regret $O(d \\log T)$ in memory and time per round independent of $T$",
+      "authors": [
+        "Vincent Jouanne",
+        "Maria Laura Santoni",
+        "Matthew L. Scullin"
+      ],
+      "abstract": "In online portfolio selection with $d$ assets and $T$ rounds, Cover's universal portfolio attains the regret $O(d \\log T)$ against the best constantly rebalanced portfolio, for arbitrary returns, and this order is optimal. In the algorithms known to attain it for arbitrary returns, the memory and the cost of a round grow with the number of rounds. We describe an algorithm whose regret is at most $(200 d + 9(d-1)) \\log T$ plus a term that does not depend on $T$, for every sequence of returns and every $T \\geq 2$, which does not need to know $T$, and whose memory and number of arithmetic operations per round are bounded by polynomials in $d$, whatever $T$. The algorithm replaces the loss of each past round by a convex function that is quadratic below a threshold and logarithmic above it, merges the rounds of small leverage into a matrix, keeps a bounded number of the other rounds individually, discounts the merged part by soft restarts, and moves by twelve steps of a scaled gradient iteration instead of solving a minimization problem. The main theorem has been checked with the proof assistant Lean 4, the memory and the operations being counted on a machine with real registers that runs one program and never divides by zero: at most $10^{20} (d-1)^{14}$ instructions and comparisons in a round, at most $2.5 \\cdot 10^{14} (d-1)^{10}$ on average, and at most $7 \\cdot 10^{6} (d-1)^{5}$ registers. These constants are very large; the statement is about orders of growth. Two variants keep this regret bound, checked in Lean with their numbers of rounds kept: one keeps at most $57\\,000\\,(d-1)^2$ rounds, the other a round only if an asset beat the portfolio played by more than $25\\,\\%$ in it. The first takes $O(d^5)$ operations per round. A simpler algorithm, with $d^2 + 2d$ numbers in memory and $O(d^3)$ operations per round, has regret $O(d^2 \\log T)$. The Lean development accompanies the paper.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "published": "2026-12-22T23:37:40Z",
+      "updated": "2026-12-22T23:37:40Z",
+      "abs_url": "https://arxiv.org/abs/2612.38058",
+      "pdf_url": "https://arxiv.org/pdf/2612.38058v1",
+      "comment": "94 pages, 3 tables, no figures. The ancillary files include the Lean 4 development (121 files in CoverUP) and the programs for the numerical checks",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance_reason": "提出線上投資組合選擇演算法，理論推導嚴謹且通過 Lean 4 驗證。",
+      "summary": {
+        "title_zh": "記憶體與每輪運算時間與 $T$ 無關且具有 $O(d \noinline   \noinline \text{log} \noinline \noinline T)$ 遺憾的線上投資組合選擇",
+        "verdict": "提出一種記憶體與每輪運算時間與總輪數 $T$ 無關的線上投資組合選擇演算法，達成最佳的 $O(d \noinline \text{log} \noinline T)$ 遺憾界限。",
+        "problem": "現有能在任意報酬下達到最佳 $O(d \noinline \text{log} \noinline T)$ 遺憾的線上投資組合選擇演算法，其記憶體與每輪運算成本會隨著總輪數 $T$ 增長。",
+        "method": "使用具備凸函數損失轉換、矩陣合併、軟重啟與縮放梯度迭代的新型線上投資組合演算法，針對任意資產 $d$ 與總輪數 $T$ 進行理論分析，並透過 Lean 4 證明助理進行機器驗證。",
+        "findings": "該演算法在任意報酬序列下，遺憾至多為 $(200 d + 9(d-1)) \noinline \text{log} \noinline T$ 加上與 $T$ 無關的常數項，且每輪記憶體與運算次數受限於 $d$ 的多項式，未報告具體實證績效數字。",
+        "implication": "提供了強大的理論基礎與演算法結構，適合需要嚴格記憶體與時間複雜度控制的高頻或長期線上配置系統。",
+        "caveats": "理論界限中的常數項非常巨大，實際應用於實盤前需要進行嚴格的參數調校與常數壓縮。",
+        "practicality": 2,
+        "tags": [
+          "線上投資組合選擇",
+          "遺憾分析",
+          "演算法複雜度",
+          "凸最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.36993",
+      "title": "Taming SANOS: Calibration by Discrete Local Volatility",
+      "authors": [
+        "Fabien Le Floc'h"
+      ],
+      "abstract": "SANOS represents the risk-neutral distribution at each expiry as a mixture of lognormal kernels centred at fixed nodes. Calibrating its weights by a linear program under convex-order constraints produces sparse solutions whose density develops holes wherever active nodes are further apart than the kernel width, causing Dupire local volatility to explode beyond the quotes while remaining slow to solve. Generating the discrete weights instead via one implicit Fokker-Planck step per expiry with the lognormal kernel inside the calibration loop guarantees absence of static arbitrage by construction and reduces calibration to a small unconstrained least-squares problem. Making DLV reliable in practice requires a narrow kernel ($η=0.05$), a single fixed graded grid common to all expiries, cancellation-free out-of-the-money wing evaluation, and Andreasen-Huge time interpolation with a delayed start on the first interval to avoid both the wing blowup of SANOS linear price blending and the near-zero Dirac comb. Across 151 SPX surfaces of 2025, DLV achieves 0.72 bp median RMSE in 0.06 second per surface, matching a repaired linear program at 64 times the speed, with smooth Dupire local volatilities and well-behaved PDE spot gammas.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "published": "2026-12-22T13:07:02Z",
+      "updated": "2026-12-22T13:07:02Z",
+      "abs_url": "https://arxiv.org/abs/2612.36993",
+      "pdf_url": "https://arxiv.org/pdf/2612.36993v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "離散區域波動率校準方法，利用 SPX 表面進行實證，速度快且結果合理。",
+      "summary": {
+        "title_zh": "馴服 SANOS：藉由離散區域波動率進行模型校準",
+        "verdict": "透過隱式 Fokker-Planck 步驟改進 SANOS 校準，大幅提升速度並確保無靜態套利。",
+        "problem": "傳統 SANOS 透過線性程式求解會產生稀疏解與密度洞，導致 Dupire 區域波動率爆炸且求解緩慢。",
+        "method": "使用每到期日一次的隱式 Fokker-Planck 步驟與對數常態核心，在 2025 年 151 個 SPX 選擇權表面進行實證。",
+        "findings": "DLV 達到 0.72 個基點的中位數 RMSE，每張表面耗時 0.06 秒，速度為修復後線性程式的 64 倍，並具備平滑的 Dupire 區域波動率與良好的 PDE 現貨 Gamma。",
+        "implication": "可用於高效率且穩健的選擇權波動率表面校準，大幅節省計算時間並確保無套利性質。",
+        "caveats": "需要極窄的核心設定與特定的時間內插技巧才能維持數值穩定。",
+        "practicality": 5,
+        "tags": [
+          "區域波動率",
+          "選擇權定價",
+          "數值方法",
+          "波動率表面"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.37019",
+      "title": "Point-in-Time Financial Signals from Satellite, Drone and Wearable Imagery: The EARTH Framework",
+      "authors": [
+        "Saurabh Kohli"
+      ],
+      "abstract": "We test three premises behind using satellite, drone and wearable-camera imagery as financial signals, using published estimates and a calibrated simulation. First, coverage bias does not transfer across cities. Re-analysing reported correlations between Street View imagery age and block-group traits (n = 537, 425 and 622), the correlation with population density changes sign between Atlanta and Detroit (z = -7.38, p < 0.001; Cochran's Q = 66.8, I^2 = 97%). Second, look-ahead leakage is hard to detect. A power calculation, checked against a published t-statistic, shows that a leakage gap as large as the published daily out-of-sample R^2 of 0.0529% would need about 46 years of data on one index, or about 1.4 years across 33 indices if they were independent. Re-analysing a published benchmark, standard language-model trading agents lose 18.9 percentage points more alpha out of sample than point-in-time models (Welch t = -9.69). Third, the corrections work in simulation. Calibrated to the published coverage correlations, a doubly robust estimator removes a selection bias of 0.08 standard deviations whenever either its outcome model or its selection model is correct, and Laplace noise at a privacy budget of epsilon = 1 per wearer-day adds 6% to estimation error (265% at epsilon = 0.1). From these results we derive EARTH, a release protocol of five steps: edge extraction on the device, anonymised aggregation, reweighting against a probability sample, a time lock that admits only models trained before the forecast date, and a hash-chained log. We document the data released to date by AI-glasses makers and imagery providers, and state four testable hypotheses, the first of which can be run on public Sentinel-2 imagery.",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-fin.ST"
+      ],
+      "published": "2026-11-25T04:55:27Z",
+      "updated": "2026-11-25T04:55:27Z",
+      "abs_url": "https://arxiv.org/abs/2612.37019",
+      "pdf_url": "https://arxiv.org/pdf/2612.37019v1",
+      "comment": "23 pages, 12 figures, 4 tables. Analysis code, results and SVG figures are included as ancillary files. JEL: G14, C53, C81, C83",
+      "journal_ref": "",
+      "keyword_score": 9,
+      "matched_keywords": [
+        "out-of-sample",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "分析衛星與替代資料訊號的覆蓋偏誤與前視偏誤，實證警示明確。",
+      "summary": {
+        "title_zh": "衛星、無人機與穿戴式相機影像的即時財務訊號：EARTH 框架",
+        "verdict": "探討另類影像資料的三大盲點（覆蓋偏差、前視洩漏與隱私雜訊），並提出 EARTH 五步驟發布協定以確保 Alpha 有效性。",
+        "problem": "另類影像資料在財務應用中常面臨跨城市覆蓋偏差無法轉移、難以檢測前視洩漏，以及影像去識別化雜訊影響估計的問題。",
+        "method": "使用已發布的相關性估計、統計檢定與校準模擬來測試三個前提，涵蓋多個城市樣本與指數資料。",
+        "findings": "覆蓋偏差在不同城市間會反轉（例如亞特蘭大與底特律的人口密度相關性顯著改變）；前視洩漏極難檢測，樣本外每日 R平方 為 0.0529% 的洩漏需要 46 年的單一指數資料才能發現；標準語言模型交易 agent 在樣本外的 Alpha 比即時模型少掉 18.9 個百分點。",
+        "implication": "實務上使用影像資料建立 Alpha 時，必須嚴格防範前視偏差並校正覆蓋偏差，可透過端側邊緣運算與時間鎖機制來確保模型有效性。",
+        "caveats": "隱私雜訊在較嚴格的預算下會大幅增加估計誤差。",
+        "practicality": 3,
+        "tags": [
+          "另類資料",
+          "衛星影像",
+          "機器學習",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.37581",
+      "title": "Additive Mixtures for Fast S&P 500/VIX Joint Calibration",
+      "authors": [
+        "Michele Azzone",
+        "Jean-Baptiste Moulierac",
+        "Gabriele Sbaiz"
+      ],
+      "abstract": "We propose a new approach to the joint calibration of S\\&P~500 and VIX options based on time-inhomogeneous mixtures of Lévy increments. The log-price is modeled as an additive process whose increments, defined on the S\\&P~500 and VIX maturity dates, are mixtures of infinitely divisible random variables. The framework is general, and we show results for mixtures of normal inverse Gaussian (NIG) and Carr--Geman--Madan--Yor (CGMY) random variables. Both S\\&P~500 and VIX options are priced in closed form, so the model calibrates very quickly. On market data, the additive NIG and CGMY mixtures fit both smiles better than comparable benchmarks (Heston, Bates and the quintic Ornstein--Uhlenbeck model) and are also faster: compared with the quintic model, they reduce the overall calibration error by 25--50\\% and the VIX error by about 60\\%, while calibrating more than ten times faster. The model performs well even when the mixture acts on a single parameter, and the calibrated law of the mixed parameter remains stable across consecutive trading days.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "q-fin.CP"
+      ],
+      "published": "2026-12-22T17:47:42Z",
+      "updated": "2026-12-22T17:47:42Z",
+      "abs_url": "https://arxiv.org/abs/2612.37581",
+      "pdf_url": "https://arxiv.org/pdf/2612.37581v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 5,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出 S&P 500 與 VIX 聯合校準的加法混合模型，市場資料配適良好。",
+      "summary": {
+        "title_zh": "結合 S&P 500 與 VIX 選擇權的快速加法混合聯合校準模型",
+        "verdict": "提出基於 Lévy 增量時間非齊次混合的快速聯合校準模型，較基準模型顯著降低誤差並大幅提升運算速度。",
+        "problem": "如何同時對 S&P 500 與 VIX 選擇權進行快速且精確的聯合校準，以克服現有模型校準速度慢且誤差大的問題。",
+        "method": "使用時間非齊次 Lévy 增量加法混合模型，對 S&P 500 與 VIX 的到期日對數價格建模。採用 NIG 與 CGMY 隨機變數的混合，透過市場資料進行實證。",
+        "findings": "加法 NIG 與 CGMY 混合模型比 Heston、Bates 及 quintic Ornstein-Uhlenbeck 模型更能擬合兩個微笑曲線。與 quintic 模型相比，總體校準誤差減少 25% 至 50%，VIX 誤差減少約 60%，校準速度快了十倍以上。",
+        "implication": "此方法能提供快速且穩健的聯合校準，適合需要即時處理選擇權定價與波動率風險的交易實務。",
+        "caveats": "模型依賴特定的 Lévy 增量假設，其在極端市場壓力下的穩定性仍需更多實證檢驗。",
+        "practicality": 4,
+        "tags": [
+          "選擇權定價",
+          "波動率",
+          "校準",
+          "SPX",
+          "VIX"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.37911",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "authors": [
+        "Ni Ma",
+        "Chen-Tse Tsai",
+        "Yeu-Chern Harn",
+        "Chirag Gupta",
+        "Prabhanjan Kambadur",
+        "Ioana Baldini",
+        "David Rosenberg",
+        "Camilo Ortiz"
+      ],
+      "abstract": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.PR"
+      ],
+      "published": "2026-12-22T20:48:27Z",
+      "updated": "2026-12-22T20:48:27Z",
+      "abs_url": "https://arxiv.org/abs/2612.37911",
+      "pdf_url": "https://arxiv.org/pdf/2612.37911v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "llm",
+        "regime",
+        "liquidity"
+      ],
+      "relevance": 9,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "多代理人 LLM 管道用於公司債定價，TRC 實證完整。",
+      "summary": {
+        "title_zh": "SHARP：應用於公司債定價的結構化階層式多代理人推理模型",
+        "verdict": "提出 SHARP 多代理人 LLM 管道用於公司債定價，在流動性差與高波動環境下表現優於傳統機器學習與單一代理人模型。",
+        "problem": "公司債定價因流動性差異極大且對市場波動高度敏感而極具挑戰性。",
+        "method": "採用基於 LLM 的多代理人管道 SHARP，結合空間上的階層式代理人路由與時間上的動態回溯視窗，使用 TRACE 公司債交易資料進行評估。",
+        "findings": "SHARP 在多數流動性分層與市場體制下皆優於 LightGBM、Chronos-2、單一代理人 CoT-LLM 與最後成交價基準，尤其在流動性最差的債券與波動時期改善幅度最大。論文未報告具體的夏普值或報酬率絕對數字。",
+        "implication": "可用於流動性不佳的固定收益資產定價，並提供結構化的推論過程與中間計算以利合規與系統性分析，但需要部署 LLM 推理基礎設施。",
+        "caveats": "未報告扣除交易成本後的實際獲利績效。",
+        "practicality": 3,
+        "tags": [
+          "公司債",
+          "LLM",
+          "多代理人",
+          "定價模型",
+          "流動性"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.38230",
+      "title": "Testing High-Dimensional Forecasts against Autoregressive Benchmarks",
+      "authors": [
+        "Hasan Fallahgoul"
+      ],
+      "abstract": "Out-of-sample tests of whether many predictors improve on an autoregressive benchmark credit the larger model with the variance of its estimation noise. When the benchmark regresses on lags of the target, as the HAR does in volatility forecasting, the forecast weights depend on the innovations they multiply and the credit is miscentred. I integrate by parts in the standardised shocks of a GARCH recursion with Student-$t$ shocks and obtain a corrected forecast-encompassing statistic that has conditional mean zero at every origin under the null of no incremental signal. With nuisance parameters estimated on an expanding pre-window sample, the studentised statistic is asymptotically normal uniformly over a GARCH-$t$ class. The corrected squared-error comparison carries in addition a mean-zero noise penalty whose long-run variance grows with how far the forecast weights overlap across windows; where that overlap is large, its local power falls to the size of the test. In daily realised variance of the S\\&P~500 ETF, implied variance forecasts worse than the HAR yet carries information it does not use, with $t$-statistics of 6 to 7, while the Clark--West rejection for other estimators of the day's variance is accounted for by the correction terms.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "math.ST",
+        "stat.ME",
+        "stat.ML"
+      ],
+      "published": "2026-12-23T03:17:59Z",
+      "updated": "2026-12-23T03:17:59Z",
+      "abs_url": "https://arxiv.org/abs/2612.38230",
+      "pdf_url": "https://arxiv.org/pdf/2612.38230v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [
+        "volatility forecasting",
+        "out-of-sample"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "修正高維預測與自我迴歸基準的樣本外檢定統計量，實證嚴謹。",
+      "summary": {
+        "title_zh": "高維預測相對於自我迴歸基準的檢定",
+        "verdict": "提出修正的預測包含統計量以解決估計雜訊偏誤，實證顯示選擇權隱含變異數具備 HAR 未使用的額外資訊。",
+        "problem": "現有檢定在評估多變量預測是否優於自我迴歸基準（如波動度預測中的 HAR）時，會將估計雜訊的變異數歸給較大模型，導致統計偏誤。",
+        "method": "運用分部積分法處理具有 Student-t 殘差的 GARCH 遞迴標準化衝擊，推導出在虛無假設下條件期望值為零的修正預測包含統計量。實證分析 SPY 的日頻實現變異數與隱含變異數預測。",
+        "findings": "隱含變異數預測表現較 HAR 差，但帶有 HAR 未使用的資訊，t 統計量達 6 至 7；其他日變異數估計因 Clark-West 檢定產生的拒絕結果可由修正項解釋。",
+        "implication": "在評估高維預測或複雜模型是否優於簡單基準時，必須加入此修正項以避免雜訊造成的假陽性，適用於波動度模型的效能評估。",
+        "caveats": "當預測權重在不同樣本視窗間重疊過大時，修正後平方誤差比較的區域檢定力會降至檢定水準大小。",
+        "practicality": 4,
+        "tags": [
+          "預測包含檢定",
+          "波動度預測",
+          "GARCH",
+          "計量經濟"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.08791",
+      "title": "Evaluating AI Investment Strategies",
+      "authors": [
+        "Irene Aldridge"
+      ],
+      "abstract": "We study the problem of auditing a black-box algorithmic decision-maker from observable inputs and outputs alone. Our main result is an exact decomposition: under precisely characterized conditions, the cumulative \\emph{regret} of a dynamic policy equals the sum of per-period covariances between the cost vector and the policy's decision. This extends the single-period identity of Aldridge~(2026) to the full multi-period setting of stochastic dynamic programming. We prove the identity holds exactly under i.i.d. costs and mean-unbiased Markov policies, derive closed-form bias corrections for non-stationary and time-varying cases, and establish the discounted-horizon analog. A Bellman recursion for the covariance regret functional connects the result to standard reinforcement learning algorithms; for rolling-window policies, the estimation-error bias is $O(d/w)$. The decomposition has direct implications for algorithmic auditing in strategic environments: in platform mechanism design, it provides a welfare-based audit metric without access to the agent's private type; in repeated games, covariance reduction is a sufficient condition for policy improvement; in procurement and ad auctions, the bias correction quantifies welfare loss from strategic misreporting. The associated trajectory estimator is consistent, asymptotically normal with HAC variance, and computable in $O(T \\cdot nd)$ time. This makes the proposed approach a tractable, model-free audit tool for platform mechanisms, algorithmic portfolio strategies, and any sequential decision system subject to external performance review.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "cs.AI",
+        "q-fin.PM",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "published": "2026-06-07T19:16:50Z",
+      "updated": "2026-06-07T19:16:50Z",
+      "abs_url": "https://arxiv.org/abs/2606.08791",
+      "pdf_url": "https://arxiv.org/pdf/2606.08791v1",
+      "comment": "33 pages",
+      "journal_ref": "",
+      "keyword_score": 1,
+      "matched_keywords": [
+        "reinforcement learning"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出評估黑盒子演算法決策者的精確悔恨分解與協方差恆等式。",
+      "summary": {
+        "title_zh": "評估人工智慧投資策略",
+        "verdict": "提出僅透過可觀測輸入輸出稽核黑箱動態決策者的精確悔過值分解方法，適用於演算法投資策略。",
+        "problem": "如何在無法存取代理人私有型態的情況下，僅從可觀測的輸入與輸出稽核黑箱動態演算法決策者。",
+        "method": "採用隨機動態規劃與協方差悔過值泛函的貝爾曼遞迴，針對獨立同分佈成本與無偏馬可夫策略進行推導，時間複雜度為 $O(T \\cdot nd)$。",
+        "findings": "證明動態策略的累積悔過值等於成本向量與策略決策之間每期協方差的總和，滾動視窗策略的估計誤差偏差為 $O(d/w)$，估計量具一致性且漸近常態。",
+        "implication": "提供平台機制設計中以福利為基礎的稽核指標，且在重複賽局中協方差縮減是策略改進的充分條件。",
+        "caveats": "依賴於精確刻畫的條件（如獨立同分佈成本與平均無偏馬可夫策略），非平穩與時變情況需依賴封閉形式的偏差修正。",
+        "practicality": 3,
+        "tags": [
+          "演算法稽核",
+          "動態規劃",
+          "強化學習",
+          "投資策略"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.20965",
+      "title": "Learning to Aggregate Zero-Shot LLM Agents for Corporate Disclosure Classification",
+      "authors": [
+        "Kemal Kirtac"
+      ],
+      "abstract": "This paper studies whether a lightweight supervised aggregator can combine diverse zero-shot large language model outputs into a stronger downstream signal for corporate disclosure classification. Zero-shot LLMs can read disclosures without task-specific fine-tuning, but their predictions often vary across prompt perspectives, model families, and confidence levels. I examine this problem with a multi-prompt framework in which three fixed zero-shot LLM classifiers read each disclosure from different financial perspectives and output a sentiment label, a confidence score, and a short rationale. A logistic meta-classifier then aggregates these outputs to predict next-day stock return direction. To reduce pretrained-model contamination, I restrict evaluation to a post-release sample of 9{,}860 U.S.\\ corporate disclosures issued by large publicly traded firms between January 2025 and March 2026, after the release of the frozen base LLMs used in the experiment. Results show that the trained aggregator outperforms single classifiers, majority vote, confidence-weighted voting, a zero-shot LLM judge, and a FinBERT baseline. Balanced accuracy rises from 0.566 for the best single classifier to 0.606 for the trained aggregator. The gain is largest in mixed-signal disclosures where classifiers disagree. The results suggest that zero-shot LLM outputs contain complementary financial signals, while also showing that the strongest gains come from supervised aggregation rather than from zero-shot voting alone.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "cs.MA",
+        "q-fin.CP",
+        "q-fin.ST"
+      ],
+      "published": "2026-03-21T22:29:19Z",
+      "updated": "2026-04-30T15:16:04Z",
+      "abs_url": "https://arxiv.org/abs/2603.20965",
+      "pdf_url": "https://arxiv.org/pdf/2603.20965v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 28,
+      "matched_keywords": [
+        "llm",
+        "large language model",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以輕量級監督式聚合器結合多個零樣本大型語言模型輸出進行財報分類。",
+      "summary": {
+        "title_zh": "學習聚合零樣本 LLM 代理以進行企業揭露分類",
+        "verdict": "透過監督式集合模型聚合多個零樣本 LLM 的預測，能提升企業揭露分類的預測準確度。",
+        "problem": "零樣本 LLM 在不進行任務微調下閱讀企業揭露時，其預測結果常因提示詞、模型家族與信心水準而有所差異，如何有效整合這些異質訊號是一個問題。",
+        "method": "採用多提示詞框架，利用三個固定的零樣本 LLM 從不同財務視角解讀揭露內容並輸出情緒標籤、信心分數與理由，再以邏輯迴歸超分類器進行聚合。資料涵蓋 2025 年 1 月至 2026 年 3 月間美國大型上市公司發布的 9,860 筆企業揭露。",
+        "findings": "訓練後的聚合器表現優於單一分類器、多數決、信心加權投票、零樣本 LLM 評審以及 FinBERT基準。平衡準確度從最佳單一分類器的 0.566 提升至聚合器的 0.606，且在分類器意見分歧的混合訊號揭露中增幅最大。",
+        "implication": "零樣本 LLM 的輸出包含互補的財務訊號，實務上透過監督式聚合而非單純的零樣本投票能帶來顯著效益。",
+        "caveats": "僅使用邏輯迴歸進行聚合，可能未能完全捕捉 LLM 輸出之間複雜的非線性互動關係。",
+        "practicality": 4,
+        "tags": [
+          "大型語言模型",
+          "自然語言處理",
+          "情緒分析",
+          "超額報酬"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.26716",
+      "title": "Are Calibrated Decision Models Calibrated on Markets? Geolocated News, Markov Switching and a System One Model for Nasdaq-100 Allocation",
+      "authors": [
+        "Jakub Zając",
+        "Michał Dyrek"
+      ],
+      "abstract": "Portfolio allocation is driven by probabilities of losses, not only by forecasts of the direction (up/down) of the market. A decision model such as Jev returns a probability for a yes/no question and has been reported to be well calibrated on a set of benchmarks. However, the model's calibration against realised market outcomes has not been tested. In this study, every Friday we ask whether the Nasdaq-100 will close lower four weeks later and compare a two-regime Markov-switching model estimated on data from 1990 to 2026, Jev reading weekly headlines and geolocated news features computed with spatial queries in PostGIS, and their combination. A knowledge probe shows that Jev knows events up to late 2024, so we evaluate it on 88 weeks from January 2025 onwards. None of the models predicts the direction better than the historical base rate. A key finding is that raw Jev overestimates the probability of a decline: its mean forecast is 0.48 against an observed frequency of 0.38, and its ECE is 0.10. A prior shift to the historical base rate, which uses no outcomes from the test period, lowers the ECE to 0.015. In contrast, Platt scaling, isotonic regression and the combination with the Markov model all make the forecasts worse. In a half-Kelly allocation, the raw Jev strategy returns 3.1% per year, whereas after the prior shift it returns 14.5%; a simple buy-and-hold strategy in QQQ returns 15.3% per year. The Markov model forecasts large declines (more than 10%) well, with an AUC of 0.81, and its strategy has the highest Sharpe ratio over 1999-2026. Asked about such a large decline (base rate 4%), raw Jev forecasts 16-24% on average, and the same prior shift removes this offset. The practical lesson is that decision-model probabilities must be anchored to the base rate of the market event before they are used to size positions.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.PM"
+      ],
+      "published": "2026-11-19T19:15:23Z",
+      "updated": "2026-11-19T19:15:23Z",
+      "abs_url": "https://arxiv.org/abs/2611.26716",
+      "pdf_url": "https://arxiv.org/pdf/2611.26716v1",
+      "comment": "14 pages, 4 figures, 7 tables",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "sharpe ratio",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "檢驗決策模型校準度，發現原始模型過度自信。",
+      "summary": {
+        "title_zh": "已校準的決策模型在市場上也有校準好嗎？基於地理定位新聞、馬可夫體制轉換與 System One 模型的 Nasdaq-100 資產配置",
+        "verdict": "大型語言模型 Jev 對市場下跌機率高估，經基礎機率位移校準後可大幅提升報酬。",
+        "problem": "投資組合配置依賴損失機率而非僅方向預測，但決策模型在實際市場結果上的機率校準情況未被充分檢驗。",
+        "method": "結合 Jev 模型閱讀每週新聞標題、PostGIS 空間查詢的地理定位新聞特徵、以及 1990 至 2026 年資料估計的雙體制馬可夫體制轉換模型，針對 Nasdaq-100 四週後是否收跌進行預測與配置評估。",
+        "findings": "原始 Jev 模型高估下跌機率，平均預測值為 0.48（實際頻率 0.38，ECE 為 0.10），經基礎機率位移後 ECE 降至 0.015。半凱利配置下，原始 Jev 年化報酬率為 3.1%，調整後升至 14.5%（QQQ 買入持有為 15.3%）。馬可夫模型對大跌（>10%）預測表現佳，AUC 達 0.81，且其策略在 1999-2026 期間夏普值最高。",
+        "implication": "決策模型的機率輸出在用於部位規模調整前，必須先錨定市場事件的歷史基礎機率。",
+        "caveats": "傳統校準方法如 Platt 縮放與等張迴歸在此情境下反而讓預測表現變差。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "機率校準",
+          "體制轉換",
+          "另類資料"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
