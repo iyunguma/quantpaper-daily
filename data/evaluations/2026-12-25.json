@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-25",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.39572",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "Qlib真實資料實證，解耦趨勢與同儕偏差，實用。"
+    },
+    {
+      "arxiv_id": "2612.39489",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "分析PropAMM的LVR，理論推導嚴謹。"
+    },
+    {
+      "arxiv_id": "2612.40368",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "跨國公債避險共變異數誤差實證，分析完整。"
+    },
+    {
+      "arxiv_id": "2612.39317",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "企業信用風險基準測試，涵蓋多國總體經濟。"
+    },
+    {
+      "arxiv_id": "2612.39817",
+      "topic": "Alpha 與因子",
+      "evidence": "只有模擬資料",
+      "relevance": 8,
+      "value": 6,
+      "reason": "核心條件因子模型，模擬顯示優於IPCA。"
+    },
+    {
+      "arxiv_id": "2612.40434",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "探討市場效率極限的量化理論，篇幅極大。"
+    },
+    {
+      "arxiv_id": "2612.39882",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "穩定幣結算與價值儲存實證，分析錢包流向。"
+    },
+    {
+      "arxiv_id": "2612.39067",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "財務邊界監控的漂移距離方法，實證完整。"
+    },
+    {
+      "arxiv_id": "2612.40219",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 4,
+      "reason": "提出貨幣獨立的相對價值測度，待實證檢驗。"
+    },
+    {
+      "arxiv_id": "2612.40052",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "非保守Sinkhorn求解器，實作投資組合再平衡。"
+    },
+    {
+      "arxiv_id": "2612.39833",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "跨市場預測ESG分數，隨機森林實證分析。"
+    },
+    {
+      "arxiv_id": "2612.40115",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "離散時間最佳合約設計，動態規劃理論推導。"
+    },
+    {
+      "arxiv_id": "2612.40535",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "探討自動減倉的公平性，結合真實市場重構。"
+    },
+    {
+      "arxiv_id": "2612.39081",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "週期性績效評估與再平衡成本的動態規劃模型。"
+    },
+    {
+      "arxiv_id": "2603.02187",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 4,
+      "reason": "探討無套利與預期心理的理論，應用間接。"
+    },
+    {
+      "arxiv_id": "2602.20552",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "無限期隨機控制與體制轉換的最佳清算模型。"
+    },
+    {
+      "arxiv_id": "2602.08527",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "不同隨機積分慣例下的莫頓消費投資問題。"
+    },
+    {
+      "arxiv_id": "2602.06415",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "Wishart死亡率模型的聯合生存年金評價。"
+    },
+    {
+      "arxiv_id": "2602.05241",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 5,
+      "reason": "推導偏斜黏性比率的表示式，應用波動度模型。"
+    },
+    {
+      "arxiv_id": "2602.02816",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "習慣形成與勞動供給的最佳退休年金模型。"
+    },
+    {
+      "arxiv_id": "2601.14139",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 4,
+      "reason": "小規模負債流下對數最佳投資組合的對偶展開。"
+    },
+    {
+      "arxiv_id": "2601.12541",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 4,
+      "reason": "資訊結構與非預期聚合的理論修正與證明。"
+    },
+    {
+      "arxiv_id": "2601.04900",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 1,
+      "value": 3,
+      "reason": "馬可夫核的單向轉移與吸收結構理論證明。"
+    },
+    {
+      "arxiv_id": "2601.04608",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "穩健恢復預測殘差中遺漏因子的實證方法。"
+    },
+    {
+      "arxiv_id": "2601.01269",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "對數常態轉為冪律分佈的關鍵波動率門檻理論。"
+    },
+    {
+      "arxiv_id": "2512.24371",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "具備模型獨立約束的效用最大化最佳化問題。"
+    },
+    {
+      "arxiv_id": "2512.23139",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出Lambda預期短缺風險度量與最佳化演算法。"
+    },
+    {
+      "arxiv_id": "2612.30107",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "分析共用輸入對模型選擇極大極小速率的影響。"
+    },
+    {
+      "arxiv_id": "2612.23208",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 5,
+      "reason": "評估欺詐審查中壓縮樹系綜的佇列保真度。"
+    },
+    {
+      "arxiv_id": "2612.20143",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "Feynman-Kac泛函的量子估計演算法與期權定價。"
+    },
+    {
+      "arxiv_id": "2612.18974",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 4,
+      "reason": "基底錨定擬合損失模型的表現與解釋方法。"
+    },
+    {
+      "arxiv_id": "2612.05081",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 5,
+      "reason": "符號知識蒸餾在可審計信用評分的數位銀行實證。"
+    },
+    {
+      "arxiv_id": "2612.03869",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "估計極罕見事件發生機率的最大無知機率方法。"
+    },
+    {
+      "arxiv_id": "2612.02996",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "處理AI生成共變數在群聚商業面板的有效推論。"
+    },
+    {
+      "arxiv_id": "2612.02277",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "粗糙Heston模型變異數方程的路徑非唯一性證明。"
+    },
+    {
+      "arxiv_id": "2611.40635",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "探討具風險投資之保險公司破產問題的積分方程。"
+    },
+    {
+      "arxiv_id": "2611.37163",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "非對稱資訊下零和停止博弈的完美貝氏均衡。"
+    },
+    {
+      "arxiv_id": "2611.35740",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 1,
+      "value": 3,
+      "reason": "探討建立AI推論商品化市場的架構與建議。"
+    },
+    {
+      "arxiv_id": "2611.34696",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 1,
+      "value": 3,
+      "reason": "分析碎片化商戶審查的風險與區塊鏈架構解法。"
+    },
+    {
+      "arxiv_id": "2611.29576",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 2,
+      "value": 4,
+      "reason": "預測市場中政治傾向與資金規模參與的網路分析。"
+    }
+  ]
+}

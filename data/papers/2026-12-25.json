@@ -1,0 +1,506 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:12:27+08:00",
+  "scanned": 2661,
+  "eligible": 2016,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.39572",
+      "title": "Decoupling Individual Trend Modeling and Peer Deviation with Holding-Path Ranking Supervision for Daily Stock Selection",
+      "authors": [
+        "Zhengyang Fang",
+        "Zhongliang Yang",
+        "Linna Zhou"
+      ],
+      "abstract": "Isolated daily stock returns rarely reflect true relative strength; effective stock selection relies on both a stock's sustained price-volume trajectory and relative comparison against the market and co-moving peers. Under the low signal-to-noise ratio of daily returns, end-to-end deep models coupling single-stock temporal encoding with cross-stock interaction often suffer from cross-sectional smoothing degeneration and noisy cross-stock gradients corrupting individual trend representations. Using strictly public daily price-volume inputs (Alpha158 factors and raw OHLCV candlestick series), we decouple individual trend modeling from peer comparison in both network structure and backward gradient flow, unified by holding-path quality supervision. First, a RevIN-equipped self-supervised causal Transformer is pretrained on 60-day candlestick series and frozen to provide daily morphological states, joining Alpha158 sequences in a 5d/20d multi-scale pooled GRU fused with a 28-dim market state to output an individual-market prediction. Second, top-$K$ peers retrieved via 60-day return correlation feed a stop-gradient residual branch that isolates zero-mean peer deviation without backpropagating cross-stock noise into the trunk. Third, inspired by path log-signature geometry, a holding-path ranking loss combining trend return, signed path area, and step quadratic variation jointly supervises both predictions. In 2022-2026 event-driven Qlib backtests with A-share constraints and 26 bps round-trip costs, our method achieves RankIC +0.0817 and +13.63% annualized net return (+16.38% excess, -16.27% max drawdown) on CSI 300, outperforming tree, sequential, and cross-stock baselines while scaling to >5,000 full A-share stocks (+23.56% net return) and zero-shot transfer (+19.71%).",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE"
+      ],
+      "published": "2026-12-23T17:31:34Z",
+      "updated": "2026-12-23T17:31:34Z",
+      "abs_url": "https://arxiv.org/abs/2612.39572",
+      "pdf_url": "https://arxiv.org/pdf/2612.39572v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "backtest",
+        "transformer",
+        "drawdown",
+        "cross-sectional",
+        "stock"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "Qlib真實資料實證，解耦趨勢與同儕偏差，實用。",
+      "summary": {
+        "title_zh": "以持倉路徑排序監督解耦個別趨勢建模與同儕偏差之每日選股",
+        "verdict": "將個股時序與同儕比較在網路結構及梯度流上解耦，結合持倉路徑監督，在 A 股實現顯著超額報酬。",
+        "problem": "端到端深度學習模型結合單股時序編碼與跨股互動時，常因橫截面平滑退化與噪聲梯度而損害個別趨勢表徵。",
+        "method": "使用公開每日價量輸入（Alpha158 與原始 OHLCV），結合 RevIN 的自監督因果 Transformer 進行個股特徵提取，並透過停止梯度隔離同儕偏差分支，以持倉路徑排序損失進行監督；樣本期間為 2022 至 2026 年的 Qlib 事件驅動回測。",
+        "findings": "在滬深 300 指數上達到 RankIC +0.0817、年化淨報酬率 +13.63%（超額報酬 +16.38%、最大回檔 -16.27%），在全 A 股擴展測試中淨報酬率達 +23.56%，零樣本轉移報酬率為 +19.71%。",
+        "implication": "此方法能有效解決跨股噪聲干擾並提升選股品質，適合直接應用於包含交易成本的 A 股量化多頭策略。",
+        "caveats": "回測假設了 26 個基點的雙向交易成本並受 A 股限制，其在其他市場的適用性仍需進一步驗證。",
+        "practicality": 5,
+        "tags": [
+          "選股",
+          "Transformer",
+          "Alpha 因子",
+          "深度學習",
+          "量化交易"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.39489",
+      "title": "Loss-Versus-Rebalancing for Proprietary AMMs: A Local-Time Comparison with Constant-Function Market Makers",
+      "authors": [
+        "Santiago Di Paolo",
+        "Agustín Muñoz González",
+        "Juan Pablo Pinasco"
+      ],
+      "abstract": "Unlike constant-function market makers (CFMMs), which quote a fixed curve, proprietary automated market makers (PropAMMs) are on-chain pools repriced by one maker around its fair-value estimate. We study the loss-versus-rebalancing (LVR) of a curve, or of a replenished quote, as half the price's local time integrated against the depth measure. We prove the identity for atomic depth measures and show that, for a Brownian price and a compactly supported holding density, a fixed quote ladder that is never re-centred converges to the curve's LVR as its spacing vanishes. Re-centring at every update turns a PropAMM's LVR into a charge per window rather than a rate. When the quote is centred at fair value, the information lag is $L$ and one informed taker trades at the end of the window, the expected charge net of the half-spread $h$ is the Bachelier strangle $2σ\\sqrt{L}\\,ψ(h/(σ\\sqrt{L}))$. Shorter blocks leave a CFMM's LVR of $σ^2/8$ unchanged and only shift it between fees and arbitrage profit, whereas a shorter information lag lowers the PropAMM's charge. On Ethereum, builder-side ordering supplies the timing condition among a set of sufficient conditions for zero gross LVR: it applies when maker and taker have equal latency and each submits as soon as it receives its information.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.CE",
+        "math.PR"
+      ],
+      "published": "2026-12-23T16:49:33Z",
+      "updated": "2026-12-23T16:49:33Z",
+      "abs_url": "https://arxiv.org/abs/2612.39489",
+      "pdf_url": "https://arxiv.org/pdf/2612.39489v1",
+      "comment": "23 pages, 5 tables",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "market maker"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "分析PropAMM的LVR，理論推導嚴謹。",
+      "summary": {
+        "title_zh": "專有自動造市商的避險損失：與常數函數造市商的區域時間比較",
+        "verdict": "透過區域時間分析專有自動造市商（PropAMM）的避險損失（LVR），發現其重置頻率與資訊落後會直接影響造市成本。",
+        "problem": "常數函數造市商（CFMM）採用固定曲線，而專有自動造市商（PropAMM）由造市商根據公允價值動態重新訂價，兩者的避險損失與造市機制需要系統性理論比較。",
+        "method": "使用數學隨機分析與區域時間（local time）方法，針對布朗運動價格與緊湊支撐的持倉密度進行理論推導與比較研究。",
+        "findings": "未報告具體績效數字。研究發現固定報價梯次在間距趨近零時會收斂至曲線的避險損失，且在以公允價值置中時，扣除半價差後的預期費用為巴舍利耶勒式（Bachelier strangle）。",
+        "implication": "實務上若造市商與知情交易者具有相同的延遲，且能在接收資訊後立即提交，利用區塊鏈建構者側的排序可達到零毛避險損失的條件。",
+        "caveats": "本研究基於布朗運動價格與特定資訊落後的理論假設，未納入實證交易成本的全面回測。",
+        "practicality": 3,
+        "tags": [
+          "自動造市商",
+          "避險損失",
+          "市場微結構",
+          "去中心化金融"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.11408",
+      "title": "Beyond Polarity: Multi-Dimensional LLM Sentiment Signals for WTI Crude Oil Futures Return Prediction",
+      "authors": [
+        "Dehao Dai",
+        "Ding Ma",
+        "Dou Liu",
+        "Kerui Geng",
+        "Yiqing Wang"
+      ],
+      "abstract": "Forecasting crude oil prices remains challenging because market-relevant information is embedded in large volumes of unstructured news and is not fully captured by traditional polarity-based sentiment measures. This paper examines whether multi-dimensional sentiment signals extracted by large language models improve the prediction of weekly WTI crude oil futures returns. Using energy-sector news articles from 2020 to 2025, we construct five sentiment dimensions covering relevance, polarity, intensity, uncertainty, and forwardness based on GPT-4o, Llama 3.2-3b, and two benchmark models, FinBERT and AlphaVantage. We aggregate article-level signals to the weekly level and evaluate their predictive performance in a classification framework. The best results are achieved by combining GPT-4o and FinBERT, suggesting that LLM-based and conventional financial sentiment models provide complementary predictive information. SHAP analysis further shows that intensity- and uncertainty-related features are among the most important predictors, indicating that the predictive value of news sentiment extends beyond simple polarity. Overall, the results suggest that multi-dimensional LLM-based sentiment measures can improve commodity return forecasting and support energy-market risk monitoring.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "cs.CL"
+      ],
+      "published": "2026-03-12T00:42:08Z",
+      "updated": "2026-03-16T22:36:57Z",
+      "abs_url": "https://arxiv.org/abs/2603.11408",
+      "pdf_url": "https://arxiv.org/pdf/2603.11408v2",
+      "comment": "28 pages, 4 figures, 4 tables",
+      "journal_ref": "",
+      "keyword_score": 27,
+      "matched_keywords": [
+        "llm",
+        "large language model",
+        "futures"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合大型語言模型多維情緒訊號預測原油期貨，實證完整。",
+      "summary": {
+        "title_zh": "超越極性：運用大型語言模型多維度情緒訊號預測WTI原油期貨報酬",
+        "verdict": "結合大型語言模型的多維度情緒訊號能有效提升WTI原油期貨報酬預測表現。",
+        "problem": "傳統基於極性的情緒指標無法完整捕捉非結構化新聞中的市場資訊，導致原油價格預測困難。如何萃取多維度情緒訊號來改善 WTI 原油期貨報酬預測是本研究的核心問題。",
+        "method": "使用 2020 至 2025 年能源產業新聞，透過 GPT-4o、Llama 等模型建構關聯性、極性、強度、不確定性與前瞻性五維度情緒指標。將文章層級訊號聚合為週頻率，並在分類框架中評估對 WTI 原油期貨報酬的預測能力。",
+        "findings": "結合 GPT-4o 與 FinBERT 的表現最佳，顯示大型語言模型與傳統模型具互補性；SHAP 分析表明強度與不確定性特徵最重要，論文未報告具體績效數字。",
+        "implication": "實務上可利用多維度情緒訊號來最佳化大宗商品報酬預測與風險監控，前提是須具備處理大型文字資料的工程能力。",
+        "caveats": "本文僅評估預測能力，未報告具體交易績效與交易成本。",
+        "practicality": 3,
+        "tags": [
+          "大型語言模型",
+          "情緒分析",
+          "原油期貨",
+          "自然語言處理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.39205",
+      "title": "Sparse Autoencoders as Implicit Diversification Regularisers for Cross-Sectional Cryptocurrency Returns",
+      "authors": [
+        "Weijia Han",
+        "Lisha Qu"
+      ],
+      "abstract": "Factor models are central to asset pricing and portfolio construction, but neural factors are often difficult to interpret, and their effect on portfolio risk is unclear. A sparse autoencoder (SAE) may address both concerns by describing daily returns across many assets with only a few active features. We ask whether this sparse representation produces stable financial factors and better-diversified portfolios. We study cryptocurrency returns, use equities as a secondary test, and compare the SAE with common benchmarks in a time-ordered evaluation. We find consistently lower volatility in SAE portfolios and link this result to lower correlations among the selected assets. However, the SAE does not outperform a simple contrarian strategy on risk-adjusted return, and its factor identities are not stable across training runs. Our contribution is to show that sparse coding can support portfolio diversification, while clearly separating this risk effect from claims about alpha or stable factor identities.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.PM",
+        "q-fin.ST"
+      ],
+      "published": "2026-10-29T02:28:10Z",
+      "updated": "2026-10-29T02:28:10Z",
+      "abs_url": "https://arxiv.org/abs/2610.39205",
+      "pdf_url": "https://arxiv.org/pdf/2610.39205v1",
+      "comment": "8 pages, 4 figures. Accepted at the 7th ACM International Conference on AI in Finance (ICAIF '26)",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "factor model",
+        "cryptocurrency",
+        "cross-sectional",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "時間有序評估、實證嚴謹，證明稀疏編碼有助於分散風險。",
+      "summary": {
+        "title_zh": "稀疏自動編碼器作為橫截面加密貨幣報酬的隱含分散化正規化項",
+        "verdict": "利用稀疏自動編碼器降低資產相關性與組合波動度，但未顯著提升風險調整後報酬。",
+        "problem": "類神經網路因子在資產定價中常難以解釋，且其對投資組合風險的影響尚不明確。",
+        "method": "使用稀疏自動編碼器（SAE）處理加密貨幣與股票的日頻報酬，並在時間序列評估中與常見基準進行比較。",
+        "findings": "SAE 投資組合展現出持續較低的波動度，這歸因於所選資產之間的相關性降低。然而，在風險調整後報酬上，SAE 並未勝過簡單的逆勢策略，且其因子識別在不同訓練回合中並不穩定。",
+        "implication": "稀疏編碼可用於支援投資組合的分散化風險管理，但其實際應用時需注意其無法自動保證穩定因子結構。",
+        "caveats": "模型因子識別在不同訓練回合中不穩定，且未報告具體的績效數字改善幅度。",
+        "practicality": 3,
+        "tags": [
+          "稀疏自動編碼器",
+          "投資組合分散化",
+          "加密貨幣",
+          "量化因子"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.10333",
+      "title": "Objective Diversification of Dynamic Hedging",
+      "authors": [
+        "Brian Sing Fan Chan",
+        "Carlin Chun Fai Chu"
+      ],
+      "abstract": "A hedging objective reflects the risk preference of the hedger, so the conventional approach is to estimate the hedge ratio directly under the chosen objective. This paper asks whether that estimate should be used alone. We construct five objective-specific rolling hedge-ratio estimators---minimum variance, least absolute deviation (LAD), downside semivariance, lower-tail quantile, and Expected Shortfall (ES)---from the same historical stock--market returns, and combine the resulting estimates under a fixed final evaluation objective. Separate multi-output ExtraTrees models predict the within-stock-date ranks of the five candidates under MSE, LAD, downside semivariance, and 10\\% quantile loss. The design uses pre-specified 60-, 90-, 120-, and 180-day windows with objective-matched rolling estimators as benchmarks. Adaptive weighting improves the corresponding loss in all sixteen objective--window comparisons. Equal weighting, which uses the same objective-specific hedge ratios without state variables or learned reweighting, already improves downside and quantile hedging. The results therefore suggest that estimates generated under other objectives can be useful even when the final hedging preference and evaluation objective are fixed, while adaptive weighting can provide a further improvement.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.RM",
+        "stat.ML"
+      ],
+      "published": "2026-11-07T00:03:55Z",
+      "updated": "2026-11-07T00:03:55Z",
+      "abs_url": "https://arxiv.org/abs/2611.10333",
+      "pdf_url": "https://arxiv.org/pdf/2611.10333v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "hedging",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合多種客觀避險估計器的適應性加權方法，實證完整且改善下行風險。",
+      "summary": {
+        "title_zh": "動態避險的目標多元化",
+        "verdict": "結合多種不同風險目標的避險比例估計值，能顯著改善單一目標的避險成效。",
+        "problem": "傳統動態避險僅直接估計單一風險偏好下的避險比例，忽略了利用其他目標估計值來提升表現的潛力。",
+        "method": "使用 60、90、120 與 180 天的歷史股票市場報酬滾動視窗，建構最小變異數、最小絕對偏差、下行半變異數、下尾分位數與 Expected Shortfall 等五種避險比例估計器，並透過 ExtraTrees 模型進行自適應加權。",
+        "findings": "在全部 16 種目標與視窗的比較中，自適應加權皆能改善對應的損失，且未報告具體績效數字。",
+        "implication": "實務上即使最終評估目標固定，也能將為其他目標設計的避險估計值納入組合中，藉此提升避險品質。",
+        "caveats": "模型依賴額外的狀態變數與機器學習模型進行動態重新加權，增加了實作複雜度。",
+        "practicality": 4,
+        "tags": [
+          "動態避險",
+          "風險管理",
+          "機器學習",
+          "投資組合最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.37108",
+      "title": "The Efficient Frontier from a LASSO Solver",
+      "authors": [
+        "Thomas Schmelzer"
+      ],
+      "abstract": "Schmelzer and Hastie prove that Markowitz's Critical Line Algorithm and the LASSO path trace the same curve. This companion note checks that result numerically with a stock LASSO solver, \\texttt{lars\\_path} from \\texttt{scikit-learn}, and no portfolio software. It covers long--short portfolios under a leverage cap, fixed leverage with varying risk appetite, and the classical long-only, fully invested frontier. Every corner the path returns meets its own optimality conditions to about $10^{-13}$ and agrees with independent quadratic-programming solvers, on factor models of up to 500 assets, on the Fama--French size and book-to-market portfolios, and on daily returns of 494 S\\&P~500 stocks. Called naively, the long-only path stops at the maximum-Sharpe portfolio. One shift of the response, by an amount computed in advance, lets a single call reach the minimum-variance portfolio. The script, its checks, the Fama--French returns and an R cross-check are published, with a locked environment, so that anyone can repeat them.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "stat.ME"
+      ],
+      "published": "2026-09-29T09:26:12Z",
+      "updated": "2026-10-14T09:12:05Z",
+      "abs_url": "https://arxiv.org/abs/2609.37108",
+      "pdf_url": "https://arxiv.org/pdf/2609.37108v2",
+      "comment": "9 pages, 2 figures, 1 table. Companion note to arXiv:2609.25704. Code and data: https://github.com/Jebel-Quant/lasso",
+      "journal_ref": "Journal of Reproducible Statistics 1, 7 (2026)",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "factor model",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "數值驗證 LASSO 與馬可維茲效率前緣等價性，程式碼與資料公開。",
+      "summary": {
+        "title_zh": "從 LASSO 求解器構建效率前緣",
+        "verdict": "證明利用標準 LASSO 求解器可完全追蹤馬可維茲效率前緣，數值精度達 10 的負 13 次方。",
+        "problem": "傳統馬可維茲效率前緣計算依賴特定投資組合軟體。本研究旨在驗證通用機器學習工具是否能等效求解。",
+        "method": "採用 scikit-learn 的 lars_path 演算法，針對最多 500 檔資產的因子模型、Fama-French 投資組合與 S&P 500 日報酬資料進行數值檢驗。",
+        "findings": "各轉折點皆符合最佳化條件且精度達 10 的負 13 次方，與獨立二次規劃求解器結果一致。藉由預先計算的響應位移，單次呼叫即可到達最小變異數投資組合。",
+        "implication": "實務上可直接透過現成機器學習庫高效求解投資組合最佳化，不需依賴專有軟體。程式碼與實驗環境皆已公開。",
+        "caveats": "本研究主要聚焦於數值求解的等價性驗證，未納入實務交易成本與市場摩擦的考量。",
+        "practicality": 5,
+        "tags": [
+          "投資組合最佳化",
+          "機器學習",
+          "量化金融",
+          "LASSO"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.17275",
+      "title": "A Hybrid Gaussian Process Regression Framework for Stable Volatility-Covariance Estimation: Evidence from Global Equity Indices",
+      "authors": [
+        "Ujjwala Vadrevu"
+      ],
+      "abstract": "Accurate forecasting of the Volatility-Covariance Matrix (VCV) is central to regulatory capital adequacy processes such as the Internal Capital Adequacy Assessment Process (ICAAP) and the Comprehensive Capital Analysis and Review (CCAR). Traditional econometric models, including GARCH-family and Exponentially Weighted Moving Average (EWMA) approaches, suffer from parametric rigidity, distributional assumptions, and numerical instability under stress, leading to systematic underestimation of tail risk. This paper proposes and validates a novel Hybrid Gaussian Process Regression-Historical Simulation (GPR-HS) framework for estimating Value-at-Risk (VaR) and Expected Shortfall (ES) across a diversified portfolio of seven major global equity indices. The framework decouples the VCV estimation problem: individual asset volatilities are modelled dynamically using Univariate GPR with a Matern 5/2 kernel, while inter-asset correlations are estimated via stable historical covariance. A key methodological contribution is the Aggressive Noise Initialization (ANI) strategy, which sets the initial White Noise kernel variance equal to the empirical variance of the training returns, ensuring Gram matrix positive-definiteness, regularization, and conservative, regulatory-compliant forecasts. Evaluated using an expanding window forward-chaining cross-validation scheme over June 2020 -June 2025, the GPR-HS framework achieves regulatory compliance in the majority of test splits; including a 100% ES pass rate at the portfolio level, while outperforming the static Historical VaR benchmark in 71.4% of univariate cases by Quadratic Loss and 100% of cases by violation count.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "cs.LG"
+      ],
+      "published": "2026-05-17T05:52:54Z",
+      "updated": "2026-05-17T05:52:54Z",
+      "abs_url": "https://arxiv.org/abs/2605.17275",
+      "pdf_url": "https://arxiv.org/pdf/2605.17275v1",
+      "comment": "Working paper. Replication code available at: https://colab.research.google.com/drive/1nrlSqmG10DNerNmEqGIh3EB9CcLWIgH9",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "covariance estimation",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合高斯過程迴歸與歷史模擬法估計 VaR 與 ES，跨五年全球指數實證扎實。",
+      "summary": {
+        "title_zh": "應用混合 Gaussian Process Regression 框架進行穩健波動度共變異數估計：來自全球權益指數的實證",
+        "verdict": "提出 GPR-HS 混合框架估計 VaR 與 ES，在多數測試中達成合規並優於傳統歷史 VaR。",
+        "problem": "傳統計量經濟模型如 GARCH 與 EWMA 具備參數剛性與分配假設限制，在壓力下容易數值不穩定並低估尾部風險。",
+        "method": "結合單變量 GPR 與 Matern 5/2 核函數以及歷史共變異數，採用侵入式雜訊初始化策略。資料使用七個主要全球權益指數，時間範圍為 2020 年 6 月至 2025 年 6 月。",
+        "findings": "在投資組合層級達到 100% 的預期短缺通過率，在單變量個案中依二次損失函數有 71.4% 優於靜態歷史 VaR 基準，且違約次數在 100% 的個案中表現較佳。",
+        "implication": "此方法可直接應用於監管資本適足性評估中的風險指標計算，前提是能接受其模型訓練與超參數設定的計算開銷。",
+        "caveats": "僅針對七個全球權益指數進行驗證，未在個別股票或高頻資料中測試其穩定性。",
+        "practicality": 4,
+        "tags": [
+          "Gaussian Process Regression",
+          "波動度共變異數",
+          "Value-at-Risk",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.17395",
+      "title": "Price Correction Across Market States: Evidence from Uniswap v3 Pools",
+      "authors": [
+        "Wen-Ting Wang"
+      ],
+      "abstract": "Does observed price-correction behavior carry across market states and sample windows? Aggregate adjustment can conceal changes in the states a market visits and in its response to those states. We study Uniswap v3 pools in which native-price revision is execution-mediated, using a 57-day high-frequency panel and a strict-prior, two-venue external reference. Same-block measurement separates execution incidence from conditional correction magnitude in two matched 5 bp Uniswap v3 pools on Ethereum and Base. A simple fee-normalized directional prediction, frozen before confirmation outcomes were inspected, yields slope changes of the opposite sign in both primary markets. Response-map transport and support-cap robustness, designed after this failure, are post-confirmatory exploratory analyses. Raw means conceal positive state-composition and negative conditional-magnitude contributions across non-overlapping windows. This offsetting pattern persists after excluding the open-ended high-discrepancy bin, but is not established where the fee-normalized discrepancy is at most two; full support substantially amplifies the differences. The findings describe sample-specific price-adjustment heterogeneity, without causal or structural interpretation or a universal transport claim.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.TR",
+        "stat.ME"
+      ],
+      "published": "2026-09-17T02:45:04Z",
+      "updated": "2026-09-17T02:45:04Z",
+      "abs_url": "https://arxiv.org/abs/2612.17395",
+      "pdf_url": "https://arxiv.org/pdf/2612.17395v1",
+      "comment": "10 pages plus a 10-page online supplement (measurement details, historical context, full bin-level results, exploratory diagnostics)",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "high-frequency"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究Uniswap v3池中的價格修正行為，實證資料扎實。",
+      "summary": {
+        "title_zh": "不同市場狀態下的價格修正：來自Uniswap v3池的實證",
+        "verdict": "研究顯示Uniswap v3池的價格修正行為具顯著樣本異質性，總體調整會掩蓋不同市場狀態下的真實反應。",
+        "problem": "總體價格調整可能會掩蓋市場造訪的狀態及其對這些狀態的反應變化，探討價格修正行為是否能跨市場狀態與樣本期間維持。",
+        "method": "使用Ethereum與Base上兩個5基點Uniswap v3池的57天高頻面板資料，搭配嚴格先驗的雙交易所外部參考基準，透過同區塊測量分離執行發生率與條件修正幅度。",
+        "findings": "未報告具體績效數字。簡單的手續費標準化方向預測在兩個主要市場中皆產生相反符號的斜率變化，且原始平均值掩蓋了非重疊窗口中正向狀態組成與負向條件幅度的抵消貢獻。",
+        "implication": "交易員在建構跨市場或跨時期的價格修正模型時，不能假設狀態反應具備通用性，必須考慮樣本特定的異質性。",
+        "caveats": "本研究僅描述樣本特定的價格調整異質性，不具備因果關係、結構性解釋或普適的轉移宣稱。",
+        "practicality": 2,
+        "tags": [
+          "Uniswap v3",
+          "市場微結構",
+          "價格修正",
+          "高頻交易",
+          "去中心化交易所"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.12104",
+      "title": "Liquidation Dynamics in DeFi and the Role of Transaction Fees",
+      "authors": [
+        "Agathe Sadeghi",
+        "Zachary Feinstein"
+      ],
+      "abstract": "Liquidation of collateral are the primary safeguard for solvency of lending protocols in decentralized finance. However, the mechanics of liquidations expose these protocols to predatory price manipulations and other forms of Maximal Extractable Value (MEV). In this paper, we characterize the optimal liquidation strategy, via a dynamic program, from the perspective of a profit-maximizing liquidator when the spot oracle is given by a Constant Product Market Maker (CPMM). We explicitly model Oracle Extractable Value (OEV) where liquidators manipulate the CPMM with sandwich attacks to trigger profitable liquidation events. We derive closed-form liquidation bounds and prove that CPMM transaction fees act as a critical security parameter. Crucially, we demonstrate that fees do not merely reduce attacker profits, but can make such manipulations unprofitable for an attacker. Our findings suggest that CPMM transaction fees serve a dual purpose: compensating liquidity providers and endogenously hardening CPMM oracles against manipulation without the latency of time-weighted averages or medianization.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "math.DS",
+        "q-fin.TR"
+      ],
+      "published": "2026-02-12T15:58:40Z",
+      "updated": "2026-02-12T15:58:40Z",
+      "abs_url": "https://arxiv.org/abs/2602.12104",
+      "pdf_url": "https://arxiv.org/pdf/2602.12104v1",
+      "comment": "28 pages, 9 figures",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "market maker",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "分析去中心化金融清算動態與交易費用的安全角色，理論推導扎實。",
+      "summary": {
+        "title_zh": "DeFi 中的清算動態與交易費用的角色",
+        "verdict": "建構動態規劃模型探討 DeFi 清算策略，證明 CPMM 交易費可有效防範 MEV 攻擊。",
+        "problem": "去中心化金融中借貸協議的清算機制容易遭受掠奪性價格操縱與最大可提取價值（MEV）的攻擊。",
+        "method": "使用動態規劃法，從追求利潤的清算人視角刻劃最佳清算策略，假設現貨預言機由常數乘積造市商（CPMM）提供。",
+        "findings": "推導出封閉形式的清算界線，並證明 CPMM 交易費用不只是減少攻擊者利潤，還能使這類操縱攻擊無利可圖。論文未報告具體績效數字。",
+        "implication": "借貸協議與造市商可利用交易費作為內生安全參數，強化預言機抵抗操縱的能力，無需依賴時間加權平均等延遲機制。",
+        "caveats": "模型建立在 CPMM 的特定假設與預言機互動架構上。",
+        "practicality": 3,
+        "tags": [
+          "去中心化金融",
+          "最大可提取價值",
+          "造市商",
+          "清算機制"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.31558",
+      "title": "Simple dynamic hedging in the rough Heston model",
+      "authors": [
+        "Saad Souilmi",
+        "Mathieu Rosenbaum",
+        "Emmanuel Gnabeyeu",
+        "Giulia Nuzzo"
+      ],
+      "abstract": "We explain that in the rough Heston model, dynamic hedging strategies are as easy to build as in conventional stochastic volatility models. Although the model is not Markovian, a combination of the stock and one liquid option is enough to eliminate all sources of risk. Compared to the traditional approach, hedging quantities are no longer obtained from standard Greeks but should be derived according to the rough volatility paradigm. We investigate in this setting the effect of time-discretization on hedging accuracy. We also show that frequent recalibration of a misspecified conventional stochastic volatility model can lead to significant hedging errors in a rough volatility market.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "q-fin.PR"
+      ],
+      "published": "2026-12-18T19:38:13Z",
+      "updated": "2026-12-18T19:38:13Z",
+      "abs_url": "https://arxiv.org/abs/2612.31558",
+      "pdf_url": "https://arxiv.org/pdf/2612.31558v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "hedging",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance_reason": "探討粗 Heston 模型動態避險與時間離散化影響，理論推導為主",
+      "summary": {
+        "title_zh": "粗糙 Heston 模型中的簡單動態避險",
+        "verdict": "在粗糙 Heston 模型中，結合股票與單一流動性選擇權即可消除所有風險，不需傳統 Greeks。",
+        "problem": "傳統隨機波動度模型在面對具有非馬可夫性質的粗糙波動度市場時，會導致動態避險策略失效。",
+        "method": "使用粗糙 Heston 模型進行理論分析，探討時間離散化對避險準確度的影響，並分析使用錯誤指定的傳統隨機波動度模型頻繁重新校準的後果。",
+        "findings": "研究指出在粗糙波動度範式下，避險數量需重新推導，且頻繁重新校準錯誤指定的傳統隨機波動度模型會導致顯著的避險誤差，論文未報告具體績效數字。",
+        "implication": "實務上若市場符合粗糙波動度特性，交易員應改用對應的避險數量計算方式，避免過度依賴頻繁重新校準的傳統模型。",
+        "caveats": "本研究偏重理論推導與模型性質探討，未提供真實市場資料的具體回測績效。",
+        "practicality": 3,
+        "tags": [
+          "粗糙波動度",
+          "動態避險",
+          "選擇權訂價",
+          "隨機波動度"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
