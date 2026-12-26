@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T11:05:14+08:00",
+  "scanned": 2658,
+  "eligible": 2003,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.41421",
+      "title": "Learning to Trade Efficiently with Financial World Models",
+      "authors": [
+        "Humzah Merchant",
+        "Bradford Levy",
+        "Randall Balestriero"
+      ],
+      "abstract": "Given a fixed compute budget, can learning to predict the world outperform directly learning to act in it? We investigate this question in financial markets, where decision-making decomposes into predicting market outcomes and optimizing a portfolio given that knowledge. Despite known downstream objectives and readily available supervision, the signal-to-noise ratio is exceptionally low. We derive an optimal compute allocation between task-agnostic predictive learning and task-specific policy learning under a local gradient-estimation criterion, showing that the separation can be computationally advantageous even without improving the signal-to-noise ratio of the task-specific objective. We introduce LeJEPA-WM, a financial world model that autoregressively predicts pretrained, frozen market representations, and subsequently train a lightweight policy head to maximize portfolio Sharpe ratio net of transaction costs. Across ten years of backtesting with a robust transaction cost model, our approach achieves higher out-of-sample Sharpe ratios than both direct supervision and a return-prediction baseline at a fraction of their training compute at their largest evaluated compute budgets.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-24T18:52:48Z",
+      "updated": "2026-12-24T18:52:48Z",
+      "abs_url": "https://arxiv.org/abs/2612.41421",
+      "pdf_url": "https://arxiv.org/pdf/2612.41421v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 29,
+      "matched_keywords": [
+        "sharpe ratio",
+        "transaction cost",
+        "out-of-sample",
+        "backtesting"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "十年樣本外、扣成本後夏普較佳，實證完整。",
+      "summary": {
+        "title_zh": "透過財務世界模型實現高效交易學習",
+        "verdict": "提出 LeJEPA-WM 財務世界模型，在固定運算資源下透過預測與策略學習分離，提升夏普值並節省訓練成本。",
+        "problem": "在金融市場中信號雜訊比極低的情況下，如何在給定固定運算預算時，決定透過預測市場來學習是否能優於直接學習交易行為。",
+        "method": "使用 LeJEPA-WM 框架，autoregressive 預測預訓練且凍結的市場表徵，隨後訓練輕量級策略頭以最大化扣除交易成本後的投資組合 Sharpe ratio。研究使用十年資料進行回測。",
+        "findings": "在十年回測中，該方法在最大評估運算預算下，達到了比直接監督學習與報酬預測基準更高的樣本外 Sharpe ratio，且僅消耗一小部分的訓練運算資源。",
+        "implication": "此方法證明了將任務無關的預測學習與任務特定的策略學習分開，在計算上具有優勢，適合資源受限但需處理複雜表徵的量化團隊。",
+        "caveats": "模型依賴於預訓練且凍結的市場表徵品質，且其計算優勢在於特定運算分配假設下。",
+        "practicality": 4,
+        "tags": [
+          "世界模型",
+          "機器學習",
+          "投資組合最佳化",
+          "Sharpe",
+          "Alpha"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.14948",
+      "title": "Exact Phase-Type Point Processes for Certified Measurement and Prediction of Event Streams",
+      "authors": [
+        "Sayak Dutta"
+      ],
+      "abstract": "Temporal point processes are used both to measure market mechanisms, for example how fast prices absorb news and how much of the reaction is the market responding to itself, and to predict the next event. We show that one algebraic object, the phase-type (Erlang-chain) state space, serves both purposes with exact likelihoods. For measurement, we build a multiscale phase-type Hawkes process whose parameters all enter linearly. Its log-likelihood is concave, and we compute the global maximum together with a Fenchel duality-gap certificate. A Markov embedding gives the response to an exogenous shock, echoes included, in closed form, and this response is stable if and only if the spectral radius of the branching matrix is below one. Applied to six markets around 670 scheduled macroeconomic releases (2022-2026) with a built-in placebo test, the model shows that the direct reaction to CPI, payrolls, PPI and the FOMC statement is absorbed in about a second, while the market's own echoes stretch half of the response to 16-137 s. For prediction, we introduce EPT-X, a neural point process that adds a history-dependent mixture-of-Erlang renewal channel to a linear Hawkes backbone. Its intensity and compensator remain in closed form, its states follow an affine recursion that trains with a parallel scan, and it can start from the certified fit of the measurement model. EPT-X has the best test likelihood on all five LOBSTER order-book streams and on Retweet and Taobao, and is level with the best published model on StackOverflow. We also find that the EasyTPP implementation of IntensityFree clamps short inter-event times before scoring, and that the gaps of the EasyTPP Amazon data are uniform on two fixed intervals.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "published": "2026-10-10T14:22:58Z",
+      "updated": "2026-10-10T14:22:58Z",
+      "abs_url": "https://arxiv.org/abs/2610.14948",
+      "pdf_url": "https://arxiv.org/pdf/2610.14948v1",
+      "comment": "27 pages, 5 figures, 11 tables. Code: https://github.com/itz-sayak/infodiff",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建構多尺度相型霍克斯過程以測量市場微結構與事件流。",
+      "summary": {
+        "title_zh": "精確相型點過程應用於事件流的驗證性量測與預測",
+        "verdict": "透過相型點過程精確量測總經事件衝擊與預測事件流，在多個 LOBSTER 資料集上取得最佳概似。",
+        "problem": "現有時間點過程難以同時兼顧市場機制的精確量測與事件流預測，且多數模型缺乏全域最佳解的數學保證。",
+        "method": "建構多尺度相型 Hawkes 過程與 EPT-X 神經點過程模型，使用 2022 至 2026 年六個市場約 670 次總體經濟發布及多個 LOBSTER 限價單簿與社群資料集進行實證。",
+        "findings": "總經事件的直接反應在約 1 秒內被吸收，市場自身回音使半數反應延長至 16-137 秒。EPT-X 在全部 5 個 LOBSTER 限價單簿資料集、Retweet 及 Taobao 取得最佳測試對數概似，在 StackOverflow 與最佳已發布模型持平。",
+        "implication": "具備雙對偶間隙證明的相型 Hawkes 模型可直接用於高頻市場的衝擊回應評估，EPT-X 架構亦利於平行化訓練與事件流預測。",
+        "caveats": "模型對於特定相型分配與基礎 Hawkes 架構的假設有一定依賴。",
+        "practicality": 4,
+        "tags": [
+          "時間點過程",
+          "Hawkes 過程",
+          "限價單簿",
+          "市場微結構",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.27977",
+      "title": "Deep Learning Forecasting of the U.S. Aggregate Bond Index",
+      "authors": [
+        "Ajay Kumar Verma",
+        "Jul Jon Ramirez General",
+        "Yvan Landry Ndzonde Fonkou"
+      ],
+      "abstract": "This study looks at the statistical properties and predictability using deep learning methods of the U.S. aggregate bond index in daily observations spanning 2018 to February 2026. We first establish that index levels are extremely persistent and consistent with unitroot behavior (Dickey and Fuller), while log returns are covariance-stationary with weak linear dependence and pronounced volatility clustering characteristic of ARCH-type processes (Engle; Bollerslev). Motivated by the trade-off between stationarity and information retention, we construct a \"stationary but maximally persistent\" representation via fractional differencing (Granger and Joyeux; Hosking) following the procedure of López de Prado, and evaluate shorthorizon forecast using two neural paradigms: (i) Multilayer Perceptrons (MLPs) trained on lagged vectors with joint lag-length and hyperparameter tuning (Hornik et al.; Rumelhart et al.); and (ii) Convolutional Neural Networks (CNNs) trained on Gramian Angular Field (GAF) image encodings (Wang and Oates). Empirically, MLPs match the strong naive persistence benchmark on levels, collapse toward near-zero forecasts on returns, and achieve the strongest incremental performance on the fractionally differenced series, where moderate dependence remains but unit-root drift is attenuated. In contrast, CNN-GAF models deliver consistently negative out-of-sample R 2 across all three representations. Overall, the results imply that, for short-horizon forecasting of broad bond indices, the primary determinant of predictive performance is the transformation of the series-its degree of stationarity and memory-rather than architectural complexity. Lag-based models remain competitive under persistence, while GAFbased CNNs are better suited to pattern-based tasks than to persistence-dominated next-step prediction.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.CP",
+        "q-fin.MF",
+        "q-fin.ST"
+      ],
+      "published": "2026-05-27T05:15:28Z",
+      "updated": "2026-05-27T05:15:28Z",
+      "abs_url": "https://arxiv.org/abs/2605.27977",
+      "pdf_url": "https://arxiv.org/pdf/2605.27977v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "out-of-sample",
+        "deep learning",
+        "neural network"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "評估深度學習對美國債券指數的短期預測，實證結果客觀中肯。",
+      "summary": {
+        "title_zh": "美國綜合債券指數之深度學習預測",
+        "verdict": "透過分數差分處理債券指數序列，MLP 能取得優於基準的增量表現，而 CNN 搭配 GAF 影像編碼則預測失效。",
+        "problem": "探討美國綜合債券指數在平穩性與資訊保留之間的取捨，並評估不同深度學習架構在短期預測上的成效。",
+        "method": "使用 2018 年至 2026 年 2 月的每日美國綜合債券指數觀測值。模型包含基於落後向量的 MLP 與基於 GAF 影像編碼的 CNN，並測試原始水準值、對數報酬率以及分數差分序列三種資料表示法。",
+        "findings": "指數水準具高度持續性，對數報酬率具波動群聚性。實驗顯示 MLP 在分數差分序列上取得最強的增量表現，而 CNN-GAF 模型在所有三種資料表示法中皆呈現一致的負樣本外 R 平方。",
+        "implication": "債券指數短期預測的決定因素在於序列的資料轉換（平穩性與記憶性），而非模型架構的複雜度。特徵工程處理得當下傳統落後特徵模型依然具競爭力。",
+        "caveats": "CNN 搭配 GAF 影像編碼的表現全面落後，顯示該方法不適合以持續性為主導的單步預測任務。",
+        "practicality": 3,
+        "tags": [
+          "深度學習",
+          "債券指數",
+          "分數差分",
+          "MLP",
+          "預測模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.29751",
+      "title": "Common Risk Factors in Decentralized AI Subnets",
+      "authors": [
+        "Philip Z. Maymin"
+      ],
+      "abstract": "I derive a size premium from the constant-product automated market maker used to price Bittensor subnet tokens and test the prediction using daily data on 128 subnets. A small-minus-big factor earns 1.01% daily (Newey-West t = 3.28). The December 2025 halving of token emissions, which the theory predicts should halve the premium, reduces it from 1.17% to 0.51% (p = 0.044). Exact slippage calculations show the premium is implementable only below \\$10K in assets under management; at \\$100K, transaction costs exceed gross returns.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.PR"
+      ],
+      "published": "2026-03-31T13:52:14Z",
+      "updated": "2026-03-31T13:52:14Z",
+      "abs_url": "https://arxiv.org/abs/2603.29751",
+      "pdf_url": "https://arxiv.org/pdf/2603.29751v1",
+      "comment": "40 pages, 11 figures, 7 tables",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "market maker",
+        "transaction cost",
+        "slippage"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究去中心化 AI 子網的大小市值溢價，扣除交易成本後的實證完整。",
+      "summary": {
+        "title_zh": "去中心化人工智慧子網路中的共同風險因子",
+        "verdict": "推導出基於自動造市商的規模溢酬，實證顯示小市值因子日報酬達 1.01%，但資金容量極小。",
+        "problem": "去中心化人工智慧子網路代幣的定價機制與共同風險因子在文獻中尚不明確，需要探討其背後的資產定價模型。",
+        "method": "利用恆定乘積自動造市商推導規模溢酬，使用 128 個子網路的日頻資料進行實證檢驗，樣本期間涵蓋代幣發行量減半前後。",
+        "findings": "小減大因子日報酬為 1.01%（Newey-West t = 3.28）。2025 年 12 月的代幣發行量減半將此溢酬從 1.17% 降至 0.51%（p = 0.044），符合理論預期。",
+        "implication": "此策略在規模小於 1 萬美元時可實際執行，但在 10 萬美元時交易成本會超過毛報酬。",
+        "caveats": "資金容量極低且流動性成本過高，限制了其實際交易的可行性。",
+        "practicality": 3,
+        "tags": [
+          "自動造市商",
+          "加密貨幣",
+          "資產定價",
+          "規模溢酬",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.20643",
+      "title": "Shrinkage Estimators for Mean and Covariance: Evidence on Portfolio Efficiency Across Market Dimensions",
+      "authors": [
+        "Rupendra Yadav",
+        "Amita Sharma",
+        "Aparna Mehra"
+      ],
+      "abstract": "The mean-variance model remains the most prevalent investment framework, built on diversification principles. However, it consistently struggles with estimation errors in expected returns and the covariance matrix, its core parameters. To address this concern, this research evaluates the performance of mean variance (MV) and global minimum-variance (GMV) models across various shrinkage estimators designed to improve these parameters. Specifically, we examine five shrinkage estimators for expected returns and eleven for the covariance matrix. To compare multiple portfolios, we employ a super efficient data envelopment analysis model to rank the portfolios according to investors risk-return preferences. Our comprehensive empirical investigation utilizes six real world datasets with different dimensional characteristics, applying a rolling window methodology across three out of sample testing periods. Following the ranking process, we examine the chosen shrinkage based MV or GMV portfolios against five traditional portfolio optimization techniques classical MV and GMV for sample estimates, MiniMax, conditional value at risk, and semi mean absolute deviation risk measures. Our empirical findings reveal that, in most scenarios, the GMV model combined with the Ledoit Wolf two parameter shrinkage covariance estimator (COV2) represents the optimal selection for a broad spectrum of investors. Meanwhile, the MV model utilizing COV2 alongside the sample mean (SM) proves more suitable for return oriented investors. These two identified models demonstrate superior performance compared to traditional benchmark approaches. Overall, this study lays the groundwork for a more comprehensive understanding of how specific shrinkage models perform across diverse investor profiles and market setups.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "stat.AP"
+      ],
+      "published": "2026-01-28T14:30:26Z",
+      "updated": "2026-01-28T14:30:26Z",
+      "abs_url": "https://arxiv.org/abs/2601.20643",
+      "pdf_url": "https://arxiv.org/pdf/2601.20643v1",
+      "comment": "29 pages, 3 figures",
+      "journal_ref": "",
+      "keyword_score": 17,
+      "matched_keywords": [
+        "portfolio optimization",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "評估多種均異與最小變異投組的縮減估計量，實證廣泛且結論具參考價值。",
+      "summary": {
+        "title_zh": "均值與共方差的收縮估計量：跨市場維度之投資組合效率實證",
+        "verdict": "結合收縮估計量的全球最小變異模型在多數情境下表現最佳，勝過傳統最佳化基準。",
+        "problem": "均值變異模型的核心參數（期望報酬與共方差矩陣）容易受到估計誤差影響，導致實務表現不佳。",
+        "method": "評估 5 種期望報酬收縮估計量與 11 種共方差收縮估計量，應用於均值變異與全球最小變異模型。採用 6 個真實世界資料集、滾動視窗與超效率資料包絡分析法進行跨期實證。",
+        "findings": "實證發現結合 Ledoit-Wolf 二參數收縮共方差估計量的全球最小變異模型是最佳選擇；若為報酬導向投資人，則以搭配樣本均值的模型較為合適。論文未報告具體的夏普值或報酬率等具體數字改善幅度。",
+        "implication": "實務上可直接採用 Ledoit-Wolf 收縮估計量來改善共方差矩陣的估計誤差，藉此提升投資組合的樣本外穩定度。",
+        "caveats": "研究未詳細說明是否將交易成本與頻繁換倉的摩擦納入績效考量中。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "共方差矩陣",
+          "收縮估計量",
+          "均值變異模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.26919",
+      "title": "Dynamic portfolio selection under range value-at-risk with logarithmic returns",
+      "authors": [
+        "Hui Mi",
+        "Yuzhe Pan",
+        "Zuo Quan Xu"
+      ],
+      "abstract": "This paper studies continuous-time portfolio selection under Range Value-at-Risk (RVaR), with both portfolio performance and risk evaluated in terms of logarithmic returns. We formulate a mean--RVaR problem in a continuous-time financial market and reduce the dynamic optimization to a static quantile problem. Using quantile representation, Lagrangian optimization, and convexification, we characterize the optimal terminal wealth through the convex envelope of an RVaR-specific transformed weighting function. The RVaR-specific convex envelope exhibits two distinct geometric configurations. Under Scenario~1, the terminal wealth has a VaR-type structure: the minimum-RVaR payoff is digital-option-like, whereas for $0<λ<1$ it consists of two growth-optimal regions separated by a constant-payoff region. Under Scenario~2, the convex envelope is determined either by a supporting line connecting an interior contact point to the endpoint or by a common supporting line with two interior contact points, leading to a richer multi-region payoff structure. We further show that the RVaR solutions reduce to their VaR and Expected Shortfall (ES) counterparts as $β\\downarrowα$ and $α=0$, respectively. Under constant investment opportunities, we also derive closed-form wealth processes and replicating portfolio strategies. Numerical results show that the effects of $(α,β,λ)$ on risky-asset exposure are nonlinear and generally non-monotone. In particular, when $α>0$, pure minimum-RVaR optimization may assign zero terminal wealth in sufficiently bad states because the extreme quantile region $[0,α)$ is excluded from the RVaR criterion. These results clarify how interval-based quantile risk control shapes state-dependent portfolio payoffs and connects RVaR with its VaR and ES limiting cases.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.MF",
+        "q-fin.PM"
+      ],
+      "published": "2026-10-17T08:01:47Z",
+      "updated": "2026-10-17T08:01:47Z",
+      "abs_url": "https://arxiv.org/abs/2610.26919",
+      "pdf_url": "https://arxiv.org/pdf/2610.26919v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance_reason": "研究連續時間下以區間風險值為基礎的動態投組選擇，推導嚴謹。",
+      "summary": {
+        "title_zh": "使用對數報酬率在區間風險值下的動態投資組合選擇",
+        "verdict": "探討連續時間下以對數報酬率評估均值-區間風險值的動態投資組合最佳化，透過分位數表示法導出明確的最佳終端財富與複製策略。",
+        "problem": "如何在連續時間金融市場中，將以對數報酬率衡量績效與風險的均值-區間風險值（RVaR）動態最佳化問題簡化並求解。",
+        "method": "使用連續時間金融市場模型、分位數表示法、Lagrangian 最佳化與凸化方法，在常數投資機會下推導出明確的財富過程與投資組合策略。",
+        "findings": "研究發現 RVaR 的解在極限情況下可退化為 VaR 與預期短缺（ES），且參數對風險資產曝險的影響呈非線性與非單調；未報告具體績效數字。",
+        "implication": "可用於設計具備區間分位數風險控制的動態投資組合，在常數投資機會前提下可直接依據解析解複製投資策略。",
+        "caveats": "當 $α>0$ 時，純粹的最小 RVaR 最佳化可能會在極端惡劣狀態下分配到零終端財富。",
+        "practicality": 3,
+        "tags": [
+          "區間風險值",
+          "投資組合最佳化",
+          "動態資產配置",
+          "對數報酬率"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.09246",
+      "title": "Conditional value-at-risk under reward-penalty mechanism with applications to robust portfolio management",
+      "authors": [
+        "Jun Cai",
+        "Tiantian Mao",
+        "Zhiqiao Song"
+      ],
+      "abstract": "In this paper, we present robust portfolio selection models by incorporating a reward and penalty mechanism into portfolio management. We assume that the joint distribution of the losses of the underlying risky assets in a portfolio is uncertain but lies within a multivariate distribution set. Our goal is to identify optimal portfolio allocations by minimizing the worst-case conditional value-at-risk (CVaR) of portfolio loss under the reward and penalty mechanism and distribution uncertainty. Our models can also be used to investigate the problem of how to balance portfolio losses with their associated downside risk in portfolio management. We first derive an explicit closed-form expression for the worst-case CVaR under the reward-penalty mechanism, which generalizes several existing models and results regarding the worst-case CVaR, such as those studied in Jagannathan (1977), Chen et al. (2011), and Cai et al. (2024). We then apply this expression to obtain optimal portfolio allocations that minimize the worst-case CVaR under both a classical mean-covariance-based multivariate distribution set and a generalized mean-covariance-based multivariate distribution set introduced in Kang et al. (2019). Additionally, we utilize real market data to illustrate the application of the proposed models and the corresponding optimal portfolio allocations in portfolio management. Our empirical experiments show that portfolios based on the proposed models have the potential to outperform those based on several existing related models. Furthermore, the results demonstrate that incorporating downside risk into portfolio loss helps better manage risk and can achieve higher investment returns than considering either downside risk or portfolio loss alone. Moreover, our experiments reveal the trade-off between improving expected portfolio return and controlling the worst-case portfolio CVaR.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM"
+      ],
+      "published": "2026-10-07T00:18:21Z",
+      "updated": "2026-10-07T00:18:21Z",
+      "abs_url": "https://arxiv.org/abs/2610.09246",
+      "pdf_url": "https://arxiv.org/pdf/2610.09246v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [
+        "portfolio selection",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "將獎勵懲罰機制納入穩健投組管理，推導最佳CVaR閉形式解並佐以實證。",
+      "summary": {
+        "title_zh": "獎懲機制下的條件風險值及其在穩健投資組合管理中的應用",
+        "verdict": "將獎懲機制與分佈不確定性納入條件風險值最佳化，實證顯示能有效平衡下檔風險並提升報酬。",
+        "problem": "投資組合管理中如何平衡資產損失與下檔風險，同時應對資產聯合分佈的不確定性。",
+        "method": "建構結合獎懲機制的穩健投資組合選擇模型，針對最差情況下的條件風險值進行推導。使用真實市場資料進行實證實驗。",
+        "findings": "推導出最差情況下條件風險值的明確解析解，實證表明基於該模型的投資組合有潛力優於現有相關模型，且能實現比單獨考慮下檔風險或投資組合損失更高的投資報酬。",
+        "implication": "實務上可利用此框架來權衡預期投資組合報酬與控制最差情況下的條件風險值，前提需正確設定獎懲機制參數。",
+        "caveats": "模型依賴於均值共變異數相關的多變量分佈集假設，真實市場的非線性與高階矩風險可能影響效能。",
+        "practicality": 4,
+        "tags": [
+          "CVaR",
+          "投資組合管理",
+          "穩健最佳化",
+          "下檔風險"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.23598",
+      "title": "OrderFusion+: Probabilistic Buy--Sell Price Trajectory Forecasting in Intraday Electricity Markets",
+      "authors": [
+        "Runyao Yu",
+        "Derek W. Bunn"
+      ],
+      "abstract": "Intraday electricity markets enable participants to adjust energy positions close to delivery, with price forecasts necessary to support trading and the scheduling of flexible electricity resources as well as increasingly responsive consumers. Forecasting model specifications have progressed from using macro-features, such as renewable generation and load, to the micro-features of continuous orderbooks. A recent advanced deep learning model, OrderFusion, explicitly models micro-level buy-sell orderbook interactions. However, despite its superior comparative forecasting performance, it considers only one delivery product at a time, ignoring neighboring-product information. Moreover, when forecasting aggregated price indices such as the liquid German ID3, ID2, and ID1 products, it omits the information contained in price trajectories. In contrast, pretrained time-series foundation models have shown success in financial, renewable-energy, and day-ahead electricity price forecasting. However, their performance on intraday orderbook data remains an open research question of considerable practical importance. In this paper, we propose OrderFusion+, an open-source deep learning model that combines historical orders from the target and neighboring delivery products to forecast probabilistic buy-sell price trajectories. We benchmark OrderFusion+ against forecasting baselines and pretrained foundation models, and investigate dynamic market conditions through the designed dynamic masking mechanism, revealing insights into market efficiency. The implementation and forecasts can be found at: https://runyao-yu.com/OrderFusion/",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP"
+      ],
+      "published": "2026-09-20T12:33:57Z",
+      "updated": "2026-09-20T12:33:57Z",
+      "abs_url": "https://arxiv.org/abs/2609.23598",
+      "pdf_url": "https://arxiv.org/pdf/2609.23598v1",
+      "comment": "10 pages, 7 figures, 5 tables",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "deep learning"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出OrderFusion+預測日內電力市場買賣價軌跡，實證完整。",
+      "summary": {
+        "title_zh": "OrderFusion+：日內電力市場中的機率式買賣價格軌跡預測",
+        "verdict": "結合目標與相鄰交割產品的歷史訂單，以深度學習模型預測日內電力市場的機率式買賣價格軌跡。",
+        "problem": "現有模型如 OrderFusion 僅考量單一交割產品且忽略鄰近產品資訊，亦未善用聚合價格指數的價格軌跡；同時，預訓練時間序列基礎模型在日內限價單簿資料上的表現仍是未知數。",
+        "method": "提出開源深度學習模型 OrderFusion+，結合目標與相鄰交割產品的歷史訂單來預測機率式買賣價格軌跡，並透過動態遮罩機制探討動態市場條件。",
+        "findings": "論文未報告具體績效數字，但透過基準比較與預訓練基礎模型對比，並利用動態遮罩機制揭示了市場效率的相關洞察。",
+        "implication": "可用於日內電力市場的交易與彈性資源排程，需建構能處理多產品與限價單簿微觀特徵的基礎設施。",
+        "caveats": "論文摘要中未提供明確的誤差改善幅度或夏普值等具體量化績效。",
+        "practicality": 3,
+        "tags": [
+          "日內電力市場",
+          "限價單簿",
+          "基礎模型",
+          "價格預測",
+          "深度學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.13082",
+      "title": "LOB-ID: Evaluating Synthetic Market Data by Inception Distances",
+      "authors": [
+        "Andreea Bacalum",
+        "Zhuohan Wang",
+        "Ollie Olby",
+        "Martin Garaj",
+        "Namid Stillman"
+      ],
+      "abstract": "Generative models of limit orderbook (LOB) data have advanced rapidly, but their evaluation often focuses on stylised facts and selected market statistics. These measures provide useful diagnostics but may not capture the joint temporal and cross-level structure of order-book trajectories. We introduce LOB-ID, an embedding-based framework that adapts the Fréchet Inception Distance (FID) and Monge Inception Distance (MIND) to LOB data. To obtain domain-specific embeddings, we train the DeepLOB architecture on four months of Level-2 order-book data for five equities. We show that LOB-ID is stable across time, instruments, and embedding checkpoints, and rises monotonically under controlled distortions. We then construct a moment-matching attack against FID and a deep-book perturbation that evades statistic-based evaluation. MIND remains substantially more sensitive to both distortions. Finally, we score five generative LOB models, spanning stochastic baselines and deep learning approaches, and find that LOB-ID ranks them in line with the joint temporal and cross-level structure each captures by construction.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "cs.AI",
+        "cs.CE"
+      ],
+      "published": "2026-08-13T10:52:33Z",
+      "updated": "2026-08-13T10:52:33Z",
+      "abs_url": "https://arxiv.org/abs/2608.13082",
+      "pdf_url": "https://arxiv.org/pdf/2608.13082v1",
+      "comment": "8 pages, 3 figures, 1 table",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "deep learning"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "引入嵌入框架評估合成極限訂單簿資料，方法創新且評測嚴謹。",
+      "summary": {
+        "title_zh": "LOB-ID：以 Inception 距離評估合成市場資料",
+        "verdict": "提出 LOB-ID 框架評估極限訂單簿合成資料，能捕捉時序與跨價位結構。",
+        "problem": "現有極限訂單簿生成模型的評估多依賴風格化事實與市場統計量，無法完整捕捉訂單簿軌跡的聯合時序與跨價位結構。",
+        "method": "引入基於嵌入的 LOB-ID 框架，使用 5 檔股票的 4 個月 Level-2 訂單簿資料訓練 DeepLOB 架構取得領域專屬嵌入。接著以此框架對 5 種涵蓋隨機基準與深度學習的生成模型進行評分。",
+        "findings": "研究顯示 LOB-ID 在時間與標的間具穩定性且在受控扭曲下單調上升，MIND 對扭曲更具敏感性，能依結構合理排序生成模型。本論文未報告具體績效數字。",
+        "implication": "可用於驗證極限訂單簿生成模型，協助篩選能捕捉複雜時空結構的合成資料方法。",
+        "caveats": "論文主要聚焦於評估指標的性質與對抗測試，未提供具體的交易績效數字。",
+        "practicality": 3,
+        "tags": [
+          "限價單簿",
+          "生成模型",
+          "模型評估",
+          "深度學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.26318",
+      "title": "STN-GPR: A Singularity Tensor Network Framework for Efficient Option Pricing",
+      "authors": [
+        "Dominic Gribben",
+        "Carolina Allende",
+        "Alba Villarino",
+        "Aser Cortines",
+        "Mazen Ali",
+        "Román Orús",
+        "Pascal Oswald",
+        "Noureddine Lehdili"
+      ],
+      "abstract": "We develop a tensor-network surrogate for option pricing, targeting large-scale portfolio revaluation problems arising in market risk management (e.g., VaR and Expected Shortfall computations). The method involves representing high-dimensional price surfaces in tensor-train (TT) form using TT-cross approximation, constructing the surrogate directly from black-box price evaluations without materializing the full training tensor. For inference, we use a Laplacian kernel and derive TT representations of the kernel matrix and its closed-form inverse in the noise-free setting, enabling TT-based Gaussian process regression without dense matrix factorization or iterative linear solves. We found that hyperparameter optimization consistently favors a large kernel length-scale and show that in this regime the GPR predictor reduces to multilinear interpolation for off-grid inputs; we also derive a low-rank TT representation for this limit. We evaluate the approach on five-asset basket options over an eight dimensional parameter space (asset spot levels, strike, interest rate, and time to maturity). For European geometric basket puts, the tensor surrogate achieves lower test error at shorter training times than standard GPR by scaling to substantially larger effective training sets. For American arithmetic basket puts trained on LSMC data, the surrogate exhibits more favorable scaling with training-set size while providing millisecond-level evaluation per query, with overall runtime dominated by data generation.",
+      "primary_category": "q-fin.PR",
+      "categories": [
+        "q-fin.PR",
+        "cs.CE",
+        "cs.LG",
+        "quant-ph"
+      ],
+      "published": "2026-03-27T11:35:03Z",
+      "updated": "2026-03-27T11:35:03Z",
+      "abs_url": "https://arxiv.org/abs/2603.26318",
+      "pdf_url": "https://arxiv.org/pdf/2603.26318v1",
+      "comment": "15 pages, 2 figures",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "regime",
+        "option pricing"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "張量網路代理模型加速選擇權訂價與風險計算，方法創新有效",
+      "summary": {
+        "title_zh": "STN-GPR：用於高效選擇權訂價的奇異張量網路框架",
+        "verdict": "利用張量網路建構高維選擇權訂價代理模型，在降低訓練時間與測資誤差的同時實現毫秒級推論。",
+        "problem": "市場風險管理中涉及的大規模投資組合重估（如計算 VaR 與 CVaR）需要高效率的高維選擇權訂價方法。",
+        "method": "使用張量鏈（TT）形式與 TT-cross 近似表示高維價格表面，並結合拉普拉斯核心與高斯過程迴歸（GPR），以五資產組合選擇權的八維參數空間進行評估。",
+        "findings": "針對歐式幾何組合賣權，此張量代理模型在較短訓練時間內達成較低的測試誤差；針對以 Least-Squares Monte Carlo 訓練的美式算術組合賣權，該代理模型展現出更佳的訓練集規模擴展性，且每筆查詢僅需毫秒級時間，論文未報告具體的夏普值或報酬數字。",
+        "implication": "適用於需要頻繁進行高維選擇權重估與風險計量的場景，能大幅縮短推論時間，前提是資料生成流程必須夠快以配合模型需求。",
+        "caveats": "整體執行時間主要仍取決於底層資料的生成效率。",
+        "practicality": 4,
+        "tags": [
+          "選擇權訂價",
+          "張量網路",
+          "高斯過程迴歸",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}

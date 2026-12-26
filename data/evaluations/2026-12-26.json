@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-26",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.41421",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "十年樣本外、扣成本後夏普較佳，實證完整。"
+    },
+    {
+      "arxiv_id": "2612.41379",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "研究大盤個股同步性與市場狀態轉移，實證扎實。"
+    },
+    {
+      "arxiv_id": "2612.41262",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "引入熱力學觀點的資產配置框架，偏理論與概念。"
+    },
+    {
+      "arxiv_id": "2612.41277",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "用報酬推估互惠基金持股，實證完整且有交叉驗證。"
+    },
+    {
+      "arxiv_id": "2611.28342",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "信用風險模型的檢定方法，實證嚴謹且具實務價值。"
+    },
+    {
+      "arxiv_id": "2611.26948",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "分析去中心化金融放貸之資本成本與保險溢價。"
+    },
+    {
+      "arxiv_id": "2611.26623",
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "探討自動減倉規則並進行歷史資料反事實回放。"
+    },
+    {
+      "arxiv_id": "2611.26200",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "建構總體金融壓力情境生成器，實證期間完整。"
+    },
+    {
+      "arxiv_id": "2611.19028",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "推導微型貸款群組在外部衝擊下的最佳資本注入。"
+    },
+    {
+      "arxiv_id": "2611.18367",
+      "topic": "回測與研究方法",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出消費金融催收決策評估基準，屬模擬環境。"
+    },
+    {
+      "arxiv_id": "2611.16429",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 6,
+      "reason": "證明高維度中鞅最佳運輸的連續性與穩定性。"
+    },
+    {
+      "arxiv_id": "2611.13841",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "研究不對稱資訊下的隨機退出賽局，數學推導嚴謹。"
+    },
+    {
+      "arxiv_id": "2611.11436",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "迷因幣交易團隊獲利之回顧性分析，含倖存者偏差檢討。"
+    },
+    {
+      "arxiv_id": "2611.10972",
+      "topic": "回測與研究方法",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出債務催收策略之政策評估基準環境。"
+    },
+    {
+      "arxiv_id": "2611.07083",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "推導多維擴散隨機指數的鞅性質條件。"
+    },
+    {
+      "arxiv_id": "2611.06126",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "發展狀態空間版本的階梯保險準備金模型。"
+    },
+    {
+      "arxiv_id": "2611.03891",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討量子儲備計算在保險索賠預測之硬體實作表現。"
+    },
+    {
+      "arxiv_id": "2611.03076",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "研究具勞動所得調整成本的最佳化消費與投資模型。"
+    },
+    {
+      "arxiv_id": "2611.01892",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "簡化破產模型的積分微分方程為常微分方程。"
+    },
+    {
+      "arxiv_id": "2611.01886",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "推導克拉瑪倫伯格模型的破產時間拉普拉斯轉換。"
+    },
+    {
+      "arxiv_id": "2611.01855",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "利用量子本徵求解器計算利率模型長期收益率。"
+    },
+    {
+      "arxiv_id": "2611.00855",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "分析含信用違約交換之金融網路清算演算法複雜度。"
+    },
+    {
+      "arxiv_id": "2610.40404",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 6,
+      "reason": "證明貝氏泛函提升梯度流的指數收斂性。"
+    },
+    {
+      "arxiv_id": "2610.39896",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "推導一維嚴格區域鞅的離散化強收斂速率。"
+    },
+    {
+      "arxiv_id": "2610.36473",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "分析由Cox-BESQ驅動之無限伺服器排隊系統風險度量。"
+    },
+    {
+      "arxiv_id": "2610.35738",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "實證分析區塊鏈上需求暴增之型態與成因。"
+    },
+    {
+      "arxiv_id": "2610.35476",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 6,
+      "reason": "研究非線性拋物型HJB方程解映射的可微性與凸性。"
+    },
+    {
+      "arxiv_id": "2610.33538",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討代幣化伊斯蘭債券之合規性鏈上驗證架構與成本。"
+    },
+    {
+      "arxiv_id": "2610.33122",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討美國IT投資與愛爾蘭資料中心用電對基欽週期的影響。"
+    },
+    {
+      "arxiv_id": "2610.26797",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "精確計算候選評分決策模型的有限樣本風險。"
+    },
+    {
+      "arxiv_id": "2610.24586",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "提出梯度提升樹之條件證據權重模型以解釋信用評分。"
+    },
+    {
+      "arxiv_id": "2610.22144",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "將OAS共變異數矩陣收縮 estimator 延伸至一般重尾分布。"
+    },
+    {
+      "arxiv_id": "2610.20920",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 6,
+      "reason": "引入 q_x-Bass 鞅並證明其存在性與收斂演算法。"
+    },
+    {
+      "arxiv_id": "2610.17915",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討區域效用最大化策略的可積性與漸近彈性條件。"
+    },
+    {
+      "arxiv_id": "2610.14948",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "建構多尺度相型霍克斯過程以測量市場微結構與事件流。"
+    },
+    {
+      "arxiv_id": "2610.14524",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "研究具均異迴歸風險溢酬之消費調整奇異隨機控制問題。"
+    },
+    {
+      "arxiv_id": "2610.10525",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提供多型反高斯次協調子的事件級霍克斯微觀基礎。"
+    },
+    {
+      "arxiv_id": "2610.10476",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "研究隨機微分方程階層產生的廣義貝塔分布族。"
+    },
+    {
+      "arxiv_id": "2610.07404",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "探討高維度下的凸序與投影檢定及其反例。"
+    },
+    {
+      "arxiv_id": "2610.06495",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "為不確定波動度模型之歐式選擇權數值近似開發事後誤差界限。"
+    }
+  ]
+}
