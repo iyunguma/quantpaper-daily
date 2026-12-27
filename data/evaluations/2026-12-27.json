@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-27",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2610.05741",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 0,
+      "value": 5,
+      "reason": "應用於保險訂價與車聯網，與量化交易無關。"
+    },
+    {
+      "arxiv_id": "2610.05675",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 0,
+      "value": 5,
+      "reason": "純粹數學機率推導，探討隨機過程與碎形性質。"
+    },
+    {
+      "arxiv_id": "2610.03922",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "利用鏈上資料分析 Base 區塊鏈的拍賣機制與套利者行為。"
+    },
+    {
+      "arxiv_id": "2610.03174",
+      "topic": "其他",
+      "evidence": "看不出來",
+      "relevance": 3,
+      "value": 5,
+      "reason": "提出金融研究 AI 助理框架，未針對實際交易策略進行回測。"
+    },
+    {
+      "arxiv_id": "2610.03161",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "探討光量子求解器在特徵選擇的表現，實證完整但與交易直接性稍弱。"
+    },
+    {
+      "arxiv_id": "2610.02106",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 0,
+      "value": 5,
+      "reason": "數學推導隨機微分方程的密度函數性質，無金融實證。"
+    },
+    {
+      "arxiv_id": "2610.02290",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "推導漸近最佳的投資組合選擇規則，理論嚴謹。"
+    },
+    {
+      "arxiv_id": "2609.39261",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "探討決策導向學習的雅可比矩陣崩潰問題，實證嚴謹且具批判性。"
+    },
+    {
+      "arxiv_id": "2609.36061",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出針對報酬預測的 CZAR 損失函數，已刊登於期刊，具實用價值。"
+    },
+    {
+      "arxiv_id": "2609.35744",
+      "topic": "其他",
+      "evidence": "看不出來",
+      "relevance": 2,
+      "value": 5,
+      "reason": "建立金融研究代理人的評估框架，偏向軟體工程與評測。"
+    },
+    {
+      "arxiv_id": "2609.35923",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "數學探討矩陣遞迴的尾端指數與運算子手性，偏純理論。"
+    },
+    {
+      "arxiv_id": "2609.31345",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "數學證明分位數曲面的漸近形狀與凹凸性，偏統計理論。"
+    },
+    {
+      "arxiv_id": "2609.29887",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "探討考慮交易成本的線上視窗大小選擇，具備理論 regret 證明。"
+    },
+    {
+      "arxiv_id": "2609.29108",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "探討歐洲電力交易市場架構與監管合規，偏法規與系統設計。"
+    },
+    {
+      "arxiv_id": "2609.30329",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討計價單位轉換重權重的 Wasserstein 穩定性，偏理論。"
+    },
+    {
+      "arxiv_id": "2609.27636",
+      "topic": "其他",
+      "evidence": "看不出來",
+      "relevance": 0,
+      "value": 5,
+      "reason": "探討受監管保險公司的多代理人 AI 架構，無交易實證。"
+    },
+    {
+      "arxiv_id": "2609.26445",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討精算與圖形模型驗證工具，對交易應用幫助間接。"
+    },
+    {
+      "arxiv_id": "2609.26398",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 1,
+      "value": 4,
+      "reason": "證明離散分佈的 VaR 超可加性性質，偏純數學統計。"
+    },
+    {
+      "arxiv_id": "2609.25452",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "研究無限可分分佈的風險分散性質，偏理論推導。"
+    },
+    {
+      "arxiv_id": "2609.24548",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "推導仿射隨機 Volterra 協方差過程並應用於商品市場模型。"
+    },
+    {
+      "arxiv_id": "2609.26822",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 5,
+      "reason": "提出多時間框架預測網路，但作者自己承認缺乏嚴格的基準隔離對比。"
+    },
+    {
+      "arxiv_id": "2609.21688",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 0,
+      "value": 4,
+      "reason": "研究隨機 Takagi-Landsberg 橋的二次與 p 次變異數，純數學。"
+    },
+    {
+      "arxiv_id": "2609.18770",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "研究多維委託代理人問題的數值與理論 regularity，無交易應用。"
+    },
+    {
+      "arxiv_id": "2609.17610",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "分析 Kalshi 預測市場的訂單與組合市場結構，實證扎實。"
+    },
+    {
+      "arxiv_id": "2609.14323",
+      "topic": "其他",
+      "evidence": "看不出來",
+      "relevance": 0,
+      "value": 4,
+      "reason": "探討企業合規工作流程自動化，與量化交易無關。"
+    },
+    {
+      "arxiv_id": "2609.10865",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 7,
+      "reason": "提出二元比例差異的信賴區間閉合解，已刊登於統計期刊。"
+    },
+    {
+      "arxiv_id": "2609.08060",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "對英雄聯盟賽事進行勝率預測模型建模與比較，實證完整嚴謹。"
+    },
+    {
+      "arxiv_id": "2609.07351",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "建立 q-Bass 鞅的存在性與收斂性數學證明。"
+    },
+    {
+      "arxiv_id": "2609.07207",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出無遞迴的時間序列濾波器，成功消除微結構噪音，實證具啟發性。"
+    },
+    {
+      "arxiv_id": "2609.06118",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 5,
+      "reason": "提出對數常態和的 Perron-Frobenius 共調近似法，偏理論。"
+    },
+    {
+      "arxiv_id": "2609.29530",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 9,
+      "reason": "探討時間序列驗證的不可能三邊形，對回測方法論有重要警示與貢獻。"
+    },
+    {
+      "arxiv_id": "2609.01133",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "提出可擴展的相關競賽反演方法，在百萬規模下進行精準校準。"
+    },
+    {
+      "arxiv_id": "2608.27374",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 7,
+      "reason": "推導分佈受限的最佳多次停止問題與 Root 型解法，理論扎實。"
+    },
+    {
+      "arxiv_id": "2608.24582",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "提出結合結構化迴歸與神經網路殘差的可解釋信用風險模型，實證完整。"
+    },
+    {
+      "arxiv_id": "2608.23944",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "研究具時間相關性隨機矩陣的相變與邊界行為，偏數學物理。"
+    },
+    {
+      "arxiv_id": "2608.22497",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 5,
+      "reason": "探討階層式因果關係下的反身性，偏複雜系統理論。"
+    },
+    {
+      "arxiv_id": "2609.20224",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "探討期權隱含利率中的年底摩擦與定價楔子，實證扎實且具洞察力。"
+    },
+    {
+      "arxiv_id": "2608.20727",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "提出條件均值獨立的多尺度球形檢定，並應用於總體金融資料。"
+    },
+    {
+      "arxiv_id": "2608.17808",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "提出約束動態投資組合選擇的自洽伴隨策略迭代，數值實驗完整但缺乏真實市場回測。"
+    },
+    {
+      "arxiv_id": "2610.08804",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 7,
+      "reason": "建構監管者旋轉門與企業尾部風險的模型與校準，結合歷史案例。"
+    }
+  ]
+}

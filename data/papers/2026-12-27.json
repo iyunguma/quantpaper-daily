@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:38:18+08:00",
+  "scanned": 2655,
+  "eligible": 1991,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2609.29530",
+      "title": "The Impossible Trinity of Time-Series Validation: A Conservation Law among Training Sufficiency, Test Coverage, and Temporal Causality",
+      "authors": [
+        "Jiayu Li"
+      ],
+      "abstract": "Validating a model on a time series asks for three things at once: each training run should use most of the sample (sufficiency), the test sets should together cover most of the sample (coverage), and training data should come before test data (causality). We prove that the three cannot be had together and price each one. Let $α$ be the smallest training fraction over folds, $β$ the fraction of the sample covered by tests, $Λ$ the fraction of the sample used as training data from the future of a test point, and $δ$ the distance from a test point to the nearest training point in its future. Every scheme on a sample of length $T$ satisfies $α+β\\le 1+Λ$ and $α+\\min\\{β,δ/T\\} \\le 1$, and under $β$-mixing the leakage bias at a test point is at most $2Mβ_{\\mathrm{mix}}(δ)$. In words: going beyond the causal frontier $α+β=1$ requires training on the future; that future data must sit within $(1-α)T$ of a test point; and its harm depends on its distance, not its amount. Hence expanding walk-forward is exactly the Pareto frontier of causal validation, $k$-fold cross-validation buys the most future data, and purged $k$-fold with an embargo pays in distance instead, which is cheap when the process forgets quickly but cannot repair the part of causality demanded by non-stationarity. On pure noise, shuffled 5-fold reports an information coefficient of $+0.32$, while contiguous 5-fold, using the same amount of future data, reports $+0.004$.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.ST",
+        "stat.ML"
+      ],
+      "published": "2026-09-02T09:19:49Z",
+      "updated": "2026-09-02T09:19:49Z",
+      "abs_url": "https://arxiv.org/abs/2609.29530",
+      "pdf_url": "https://arxiv.org/pdf/2609.29530v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 9,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討時間序列驗證的不可能三邊形，對回測方法論有重要警示與貢獻。",
+      "summary": {
+        "title_zh": "時間序列驗證的不可能三角：訓練充分性、測試覆蓋率與時間因果性之間的守恆定律",
+        "verdict": "證明時間序列驗證無法同時滿足訓練充分性、測試覆蓋率與時間因果性，純雜訊下打亂式 5 折交叉驗證會產生 +0.32 的虛假資訊係數。",
+        "problem": "時間序列模型驗證在實務上面臨無法同時兼顧訓練充分性、測試覆蓋率與嚴格因果性的矛盾，且缺乏對資料洩漏代價的定價與理論限制。",
+        "method": "透過數學推導建立時間序列驗證的守恆定律，分析不同驗證方案（如滾動式、k 折交叉驗證、淨化與禁運法）在樣本長度 T 下的參數限制與洩漏偏差。",
+        "findings": "純雜訊下打亂式 5 折交叉驗證回報 +0.32 的資訊係數，而使用相同未來資料量的連續式 5 折僅回報 +0.004。洩漏帶來的危害取決於未來資料與測試點的距離而非數量，且其偏差受限於混雜混合速率。",
+        "implication": "擴展式向前測試是因果驗證的帕累托前沿，淨化與禁運法以距離代價換取安全，但在處理非平穩性時仍有侷限。",
+        "caveats": "理論模型基於漸近性質與特定混合條件，實際金融資料的結構性斷裂可能使偏差更難以估算。",
+        "practicality": 4,
+        "tags": [
+          "時間序列",
+          "交叉驗證",
+          "資料洩漏",
+          "因果性",
+          "量化研究"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.03922",
+      "title": "Priority Gas Auction Cadence and Searcher Competition: Evidence from Flashblocks on Base",
+      "authors": [
+        "Pranay Anchuri",
+        "Edward W. Felten",
+        "Akaki Mamageishvili"
+      ],
+      "abstract": "Flashblocks divide a block's priority gas auction into shorter sequential auctions that commit transaction order before the block is complete. We ask how this auction cadence affects bidding and competition among automated arbitrageurs, or searchers. In July 2025 Base replaced a single 2 s auction with ten 200 ms auctions. We use this change to estimate the searcher response from on-chain data alone. On an address-day panel of 3,032 searchers and 8,053 activity-matched controls, a difference-in-differences design estimates a 0.187 gwei fall in the effective priority fee (59% of the searcher pre-period mean). The share of searcher priority-fee value paid in the first tenth of block gas falls from 0.98 to 0.28. This fee compression is the identified effect. The revert-rate response is not (causally) identified and is reported descriptively. At the level of a single opportunity, the winning fee splits into an approximately invariant floor and a competitive premium. The premium scales about linearly with auction duration at high contention and less steeply at low contention. A first-price auction model with uncertain arrival and partial payments by losing searchers accounts for this pattern. We match attempts to the pool they contest. A higher-fee transaction reverts behind a lower-fee winner that landed earlier in 1.9 to 2.7% of contested opportunities by value, an upper bound. Latency therefore decides part of the ordering. A micro-auction model projects diminishing returns from shortening the window below 200 ms, as bids approach a nonzero floor. Rollups such as Arbitrum One now make auction cadence a governance tunable parameter, so these estimates inform how it is set.",
+      "primary_category": "cs.CE",
+      "categories": [
+        "cs.CE",
+        "cs.GT",
+        "q-fin.TR"
+      ],
+      "published": "2026-10-02T18:30:10Z",
+      "updated": "2026-10-02T18:30:10Z",
+      "abs_url": "https://arxiv.org/abs/2610.03922",
+      "pdf_url": "https://arxiv.org/pdf/2610.03922v1",
+      "comment": "32 pages, 5 figures, includes appendices",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用鏈上資料分析 Base 區塊鏈的拍賣機制與套利者行為。",
+      "summary": {
+        "title_zh": "優先氣體拍賣節奏與搜尋者競爭：來自 Base 上 Flashblocks 的實證",
+        "verdict": "將區塊拍賣拆分為更短的序列拍賣會導致有效優先費大幅下降，且競標溢價隨拍賣持續時間而變動。",
+        "problem": "當 Base 將單一 2 秒拍賣改為十個 200 毫秒的拍賣（Flashblocks）時，這種拍賣節奏的改變如何影響自動化套利者（即搜尋者）的競標與競爭？",
+        "method": "使用 Base 鏈上資料建構位址-日面板資料（涵蓋 3,032 個搜尋者與 8,053 個活動匹配對照組），透過差異中的差異設計進行計量估計，並輔以第一價格拍賣與微觀拍賣模型分析。",
+        "findings": "有效優先費顯著下跌 0.187 gwei（占期前均值的 59%）。支付在區塊氣體前十分之一的優先費價值佔比從 0.98 下降至 0.28。此外，在 1.9% 至 2.7% 的競爭機會中，出價較高的交易反而輸給較早登入且出價較低的贏家。",
+        "implication": "這有助於 Rollup 治理參數的設定，並表明當拍賣視窗縮短至 200 毫秒以下時，出價將逼近非零下限，導致縮短時間的邊際效益遞減。",
+        "caveats": "搜尋者的失敗率（revert-rate）反應並未被因果識別，僅作描述性報告。",
+        "practicality": 4,
+        "tags": [
+          "區塊鏈",
+          "市場微結構",
+          "拍賣理論",
+          "高頻交易",
+          "MEV"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.36061",
+      "title": "Introducing the CZAR Loss: A Tailored Objective Function for Financial Log-Return Predictions",
+      "authors": [
+        "Joel Pfeffer",
+        "J. M. Diederik Kruijssen",
+        "Florian Stecker",
+        "Steven N. Longmore"
+      ],
+      "abstract": "In quantitative finance, standard regression losses are misaligned with the economics of return prediction. As the conditional mean of financial log-returns is close to zero, symmetric losses such as the mean squared and mean absolute errors make the constant zero forecast a near-optimal solution, penalizing models with genuine but noisy directional skill. This applies both during training, where predictions shrink toward zero, and during evaluation, where trivial forecasters can lead loss-based rankings. Under a Gaussian linear prediction model, we show that all symmetric monotonic losses share a universal breakeven directional accuracy against the zero predictor, which rises sharply and becomes unobtainable as the prediction noise approaches the standard deviation of the returns. We introduce the CZAR (Composite Zero-Agnostic Return) loss function, a piecewise quadratic loss built around five key requirements: convexity in the prediction, asymmetry with true return direction that vanishes at zero, near-linear penalization of undershoots and wrong-direction predictions, divergence for large errors, and an adaptive loss floor for evaluation. CZAR is provably convex in the prediction at fixed true value, has closed-form gradient and Hessian suitable for custom objectives in gradient-boosted libraries, and its four hyperparameters reduce to a single choice through correlated defaults. In idealized tests, the minimum directional accuracy required for a CZAR-evaluated forecaster to outperform the zero predictor under mean log loss remains near the 50% chance level, whereas the corresponding threshold for symmetric losses rises sharply with prediction noise. This advantage persists under heavy-tailed return distributions. In a LightGBM experiment on intraday BTC log-returns, CZAR-trained models reduce the `zero-returns bias' and improve directional accuracy on large-magnitude returns.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CE",
+        "q-fin.CP",
+        "q-fin.MF"
+      ],
+      "published": "2026-09-28T18:18:06Z",
+      "updated": "2026-09-28T18:18:06Z",
+      "abs_url": "https://arxiv.org/abs/2609.36061",
+      "pdf_url": "https://arxiv.org/pdf/2609.36061v1",
+      "comment": "22 pages, 12 figures, 2 tables; appeared in ADI (September 2026)",
+      "journal_ref": "ADI 3, 33-54 (2026)",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出針對報酬預測的 CZAR 損失函數，已刊登於期刊，具實用價值。",
+      "summary": {
+        "title_zh": "介紹 CZAR Loss：專為金融對數報酬預測量身打造的目標函數",
+        "verdict": "提出 CZAR Loss 解決報酬預測中對稱損失導致模型趨向預測零的問題，能有效改善方向準確度。",
+        "problem": "金融對數報酬的條件均值接近零，傳統對稱損失函數（如 MSE 與 MAE）會使零預測成為近乎最佳解，導致模型在訓練與評估時出現零報酬偏差。",
+        "method": "建構包含五大要求的分段二次損失函數 CZAR，具備封閉形式的梯度與海森矩陣，並在加密貨幣市場的日內 BTC 對數報酬上進行 LightGBM 實驗。",
+        "findings": "理想測試顯示 CZAR 在對抗噪聲時能維持近 50% 的最低方向準確度門檻，且在 LightGBM 的 BTC 日內對數報酬實驗中，成功降低零報酬偏差並提升大振幅報酬的方向準確度，論文未報告具體績效數字。",
+        "implication": "可用於取代傳統迴歸損失以訓練具有真實方向預估能力的模型，只需調整少數超參數即可整合至現有梯度提升樹框架中。",
+        "caveats": "實驗細節與實際交易績效數字未在摘要中完整呈現。",
+        "practicality": 4,
+        "tags": [
+          "機器學習",
+          "損失函數",
+          "對數報酬",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.07207",
+      "title": "Filtering without recursion and some of its uses in financial economics",
+      "authors": [
+        "Simon Donker van Heel",
+        "Neil Shephard"
+      ],
+      "abstract": "We develop a filter for time series, defined at each time $t$ as the minimizer of a discounted convex combination of observed and expected losses. The filter can be estimated by simulation to an arbitrary level of accuracy in $O(1)$ flops at each time point $t$ and can be run for all values $t=1,...,T$ in parallel. These methods are applied to robustly compute a preaveraged price process from the more than 1.5 million trades made on a single financial asset in a single day where the noise's variance is infinite. It yields a flat \"volatility signature\" plot, down to the 1 second level, so the microstructure noise no longer biases the volatility estimate. This is not true when linear methods are employed.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "q-fin.ST",
+        "stat.ME"
+      ],
+      "published": "2026-09-07T08:26:51Z",
+      "updated": "2026-09-07T08:26:51Z",
+      "abs_url": "https://arxiv.org/abs/2609.07207",
+      "pdf_url": "https://arxiv.org/pdf/2609.07207v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出無遞迴的時間序列濾波器，成功消除微結構噪音，實證具啟發性。",
+      "summary": {
+        "title_zh": "免遞迴濾波器及其在財務經濟學中的應用",
+        "verdict": "提出一種免遞迴且可平行的時間序列濾波器，能有效消除具無限變異數的市場微結構雜訊。",
+        "problem": "傳統時間序列濾波需要遞迴計算且受限於雜訊干擾，難以高效率處理具備極端特徵的高頻金融資料。",
+        "method": "定義每個時間點為折扣凸組合損失極小化值的濾波器，以模擬法進行估計，並應用於單一資產單日內超過 150 萬筆交易的高頻資料。",
+        "findings": "在處理無限變異數的雜訊時，該方法可將波動率特徵圖平坦化至 1 秒等級，使微結構雜訊不再對波動率估計造成偏差，未報告具體績效數字。",
+        "implication": "可用於高頻資料的預平均價格處理與穩健的波動率估計，且具備平行運算優勢，適合大規模高頻交易資料管線。",
+        "caveats": "論文主要展示方法論與波動率估計的改善，未直接提供交易策略的報酬率或夏普值。",
+        "practicality": 4,
+        "tags": [
+          "市場微結構",
+          "高頻交易",
+          "時間序列",
+          "波動率估計"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.20224",
+      "title": "The Year-End Toll: Frictions Embedded in Option-Implied Rates",
+      "authors": [
+        "Useong Shin"
+      ],
+      "abstract": "Option-implied rates are often treated as frictionless because completed boxes deliver riskless payoffs. I show that this interpretation requires option- and benchmark-side implementation wedges to offset. Using SPX and RUT options from 2012-2025, I find a 2-3 bp unannualized increase in the option funding basis when maturity first crosses December 31. The effect behaves as a fixed price wedge, strengthens in the mid-2010s, survives alternative contracts and benchmarks, appears independently in government-bond CIP, and is reproduced in an independently constructed option panel. Put-call parity can identify discount rates precisely without establishing their economic purity.",
+      "primary_category": "q-fin.GN",
+      "categories": [
+        "q-fin.GN",
+        "q-fin.MF",
+        "q-fin.PR",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "published": "2026-08-21T19:08:51Z",
+      "updated": "2026-08-21T19:08:51Z",
+      "abs_url": "https://arxiv.org/abs/2609.20224",
+      "pdf_url": "https://arxiv.org/pdf/2609.20224v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討期權隱含利率中的年底摩擦與定價楔子，實證扎實且具洞察力。",
+      "summary": {
+        "title_zh": "年底代價：選擇權隱含利率中內含的摩擦",
+        "verdict": "選擇權隱含利率在跨越年底時會出現 2 到 3 個基點的固定價格摩擦，源於實施楔子而非無摩擦利率。",
+        "problem": "選擇權隱含利率常被視為無摩擦，但忽略了實施上的各種摩擦楔子。本研究旨在檢驗跨越年底時，選擇權隱含利率是否會受到影響。",
+        "method": "使用 2012 至 2025 年間的 SPX 與 RUT 選擇權資料進行實證分析，檢驗跨越 12 月 31 日到期日的選擇權資金基礎。",
+        "findings": "當到期日首次跨越 12 月 31 日時，未年化的選擇權資金基礎會出現 2 到 3 個基點的增加。此效應表現為固定價格楔子，在 2010 年代中期增強，且在政府債券的covered interest parity (CIP) 中也獨立出現。",
+        "implication": "賣權買權平價關係可用來精確辨識折現率，不需假設其經濟上的純粹性。實務交易員在建構跨年部位時必須將此固定價格楔子納入成本考量。",
+        "caveats": "此現象表現為固定價格楔子，但其背後的確切制度成因仍需更多資料支持。",
+        "practicality": 4,
+        "tags": [
+          "選擇權",
+          "市場微結構",
+          "流動性",
+          "SPX"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.39261",
+      "title": "Jacobian Rank Collapse in Decision-Focused Learning",
+      "authors": [
+        "Aojie Yuan",
+        "Haiyue Zhang",
+        "Zijian Su"
+      ],
+      "abstract": "Decision-focused learning (DFL) trains predictors through downstream objectives, but a different loss need not provide an independent parameter-update direction. We characterize this restriction through the predictor Jacobian, using sparse index tracking to distinguish the covariance entries read by the optimizer from the parameter directions available to learning. Rank-one Jacobians make nonzero per-example gradients collinear; a conditional spectral bound describes near-collinearity. A batch-subspace characterization and counterexamples show why these local statements imply neither common minimizers nor collinear batch updates. Experiments examine when geometry translates into decision quality. Across 38 one-parameter equity configurations, DFL gains over MSE remain below 1.8%; a 385-parameter conditional predictor also has pointwise rank one. In validation-tuned shortest-path and knapsack experiments, full-capacity SPO+ reduces mean regret by 11.6% and 10.6%, respectively; only knapsack survives correction across eight comparisons. The capacity contrast persists on fresh datasets across batch orders and training budgets. Holding expressivity fixed, invertible coordinate scaling lowers spectral effective rank and ordinary SGD gains; compensating for the scaling restores the original trajectories. Financial forward-target controls separate forecast accuracy from decision quality; a matched neural comparison finds no aggregate DFL advantage in the tested architecture. These findings distinguish local rank restrictions, coordinate-dependent optimization and predictive accuracy. Predictor geometry helps explain available learning directions, while held-out decision quality remains the test of practical benefit.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.PM"
+      ],
+      "published": "2026-09-30T08:21:32Z",
+      "updated": "2026-09-30T08:21:32Z",
+      "abs_url": "https://arxiv.org/abs/2609.39261",
+      "pdf_url": "https://arxiv.org/pdf/2609.39261v1",
+      "comment": "53 pages, 21 figures, 32 tables. Includes theoretical proofs and supplementary experiments",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討決策導向學習的雅可比矩陣崩潰問題，實證嚴謹且具批判性。",
+      "summary": {
+        "title_zh": "決策導向學習中的雅可比矩陣秩坍縮",
+        "verdict": "探討 DFL 的雅可比矩陣秩坍縮現象，發現其在多數配置下對決策品質的實際提升有限。",
+        "problem": "決策導向學習透過下游目標訓練預測器，但不同的損失函數未必能提供獨立的參數更新方向。",
+        "method": "使用稀疏指標追蹤與預測器雅可比矩陣分析，涵蓋 38 種單參數股票配置、最短路徑與背包問題實驗。",
+        "findings": "在 38 種股票配置中，DFL 相較於 MSE 的增益低至 1.8% 以下；在最短路徑與背包問題中，SPO+ 分別減少 11.6% 與 10.6% 的平均後悔值，但僅有背包問題在八項比較中經校正後存活。整體而言，在測試的架構中未發現顯著的綜合 DFL 優勢。",
+        "implication": "預測器幾何有助於解釋可用的學習方向，但保留樣本外的決策品質依然是評估實際效益的最終試金石。",
+        "caveats": "測試架構中未觀察到顯著的綜合 DFL 優勢，且多數配置的效益微弱。",
+        "practicality": 3,
+        "tags": [
+          "機器學習",
+          "最佳化",
+          "Alpha 因子",
+          "模型評估"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.24582",
+      "title": "$\\texttt{findr}$: Transparent and Fair Credit Risk Decisions through Semi-Structured Regressions",
+      "authors": [
+        "Victor Medina-Olivares",
+        "Stefan Lessmann",
+        "Jonathan Crook"
+      ],
+      "abstract": "Credit risk models increasingly need to combine predictive accuracy with transparent explanations and auditable fairness constraints. Logistic regression remains attractive because its coefficients are easy to interpret, but it can miss nonlinear structure. Flexible models can improve prediction, but their explanations are often post-hoc and may not describe the decision rule itself. We introduce $\\texttt{findr}$, short for flexible, interpretable deep regression, a semi-structured framework for binary credit risk modelling that decomposes the logit into an interpretable structured component and an orthogonal neural residual. The orthogonalisation separates coefficient-based effects from residual nonlinear variation, while an in-processing Wasserstein penalty mitigates group disparities by comparing score distributions during training. The framework also includes diagnostics that measure the structured component's contribution to logit variation, decision agreement, and local directional consistency. We evaluate $\\texttt{findr}$ in a simulation study and on eight public credit datasets using score-level accuracy-fairness frontiers. The results show that $\\texttt{findr}$ behaves close to logistic regression when the signal is approximately linear, while recovering much of the predictive gain of neural models when nonlinear structure is relevant. The diagnostics identify when coefficient-based explanations remain close to the full fitted model and when residual variation must also be examined. These findings support semi-structured modelling as a practical way to make performance, fairness, and interpretability trade-offs explicit in credit risk decisions.",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.AI",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "published": "2026-08-25T14:08:07Z",
+      "updated": "2026-08-25T14:08:07Z",
+      "abs_url": "https://arxiv.org/abs/2608.24582",
+      "pdf_url": "https://arxiv.org/pdf/2608.24582v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出結合結構化迴歸與神經網路殘差的可解釋信用風險模型，實證完整。",
+      "summary": {
+        "title_zh": "findr：透過半結構化迴歸實現透明且公平的信用風險決策",
+        "verdict": "提出 findr 半結構化深度迴歸框架，兼具羅吉斯迴歸的可解釋性與神經網路的非線性預測力，並在訓練時加入公平性懲罰。",
+        "problem": "信用風險模型難以同時兼顧預測準確度、可解釋性與公平性限制。傳統羅吉斯迴歸易於解讀但會漏掉非線性結構，而靈活模型的解釋通常是事後補救且無法反映真實決策規則。",
+        "method": "使用 findr 半結構化框架進行二元信用風險建模，將 logit 分解為結構化可解釋組件與正交神經殘差，並在訓練過程中加入 Wasserstein 懲罰來緩解群體差異；於模擬研究與八個公開信用資料集上進行評估。",
+        "findings": "當訊號呈近似線性時，findr 的表現接近羅吉斯迴歸；當非線性結構重要時，它能恢復大部分神經網路的預測增益。論文未報告具體的夏普值或報酬數字。",
+        "implication": "此方法能讓交易與風控團隊明確權衡模型效能、公平性與可解釋性，適合需要符合法規稽核的信用評分場景。",
+        "caveats": "當殘差非線性變異顯著時，僅靠基於係數的解釋仍不足夠，必須額外檢視殘差部分的變異。",
+        "practicality": 4,
+        "tags": [
+          "信用風險",
+          "可解釋性",
+          "機器學習",
+          "公平性",
+          "半結構化迴歸"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.03022",
+      "title": "Interpretable Allocation and Model-Predictive Rebalancing of Equity Portfolios, Tested on Real and Synthetic Markets",
+      "authors": [
+        "Jeffrey D. Varner"
+      ],
+      "abstract": "A live equity portfolio poses three problems: which stocks to hold, when to trade, and whether the strategy holds up beyond the observed market. We built one system for all three and tested it on 373 US equities, calibrated on 2014-2024 and traded from January 2025 to September 2026. A selection rule chose stocks by score, by a bandit, or at random, and one of seven weighting rules, four consumer-theory utilities, and three standard portfolios, set share counts under limits on budget, single-stock weight, portfolio volatility, and turnover, with each stock's preference weight a bounded score of its trend, market beta, and the market's recent direction. A model-predictive controller forecasts portfolio value with a multi-asset geometric Brownian motion and re-planned at its horizon, when the value left its forecast band, or at a drawdown stop. To probe deeper declines than the real window held, we also ran the system on simulated markets from per-asset hidden Markov generators with jumps, linked by market and sector factors. On real prices, the stocks chosen mattered more to terminal wealth than the weighting rule, and the early re-plans shrank the worst drawdown in most rule combinations against a fixed calendar without consistently raising wealth. In the deepest simulated declines, every combination, random picks included, ended above simulated SPY and the equal-weight universe in the median, even without early re-plans, so the margin came from shared parts of the system, not from stock selection or re-plan timing. A market hedge that tightened a beta cap as the market weakened cost wealth on real prices but paid off in the most sustained simulated declines, and the generator's persistent trends favored score-based selection more than the real market did, which suggests a synthetic test judges stock selection fairly only if its generator does not build in that persistence.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.CE",
+        "q-fin.RM"
+      ],
+      "published": "2026-11-02T12:20:25Z",
+      "updated": "2026-11-02T12:20:25Z",
+      "abs_url": "https://arxiv.org/abs/2611.03022",
+      "pdf_url": "https://arxiv.org/pdf/2611.03022v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "drawdown",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建立可解釋的資產配置與模型預測再平衡系統，在真實與模擬市場進行測試。",
+      "summary": {
+        "title_zh": "股票投資組合的可解釋配置與模型預測再平衡：在真實與合成市場上的實證",
+        "verdict": "結合多資產幾何布朗運動與模型預測控制器的投資組合系統，在真實與模擬市場中測試了選股、權重與再平衡機制的表現。",
+        "problem": "實質股票投資組合面臨要持有哪些股票、何時交易，以及策略在觀察到的市場之外是否穩健這三個問題。",
+        "method": "使用 373 檔美國股票，於 2014 至 2024 年進行參數校準，並在 2025 年 1 月至 2026 年 9 月進行交易測試；結合多資產幾何布朗運動進行預測與模型預測控制再平衡，並在隱藏馬可夫生成器產生的合成市場中進行極端下跌測試。",
+        "findings": "在真實價格上，選股對期末財富的影響大於權重規則，且早期再平衡在多數規則組合中縮小了最大回撤但未顯著提升財富；在最深的模擬下跌中，所有組合（包含隨機選股）的中位數表現皆優於模擬的 SPY 與等權重宇宙。",
+        "implication": "模型預測控制的早期再平衡能有效控制回撤，但動態避險在真實價格上會犧牲財富，需權衡風險控制與報酬之間的代價。",
+        "caveats": "合成市場生成器的持續性趨勢偏好基於評分的選股，若生成器未內建該持續性，則合成測試對選股的評估可能失真。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "模型預測控制",
+          "投資組合最佳化",
+          "隱藏馬可夫模型"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.22768",
+      "title": "The Loop-Gain Matrix: Coupled Rebalancing Feedback and the Blind Spots of Scalar Stability Monitoring",
+      "authors": [
+        "Jihwan Woo"
+      ],
+      "abstract": "The stability of markets hosting leveraged exchange-traded products is governed not by any single product's loop gain but by the spectral radius of a loop-gain matrix, and scalar per-product monitoring underestimates system feedback by construction. Recent work measures the self-reinforcement of a leveraged fund's daily close rebalancing through a scalar loop gain and treats cross-asset spillovers as bias. We model complexes on correlated underlyings as a coupled feedback system with matrix gain L and show that scalar monitoring has two blind spots: (i) cycle amplification, since rho(L) >= max_i l_ii for nonnegative coupling, strict under two-way coupling; and (ii) transmitted displacement, which arises already under one-way coupling and is invisible to the receiver's own gain. We give a reduced-form estimator of L requiring only prices and public fund assets -- no signed order flow -- via cross-asset overnight reversals, reporting its measurement-convention sensitivity explicitly. In simulation the spectral radius is recovered with RMSE 0.005 at T=250, a lead-lag confounder yields a 2% false-alarm rate, and in a calibrated blind-spot configuration the scalar monitor reports \"safe\" and the matrix monitor \"unsafe\" on 100% of paths. In the 2026 Korean single-stock LETF episode we detect transmission from the SK Hynix complex into Samsung Electronics' closing price (DiD z=-2.82; exact randomization p=0.0055 against 182 control pairs), scaling with the sender's rebalancing capital; conservatively, about 41% of Samsung's closing displacement variance is imported -- invisible to its own \"moderate\" gain of 0.24. The same estimator returns nulls for the U.S. MSTR-Bitcoin-Coinbase complex, whose capital is comparable but whose closing venue is far deeper. Monitoring should be organized around the (complex x venue) matrix, not around products.",
+      "primary_category": "physics.soc-ph",
+      "categories": [
+        "physics.soc-ph",
+        "eess.SP",
+        "q-fin.TR"
+      ],
+      "published": "2026-08-24T03:43:09Z",
+      "updated": "2026-08-24T03:43:09Z",
+      "abs_url": "https://arxiv.org/abs/2608.22768",
+      "pdf_url": "https://arxiv.org/pdf/2608.22768v1",
+      "comment": "Working paper. 10 pages, 7 figures, 9 tables",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "order flow",
+        "bitcoin",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出迴路增益矩陣以監控槓桿產品的系統性穩定度，並有實際案例檢驗。",
+      "summary": {
+        "title_zh": "迴圈增益矩陣：耦合再平衡回饋與純量穩定性監控的盲點",
+        "verdict": "以迴圈增益矩陣取代純量監控槓桿產品系統回饋，避免低估跨資產溢出風險。",
+        "problem": "槓桿交易所買賣產品的市場穩定性無法透過單一產品的純量增益來衡量，純量監控在結構上會低估系統回饋與盲點。",
+        "method": "將具備相關標的的資產組合建模為具備矩陣增益 L 的耦合回饋系統，利用跨資產隔夜反轉提出僅需價格與公開基金資產的簡化形式估計量，並進行模擬與 2026 年韓國單一股票 LETF 事件實證。",
+        "findings": "模擬中頻譜半徑的恢復 RMSE 為 0.005（T=250），領先落後混淆因子產生 2% 的誤報率，且在校準盲點配置下矩陣監控顯示 100% 不安全。在 2026 年韓國單一股票 LETF 事件中，偵測到 SK Hynix 複合體對三星電子收盤價的傳導（DiD z=-2.82；確切隨機化 p=0.0055），三星約 41% 的收盤位移變異數是外溢的。",
+        "implication": "監控應以（複合體×交易場所）矩陣為核心而非單一產品，可用於偵測隱蔽的跨資產流動性與再平衡衝擊。",
+        "caveats": "估計量對測量慣例的敏感性需特別注意，且需視交易場所的深度而定。",
+        "practicality": 4,
+        "tags": [
+          "市場微結構",
+          "風險監控",
+          "槓桿 ETF",
+          "跨資產溢出",
+          "系統性風險"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.00143",
+      "title": "Regime-Adaptive Continual Learning for Portfolio Management",
+      "authors": [
+        "Chaofan Pan",
+        "Lingfei Ren",
+        "Linbo Xiong",
+        "Yonghao Li",
+        "Wei Wei",
+        "Xin Yang"
+      ],
+      "abstract": "Financial markets are inherently non-stationary, exhibiting frequent regime shifts and structural changes that render traditional Portfolio Management (PM) approaches ineffective. Existing remedies, such as rolling-window retraining and naive online fine-tuning, are hindered by high computational costs and insufficient knowledge utilization, respectively, resulting in low returns and limited adaptability. Continual learning (CL) offers a promising paradigm by enabling trading agents to accumulate and transfer knowledge across sequential tasks. In this paper, we propose \\textbf{Re}gime-aware \\textbf{C}ontinual \\textbf{A}daptive \\textbf{P}ortfolio management (\\textbf{ReCAP}), a novel framework that integrates CL into PM to address the challenges of dynamic financial environments. ReCAP employs an adaptive regime detection module to segment historical market data into variable-length regimes, enabling regime-specific learning of policy vectors and the construction of a policy library. During continual trading, a regime-gate module adaptively combines policy vectors from the library based on the current market state, facilitating rapid adaptation to newly detected regimes. Only the regime-gate and the current regime's policy vector are continually updated to preserve useful knowledge effectively. Extensive experiments on five real-world datasets demonstrate that ReCAP consistently outperforms popular baselines, achieving superior returns in long-term investment horizons and rapid adaptation to regime shifts.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.AI"
+      ],
+      "published": "2026-05-29T02:24:45Z",
+      "updated": "2026-05-29T02:24:45Z",
+      "abs_url": "https://arxiv.org/abs/2606.00143",
+      "pdf_url": "https://arxiv.org/pdf/2606.00143v1",
+      "comment": "Accepted by KDD 2026",
+      "journal_ref": "",
+      "keyword_score": 15,
+      "matched_keywords": [
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出具體制感知與持續學習的投資組合管理框架，實證完整。",
+      "summary": {
+        "title_zh": "結合體制自適應的持續學習投資組合管理",
+        "verdict": "提出 ReCAP 框架透過體制偵測與持續學習策略庫解決市場非平穩性，在多個真實資料集上展現優異報酬。",
+        "problem": "金融市場具有非平穩性且頻繁發生體制轉換，傳統投資組合管理方法成效不彰，而現行滾動視窗重訓練與線上微調則面臨高運算成本與知識利用不足的問題。",
+        "method": "提出 ReCAP 框架，包含自適應體制偵測模組與體制閘道模組。使用五個真實世界資料集進行長期投資實驗。",
+        "findings": "實驗顯示 ReCAP 在長期投資視野中持續優於熱門基準，能快速適應體制轉換並取得優異報酬，但未報告具體績效數字。",
+        "implication": "可用於動態調整投資組合策略，透過政策庫保留歷史知識並快速適應新市場狀態，前提是需要建構穩健的體制偵測模組。",
+        "caveats": "未在報告中提供扣除交易成本後的實際具體績效數字。",
+        "practicality": 4,
+        "tags": [
+          "投資組合管理",
+          "持續學習",
+          "體制轉換",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
