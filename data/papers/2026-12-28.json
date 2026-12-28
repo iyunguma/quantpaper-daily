@@ -1,0 +1,492 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T10:53:39+08:00",
+  "scanned": 2651,
+  "eligible": 1978,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2607.26792",
+      "title": "Crossing-Free Probabilistic K-Line Forecasts Without Retraining",
+      "authors": [
+        "Runyao Yu",
+        "Yuchen Tao",
+        "Yujie Chen",
+        "Wentao Wang",
+        "Derek W. Bunn"
+      ],
+      "abstract": "Probabilistic K-line forecasting describes uncertainty in four complementary prices, namely open--high--low--close (OHLC). However, it introduces two consistency problems: quantile crossing and K-line crossing. Quantile crossing occurs when a higher-quantile forecast falls below a lower-quantile forecast, while K-line crossing occurs when the forecast low exceeds the open or close, or the forecast high falls below the open or close. Existing solutions generally address only one problem through output reordering, specialized architectures, or penalized training objectives. We propose K-line--Quantile Sequential Projection (KQSP), a parameter-free and training-free reconciliation method applicable to forecasts produced by any model. Compared with other crossing solutions, KQSP preserves predictive accuracy while producing substantially smaller corrections to the original forecasts. To mitigate model bias, we evaluate KQSP using various models, including pretrained foundation models. KQSP reduces both quantile and K-line crossing rates to zero for all test data undertaken. These results show that probabilistic K-line consistency can be enforced independently of forecast generation and without retraining.",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.AI",
+        "cs.CE",
+        "cs.LG",
+        "q-fin.CP"
+      ],
+      "published": "2026-07-29T11:33:23Z",
+      "updated": "2026-07-29T11:33:23Z",
+      "abs_url": "https://arxiv.org/abs/2607.26792",
+      "pdf_url": "https://arxiv.org/pdf/2607.26792v1",
+      "comment": "8 pages, 2 figures, 6 tables",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出免訓練的K線與量化位數預測交叉消弭投影法，實證完整且具實用性。",
+      "summary": {
+        "title_zh": "無需重新訓練的無交叉機率 K 線預測",
+        "verdict": "提出 KQSP 方法，無需重新訓練即可將 K 線與分位數交叉率降為零。",
+        "problem": "機率 K 線預測在開高低收四價上常遇到分位數交叉與 K 線交叉兩種不一致問題。",
+        "method": "使用 K 線與分位數序列投影（KQSP）方法，這是一種無參數且無需訓練的調和方法，適用於任何模型的預測。",
+        "findings": "KQSP 將所有測試資料的分位數與 K 線交叉率降至零，且在保持預測準確度的同時對原始預測進行了實質上較小的修正。",
+        "implication": "可直接應用於現有預測模型輸出端，無需重新訓練模型即可確保 K 線邏輯一致性。",
+        "caveats": "KQSP 的修正幅度取決於原模型預測的偏誤程度，若原模型偏差過大可能影響預測品質。",
+        "practicality": 4,
+        "tags": [
+          "機器學習",
+          "K線預測",
+          "機率預測",
+          "模型調和"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.14174",
+      "title": "How Much of a 10-K Matters? Aggregation-Dependent Value of Full-Text versus Risk-Factor Sentiment",
+      "authors": [
+        "Sanggyu Sean Choi"
+      ],
+      "abstract": "Financial sentiment extraction has largely relied on news text and supervised extraction against return labels alone, leaving 10-K filings -- and volatility, the target risk disclosure is arguably best suited to informing -- comparatively unexplored. We extend a supervised lexicon-learning approach to 10-K filings and their Item 1A risk-factor sections, training sentiment scores against both return and volatility labels at three levels of aggregation: sector, portfolio, and individual firm. Across 1,383 filings from 94 Nasdaq-100 technology constituents (2006--2023), we evaluate the resulting twelve sentiment metrics on classification accuracy, correlation with realised market outcomes, and qualitative lexical content. Full-filing text produces more accurate sentiment at the sector and portfolio level for both targets, but this reverses at the individual-firm level, where the narrower Item 1A section performs better -- an effect we attribute to the interaction between document volume and the amount of independent training signal available at each level of aggregation. A Loughran-McDonald dictionary baseline is consistently, strongly negatively correlated with price at every level tested, underscoring the value of a supervised approach for regulatory disclosure text. These findings, and the design choices they motivate, establish the sentiment-generation methodology underlying a subsequent, larger-scale, multi-source system.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP",
+        "q-fin.MF",
+        "q-fin.ST"
+      ],
+      "published": "2026-07-15T11:16:38Z",
+      "updated": "2026-07-15T11:16:38Z",
+      "abs_url": "https://arxiv.org/abs/2607.14174",
+      "pdf_url": "https://arxiv.org/pdf/2607.14174v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討10-K財報全文與風險因子情緒對報酬與波動度的預測價值，實證扎實。",
+      "summary": {
+        "title_zh": "10-K財報究竟有多少內容重要？全文與風險因子情緒的聚合相依價值",
+        "verdict": "比較 10-K 全文與 Item 1A 風險因子情緒在不同聚合層級的預測表現，發現細顆粒度任務需較短文本。",
+        "problem": "財務情緒萃取多依賴新聞文字，對 10-K 財報及其最適合預測的波動率目標探索不足，且未釐清不同聚合層級對情緒分數的影響。",
+        "method": "採用監督式詞彙學習方法，針對 10-K 全文與 Item 1A 風險因子章節，在產業、投資組合與個股三種聚合層級下，對報酬與波動率標籤訓練情緒分數。使用 2006 至 2023 年間 94 檔那斯達克 100 技術成分股的 1,383 份財報進行評估。",
+        "findings": "在產業與投資組合層級，10-K 全文的情緒準確度較高；但在個股層級，較窄幅的 Item 1A 章節表現較佳。Loughran-McDonald 字典基準在所有測試層級中皆與價格呈強烈負相關，凸顯監督式方法的價值，論文未報告具體績效數字。",
+        "implication": "在建構多源情緒系統時，文本範圍的選擇必須視聚合層級而定，個股分析應聚焦於專注的風險章節而非全文。這套方法論可作為擴展大型量化系統的設計參考。",
+        "caveats": "研究樣本僅限那斯達克 100 技術成分股，可能存在產業倖存者偏差與樣本偏誤。",
+        "practicality": 3,
+        "tags": [
+          "自然語言處理",
+          "情緒分析",
+          "財報分析",
+          "另類資料",
+          "波動率預測"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.11505",
+      "title": "Does a Structural Model Add Anything to the Closing Price? Calibrated forecasting, incremental information, and match leverage in the Italian Serie A",
+      "authors": [
+        "Yannik Pitcan"
+      ],
+      "abstract": "Studies of association-football forecasting routinely report three-way accuracy in the low fifties and present it as competitive with the betting market. Accuracy against a uniform benchmark answers the wrong question; the question worth asking is whether a model carries information a margin-free closing price has not already absorbed. We formalise that test as the fitted weight in a logarithmic opinion pool and apply it to nineteen complete Serie A seasons (7,220 matches). The answer is negative and stable. A Dixon-Coles model with tuned exponential decay attains 53.4% accuracy and a Ranked Probability Score of 0.1972 against the market's 0.1905; the paired difference is +0.0067 (95% CI [0.0046, 0.0088]) and the market wins in all seven test seasons. The fitted pooling weight on the structural model is 0.000, and the log-loss profile is monotone increasing in that weight on validation and test alike, so this is a boundary solution, not an optimisation artefact. Refitting the same machinery to shots on target yields a variant earning weight 0.35 against the goals model -- it carries information the goals model lacks -- and 0.000 against the market. Two structural signals, each informative about the other, both priced. The structural model is better calibrated than the market on the home-win margin (slope 0.995 versus 1.103) while clearly less sharp: the market's advantage is discrimination rather than honesty, which accuracy alone cannot distinguish. Value lies not in a better forecast but in what is built on a calibrated one. We define match leverage, the change in a club's probability of achieving a season objective between winning and losing a fixture, and compute it for ACF Fiorentina: an away fixture against a relegation rival carried 2.25x the leverage of hosting the eventual champions. The paper also documents and corrects errors in an earlier study of our own.",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-fin.ST"
+      ],
+      "published": "2026-08-11T23:40:06Z",
+      "updated": "2026-08-11T23:40:06Z",
+      "abs_url": "https://arxiv.org/abs/2608.11505",
+      "pdf_url": "https://arxiv.org/pdf/2608.11505v1",
+      "comment": "16 pages, 5 figures. Code and data pipeline: https://github.com/pitcany/seriea-leverage",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "十九季義甲資料實證顯示結構模型無法提供超越收盤價的額外資訊，結論嚴謹。",
+      "summary": {
+        "title_zh": "結構型模型對收盤價有幫助嗎？義大利甲級聯賽的已校準預測、增量資訊與賽事槓桿",
+        "verdict": "實證顯示足球結構型模型無法提供市場未吸收的增量資訊，收盤價在預測上全面勝出。",
+        "problem": "傳統足球預測常以三向準確率作為評估標準，但這回答了錯誤的問題；真正該問的是模型是否包含了市場免利潤收盤價尚未吸收的資訊。",
+        "method": "使用對數意見集區的擬合權重，對義大利甲級聯賽 19 個完整賽季共 7,220 場比賽進行分析，評估包含 Dixon-Coles 模型與射門資料的表現。",
+        "findings": "Dixon-Coles 模型達到 53.4% 準確率與 0.1972 的排序機率分數（Ranked Probability Score），而市場為 0.1905，配對差異為 +0.0067，且市場在所有 7 個測試賽季皆獲勝。結構型模型在集區中的擬合權重為 0.000，顯示其無增量資訊；射門資料對進球模型雖有 0.35 的權重，但對市場仍為 0.000。",
+        "implication": "結構型模型的價值不在於提供更好的預測，而在於其校準能力。研究據此定義了賽事槓桿（match leverage），可用於評估比賽結果對球隊賽季目標達成機率的改變。",
+        "caveats": "結構型模型雖然在主勝邊際上較市場更具校準性，但在鑑別力上明顯不足，且市場已完全將其結構訊號價格化。",
+        "practicality": 2,
+        "tags": [
+          "計量經濟",
+          "預測模型",
+          "市場效率",
+          "體育博彩"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.10788",
+      "title": "The Triadic Stress Index in Financial Markets",
+      "authors": [
+        "Alberto Acedo"
+      ],
+      "abstract": "The Triadic Stress Index (TSI) takes a network index whose four factors were first observed in soil microbiome co-occurrence networks and applies it, without alteration, to the correlation network of financial assets. We test it on five markets spanning 2006-2026 (equities including banking crises and the AI sector, cryptocurrencies, commodities, foreign exchange and sovereign debt), against three independent definitions of a crisis episode, at a fixed alarm budget, out of sample, with block-bootstrap intervals and a Holm correction across the family of tests. The benchmarks are the Absorption Ratio, the industry standard used by MSCI and central banks; the effective rank and the Vendi score, the sharpest spectral measures available; Ollivier-Ricci curvature; and the global and local balance indices of signed correlation networks. Three comparisons favour the index. It carries a per-node decomposition, diag(A^3), naming which asset is carrying the concentration with no parameter to select, and scores 0.97-0.99 against 0.33-0.84 for the only published per-node alternative, whereas spectral attribution must first choose how many components to read and collapses under a standard but wrong choice. Its alarms are the cleanest of anything tested, 4.0% of them with no matching episode against 14.7% for the effective rank and roughly 59% for the Absorption Ratio. And it beats the Absorption Ratio on detection by 0.273 in F1 out of sample, p<0.0005. The remaining comparisons are ties. Against the effective rank and the Vendi score the index ties in every scheme and both samples, and the margin over the Absorption Ratio narrows under the strictest labelling. On real matrices the far simpler node degree reproduces the attribution. A lead-lag analysis puts the peak cross-correlation at zero lag: this is a coincident state index, not a forecast.",
+      "primary_category": "physics.soc-ph",
+      "categories": [
+        "physics.soc-ph",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "published": "2026-08-11T10:47:57Z",
+      "updated": "2026-08-11T10:47:57Z",
+      "abs_url": "https://arxiv.org/abs/2608.10788",
+      "pdf_url": "https://arxiv.org/pdf/2608.10788v1",
+      "comment": "21 pages, 3 figures. Cross-list to q-fin.RM and q-fin.ST. Code and data: https://github.com/BiomeMakers/TSI-OmegaS",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "跨五大市場進行危機偵測指標的樣本外檢驗，基準對比完整且有開源。",
+      "summary": {
+        "title_zh": "金融市場中的三元壓力指數",
+        "verdict": "將土壤微生物網絡的三元壓力指數應用於金融相關性網絡，危機預警準確率優於吸收比率。",
+        "problem": "傳統金融市場壓力與危機指標在節點歸因、警報品質或參數選擇上存在盲點，需要更穩健的跨資產壓力衡量方式。",
+        "method": "使用三元壓力指數（TSI）分析 2006 至 2026 年間涵蓋股票、加密貨幣、大宗商品、外匯與主權債的五大市場資料。透過區塊拔靴法、霍爾姆校正及三種獨立危機定義進行樣本外測試。",
+        "findings": "TSI 的誤報率僅 4.0%，優於有效秩的 14.7% 與吸收比率的 59%；在樣本外 F1 分數上以 0.273 的差距勝過吸收比率（p<0.0005）。節點歸因表現以 0.97 至 0.99 的分數大幅領先唯一已發表的替代方案（0.33 至 0.84）。",
+        "implication": "可用於即時監控跨資產相關性網絡的集中度與系統性壓力，其節點分解特性不需額外調整參數。前提是它屬於同時性狀態指標而非預測指標。",
+        "caveats": "落後與領先分析顯示其峰值互相關在零落後，這意味著它只能反映當下狀態而無法進行未來預測。",
+        "practicality": 4,
+        "tags": [
+          "網絡分析",
+          "系統性風險",
+          "危機預警",
+          "相關性網絡"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2607.06373",
+      "title": "Error Propagation in Spectral Functionals of Shrinkage Covariance Estimators: Perturbation Bounds and Calibrated Inference",
+      "authors": [
+        "Ahmad Koman"
+      ],
+      "abstract": "Rolling covariance estimates feed two objects that are routinely treated as market structure. The first is the dominant eigenspace, monitored through the projector movement $\\widehat D_{K,t}=\\|\\widehat P_{K,t}-\\widehat P_{K,t-1}\\|_F$; the second comprises scalar spectral functionals such as the absorption ratio and the leading-eigenvalue share. Both fluctuate under estimation noise, and shrinkage changes the law of that noise, so reading their movements as structural change requires calibration. For the eigenspace, we derive a first-order null law for $\\widehat D_{K,t}$ between overlapping windows that share most of their data and show that it transfers without change to rotation-equivariant shrinkage estimators. A distribution-free Davis-Kahan band gauges whether the eigenspace is identified, an estimator-aware bootstrap provides the calibrated test, and a companion power analysis gives an approximate design rule for the smallest detectable rotation. For the scalar functionals, we show that first-order immunity to elliptical kurtosis holds for scale-invariant functionals and only for them, so that one estimated scalar calibrates the projector null and the absorption-ratio and leading-share intervals across the elliptical family. In high dimensions, where shrinkage cleaning biases the absorption ratio, we give a trace-preserving spike-debiased estimator that removes the bias. The results are verified by simulation under a known population covariance; an equity-panel appendix shows the procedures as diagnostics when the population is unknown.",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "math.ST",
+        "q-fin.ST",
+        "stat.CO"
+      ],
+      "published": "2026-07-07T15:11:16Z",
+      "updated": "2026-07-07T15:11:16Z",
+      "abs_url": "https://arxiv.org/abs/2607.06373",
+      "pdf_url": "https://arxiv.org/pdf/2607.06373v1",
+      "comment": "39 pages, 8 figures, 14 tables",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "推導收縮共變異數估計量光譜泛函的誤差傳遞界線與校準檢定，理論與實證俱佳。",
+      "summary": {
+        "title_zh": "收縮共變異數估計量譜函數的誤差傳遞：微擾界線與校準推論",
+        "verdict": "推導出滾動共變異數與收縮估計量在譜函數及特徵空間上的極限定律與校準檢定，有效區分雜訊與真實市場結構轉變。",
+        "problem": "滾動共變異數產生的主特徵空間與標量譜函數常受估計雜訊干擾，導致市場結構變化的判讀失準。",
+        "method": "使用微擾理論、Davis-Kahan 頻帶、拔靴法（bootstrap）以及高維修正的軌跡保持尖峰去偏估計量；資料頻率與樣本期間未明確說明，但包含模擬與股票面板資料實證。",
+        "findings": "論文未報告具體績效數字或夏普值，主要提供理論推導、一階虛無分配、檢定方法及去偏估計量，並透過模擬與股票面板資料進行驗證。",
+        "implication": "可用於量化交易中的市場體制轉換偵測與風險模型校準，幫助交易員過濾共變異數矩陣估計雜訊帶來的偽訊號。",
+        "caveats": "高維度下收縮處理會對吸收比產生偏誤，且部分理論假設依賴橢圓分佈族。",
+        "practicality": 3,
+        "tags": [
+          "共變異數矩陣",
+          "收縮估計",
+          "譜函數",
+          "微擾理論",
+          "統計檢定"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.32769",
+      "title": "Large-Scale Streaming Portfolio Optimization with Pauli Correlation Encoding",
+      "authors": [
+        "Vicente P. Soloviev",
+        "Josh Kirsopp"
+      ],
+      "abstract": "Classical portfolio construction over large asset universes is a combinatorial selection problem that existing heuristics do not solve well at scale. Pauli Correlation Encoding (PCE) addresses this by representing the underlying clustering problem with far fewer qubits than one per asset, and a prior study showed it is competitive with classical methods on a single historical snapshot. This paper moves beyond that static test to a streaming deployment, in which the correlation structure and the portfolio are both re-estimated on a rolling basis, as a live rebalancing system would actually operate. We introduce two streaming variants -- PCE itself and a joint multi-cut variant, dPCE -- and evaluate both against a Buy & Hold baseline across window lengths, portfolio sizes up to several thousand assets, risk-aversion and transaction-cost settings, and measurement-shot budgets. Streaming PCE and dPCE consistently outperform the passive baseline, including during a market downturn where both lose money but PCE loses markedly less -- evidence that the method's value is not confined to rising markets. PCE also proves the more practical choice at scale, since dPCE's resource requirements and its sensitivity to rebalancing frequency both grow faster with portfolio size. We further report which operational choices -- rebalancing cadence, shot budget, and transaction-cost awareness -- matter most for a real deployment, and which matter less than commonly assumed.",
+      "primary_category": "quant-ph",
+      "categories": [
+        "quant-ph",
+        "cs.CE",
+        "q-fin.PM"
+      ],
+      "published": "2026-11-24T15:05:47Z",
+      "updated": "2026-11-24T15:05:47Z",
+      "abs_url": "https://arxiv.org/abs/2611.32769",
+      "pdf_url": "https://arxiv.org/pdf/2611.32769v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "portfolio optimization"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "量子相關編碼應用於大規模串流投組，實證與基準比較扎實。",
+      "summary": {
+        "title_zh": "使用泡利相關編碼的大規模串流連接序列投資組合最佳化",
+        "verdict": "提出泡利相關編碼的串流投資組合最佳化方法，在考慮交易成本與動態調整下擊敗被動基準。",
+        "problem": "大型資產池的傳統投資組合建構是組合選擇問題，現有啟發式演算法在大規模下表現不佳，且多數研究僅限於靜態快照。",
+        "method": "利用量子運算的泡利相關編碼（PCE）與其串流變體（PCE 與 dPCE），針對多達數千檔資產的滾動視窗與不同交易成本設定進行評估。",
+        "findings": "串流 PCE 與 dPCE 在回測中持續優於買入並持有基準，尤其在市場下行時 PCE 損失顯著較少，但論文未報告具體的夏普值或報酬數字。",
+        "implication": "可用於動態再平衡的實戰系統，其中基礎的再平衡頻率與交易成本意識對實際部署至關重要。",
+        "caveats": "dPCE 的資源需求與對再平衡頻率的敏感度隨資產規模增長較快，且實證未提供具體績效資料。",
+        "practicality": 3,
+        "tags": [
+          "投資組合最佳化",
+          "量子運算",
+          "資產配置",
+          "串流演算法"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2609.19013",
+      "title": "Routing Frictions and Executable Liquidity in Fragmented Markets",
+      "authors": [
+        "Wen-Ting Wang"
+      ],
+      "abstract": "Public blockchains can make many trading venues simultaneously visible and mechanically reachable, yet an order still has to pay to activate each additional venue: technological connectivity need not translate into economically integrated execution. Automated-market-maker (AMM) pools make this gap directly measurable, because exact pre-trade venue states, transaction-level routing costs, and realized venue use can be reconstructed jointly from public blockchain records. Using 13,768 sampled family-transactions from 29 Ethereum and Base token-pair families and 71 sibling pools, we document a sharp compression from gross to net execution opportunity: the equal-chain lower bound on gross multi-venue gains is 34.85%, while the corresponding upper bound after measured access costs is 6.89%, as access costs eliminate 80.45% of point-identified states with positive gross gains. Realized routing shows a distinct second contrast: actual multi-pool activation occurs in only 1.203% of the opportunity population, yet among 170 eligible realized integrated routes, observed allocation captures 94.8% of aggregate feasible gain. Holding recipient orders and exact venue states fixed, replacing the Ethereum routing-cost regime with Base's lower-cost regime materially expands executable integration under both state populations. For digital-market design, the results imply that blockchain scaling, cross-venue connectivity, and displayed liquidity do not by themselves establish economically integrated execution: integration is an order-specific property that depends on transaction-level access costs.",
+      "primary_category": "stat.CO",
+      "categories": [
+        "stat.CO",
+        "q-fin.ST"
+      ],
+      "published": "2026-07-18T23:32:44Z",
+      "updated": "2026-09-17T01:59:50Z",
+      "abs_url": "https://arxiv.org/abs/2609.19013",
+      "pdf_url": "https://arxiv.org/pdf/2609.19013v2",
+      "comment": "Revised version with updated title and manuscript",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "regime",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "分析區塊鏈AMM跨造市商路由摩擦，真實資料量化網格成本",
+      "summary": {
+        "title_zh": "碎片化市場中的路由摩擦與可執行流動性",
+        "verdict": "區塊鏈上的交易路由成本大幅壓縮了多池套利空間，通路成本消除了 80.45% 的正面毛利機會。",
+        "problem": "公有鏈雖提供多個可見且可觸及的交易場所，但技術上的連線並不等於經濟上整合的執行，交易路由摩擦會侵蝕流動性。",
+        "method": "使用自動造市商 (AMM) 的資料，分析來自 29 個 Ethereum 與 Base 代幣對家族及 71 個同質流動性池的 13,768 筆樣本交易。",
+        "findings": "多場所毛利的同鏈下限為 34.85%，扣除通路成本後的對應上限為 6.89%，通路成本消除了 80.45% 具備正面毛利的狀態。實際的多池活化僅發生在 1.203% 的機會母體中，但在 170 條符合資格的實際整合路徑上，觀察到的配置捕捉了 94.8% 的總可行收益。",
+        "implication": "區塊鏈擴容與跨場所連線無法自動建立經濟整合，實際執行高度取決於交易層級的存取成本。",
+        "caveats": "研究侷限於特定的公有鏈生態系與交易對樣本，未必能完全類推至傳統金融市場的碎片化結構。",
+        "practicality": 4,
+        "tags": [
+          "自動造市商",
+          "市場微結構",
+          "流動性碎片化",
+          "交易路由"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.07881",
+      "title": "A Distributed Method for Cooperative Transaction Cost Mitigation",
+      "authors": [
+        "Nikhil Devanathan",
+        "Logan Bell",
+        "Dylan Rueter",
+        "Stephen Boyd"
+      ],
+      "abstract": "Funds at large portfolio management firms may consist of many portfolio managers (PMs), each managing a portion of the fund and optimizing a distinct objective. Although the PMs determine their trades independently, the trade lists may be netted and executed by the firm. These net trades may be sufficiently large to impact the market prices, so the PMs may realize prices on their trades that are different from the observed midpoint price of the assets before execution. These transaction costs generally reduce the returns of a portfolio over time. We propose a simple protocol, based on methods from distributed convex optimization, by which a firm can communicate estimated transaction costs to its PMs, and the PMs can potentially revise their trades to realize reduced transaction costs. This protocol does not require the PMs to disclose their method of determining trades to the firm or to each other, nor does it require the PMs to communicate their trade lists with each other. As the number of adjustment rounds grows, the trades converge to the ones that are optimal for the firm. As a practical matter we observe that even just a few rounds of adjustment lead to substantial savings for the firm and the PMs.",
+      "primary_category": "math.OC",
+      "categories": [
+        "math.OC",
+        "q-fin.PM"
+      ],
+      "published": "2026-03-09T01:35:17Z",
+      "updated": "2026-03-09T01:35:17Z",
+      "abs_url": "https://arxiv.org/abs/2603.07881",
+      "pdf_url": "https://arxiv.org/pdf/2603.07881v1",
+      "comment": "28 pages, 4 figures",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "transaction cost"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance_reason": "提出分散式凸最佳化協議降低合作交易成本，推導完整且具實務價值",
+      "summary": {
+        "title_zh": "一種用於協同降低交易成本的分散式方法",
+        "verdict": "透過分散式凸最佳化協定，讓多位經理人在保有隱私下協調交易以降低衝擊成本。",
+        "problem": "大型資產管理公司的多位經理人各自獨立交易，彙總後的淨交易量過大會造成市場衝擊，進而侵蝕投資組合報酬。",
+        "method": "利用分散式凸最佳化方法的簡單通訊協定，在不需經理人透露交易策略或交易清單的前提下進行調整。適用於大型資產管理公司的投資組合管理，資料頻率未明。",
+        "findings": "隨著調整輪次增加，交易會收斂至對公司而言最佳的狀態；實務上僅需幾輪調整即可為公司與經理人節省大量成本，未報告具體績效數字。",
+        "implication": "大型機構可直接部署此協定來協調內部各個投資組合經理人的訂單，以減少市場衝擊並保護策略機密。",
+        "caveats": "論文未提供實際交易成本節省的具體數值或詳細的實證回測資料。",
+        "practicality": 4,
+        "tags": [
+          "交易成本",
+          "凸最佳化",
+          "分散式系統",
+          "投資組合管理",
+          "市場衝擊"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.11209",
+      "title": "SANOS Smooth strictly Arbitrage-free Non-parametric Option Surfaces",
+      "authors": [
+        "Hans Buehler",
+        "Blanka Horvath",
+        "Anastasis Kratsios",
+        "Yannick Limmer",
+        "Raeid Saqur"
+      ],
+      "abstract": "We present a simple, numerically efficient but highly flexible non-parametric method to construct representations of option price surfaces which are both smooth and strictly arbitrage-free across time and strike. The method can be viewed as a smooth generalization of the widely-known linear interpolation scheme, and retains the simplicity and transparency of that baseline. Calibration of the model to observed market quotes is formulated as a linear program, allowing bid-ask spreads to be incorporated directly via linear penalties or inequalities, and delivering materially lower computational cost than most of the currently available implied-volatility surface fitting routines. As a further contribution, we derive an equivalent parameterization of the proposed surface in terms of strictly positive \"discrete local volatility\" variables. This yields, to our knowledge, the first construction of smooth, strictly arbitrage-free option price surfaces while requiring only trivial parameter constraints (positivity). We illustrate the approach using S&P 500 index options",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "q-fin.MF"
+      ],
+      "published": "2026-01-16T11:33:39Z",
+      "updated": "2026-05-22T13:52:24Z",
+      "abs_url": "https://arxiv.org/abs/2601.11209",
+      "pdf_url": "https://arxiv.org/pdf/2601.11209v4",
+      "comment": "23 pages",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "bid-ask spread"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance_reason": "非母數選擇權曲面平滑且無套利構建，線性規劃有效率",
+      "summary": {
+        "title_zh": "SANOS：平滑且嚴格無套利的無母數期權曲面",
+        "verdict": "提出一種平滑且嚴格無套利的無母數期權曲面建構法，透過線性規劃進行校準，計算成本低。",
+        "problem": "如何建構同時具備平滑性、跨時間與履約價嚴格無套利，且計算效率高的期權價格曲面。",
+        "method": "使用線性規劃將市場報價校準為平滑的期權曲面，並透過離散區域波動率變數進行參數化，資料為 SPX 期權。",
+        "findings": "未報告具體績效數字，但指出該方法能透過線性規劃直接納入買賣價差，且計算成本明顯低於現行的隱含波動率曲面擬合常規。",
+        "implication": "可用於高效率建構無套利的期權曲面，適合需要快速校準與納入買賣價差的造市或定價系統。",
+        "caveats": "論文未提供實際交易績效或回測數字。",
+        "practicality": 4,
+        "tags": [
+          "期權曲面",
+          "無套利",
+          "線性規劃",
+          "區域波動率",
+          "SPX"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.11507",
+      "title": "Forecasting Index Rebalancing with Private Inventories",
+      "authors": [
+        "Khizar Qureshi",
+        "Jose Blanchet"
+      ],
+      "abstract": "Index rebalancing changes the stocks in an index or their weights. In turn, funds that track it trade after the change announcement. These changes give traders a chance to profit by getting ahead of the funds. Consider two traders who trade twice and then must close their positions. Each knows its own initial holdings but learns about its rival's from observed orders. Public forecasts of index membership guide their views of future returns. We construct two perfect Bayesian equilibria. We measure forecast loss by the reduction in expected net cost when one trader corrects orders based on a wrong forecast. The rival keeps its rules for trades and for inferring holdings. As the share of price impact that lasts to the next trade nears a threshold set by costs, small errors in the current return forecast can call for large trade changes and gains in one equilibrium. The other does not show this effect. This contrast holds near the threshold under small changes in common costs or small Gaussian execution noise. We derive exact gains and the best initial trade change subject to a size limit. We test post-announcement return forecasts with estimates of MSCI flows and stock returns over fifteen US review cycles, keeping calibration fixed from training data. Daily forecasts, added over time, track cumulative returns closely.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "math.OC",
+        "q-fin.TR"
+      ],
+      "published": "2026-12-07T17:08:08Z",
+      "updated": "2026-12-07T17:08:08Z",
+      "abs_url": "https://arxiv.org/abs/2612.11507",
+      "pdf_url": "https://arxiv.org/pdf/2612.11507v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [
+        "price impact",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合私有庫存與MSCI重組預測，實證檢驗十五個美國週期",
+      "summary": {
+        "title_zh": "利用私人庫存預測指數調整",
+        "verdict": "建構完美貝氏均衡來分析指數調整時的交易行為，發現特定條件下預測誤差會放大交易變動與利得。",
+        "problem": "在指數調整公告後，追蹤基金會進行交易，這給了交易員提前佈局獲利的機會。本文旨在探討當交易員擁有私有庫存並透過觀察訂單推斷對手持倉時的均衡策略。",
+        "method": "使用賽局理論與貝氏均衡模型，結合美國 15 個 MSCI 審查週期的日頻資料與預測進行實證。",
+        "findings": "當價格衝擊的持續比例接近成本設定的門檻時，當前報酬預測的小幅誤差可能在其中一種均衡中引發大規模的交易變動與獲利；另一種均衡則無此現象。實證部分透過估計 MSCI 資金流動與股票報酬，顯示累積的日頻預測能緊密追蹤累積報酬，但未直接報告具體的夏普值或絕對報酬數字。",
+        "implication": "可用於設計指數調整時的預測與執行策略，但需要精確估計價格衝擊與對手持倉的推斷機制。",
+        "caveats": "模型依賴特定的均衡假設，且實證部分未報告扣除交易成本後的實際淨利績效數字。",
+        "practicality": 3,
+        "tags": [
+          "指數調整",
+          "貝氏均衡",
+          "市場微結構",
+          "價格衝擊",
+          "資金流動"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
