@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-29",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.42444",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 10,
+      "value": 9,
+      "reason": "真實市場資料、細緻分析回測執行假設，有 AAAI 接受證明。"
+    },
+    {
+      "arxiv_id": "2612.42882",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "以大型語言模型做比特幣情緒預測，實證嚴謹且程式公開。"
+    },
+    {
+      "arxiv_id": "2612.42836",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "探討圖神經網路在共同衝擊下的注意力權重，偏理論與診斷工具。"
+    },
+    {
+      "arxiv_id": "2612.42477",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "極端值分布強固最佳化之理論推導，具明確極限定理。"
+    },
+    {
+      "arxiv_id": "2612.41768",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "結合鏈上身分與動態交易行為預測，實證完整且結果具參考性。"
+    },
+    {
+      "arxiv_id": "2612.42943",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "提出符號引導 Lasso 用於多因子回歸，理論與 ETF 回測兼備。"
+    },
+    {
+      "arxiv_id": "2612.42938",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討保險資本適足率的理論模型，與量化交易關聯間接。"
+    },
+    {
+      "arxiv_id": "2612.42129",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "混合卜瓦松風險模型的有限時間破產漸近性數學推導。"
+    },
+    {
+      "arxiv_id": "2606.18199",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "延伸共形預測法至尾端保證，有金融報酬最大化之實證應用。"
+    },
+    {
+      "arxiv_id": "2606.13431",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "以代理人模型模擬航運中斷，雖具規模但缺乏實際金融回測。"
+    },
+    {
+      "arxiv_id": "2606.12787",
+      "topic": "其他",
+      "evidence": "看不出來",
+      "relevance": 0,
+      "value": 4,
+      "reason": "探討全球企業服務與綠色數位轉型，與交易無關。"
+    },
+    {
+      "arxiv_id": "2606.10658",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "結合後量子密碼學與聯邦式 DeFi 架構，偏系統與借貸實作。"
+    },
+    {
+      "arxiv_id": "2608.18099",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "評估 AI 代理人在投資管理上的表現，基準與任務設計扎實。"
+    },
+    {
+      "arxiv_id": "2606.07290",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "沃爾泰拉平方根過程的邊界行為嚴謹數學推導，無實證回測。"
+    },
+    {
+      "arxiv_id": "2606.07276",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討保險訂價平衡性質與限制型 GLM 配適，對交易應用間接。"
+    },
+    {
+      "arxiv_id": "2606.03777",
+      "topic": "投組與風險",
+      "evidence": "看不出來",
+      "relevance": 1,
+      "value": 4,
+      "reason": "探討保險理賠與 AI 系統損失重建的框架，無量化交易應用。"
+    },
+    {
+      "arxiv_id": "2606.03158",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "探討雙重目標之家庭最佳投資組合選擇，數值模擬為主。"
+    },
+    {
+      "arxiv_id": "2606.01979",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "複雜系統中階層因果關係的技術性初階導論，偏理論。"
+    },
+    {
+      "arxiv_id": "2606.01122",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 7,
+      "reason": "神經網路 HJB-PIDE 求解器的診斷協議，方法嚴謹但偏數值工具。"
+    },
+    {
+      "arxiv_id": "2605.25766",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提出多變量最大尾部相依度量，有海平面極值與保險實證。"
+    },
+    {
+      "arxiv_id": "2605.22667",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 7,
+      "reason": "研究 MEV 拍賣中的不完全承諾問題，結合實證與賽局理論分析。"
+    },
+    {
+      "arxiv_id": "2605.18745",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 8,
+      "reason": "擴散代理模型的粒子濾波方法，獲 ICML 接受，方法扎實。"
+    },
+    {
+      "arxiv_id": "2605.23978",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 8,
+      "reason": "提出演算法回饋下的時間序列預測框架，理論推導部署風險。"
+    },
+    {
+      "arxiv_id": "2605.12142",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "具隨機不連續點的非線性過濾方程式推導，偏數學理論。"
+    },
+    {
+      "arxiv_id": "2605.10447",
+      "topic": "回測與研究方法",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "以統計模型檢定總體經濟代理人模型，僅透過模擬檢驗。"
+    },
+    {
+      "arxiv_id": "2605.05376",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "距離矩陣的挫折動力學模型，偏統計物理與數學結構。"
+    },
+    {
+      "arxiv_id": "2605.03703",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "雙變量 Hawkes 過程的極限與粗糙波動度應用，理論推導扎實。"
+    },
+    {
+      "arxiv_id": "2605.02248",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "透過傅立葉轉換推導多因子函數統計量，方法偏純數與分析。"
+    },
+    {
+      "arxiv_id": "2605.02085",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "基於特徵值的快速蒙地卡羅近似法，已發表於冬日模擬會議。"
+    },
+    {
+      "arxiv_id": "2605.01300",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 4,
+      "reason": "能見度圖相對強弱指標的步進式回測，樣本數與資產偏少。"
+    },
+    {
+      "arxiv_id": "2604.27732",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "推導廣義 Cape Cod 保險準備金方法的預測均方誤差解析式。"
+    },
+    {
+      "arxiv_id": "2604.27186",
+      "topic": "交易執行",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "評估模型預測控制在預算分配與行銷上的應用，採模擬驗證。"
+    },
+    {
+      "arxiv_id": "2604.25001",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "佔據擴散之圓柱投影逼近，應用於區域佔據波動度模型。"
+    },
+    {
+      "arxiv_id": "2604.24546",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "探討限制條件下的共調改善與柏 Pareto 最佳性，偏經濟理論。"
+    },
+    {
+      "arxiv_id": "2604.23983",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "多變量尾部相依相容性的幾何見證框架，理論推導完整。"
+    },
+    {
+      "arxiv_id": "2604.25954",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 1,
+      "value": 5,
+      "reason": "探討學校選擇市場中核心識別問題的計算複雜度，與金融無關。"
+    },
+    {
+      "arxiv_id": "2604.22995",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 7,
+      "reason": "從會計恆等式推導總體經濟資本深化運動方程式，實證紮實。"
+    },
+    {
+      "arxiv_id": "2604.22528",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "路徑簽名之馬利亞文微積分代數公式推導，應用於路徑相依選擇權。"
+    },
+    {
+      "arxiv_id": "2604.22463",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "相關高斯向量的量子類比編碼與分數隨機波動度模型應用。"
+    },
+    {
+      "arxiv_id": "2605.06678",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "基於 Wasserstein GAN 的氣候情境生成器，應用於乾旱保險風險管理。"
+    }
+  ]
+}

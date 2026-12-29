@@ -1,0 +1,511 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:41:05+08:00",
+  "scanned": 2654,
+  "eligible": 1972,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.42444",
+      "title": "When Backtests Lie: Execution Assumptions in Learned Market Making",
+      "authors": [
+        "Sunny Zhang",
+        "Katherine Shaw",
+        "Manas Kohli",
+        "Bosco Yu"
+      ],
+      "abstract": "Learned market-making policies are judged by replaying historical order books through a simulator, so their reported edge is only as reliable as that simulator's execution model. We study this on 95 sessions of order-by-order (MBO) data for E-mini S&P 500 futures (ES). We pair a learned market model with a simulator that tracks our exact position in each FIFO queue. A single data-feed convention can reverse a backtest's conclusion. The feed prints a fill record for an aggressing order at the trade price before removing it from its old resting price; a queue simulator that treats that record as a resting fill hands our orders phantom fills just as the market moves away. These rare fills (2-5%) are very favourable: a depth-ladder strategy goes from -\\$2.3k to +\\$4.8k per day, and its edge on a pre-registered holdout from +0.017 to +0.158 ticks per fill. Our simulator and the default L3 FIFO setup of the open-source HftBacktest make the same mistake; after the correction they agree on 99.94% of fills. Under correct execution, no passive ES strategy we tested has positive gross edge, even at 0.1 ms latency, and gradient-boosted trees add no predictive signal over a ridge baseline. A cross-market signal (ES leading Micro E-mini) gives a significant edge per order (+0.046 ticks) that disappears once the policy must hold inventory under a position limit. Across six strategies and four execution models, the execution model alone moves validation edge per fill by up to 0.41 ticks, more than any two strategies differ under one model. Assumptions forced by missing data matter as much as bugs: estimating queue position from L2 data, as any backtester without order IDs must, overstates edge per fill by up to 0.03 ticks on held-out days, as large as the phantom-fill effect. We propose cheap diagnostics for such errors and argue that execution realism, not model capacity, is the binding constraint.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.CP"
+      ],
+      "published": "2026-12-26T00:23:48Z",
+      "updated": "2026-12-26T00:23:48Z",
+      "abs_url": "https://arxiv.org/abs/2612.42444",
+      "pdf_url": "https://arxiv.org/pdf/2612.42444v1",
+      "comment": "5 pages. Accepted at the AAAI-27 workshops FinFM (Foundation Models and Generative AI for Finance), AI4TS (Artificial Intelligence for Time Series Analysis), and MultiRobust (Multi-Objective and Multi-Task Optimization for Robust AI)",
+      "journal_ref": "",
+      "keyword_score": 40,
+      "matched_keywords": [
+        "market making",
+        "order book",
+        "backtest",
+        "futures"
+      ],
+      "relevance": 10,
+      "value": 9,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "真實市場資料、細緻分析回測執行假設，有 AAAI 接受證明。",
+      "summary": {
+        "title_zh": "當回測說謊：學習型造市中的執行假設",
+        "verdict": "回測模擬器的執行假設比模型本身更關鍵，修正資料源與佇列假設後，測試的被動造市策略皆無真實超額報酬。",
+        "problem": "學習型造市策略的回測表現高度依賴模擬器的執行模型，微小的資料源約定或佇列假設差異可能完全扭轉回測結論。",
+        "method": "使用 95 個交易日的 E-mini S&P 500 期貨 (ES) 逐筆委託 (MBO) 資料，搭配追蹤 FIFO 佇列位置的模擬器進行實證。",
+        "findings": "資料源列印順序的微小差異會產生 2% 至 5% 的幻影成交，使深度階梯策略的日收益從 -$2.3k 變成 +$4.8k，且修正後所有被動 ES 策略在 0.1 毫秒延遲下皆無正毛利。",
+        "implication": "實務上必須高度重視執行模擬的真實性與 L2 資料估算佇列位置帶來的偏差，這比盲目增加模型容量更重要。",
+        "caveats": "本研究僅針對 ES 期貨的特定被動造市策略進行測試，結論未必能完全類化至其他資產類別。",
+        "practicality": 4,
+        "tags": [
+          "造市",
+          "限價單簿",
+          "回測陷阱",
+          "微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.23978",
+      "title": "Algometrics: Forecasting Under Algorithmic Feedback",
+      "authors": [
+        "Marc Schmitt"
+      ],
+      "abstract": "In algorithmic markets, predictive models become part of the data-generating process they aim to forecast. Once their outputs are converted into trades, allocations, execution schedules, or risk controls, they change the future data on which they are evaluated. I introduce algometrics, a framework for time series whose evolution depends on the predictive algorithms forecasting them. The framework distinguishes historical risk, measured under passive forecasting, from deployment risk, measured when forecasts drive actions. I prove three results. First, deployment risk is not identifiable from passive historical data alone: even in a one-step linear feedback model, infinitely many algorithm-mediated environments induce the same historical law while implying different deployment risks for the same forecaster. Second, historical model rankings can invert under crowding, so a predictor with lower passive error can have higher deployment error once similar algorithms are adopted. Third, randomized or instrumented actions identify short-horizon linear feedback, and I derive a finite-sample bound for deployment-risk estimation. These results suggest that time-series benchmarks in algorithmic markets should report feedback sensitivity alongside predictive accuracy.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "econ.EM",
+        "q-fin.ST",
+        "q-fin.TR"
+      ],
+      "published": "2026-05-13T20:05:54Z",
+      "updated": "2026-05-13T20:05:54Z",
+      "abs_url": "https://arxiv.org/abs/2605.23978",
+      "pdf_url": "https://arxiv.org/pdf/2605.23978v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance_reason": "提出演算法回饋下的時間序列預測框架，理論推導部署風險。",
+      "summary": {
+        "title_zh": "演算法計量學：在演算法回饋下的預測",
+        "verdict": "探討演算法預測影響資料生成過程的回饋效應，證明被動歷史資料無法識別部署風險。",
+        "problem": "在演算法市場中，預測模型的輸出會改變未來的資料生成過程，導致被動歷史資料評估失準。",
+        "method": "提出演算法計量學（Algometrics）框架，以理論證明分析一階線性回饋模型中的歷史風險與部署風險。",
+        "findings": "證明部署風險無法僅從被動歷史資料中識別、歷史模型排名在市場擁擠時可能倒置，並推導出短期線性回饋的有限樣本界線。未報告具體績效數字。",
+        "implication": "實務上的時間序列基於基準測試應同時報告回饋敏感度與預測準確度，避免模型上線後表現失常。",
+        "caveats": "理論推導偏多，實際交易環境中的複雜非線性回饋仍需更多實證支持。",
+        "practicality": 2,
+        "tags": [
+          "演算法交易",
+          "時間序列",
+          "市場微結構",
+          "計量經濟"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.21672",
+      "title": "Mislearning of Factor Risk Premia under Structural Breaks: A Misspecified Bayesian Learning Framework",
+      "authors": [
+        "Yimeng Qiu"
+      ],
+      "abstract": "While asset-pricing models increasingly recognize that factor risk premia are subject to structural change, existing literature typically assumes that investors correctly account for such instability. This paper studies how investors instead learn under a misspecified model that underestimates structural breaks. We propose a minimal Bayesian framework in which this misspecification generates persistent prediction errors and pricing distortions, and we introduce an empirically tractable measure of mislearning intensity $(Δ_t)$ based on predictive likelihood ratios. The empirical results yield three main findings. First, in benchmark factor systems, elevated mislearning does not forecast a deterministic short-run collapse in performance; instead, it is associated with stronger long-horizon returns and Sharpe ratios, consistent with an equilibrium premium for acute model uncertainty. Second, in a broader anomaly universe, this pricing relation does not generalize uniformly: mislearning is more strongly associated with future drawdowns, downside semivolatility, and other measures of instability, with substantial heterogeneity across anomaly families. Third, the cross-sectional relation between instability and mislearning is inherently conditional: while a monotonic link between break-proneness and average mislearning does not hold in the full cross-section, it re-emerges in low-friction (low-IVOL) environments where break-state severity is more comparable across assets.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.ST",
+        "q-fin.TR",
+        "stat.OT"
+      ],
+      "published": "2026-03-23T07:54:15Z",
+      "updated": "2026-03-31T23:16:16Z",
+      "abs_url": "https://arxiv.org/abs/2603.21672",
+      "pdf_url": "https://arxiv.org/pdf/2603.21672v3",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "sharpe ratio",
+        "drawdown",
+        "cross-sectional",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討結構性中斷下的因子風險溢酬誤學，實證分析深入。",
+      "summary": {
+        "title_zh": "結構性斷裂下的因子風險溢酬誤學：錯誤指定的貝氏學習框架",
+        "verdict": "本文建構貝氏學習框架探討低估結構性斷裂的影響，發現基準因子系統中高誤學對應較佳長期報酬，但異象宇宙中則伴隨回檔風險。",
+        "problem": "現有文獻多假設投資人能正確應對因子風險溢酬的結構性轉變。本文探討當投資人使用低估結構性斷裂的錯誤指定模型時，其學習過程與定價扭曲的影響。",
+        "method": "提出極簡的貝氏學習框架，並基於預測概似比率建構可實證的誤學強度指標。分析涵蓋基準因子系統與廣泛的異象宇宙，但摘要未揭露具體的資料頻率與樣本期間。",
+        "findings": "在基準因子系統中，高誤學不預示短期崩盤，反而與較佳的長天期報酬與夏普值相關；在異象宇宙中則與未來回檔及下行半變異數相關，且具家族異質性。未報告具體績效數字。",
+        "implication": "交易員可利用誤學強度指標衡量模型不確定性，評估長期溢酬或下行風險。此關係在低摩擦力環境中較為顯著。",
+        "caveats": "本文偏向理論與實證框架建立，未提供具體的策略回測資料與扣除交易成本後的淨績效。",
+        "practicality": 3,
+        "tags": [
+          "貝氏學習",
+          "結構性斷裂",
+          "因子風險溢酬",
+          "模型不確定性",
+          "異象"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.02677",
+      "title": "Uni-FinLLM: A Unified Multimodal Large Language Model with Modular Task Heads for Micro-Level Stock Prediction and Macro-Level Systemic Risk Assessment",
+      "authors": [
+        "Gongao Zhang",
+        "Haijiang Zeng",
+        "Lu Jiang"
+      ],
+      "abstract": "Financial institutions and regulators require systems that integrate heterogeneous data to assess risks from stock fluctuations to systemic vulnerabilities. Existing approaches often treat these tasks in isolation, failing to capture cross-scale dependencies. We propose Uni-FinLLM, a unified multimodal large language model that uses a shared Transformer backbone and modular task heads to jointly process financial text, numerical time series, fundamentals, and visual data. Through cross-modal attention and multi-task optimization, it learns a coherent representation for micro-, meso-, and macro-level predictions. Evaluated on stock forecasting, credit-risk assessment, and systemic-risk detection, Uni-FinLLM significantly outperforms baselines. It raises stock directional accuracy to 67.4% (from 61.7%), credit-risk accuracy to 84.1% (from 79.6%), and macro early-warning accuracy to 82.3%. Results validate that a unified multimodal LLM can jointly model asset behavior and systemic vulnerabilities, offering a scalable decision-support engine for finance.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "published": "2026-01-06T03:22:51Z",
+      "updated": "2026-01-06T03:22:51Z",
+      "abs_url": "https://arxiv.org/abs/2601.02677",
+      "pdf_url": "https://arxiv.org/pdf/2601.02677v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "transformer",
+        "llm",
+        "large language model",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出統一的多模態大型語言模型進行股票預測與系統性風險評估，表現顯著提升。",
+      "summary": {
+        "title_zh": "Uni-FinLLM：結合模組化任務頭的統一多模態大型語言模型，用於微觀股票預測與巨觀系統性風險評估",
+        "verdict": "提出名為 Uni-FinLLM 的多模態大型語言模型，透過共用 Transformer 與模組化任務頭聯合預測股票與系統性風險，準確率顯著提升。",
+        "problem": "現有金融系統多半將跨尺度預測任務分開處理，無法捕捉從個股波動到系統性脆弱度的跨尺度相依性。",
+        "method": "使用基於共用 Transformer 骨幹與模組化任務頭的統一多模態大型語言模型，同時處理金融文字、數值時間序列、基本面與視覺資料，並透過跨模態注意力與多工最佳化進行訓練。",
+        "findings": "股票方向預測準確率從 61.7% 提升至 67.4%，信用風險評估準確率從 79.6% 提升至 84.1%，巨觀預警準確率達到 82.3%。",
+        "implication": "可用作金融機構與監管單位的擴展型決策支援引擎，同時建模資產行為與系統性風險。",
+        "caveats": "未詳細說明交易成本及實際投資組合績效的扣除細節。",
+        "practicality": 4,
+        "tags": [
+          "大型語言模型",
+          "多模態",
+          "系統性風險",
+          "股票預測",
+          "跨模態注意力"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.00624",
+      "title": "Macro-aware time series forecasting via hierarchical mixed-frequency attention models",
+      "authors": [
+        "Daniel Cunha Oliveira",
+        "Kieran Wood",
+        "Stefan Zohren",
+        "Mihai Cucuringu",
+        "André Fujita"
+      ],
+      "abstract": "Deep learning models show promise in financial forecasting, yet their generalization is often undermined by small datasets, noisy signals, and non-stationarity. While meta-learning and related techniques mitigate some of these issues, they typically do not account for a core limitation in macro-financial prediction: the scarcity of distinct macroeconomic regimes that drive asset returns. We introduce HANET (Hierarchical Attention Network), a hybrid LSTM-based architecture that integrates macroeconomic domain knowledge through attention over long-run macro contexts while preserving high-frequency market dynamics. HANET organizes information in a hierarchical mixed-frequency structure, with daily asset-return signals nested within monthly macroeconomic windows, and introduces a Hierarchical Cross-Attention mechanism that reconciles low-frequency macro signals with high-frequency returns without discarding granular daily information. By framing regime selection as attention over macroeconomic contexts, the model adapts to scarce and shifting regimes. Empirically, across 55 liquid futures spanning multiple asset classes, HANET consistently outperforms neural forecasters that ignore macroeconomic information, particularly during turbulent periods, improving risk-adjusted returns and mitigating losses. Ablation studies show that these gains rely on structured macro conditioning rather than naive feature augmentation: an LSTM with the same macro representation performs poorly, and shuffling macro contexts substantially degrades performance. Finally, HANET provides interpretability through attention weights, highlighting which historical regimes are most influential for each forecast and linking macro conditions to portfolio outcomes. These results establish HANET as a systematic approach to integrating macroeconomic information into attention-based deep learning for financial forecasting.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "q-fin.CP"
+      ],
+      "published": "2026-05-30T08:56:32Z",
+      "updated": "2026-05-30T08:56:32Z",
+      "abs_url": "https://arxiv.org/abs/2606.00624",
+      "pdf_url": "https://arxiv.org/pdf/2606.00624v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "high-frequency",
+        "deep learning",
+        "regime",
+        "futures"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合總體經濟的階層式注意力時間序列預測模型，實證扎實。",
+      "summary": {
+        "title_zh": "透過階層式混合頻率注意力模型的總體經濟感知時間序列預測",
+        "verdict": "結合總體經濟與高頻市場動態的階層式注意力模型，在多類別期貨預測中顯著提升風險調整後報酬並減少虧損。",
+        "problem": "深度學習模型常受限於小樣本、雜訊與非平穩性，且總體經濟預測面臨驅動資產報酬的獨特總體經濟體制稀缺性。",
+        "method": "提出 HANET (Hierarchical Attention Network) 混合 LSTM 架構，將日頻資產報酬信號巢狀嵌入月頻總體經濟視窗，並引入階層式交叉注意力機制；測試涵蓋跨多個資產類別的 55 檔流動性期貨。",
+        "findings": "在市場動盪期間表現優於忽略總體經濟資訊的神經網路預測模型，消融實驗證實結構化總體經濟條件化為成效關鍵，未報告具體績效數字。",
+        "implication": "提供將總體經濟資訊系統性整合至注意力機制的深度學習預測方法，並透過注意力權重提供歷史體制的解釋能力。",
+        "caveats": "模型成效高度依賴結構化的總體經濟條件化設計，若採取單純特徵擴充或打亂總體經濟上下文則效能顯著劣化。",
+        "practicality": 4,
+        "tags": [
+          "時間序列預測",
+          "深度學習",
+          "總體經濟",
+          "注意力機制",
+          "期貨"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.07692",
+      "title": "Understanding the Long-Only Minimum Variance Portfolio",
+      "authors": [
+        "Nick L. Gunther",
+        "Alec N. Kercheval",
+        "Ololade Sowunmi"
+      ],
+      "abstract": "For a covariance matrix coming from a factor model of returns, we investigate the relationship between the long-only global minimum variance portfolio and the asset exposures to the factors. In the case of a 1-factor model, we provide a rigorous and explicit description of the long-only solution in terms of the parameters of the covariance matrix. For $q>1$ factors, we provide a description of the long-only portfolio in geometric terms. The results are illustrated with empirical daily returns of US stocks.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "q-fin.PM",
+        "q-fin.RM"
+      ],
+      "published": "2026-03-08T15:47:09Z",
+      "updated": "2026-03-08T15:47:09Z",
+      "abs_url": "https://arxiv.org/abs/2603.07692",
+      "pdf_url": "https://arxiv.org/pdf/2603.07692v1",
+      "comment": "25 pages, 6 figures",
+      "journal_ref": "",
+      "keyword_score": 14,
+      "matched_keywords": [
+        "factor model",
+        "stock",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討長多最小變異數投組的數學性質，推導嚴謹。",
+      "summary": {
+        "title_zh": "理解限多頭最小變異數連接組合",
+        "verdict": "探討因子模型共變異數矩陣下，限多頭最小變異數連接組合與因子曝險的關係，並提供幾何解法。",
+        "problem": "在僅能做多的限制下，如何明確解析全球最小變異數連接組合與資產因子曝險之間的數學與幾何關係。",
+        "method": "透過數學推導分析 1 因子與多因子模型下的共變異數矩陣參數，並使用美國股票的日報酬率進行實證說明。",
+        "findings": "針對 1 因子模型，推導出明確的限多頭解；針對多因子模型則提供幾何描述，論文中未報告具體的報酬率與夏普值數字。",
+        "implication": "此方法有助於量化分析師理解因子曝險對連接組合變異數的最佳化影響，可作為建構最小變異數策略時的理論參考。",
+        "caveats": "論文主要聚焦於理論推導與幾何特性，未提供扣除交易成本後的實際回測績效。",
+        "practicality": 2,
+        "tags": [
+          "最小變異數連接組合",
+          "因子模型",
+          "資產配置",
+          "共變異數矩陣"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.28524",
+      "title": "Modeling Joint Tail Risk and Dependence for Cryptocurrencies via a Copula-Based Semiparametric Framework",
+      "authors": [
+        "Cathy W. S. Chen",
+        "Takaaki Koike",
+        "Aaron E. P. Lin"
+      ],
+      "abstract": "This study proposes a Bayesian copula-based bivariate semiparametric framework for jointly forecasting Value-at-Risk (VaR) and Expected Shortfall (ES) while modeling cross-asset tail dependence. The marginal dynamics are specified using four ES-CAViaR-type models, including extensions incorporating Rogers-Satchell and Garman-Klass volatility measures. To construct the copula inputs, we use the empirical ranks of standardized residuals, which depend on the marginal parameters, thereby linking marginal tail dynamics and dependence modeling without requiring fully specified marginal distributions. Clayton and BB1 copulas are considered, and adaptive Markov chain Monte Carlo methods are used for estimation and joint tail-risk forecasting. A simulation study under a DCC-GARCH-$t$ data-generating process evaluates the finite-sample forecasting performance of the proposed framework. Using Bitcoin and Ethereum data, we evaluate one-step-ahead forecasts from 2020 to 2025 through a rolling-window forecasting scheme and compare the proposed models with Bayesian DCC-GARCH-N and DCC-GARCH-$t$ benchmarks. Rolling copula estimates also reveal time-varying asymmetry in Bitcoin-Ethereum tail dependence, with lower-tail dependence remaining higher than upper-tail dependence for most of the period. The proposed framework delivers competitive forecasting performance for both marginal and joint tail risk.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST"
+      ],
+      "published": "2026-11-21T03:21:51Z",
+      "updated": "2026-11-21T03:21:51Z",
+      "abs_url": "https://arxiv.org/abs/2611.28524",
+      "pdf_url": "https://arxiv.org/pdf/2611.28524v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "bitcoin",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合 Copula 與半母數框架預測聯合尾部風險，比特幣實證完整。",
+      "summary": {
+        "title_zh": "基於 Copula 的半參數框架建立加密貨幣聯合尾部風險與相依性模型",
+        "verdict": "提出貝氏 Copula 半參數框架聯合預測 VaR 與 ES，有效捕捉加密貨幣尾部相依性。",
+        "problem": "現有模型難以同時有效處理加密貨幣的邊際尾部動態與跨資產的尾部相依性。",
+        "method": "結合四種 ES-CAViaR 邊際模型與 Clayton、BB1 Copula，以比特幣與以太幣 2020 至 2025 年滾動視窗資料進行貝氏 MCMC 實證。",
+        "findings": "滾動 Copula 顯示下尾相依性多數時間高於上尾相依性，模型提供具競爭力的聯合尾部風險預測表現，但未報告具體誤差或績效數字。",
+        "implication": "適用於多資產加密貨幣投資組合的尾部風險控管，但須建置複雜的數值模擬程式。",
+        "caveats": "僅評估風險預測表現，未包含交易策略與成本驗證。",
+        "practicality": 3,
+        "tags": [
+          "Copula",
+          "尾部風險",
+          "加密貨幣",
+          "VaR",
+          "ES"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.24212",
+      "title": "Path-Space Robust Bayesian Portfolio Selection",
+      "authors": [
+        "Andy Au"
+      ],
+      "abstract": "A Bayesian investor learns an unknown asset drift from prices, but the price model itself may be wrong. The investor minimizes the squared distance between terminal wealth and a target, and an adversary may change the probability measure on observed price paths at a relative-entropy cost. The higher the ambiguity level, the cheaper this change is for the adversary. Since trading returns and the drift estimate depend on the same prices, one distortion affects both. In a complete market without trading constraints, any terminal wealth the investor can afford can be reached by trading, so the investor chooses terminal wealth first. The optimal terminal wealth is explicit up to one scalar equation, and the optimal strategy is the portfolio that replicates it. We then compare this robust investor with a non-robust one, who learns from the same prices but ignores the adversary. Our first result is that the robust investor trades less, both under Gaussian learning and for all priors that fix the sign of the drift. In these cases, the robust position has the same sign as the non-robust one and a smaller size, but for other priors it can be larger or have the opposite sign. Our second result is that the non-robust investor's strategy can have an infinite worst-case cost. This happens at every ambiguity level when the drift is known and nonzero, and whether learning prevents it depends on the prior. Under a Gaussian prior with positive variance the cost is finite, but under a prior that fixes the sign of the drift, it may be infinite above a critical ambiguity level. Our third result is for the precommitment mean--variance problem with Gaussian learning, where the investor also chooses the target. For a fixed weight on expected return, a higher ambiguity level leads to a lower target.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "math.OC"
+      ],
+      "published": "2026-06-23T06:55:09Z",
+      "updated": "2026-12-05T01:43:38Z",
+      "abs_url": "https://arxiv.org/abs/2606.24212",
+      "pdf_url": "https://arxiv.org/pdf/2606.24212v3",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "portfolio selection"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance_reason": "研究路徑空間穩健貝氏投組選擇，透過熵對偶簡化最佳化，理論深奧。",
+      "summary": {
+        "title_zh": "路徑空間穩健貝氏投資組合選擇",
+        "verdict": "探討具模型誤設風險下的貝氏投資組合選擇，證明穩健投資人通常交易較少且能避免非穩健策略的無限最差成本。",
+        "problem": "貝氏投資人在價格模型可能錯誤的情況下學習未知的資產漂移項，傳統非穩健策略可能面臨未知的模型風險與無限的最差情況成本。",
+        "method": "使用路徑空間穩健最佳化框架，結合相對熵成本的對手模型，探討完整市場下的終端財富複製與貝氏學習。",
+        "findings": "穩健投資人在高斯學習及固定漂移符號的先驗下交易規模較小；非穩健投資人的策略在已知非零漂移下可能產生無限最差成本；在預先承諾的均異異質問題中，較高的模糊水準會導致較低的目標。",
+        "implication": "實務上納入模型模糊性考量可有效抑制過度交易並控制極端市場情況下的最差成本，適用於資產配置模型設計。",
+        "caveats": "模型假設完整市場且無交易限制，這在實際高頻或流動性受限的市場中較難完全滿足。",
+        "practicality": 3,
+        "tags": [
+          "投資組合選擇",
+          "貝氏學習",
+          "穩健最佳化",
+          "資產配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.17396",
+      "title": "Measuring Trading Loss with Policy-Selected Transaction Data",
+      "authors": [
+        "Wen-Ting Wang"
+      ],
+      "abstract": "Transaction-based performance measures inherit the selection rule that generates observed fills. This matters in programmable markets because the policy being evaluated can change both the outcome attached to a trade and whether a latent opportunity becomes a trade. We represent latent opportunities as a marked point process and a trading policy as a predictable output kernel. The resulting fill process has a policy-selected compensator, so expected loss integrates a policy-dependent mark against a policy-dependent measure. The framework provides a common-path decomposition into changes on jointly served opportunities and changes due to entry and exit from the observed tape. It also states the identification boundary when only incumbent transactions are observed. A known-truth numerical design uses shared opportunity paths to evaluate the decomposition. Across a fixed validation grid, dynamic fees frequently reduce observed adverse loss through selected exits, including cases in which execution worsens on common fills. Rankings based on loss can also differ from service-constrained liquidity-provider surplus rankings. An application to two years of Uniswap transaction data then uses sharp rectangular completion bounds. The selected-tape ranking is descriptively clear but becomes undetermined under a small conditional hidden-opportunity budget. The results show when transaction-level policy comparisons require an opportunity ledger or an explicit sensitivity analysis for unobserved events.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.RM",
+        "q-fin.TR",
+        "stat.ME"
+      ],
+      "published": "2026-09-17T02:55:20Z",
+      "updated": "2026-09-17T02:55:20Z",
+      "abs_url": "https://arxiv.org/abs/2612.17396",
+      "pdf_url": "https://arxiv.org/pdf/2612.17396v1",
+      "comment": "30 pages",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance_reason": "衡量政策選擇交易資料下的交易損失，對執行評估方法有貢獻。",
+      "summary": {
+        "title_zh": "利用策略選擇的交易資料衡量交易損失",
+        "verdict": "建構標記點過程與可預測輸出核函數的框架，分析動態費率如何透過選擇性退場影響交易損失，並以 Uniswap 資料進行實證。",
+        "problem": "可編程市場中的交易績效衡量會受到策略選擇機制的影響，導致所觀察到的成交資料無法反映真實的潛在機會。",
+        "method": "使用標記點過程與策略相依的補償器建立數學框架，結合數值模擬與兩年的 Uniswap 交易資料進行實證分析。",
+        "findings": "動態費率經常透過選擇性退場減少觀察到的不利損失，且基於損失的排名可能與流動性提供者剩餘價值排名不同；詳細的具體績效數字未在論文中報告。",
+        "implication": "在進行交易層級的策略比較時，若缺乏完整的機會帳本或明確的敏感度分析，所觀察到的排名可能會因未觀察到的隱藏事件而變得不確定。",
+        "caveats": "當存在微小的條件式隱藏機會預算時，所選交易紀錄的排名即無法確定。",
+        "practicality": 3,
+        "tags": [
+          "市場微結構",
+          "流動性提供者",
+          "點過程",
+          "去中心化金融"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2608.03616",
+      "title": "Measuring the engine of a liquidation cascade: subcritical branching inside a first-order transition",
+      "authors": [
+        "Ramon Marc Garcia Seuma"
+      ],
+      "abstract": "We study seven major crypto-perpetual liquidation cascades (2022-2025), and in the largest of them we can watch the mechanism directly. From the on-chain fill log of a fully transparent venue we measure the branching ratio of that event -- the October 2025 crash, the largest on record -- in flight, with both of its factors observed and no free constants. It ran deeply subcritical: the structural ratio and the amplification bookkeeping both place it at $\\hatλ\\approx 0.1-0.2$ throughout, while a third, flow-based estimator falls through the climax rather than rising. All three agree on subcriticality within the venue, not on a common numerical level. Alongside them, 88% of all post-onset forced selling landed within thirty minutes and 63% of it was absorbed off-book by the venue's backstop, which drives the branching ratio down precisely at the climax. Across the full set of seven, at onset -- the minute ending the steepest hour of each crash -- the order parameter (mean inter-asset coupling) jumps by between 1.6 and 4.4 baseline standard deviations into a near-fully-ordered phase, while the susceptibility proxy $χ$ collapses in five of the seven events and diverges in none; the jump is invariant under subsampling. The transition is abrupt and scale-robust rather than critical, and its in-cascade signature lives in the liquidity sector: price impact spikes on two venues and two instruments while open interest clears by 25-70%. The natural mechanistic account, a Galton-Watson cascade with $λ= k \\tildeρ$, is then eliminated as a description of the pre-cascade state: both of its falsifiable predictions fail at simulated power >= 0.96, on proxied and on directly measured regressors alike. Severity is set by shock times map-in-path times liquidity withdrawal rather than by a diverging multiplier, which is why none of the scalar pre-state measures we can construct grades it.",
+      "primary_category": "physics.soc-ph",
+      "categories": [
+        "physics.soc-ph",
+        "q-fin.ST"
+      ],
+      "published": "2026-08-04T13:07:28Z",
+      "updated": "2026-08-04T13:07:28Z",
+      "abs_url": "https://arxiv.org/abs/2608.03616",
+      "pdf_url": "https://arxiv.org/pdf/2608.03616v1",
+      "comment": "13 pages, 5 figures, 3 tables. Part II of a series; Part I is arXiv:2607.27070",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [
+        "price impact",
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "利用鏈上資料實證分析加密貨幣清算瀑布的分支比率",
+      "summary": {
+        "title_zh": "衡量強平瀑布的引擎：一階相變內部的次臨界分支",
+        "verdict": "研究加密貨幣永續合約強平瀑布，發現其運作於次臨界狀態而非臨界狀態，嚴重程度由流動性撤出決定。",
+        "problem": "傳統模型常將大型強平事件視為臨界分支過程，本研究旨在透過真實鏈上資料檢驗其真實的動態機制與臨界特性。",
+        "method": "使用 2022 至 2025 年七大加密貨幣永續合約強平事件的鏈上成交日誌與高頻資料，計算分支比率與跨資產耦合等指標。",
+        "findings": "十月 2025 崩盤的分支比率估計值約為 0.1 至 0.2，呈現深度的次臨界狀態。事件發生時，平均資產間耦合跳升 1.6 至 4.4 個基準標準差，且 88% 的強制賣壓在三十分鐘內湧現，其中 63% 被交易所後盾在場外吸收。",
+        "implication": "實務上無法透過純粹的分支模型純量預判崩盤嚴重度，風險控管應聚焦於流動性撤出與跨資產耦合的監控。",
+        "caveats": "研究所分析的樣本主要集中於特定的完全透明交易所與七個大型加密貨幣事件。",
+        "practicality": 3,
+        "tags": [
+          "強平瀑布",
+          "市場微結構",
+          "流動性",
+          "相變",
+          "加密貨幣"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
