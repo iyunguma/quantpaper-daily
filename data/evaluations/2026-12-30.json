@@ -1,0 +1,327 @@
+{
+  "date": "2026-12-30",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.45357",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "以多天 LOBSTER 資料評估訂單簿標記與模型，實證扎實"
+    },
+    {
+      "arxiv_id": "2612.46032",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "探討鏈上造市商的夾心攻擊與滑價，實證分析完整"
+    },
+    {
+      "arxiv_id": "2612.43433",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 9,
+      "reason": "探討造市模擬的撮合模型與安慰劑檢驗，極具實務參考價值"
+    },
+    {
+      "arxiv_id": "2612.43403",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 4,
+      "reason": "使用對抗性合成資料進行貝氏強健交易，僅在模擬環境評估"
+    },
+    {
+      "arxiv_id": "2612.43535",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "證明回測金融網路邊緣信號的極限與樣本需求，分析深刻"
+    },
+    {
+      "arxiv_id": "2612.45911",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "指出金融大型語言模型代理人的經驗幻覺問題，實證與干預設計完整"
+    },
+    {
+      "arxiv_id": "2612.43316",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出交易代理人安全控制架構並進行蒙地卡羅模擬，偏向系統防護"
+    },
+    {
+      "arxiv_id": "2612.45617",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 5,
+      "reason": "探討預訓練 GPT-2 模型應用於股價預測與多任務損失，中規中矩"
+    },
+    {
+      "arxiv_id": "2612.46405",
+      "topic": "其他",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "提出事後解釋方法的多元評估架構，偏向機器學習可解釋性"
+    },
+    {
+      "arxiv_id": "2612.46322",
+      "topic": "波動度與衍生品",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "以累積量分析異質時間序列的多分形譜，偏向計量與統計物理"
+    },
+    {
+      "arxiv_id": "2612.44333",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "提出量化金融 AI 代理人的執行基準測試，涵蓋多項專業任務"
+    },
+    {
+      "arxiv_id": "2612.46208",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "研究體制轉換布朗風險模型中的最佳股利發放，推導嚴謹"
+    },
+    {
+      "arxiv_id": "2612.44187",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "探討獨立無限均值風險的條件均值風險分攤性質，偏保險數學"
+    },
+    {
+      "arxiv_id": "2612.44938",
+      "topic": "回測與研究方法",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "建構 Émery 拓撲下的生成對抗網路來近似半鞅，純理論與數值驗證"
+    },
+    {
+      "arxiv_id": "2612.44373",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "使用動差問題建立隨機順序的統一特徵並發展非參數檢定"
+    },
+    {
+      "arxiv_id": "2612.45402",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "系統性回顧金融時間序列生成的分類與評估，已刊登於期刊"
+    },
+    {
+      "arxiv_id": "2612.43699",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 7,
+      "reason": "建立歐美式選擇權的模型自由基本定理，推導嚴謹"
+    },
+    {
+      "arxiv_id": "2612.45625",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "探討對數凹性下預期短缺的界線與完整觀測值估計，數學推導為主"
+    },
+    {
+      "arxiv_id": "2612.45624",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "研究投資組合風險評估中的預期短缺尖銳界線與稽核模擬"
+    },
+    {
+      "arxiv_id": "2612.44673",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "連結 Hüsler--Reiss 分布與布萊克-舒爾斯公式，推導選擇權定價性質"
+    },
+    {
+      "arxiv_id": "2612.43596",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 4,
+      "reason": "建構金融模型風險的可解釋獎勵模型，實證結果有限"
+    },
+    {
+      "arxiv_id": "2612.43874",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 6,
+      "reason": "探討策略性風險分擔中納許均衡的多重性與唯一性，純理論推導"
+    },
+    {
+      "arxiv_id": "2604.17490",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "引入聯合互斥概念並給出極端損失界線，偏保險與計量理論"
+    },
+    {
+      "arxiv_id": "2604.07567",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "分析主權評級遷移計數的邊際持久性與動態 copula 相依性"
+    },
+    {
+      "arxiv_id": "2604.02909",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "透過凹延續將自動造市商的路由與套利統一為單一問題"
+    },
+    {
+      "arxiv_id": "2604.02279",
+      "topic": "投組與風險",
+      "evidence": "看不出來",
+      "relevance": 7,
+      "value": 4,
+      "reason": "提出機構資產管理的代理人策略配置管道，缺乏具體實證結果"
+    },
+    {
+      "arxiv_id": "2604.01299",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "橋接傳統與鞅薛丁格橋，推導弱最佳運輸的對偶形式"
+    },
+    {
+      "arxiv_id": "2604.00178",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "探討隨機信賴域最佳化的分層自適應取樣策略與樣本複雜度界線"
+    },
+    {
+      "arxiv_id": "2603.27940",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "研究弱超鞅最佳運輸問題的穩定性與單調性原理"
+    },
+    {
+      "arxiv_id": "2603.26290",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "揭露去中心化金融反洗錢機制的結構性漏洞與委託執行分離問題"
+    },
+    {
+      "arxiv_id": "2603.25338",
+      "topic": "造市與微結構",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 6,
+      "reason": "研究擴散搜尋中的最佳門檻重置策略，已刊登於物理期刊"
+    },
+    {
+      "arxiv_id": "2603.24190",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 1,
+      "value": 5,
+      "reason": "研究社會分層模型的非線性混沌動態與熱力學平衡，已刊登於 Chaos"
+    },
+    {
+      "arxiv_id": "2603.24064",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "推導同時獨立多結果下注的效用不變支援選擇與事件解耦"
+    },
+    {
+      "arxiv_id": "2603.22022",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討時間不一致隨機控制的 BSDE 機率表示法"
+    },
+    {
+      "arxiv_id": "2604.03274",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "分析去中心化流動性質押的財務動態與互連風險，已獲會議接受"
+    },
+    {
+      "arxiv_id": "2603.16006",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 6,
+      "reason": "透過福克-普朗克框架延伸異質報酬與財富稅中立性分析"
+    },
+    {
+      "arxiv_id": "2603.13581",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 7,
+      "reason": "給出單事件多項式全凱利公式的隱含狀態部位推導"
+    },
+    {
+      "arxiv_id": "2603.12140",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "為具有分散私有資訊的動態賽局提供遞迴表示法"
+    },
+    {
+      "arxiv_id": "2603.11660",
+      "topic": "投組與風險",
+      "evidence": "看不出來",
+      "relevance": 1,
+      "value": 4,
+      "reason": "探討個體理賠準備金的新方法，屬於精算實務討論"
+    },
+    {
+      "arxiv_id": "2603.09773",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 6,
+      "reason": "建立離散時間路徑簽名的全域通用近似定理，純數學推導"
+    }
+  ]
+}

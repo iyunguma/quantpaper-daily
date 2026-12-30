@@ -1,0 +1,528 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:33:49+08:00",
+  "scanned": 2669,
+  "eligible": 1980,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.43433",
+      "title": "How Much Does the Fill Model Matter? Fill Realism, Volume Matching and Placebo Tests in Market-Making Simulations on Binance Perpetuals",
+      "authors": [
+        "Anand Sisodiya"
+      ],
+      "abstract": "Backtests of passive market making depend on their fill model and on the baseline they are compared with. Using Tardis five-level order-book snapshots and trades for Binance perpetual futures, we show that a depth-imbalance quote-skewing rule looks profitable for BTCUSDT under a naive fill model (+341 USDT on five held-out days) but loses about 191 USDT once quotes are tick-aware and queue position is modelled. A volume-matched control shows that most of the gain over a vanilla quoter comes from trading less. In two frozen tests on BTCUSDT and ETHUSDT, an improvement over this control was not confirmed for both assets jointly. A third frozen test, on SOLUSDT, BNBUSDT, XRPUSDT and DOGEUSDT, supported a pooled improvement of 0.108 bps per fill. However, a time-shifted placebo signal reproduces about 80% of this improvement. An exploratory decomposition traces most of the placebo effect to signal-dependent widening, while skewing alone shows a small signal-specific improvement of about 0.028 bps per fill. All realistic specifications we tested lose money at zero fee. We recommend reporting fill-model sensitivity, volume-matched baselines and placebo signals.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR"
+      ],
+      "published": "2026-12-27T10:29:34Z",
+      "updated": "2026-12-27T10:29:34Z",
+      "abs_url": "https://arxiv.org/abs/2612.43433",
+      "pdf_url": "https://arxiv.org/pdf/2612.43433v1",
+      "comment": "5 pages, 2 figures, 11 tables. Code, protocols and results: https://github.com/sisodiyaanand/ofi-nse",
+      "journal_ref": "",
+      "keyword_score": 30,
+      "matched_keywords": [
+        "market making",
+        "backtest",
+        "futures"
+      ],
+      "relevance": 9,
+      "value": 9,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討造市模擬的撮合模型與安慰劑檢驗，極具實務參考價值",
+      "summary": {
+        "title_zh": "造市模擬中成交模型的重要性：幣安永續合約的成交真實度、成交量匹配與安慰劑測試",
+        "verdict": "回測造市策略高度依賴成交模型與基準設定，計入排隊機制與手續費後多數設定會虧損。",
+        "problem": "被動造市策略的回測結果極度取決於所用的成交模型及比較的基準， naive 的成交假設往往會帶來虛假的高獲利。",
+        "method": "使用 Tardis 的五檔限價單簿快照與幣安永續合約逐筆交易資料，針對多個加密貨幣資產進行造市模擬與樣本外測試。",
+        "findings": "使用 naive 成交模型時 BTCUSDT 的深度不平衡報價偏斜規則看似獲利 341 USDT，但加入逐檔感知與排隊模型後轉為虧損 191 USDT。成交量匹配控制組顯示多數超額報酬來自於減少交易，且所有真實規格測試在零手續費下皆為虧損。",
+        "implication": "實務上進行造市回測時，必須進行成交模型敏感度分析、使用成交量匹配基準並加入時間平移安慰劑信號以驗證 Alpha 的真實性。",
+        "caveats": "所有測試的真實規格設定在零手續費下皆呈現虧損，代表策略實作面臨極大的成本挑戰。",
+        "practicality": 4,
+        "tags": [
+          "造市",
+          "限價單簿",
+          "回測模擬",
+          "微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.46032",
+      "title": "PropAMMs: Liquidity Innovation and the Reincarnation of the Sandwich Attack",
+      "authors": [
+        "Ariah Klages-Mundt",
+        "Zhimeng Yang"
+      ],
+      "abstract": "PropAMMs (proprietary automated market makers) can quote tighter spreads by screening trades against stale prices, which can lead to more efficient onchain liquidity. However, that same pricing mechanism can be abused to spoof attractive simulated quotes while delivering less during execution. We model which orders reach the posted price and how much a venue can withhold once a trader or swap aggregator commits to a route. Going beyond quote-to-fill degradation in prior work, we characterize split-route slippage extraction, where a venue spoofs quotes to win a minority share of a larger swap and changes that small leg mid-execution to extract the entire order's slippage tolerance. This works because swap routers typically check slippage only on total output, recreating a sandwich attack from inside the swap. We show why positive markouts alone cannot distinguish better liquidity from extraction, and why venues quoting below cost can prefer small shares over the full trade. Tests across six aggregator families on Ethereum and Solana confirm this router exposure, while Ethereum and Base quote replays and live swaps document simulation-dependent pricing and severe small-leg shortfalls. Routers can close this gap by enforcing per-leg minimum outputs tied to committed quotes, limiting what any venue can withhold even when other legs vary.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.CR"
+      ],
+      "published": "2026-12-29T06:29:06Z",
+      "updated": "2026-12-29T06:29:06Z",
+      "abs_url": "https://arxiv.org/abs/2612.46032",
+      "pdf_url": "https://arxiv.org/pdf/2612.46032v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 37,
+      "matched_keywords": [
+        "market maker",
+        "slippage",
+        "liquidity"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討鏈上造市商的夾心攻擊與滑價，實證分析完整",
+      "summary": {
+        "title_zh": "自營自動化造市商：流動性創新與夾擠攻擊的轉世",
+        "verdict": "PropAMMs 透過過濾過時價格提供更窄價差，卻也重現了內嵌於交易路由中的夾擠攻擊。",
+        "problem": "探討PropAMM雖然能提供更佳的鏈上流動性，但其定價機制如何被濫用來欺騙掛單並在執行時榨取滑價。",
+        "method": "建立模型分析訂單成交與造市商截留的行為，並於以太坊與 Solana 上測試六個聚合器家族，結合以太坊與 Base 的報價重播及即時交換進行實證。",
+        "findings": "研究顯示造市商會利用欺騙性報價贏得較小比例的交易，並在執行中更改以榨取整筆訂單的滑價容忍度，未報告具體績效數字。",
+        "implication": "交易路由器必須強制執行與承諾報價相綁定的每筆分拆路徑最低產出，才能防止造市商惡意截留。",
+        "caveats": "過度依賴假設聚合器僅對總產出檢查滑價的漏洞。",
+        "practicality": 3,
+        "tags": [
+          "自動化造市商",
+          "鏈上流動性",
+          "夾擠攻擊",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.45911",
+      "title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+      "authors": [
+        "Yuxuan Zhao",
+        "Sijia Chen"
+      ],
+      "abstract": "We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations across six memory methods, three LLMs, and three market datasets show that this problem arises during both memory formation and memory reuse. During memory formation, trading returns reflect both market movements and trading actions. Agents may remember a profitable rebalance as a success even when it earned less than leaving holdings unchanged. During memory reuse, a lesson from a trade that outperformed its reference can lower the next decision's net return, even when the agent sees current market conditions and past reuse outcomes. Controlled experiments show that models can accurately select useful experiences when the rules for applying them are clear or can be learned from sufficient examples. In real markets, however, models still struggle to identify which experiences benefit current decisions, even when they state the conditions for reuse and check whether the current context matches. Stronger reasoning also does not consistently improve returns: it sometimes avoids harmful choices but can reduce returns by missing more profitable opportunities. Reliable financial memory requires correctly evaluating past actions and judging whether their lessons apply to current decisions. Our source code is available at https://github.com/AgenticFinLab/Experience-Mirage .",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-fin.PM"
+      ],
+      "published": "2026-12-29T04:27:27Z",
+      "updated": "2026-12-29T04:27:27Z",
+      "abs_url": "https://arxiv.org/abs/2612.45911",
+      "pdf_url": "https://arxiv.org/pdf/2612.45911v1",
+      "comment": "39 pages, 15 figures. Code and experimental results are available at https://github.com/AgenticFinLab/Experience-Mirage",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "指出金融大型語言模型代理人的經驗幻覺問題，實證與干預設計完整",
+      "summary": {
+        "title_zh": "真實報酬、誤導教訓：金融LLM Agent中的經驗海市蜃樓",
+        "verdict": "金融LLM Agent存在經驗海市蜃樓現象，真實交易經驗可能提供不可靠或有害的指導。",
+        "problem": "金融LLM Agent在記憶形成與記憶重用階段，常將市場波動與交易行為混淆，導致過去的經驗無法提供有效的決策指引。",
+        "method": "結合統計分析與控制實驗進行多年期評估，涵蓋六種記憶方法、三種LLM以及三個市場資料集。",
+        "findings": "研究顯示盈利的再平衡可能因報酬不及持股不動而被誤記為成功；重用過去表現優於參考的教訓反而可能降低後續決策的淨報酬，且更強的推理能力並未一致提升報酬。",
+        "implication": "建立可靠的金融記憶需要正確評估過去的行動，並精確判斷其教訓是否適用於當前的決策情境。",
+        "caveats": "模型在實際市場中仍難以辨識哪些經驗對當前決策真正有利，即使明確列出條件亦然。",
+        "practicality": 3,
+        "tags": [
+          "LLM",
+          "Alpha",
+          "記憶機制",
+          "金融Agent"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.44333",
+      "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+      "authors": [
+        "Zeyu Cao",
+        "Jessica Zhao",
+        "Ke Bai",
+        "Zhikang Dong",
+        "Shaosai Huang",
+        "Xiangning Lin",
+        "Yizhuo He",
+        "Yunfei Zhang",
+        "Jingyi Jia",
+        "Pawel Polak",
+        "Raphael Douady",
+        "Boqin Yuan",
+        "Hanwen Xing",
+        "Julien Yu",
+        "Minxuan Hu",
+        "Xin Lan",
+        "Youting Wang",
+        "Ziheng Chen",
+        "Guanming Liu",
+        "Yang Zhao",
+        "Wentao Gao",
+        "Jacqueline J. Pang",
+        "Peixuan Liu",
+        "Rui Lu",
+        "Shenbo Xu",
+        "Mingjun Sun",
+        "Yinchen Wu",
+        "Xiangyi Li",
+        "Zhihao Ouyang"
+      ],
+      "abstract": "Evaluating language models on quantitative finance tasks is challenging because such tasks require simultaneous mathematical rigor, domain expertise, and data engineering in a single executable artifact. We introduce QuantitativeFinance-Bench (QF-Bench), an execution-grounded benchmark for the computational core of professional quantitative finance. We have four main contributions. First, we curate 86 practitioner-authored tasks spanning derivatives pricing, fixed income, credit, risk management, factor research, backtesting, microstructure, and financial NLP. Each task is executed in a network-isolated Docker container with real financial data. Second, we introduce a hierarchical verification framework with more than 3,300 assertions across 86 tasks. These assertions encode domain-specific checks, including no-arbitrage bounds, put-call parity, and convergence diagnostics that are not captured by generic code-level tests. Third, we define Finance-Zero, a non-agentic baseline for difficulty calibration, and introduce automated error attribution for Computation, Convention, and Mislabeling errors. Fourth, we evaluate 38 Finance-Zero base-model configurations and 9 production CLI-agent configurations, finding that the best system achieves 61.7% pass@1 while the single-call baseline reaches 42.6%. A run passes only when all required deliverables and verifier checkpoints succeed.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI",
+        "q-fin.GN"
+      ],
+      "published": "2026-12-28T06:38:34Z",
+      "updated": "2026-12-28T06:38:34Z",
+      "abs_url": "https://arxiv.org/abs/2612.44333",
+      "pdf_url": "https://arxiv.org/pdf/2612.44333v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 10,
+      "matched_keywords": [
+        "backtesting"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出量化金融 AI 代理人的執行基準測試，涵蓋多項專業任務",
+      "summary": {
+        "title_zh": "QuantitativeFinance-Bench：在真實世界量化金融任務上評估 AI Agents 的基準測試",
+        "verdict": "提出 QF-Bench 評估 AI 在量化金融的表現，最佳系統 pass@1 達 61.7%。",
+        "problem": "在量化金融任務上評估語言模型相當困難，因為需要同時具備數學嚴謹性、領域專業知識與資料工程能力。",
+        "method": "使用包含 86 個由從業人員編寫的任務之執行導向基準測試 QF-Bench，並在隔離的 Docker 容器中以真實金融資料執行。評估了 38 種基礎模型配置與 9 種生產環境 CLI-agent 配置。",
+        "findings": "最佳系統達成 61.7% 的 pass@1，而單次呼叫的基準模型則達到 42.6%。透過階層式驗證框架進行超過 3,300 個斷言來確保無套利界線等領域特定檢查。",
+        "implication": "可用於檢驗 AI Agents 在衍生性金融商品定價、風險管理與回測等真實量化任務上的程式碼執行與領域邏輯正確性。模型要在複雜的金融工程任務達到全面可靠仍有進步空間。",
+        "caveats": "任務通過條件嚴苛，必須所有必要的交付項目與驗證檢查點皆成功才算通過。",
+        "practicality": 3,
+        "tags": [
+          "基準測試",
+          "量化金融",
+          "基礎模型",
+          "衍生性金融商品",
+          "回測"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.43535",
+      "title": "What Backtests Cannot See",
+      "authors": [
+        "Marcell Molnár"
+      ],
+      "abstract": "Can a backtest show whether indirect links in a financial network are worth trading? We prove a limit for comparisons of risk- and cost-adjusted performance. In a network model with quadratic trading costs, the signal-to-noise ratio of the comparison between a truncated signal and the full one is at most proportional to the square root of the utility lost by truncation. A sharp version covers every trading strategy and identifies the best experiment, a small position in the average state at the end of walks one edge longer than the truncation. The required sample grows geometrically with depth in either case. Coefficient tests of propagation and pricing do not have this problem. In a simulated weak network they detect the second edge in 98 percent of samples after five years. A backtest with known parameters detects it in 7 percent after fifty years. We study stocks, industries, crypto perpetuals, hourly data and stock volatility. Propagation is significant in seven of eight settings. In the seven return settings even the best experiment would need at least ten times the available data. Only in volatility is the second edge clearly priced. There the network improves one-day forecasts beyond a standard benchmark. A test fixed in advance confirms this in pooled data from six other markets, also beyond sector effects, although gains are small and not significant in every market. Return strategies built on the signals show no reliable profit after costs.",
+      "primary_category": "stat.AP",
+      "categories": [
+        "stat.AP",
+        "q-fin.RM",
+        "q-fin.ST"
+      ],
+      "published": "2026-12-27T13:18:18Z",
+      "updated": "2026-12-27T13:18:18Z",
+      "abs_url": "https://arxiv.org/abs/2612.43535",
+      "pdf_url": "https://arxiv.org/pdf/2612.43535v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 25,
+      "matched_keywords": [
+        "trading strategy",
+        "backtest",
+        "stock"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "證明回測金融網路邊緣信號的極限與樣本需求，分析深刻",
+      "summary": {
+        "title_zh": "回測無法看見的事：金融網路中長程傳遞與定價的極限",
+        "verdict": "回測無法有效評估網路間接連結的交易價值，僅在波動度預測中發現顯著定價效果但獲利有限。",
+        "problem": "回測是否能顯示金融網路中的間接連結是否值得交易？傳統回測在評估網路截斷訊號時面臨樣本需求呈幾何級數成長的極限。",
+        "method": "使用具備二次交易成本的網路模型與模擬弱網路，並對股票、產業、加密貨幣永續合約、小時資料與股票波動度等八種情境進行實證研究。",
+        "findings": "模擬顯示係數檢定在五年內有 98% 樣本可偵測第二條邊，但已知參數回測在五十年內僅能偵測 7%。八種情境中有七種具顯著傳遞性，但報酬情境下最佳實驗仍需至少十倍可用資料，僅波動度能清楚定價並改善一日預測。",
+        "implication": "網路結構分析在波動度預測上具備實際可行性，能超越標準基準與產業效應，但基於報酬訊號的交易策略在扣除成本後無法產生可靠利潤。",
+        "caveats": "報酬策略在扣除交易成本後沒有可靠利潤，且多數市場的增益很小且不具顯著性。",
+        "practicality": 3,
+        "tags": [
+          "金融網路",
+          "回測極限",
+          "波動度預測",
+          "交易成本",
+          "訊號雜訊比"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.23017",
+      "title": "W3alpha: A News-to-Alpha Benchmark for Utility-Driven Web3 Recommendation and Trading Backtesting",
+      "authors": [
+        "Jining Luan",
+        "Hongji Li",
+        "Boyi Zhang",
+        "Zihao Rao",
+        "Xinyu Fang",
+        "Hao Zeng",
+        "Ersheng Ni",
+        "Hanwen Du",
+        "Yongxin Ni",
+        "Youhua Li"
+      ],
+      "abstract": "Recommender systems have become an integral part of modern news platforms and have traditionally been optimized for engagement metrics such as click-through rate (e.g., Microsoft News and Toutiao). As news recommendation extends to specialized domains such as Web3, where information is highly time-sensitive and decision-oriented, ranking quality alone provides an incomplete view of recommendation value, motivating complementary evaluation of downstream economic utility. To address this gap, we introduce W3α, a News-to-Alpha benchmark built from an industrial Web3 information platform. It spans four years of manually curated news and diverse user interactions, with millisecond-resolution timestamps aligned with market data. Beyond standard recommendation benchmarking, W3α provides a quantitative trading evaluation protocol that converts recommended news into structured sentiment context and measures downstream utility under unified execution constraints and market frictions. We evaluate W3α with diverse recommendation models and controlled backtests, covering both ranking quality and downstream trading utility. Results show that backtesting complements ranking metrics by revealing return and risk patterns across market conditions and sentiment consistency.",
+      "primary_category": "cs.IR",
+      "categories": [
+        "cs.IR",
+        "cs.LG"
+      ],
+      "published": "2026-10-07T15:36:18Z",
+      "updated": "2026-10-07T15:36:18Z",
+      "abs_url": "https://arxiv.org/abs/2612.23017",
+      "pdf_url": "https://arxiv.org/pdf/2612.23017v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "backtesting",
+        "backtest",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合新聞推薦與 Web3 交易回測基準，實證完整。",
+      "summary": {
+        "title_zh": "W3alpha：用於效用導向 Web3 推薦與交易回測的新聞轉 Alpha 基準測試",
+        "verdict": "提出 W3alpha 基準測試，將 Web3 新聞推薦與下游交易回測結合，評估資訊的經濟效用。",
+        "problem": "傳統新聞推薦系統僅最佳化點擊率等參與度指標，在時間敏感且決策導向的 Web3 領域中，無法完整衡量推薦價值的下游經濟效用。",
+        "method": "使用來自工業級 Web3 資訊平台的四年期手動篩選新聞與用戶互動資料，具備毫秒級時間戳記並對齊市場資料，評估多種推薦模型與控制回測。",
+        "findings": "回測結果顯示，結合交易評估能揭示不同市場條件與情緒一致性下的報酬與風險模式，論文未報告具體的報酬率或夏普值數字。",
+        "implication": "可用於評估推薦系統在實際交易情境下的經濟價值，將新聞內容轉換為結構化情緒上下文進行回測。",
+        "caveats": "論文主要聚焦於基準測試與架構提出，未報告具體的交易績效數字。",
+        "practicality": 3,
+        "tags": [
+          "推薦系統",
+          "Alpha 因子挖掘",
+          "Web3",
+          "交易回測",
+          "情緒分析"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2610.01115",
+      "title": "Certified Alpha Capacity: Statistical Arbitrage When Learning Takes Time",
+      "authors": [
+        "Nicolò Bonacorsi"
+      ],
+      "abstract": "Statistical validation takes time, and alpha can decay before the evidence justifies deployment. We quantify the surviving opportunity through Certified Alpha Capacity: the maximum expected value remaining under prescribed false-deployment and power constraints. In a canonical Gaussian experiment, we derive an exact certification frontier and the sharp law $\\mathcal K_{α,β}/\\log(1/\\varepsilon)$ for residual information capacity just above it. Near the frontier, a single interim decision can preserve orders of magnitude more capacity than fixed-time testing. Mapping information into cash reveals why equally certifiable signals can retain different economic values. In the specified competitive equilibrium, lifetime information approaches the certification frontier exponentially as research costs vanish.",
+      "primary_category": "stat.ME",
+      "categories": [
+        "stat.ME",
+        "q-fin.MF"
+      ],
+      "published": "2026-10-01T05:53:02Z",
+      "updated": "2026-10-04T00:42:11Z",
+      "abs_url": "https://arxiv.org/abs/2610.01115",
+      "pdf_url": "https://arxiv.org/pdf/2610.01115v2",
+      "comment": "39 pages, 4 figures. Software and reproducibility materials: https://doi.org/10.5281/zenodo.23070742",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "statistical arbitrage",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance_reason": "提出統計套利中的認證Alpha容量理論，探討學習時間與殘餘資訊。",
+      "summary": {
+        "title_zh": "已認證的 Alpha 容量：當學習需要時間時的統計套利",
+        "verdict": "提出認證 Alpha 容量框架以量化統計檢定延遲下的殘餘價值，指出適時決策能保留更多容量。",
+        "problem": "統計驗證需要時間，Alpha 可能在證據足以支撐佈署之前就已經衰減。",
+        "method": "使用標準高斯實驗推導精確的認證邊界，並在特定競爭均衡下分析資訊與經濟價值的對應關係。",
+        "findings": "論文未報告具體績效數字或夏普值，主要貢獻在於數學推導認證邊界與殘餘資訊容量的漸近定律。",
+        "implication": "可用於評估研究延遲對統計套利策略的實際損耗，有助於最佳化訊號佈署的停損與驗證時機。",
+        "caveats": "模型基於標準高斯實驗的理論推導，未納入複雜市場微結構與交易成本的實證檢驗。",
+        "practicality": 2,
+        "tags": [
+          "統計套利",
+          "Alpha 因子挖掘",
+          "統計檢定",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.02455",
+      "title": "The Gibbs Posterior and Parametric Portfolio Choice",
+      "authors": [
+        "Christopher G. Lamoureux"
+      ],
+      "abstract": "Parametric portfolio policies may experience estimation risk. I develop a generalized Bayesian framework that updates priors, delivering a posterior distribution over characteristic tilts and out-of-sample returns that is the unique belief-updating rule consistent with the investor's utility function, requiring no model for the return generating process. The Gibbs posterior is the closest distribution to the prior in Kullback-Leibler divergence subject to utility maximization. The posterior's scaling parameter $λ$ controls the weight placed on data relative to the prior. I develop a KNEEDLE algorithm to select optimal $λ^*$ in-sample by trading off posterior precision against numerical fragility, eliminating the need for out-of-sample validation. I apply this to U.S. equities (1955-2024), and confirm characteristic-based gains concentrate pre-2000. I find that $λ^*$ varies meaningfully with risk aversion and depends on higher-order moments.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-03-02T22:54:55Z",
+      "updated": "2026-03-06T22:36:35Z",
+      "abs_url": "https://arxiv.org/abs/2603.02455",
+      "pdf_url": "https://arxiv.org/pdf/2603.02455v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "out-of-sample"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出廣義貝氏框架處理參數化投組選擇風險，實證涵蓋長期美股資料。",
+      "summary": {
+        "title_zh": "Gibbs 後驗與參數化投資組合選擇",
+        "verdict": "提出無需報酬生成模型的 Gibbs 後驗投資組合框架，免除樣本外驗證即可配置。",
+        "problem": "參數化投資組合策略會遭遇估計風險，且傳統貝氏方法過度依賴對報酬生成過程的模型假設。",
+        "method": "建立廣義貝氏框架的 Gibbs 後驗分佈與 KNEEDLE 演算法，資料涵蓋 1955 至 2024 年的美國股票市場。",
+        "findings": "未報告具體績效數字。實證確認特徵帶來的超額報酬主要集中在 2000 年以前，且最佳縮放參數會隨風險趨避程度與高階動差顯著變動。",
+        "implication": "可在不需要樣本外驗證的情況下進行參數配置，適合用來處理模型不確定性並結合投資人的特定效用函數。",
+        "caveats": "策略帶來的超額報酬收益主要集中在 2000 年之前。",
+        "practicality": 3,
+        "tags": [
+          "資產配置",
+          "貝氏統計",
+          "Alpha 因子",
+          "投資組合選擇"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.09127",
+      "title": "Robo-Advising in Motion: A Model Predictive Control Approach",
+      "authors": [
+        "Tomasz R. Bielecki",
+        "Igor Cialenco"
+      ],
+      "abstract": "Robo-advisors (RAs) are automated portfolio management systems that complement traditional financial advisors by offering lower fees and smaller initial investment requirements. While most existing RAs rely on static, one-period allocation methods, we propose a dynamic, multi-period asset-allocation framework that leverages Model Predictive Control (MPC) to generate suboptimal but practically effective strategies. Our approach combines a Hidden Markov Model with Black-Litterman (BL) methodology to forecast asset returns and covariances, and incorporates practically important constraints, including turnover limits, transaction costs, and target portfolio allocations. We study two predominant optimality criteria in wealth management: dynamic mean-variance (MV) and dynamic risk-budgeting (MRB). Numerical experiments demonstrate that MPC-based strategies consistently outperform myopic approaches, with MV providing flexible and diversified portfolios, while MRB delivers smoother allocations less sensitive to key parameters. These findings highlight the trade-offs between adaptability and stability in practical robo-advising design.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-01-14T03:53:55Z",
+      "updated": "2026-01-14T03:53:55Z",
+      "abs_url": "https://arxiv.org/abs/2601.09127",
+      "pdf_url": "https://arxiv.org/pdf/2601.09127v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "transaction cost"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "以模型預測控制（MPC）做動態資產配置與機器理財，有數值實驗。",
+      "summary": {
+        "title_zh": "動態機器理財：模型預測控制方法",
+        "verdict": "提出基於模型預測控制的動態多期資產配置框架，實證顯示其表現優於傳統短視型策略。",
+        "problem": "現有機器理財系統多依賴靜態的單期配置方法，難以在動態環境中處理實際限制。",
+        "method": "結合隱藏馬可夫模型與 Black-Litterman 模型預測資產報酬與共變異數。透過模型預測控制框架，納入換手率限制、交易成本與動態均異及風險預算準則進行數值實驗。",
+        "findings": "未報告具體績效數字。數值實驗表明，基於模型預測控制的策略持續優於短視型方法，其中動態均異模型提供靈活多元的配置，風險預算模型則帶來對關鍵參數較不敏感的平滑配置。",
+        "implication": "為實務上的機器理財系統設計提供兼顧適應性與穩定性的動態框架，能直接納入換手率與交易成本等限制。",
+        "caveats": "本研究僅進行數值實驗，缺乏真實市場歷史資料的完整實證回測。",
+        "practicality": 4,
+        "tags": [
+          "機器理財",
+          "資產配置",
+          "模型預測控制",
+          "隱藏馬可夫模型",
+          "Black-Litterman"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.03927",
+      "title": "A comprehensive review and analysis of different modeling approaches for financial index tracking problem",
+      "authors": [
+        "Vrinda Dhingra",
+        "Amita Sharma",
+        "Anubha Goel"
+      ],
+      "abstract": "Index tracking, also known as passive investing, has gained significant traction in financial markets due to its cost-effective and efficient approach to replicating the performance of a specific market index. This review paper provides a comprehensive overview of the various modeling approaches and strategies developed for index tracking, highlighting the strengths and limitations of each approach. We categorize the index tracking models into three broad frameworks: optimization-based models, statistical-based models and machine learning based data-driven approach. A comprehensive empirical study conducted on the S\\&P 500 dataset demonstrates that the tracking error volatility model under the optimization-based framework delivers the most precise index tracking, the convex co-integration model, under the statistical-based framework achieves the strongest return-risk balance, and the deep neural network with fixed noise model within the data-driven framework provides a competitive performance with notably low turnover and high computational efficiency. By combining a critical review of the existing literature with comparative empirical analysis, this paper aims to provide insights into the evolving landscape of index tracking and its practical implications for investors and fund managers.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "stat.ML"
+      ],
+      "published": "2026-01-07T13:47:55Z",
+      "updated": "2026-01-07T13:47:55Z",
+      "abs_url": "https://arxiv.org/abs/2601.03927",
+      "pdf_url": "https://arxiv.org/pdf/2601.03927v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 13,
+      "matched_keywords": [
+        "neural network",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "全面回顧與實證比較S&P 500指數追蹤的各種模型，結構清晰。",
+      "summary": {
+        "title_zh": "金融指數追蹤問題不同建模方法的全面綜述與分析",
+        "verdict": "本文全面綜述並實證比較了指數追蹤的三大建模方法，指出追蹤誤差波動率模型在追蹤精度上最佳。",
+        "problem": "被動投資的指數追蹤問題中存在多種建模方法，需要系統性地梳理並比較其優缺點與實證表現。",
+        "method": "使用 SPX 資料集進行實證研究，涵蓋最佳化、統計學與機器學習等三大類建模方法。",
+        "findings": "最佳化架構下的追蹤誤差波動率模型提供最精準的追蹤；統計架構下的凸共整合模型達到最佳的報酬風險平衡；帶有固定噪聲的深度神經網路則具備極低的周轉率與高運算效率。",
+        "implication": "投資人可依據對精度、風險平衡或周轉率的不同需求，選擇對應的最佳建模方法。",
+        "caveats": "本研究主要基於特定資料集的實證，未深入探討高頻交易或極端市場下的表現。",
+        "practicality": 4,
+        "tags": [
+          "指數追蹤",
+          "機器學習",
+          "最佳化",
+          "統計模型",
+          "被動投資"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
