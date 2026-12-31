@@ -1,0 +1,497 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:44:25+08:00",
+  "scanned": 2677,
+  "eligible": 1978,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.47039",
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "authors": [
+        "Anubhav Pandey"
+      ],
+      "abstract": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O(1) FP32 state), built around four components: a scale-invariant 10-level L2 + book-delta (ΔB_t) spatial encoder; a Bounded-Drive Oscillatory ZOH block pairing real exponential and 2x2 damped rotary complex modes under a convex tanh drive that provably guarantees |s_t^{(r)}| <= 1 and ||z_t^{(c)}||_2 <= \\sqrt{2} (cutting unseen-asset peak state norm 10.1x from 9.63 to 0.96); a residual hybrid GRU with exact Log-HAR anchoring; and an execution-aware multi-horizon head accelerated by fused FP32 Triton kernels (21x to 52x faster than PyTorch loops, 0.00 carry error). On 3.53M Near-OOT events (Jun 2025, unseen DOGE/XRP), all three tiers beat HAR-L2, 74-feature LightGBM-L2 (+670.8 bps), Ridge-L2, frozen 3.54M TickSSM 3 (-554.7 bps), and matched DeepLOB-GRU (+782.0 bps) on 60s net-of-spread PnL, reaching +1,015.0 bps (Base) and +992.1 bps (Nano INT8). Under 4 to 6 month Far-OOT stress (8.37M events, unseen SUI/AVAX), every baseline turns negative (-398 to -813 bps) while TickSSM 4 Base INT8 stays profitable (+344.4 bps, QLIKE 0.210). On 21-month OOT 60-day SUIUSDT, Base achieves +0.816 pooled VolIC and 0.346 QLIKE (3.42x lower than TickSSM 3).",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "cs.AI",
+        "cs.LG",
+        "q-fin.RM"
+      ],
+      "published": "2026-12-29T17:49:21Z",
+      "updated": "2026-12-29T17:49:21Z",
+      "abs_url": "https://arxiv.org/abs/2612.47039",
+      "pdf_url": "https://arxiv.org/pdf/2612.47039v1",
+      "comment": "17 pages, 7 figures, 7 tables. Code: https://github.com/koderAP/tickssm-4 ; Models: https://huggingface.co/collections/koderAP/tickssm-4",
+      "journal_ref": "",
+      "keyword_score": 50,
+      "matched_keywords": [
+        "limit order book",
+        "order book",
+        "liquidity"
+      ],
+      "relevance": 10,
+      "value": 9,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "真實市場與加密貨幣實證完整，多重期現與跨資產表現具參考價值。",
+      "summary": {
+        "title_zh": "TickSSM 4：用於完整限價單簿微結構預測的有界驅動振盪狀態空間模型",
+        "verdict": "提出 TickSSM 4 狀態空間模型，結合振盪動態與有界穩定性，在加密貨幣限價單簿預測中實現高穩健性與超額報酬。",
+        "problem": "傳統連續時間狀態空間模型僅處理逐筆交易資料，忽略多檔限價單簿流動性、振盪訂單流動態及跨價差執行真實性。",
+        "method": "使用 L2 與 book-delta 空間編碼器、有界驅動振盪零階保持（ZOH）區塊、殘差混合 GRU 與 Log-HAR 錨定，並透過 Triton 核心加速。資料涵蓋 2025 年 6 月之 353 萬筆 Near-OOT 事件及 4 至 6 個月 Far-OOT 壓力測試資料。",
+        "findings": "Base 模型在 60 秒淨價差 PnL 達 +1,015.0 bps，優於 LightGBM-L2 的 +670.8 bps 及 DeepLOB-GRU 的 +782.0 bps。在 Far-OOT 壓力測試中，所有基準模型轉為負報酬（-398 至 -813 bps），而 TickSSM 4 Base INT8 保持獲利（+344.4 bps，QLIKE 0.210）。",
+        "implication": "適用於高頻限價單簿的微結構預測與造市執行，其極低的狀態記憶體需求與跨資產穩定性利於實際低延遲佈署。",
+        "caveats": "實證主要針對加密貨幣資產（如 DOGE、XRP、SUI、AVAX），推廣至傳統資產類別仍需進一步驗證。",
+        "practicality": 5,
+        "tags": [
+          "狀態空間模型",
+          "限價單簿",
+          "高頻交易",
+          "微結構預測",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.47527",
+      "title": "The Price of Protection Against Adverse Residual Correlations",
+      "authors": [
+        "William S. Smyth"
+      ],
+      "abstract": "Our study concerns a manager who has been asked to protect a minimum-variance portfolio against correlations that prove worse than estimated. Protection means a reduction in worst-case variance, where the worst case keeps each asset's variance and its covariance with an index of the same assets and lets the remaining (residual) correlations turn as adverse as possible. Worst-case variance is defined by an optimisation over correlation matrices, not by a formula. We derive a simple formula that never understates it, give the best possible guarantee of its accuracy and show when a portfolio chosen with it is truly optimal. To our knowledge all three are new. To obtain protection the manager can tighten the limit on total long and short positions (gross tightening) or keep it and change the mix of holdings (reallocation). Either remedy raises the portfolio's estimated variance, and the percentage increase is the price of protection. Reallocation delivers every level of protection that gross tightening can and never at a higher price. It also delivers protection that gross tightening cannot. A small amount of protection typically costs very little under reallocation because the price grows with the square of the amount. Under gross tightening a fund at its limit typically pays in proportion to the amount. In an application to United States equities reallocation halved worst-case variance at four decisions in five and gross tightening at fewer than one in ten. Where reallocation did so, it lowered realised variance by about 30%.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-12-30T00:48:58Z",
+      "updated": "2026-12-30T00:48:58Z",
+      "abs_url": "https://arxiv.org/abs/2612.47527",
+      "pdf_url": "https://arxiv.org/pdf/2612.47527v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "推導應對極端相關性的最小變異投組保護公式，實證完整。",
+      "summary": {
+        "title_zh": "防範不利殘差相關係數的保護成本",
+        "verdict": "探討如何為最小變異數組合提供防範殘差相關係數惡化的保護，發現資產重新配置在成本與保護效果上皆優於收緊部位限制。",
+        "problem": "投資組合管理者需要保護最低變異數組合免受實際相關係數惡於估計值的影響。透過最佳化推導出最差情況變異數的上限公式。",
+        "method": "運用相關係數矩陣的最佳化理論與美國股票市場實證，分析總長短倉限制與資產重新配置兩種保護作法。",
+        "findings": "在美國股票的應用中，重新配置在五分之四的決策中將最差情況變異數減半，而收緊部位限制則不到十分之一。在成功減半最差情況變異數的情況下，重新配置將實現變異數降低了約 30%。",
+        "implication": "實務上應優先採用資產重新配置來取得相關係數惡化的防護，因其初期保護成本極低且能達成更佳效果。",
+        "caveats": "本研究主要針對美國股票市場與特定最差情況定義，其在其他資產類別的適用性仍需驗證。",
+        "practicality": 4,
+        "tags": [
+          "投資組合最佳化",
+          "風險管理",
+          "相關係數",
+          "資產配置"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.46849",
+      "title": "Apparent predictability and hidden dynamics of imperfectly observed valuation gaps",
+      "authors": [
+        "Alejandro Rodriguez Dominguez",
+        "Miquel Noguer i Alonso"
+      ],
+      "abstract": "The predictability of a valuation gap is read as evidence about how quickly the gap is corrected. The reading fails when the gap is observed imperfectly, because the components that make the observed gap more predictable conceal the dynamics of the persistent gap. A vector of gaps is described as a stationary Langevin system whose predictable energy separates into a part required by stationarity, parts due to the dispersion of correction speeds and to irreversible circulation between gaps, carried for diffusions by the probability current, and a residual. Additive transient components leave the antisymmetric lagged covariance unchanged, raise the apparent correction speed and the predictable fraction, and contract the normalized circulation with the square of the signal share when the noise is proportional to the latent covariance. Circulation sampled at a finite interval vanishes at multiples of half the rotation period, and the profile of autocorrelations across horizons separates persistent from transient components where one lag cannot. Simulations of controlled systems delimit what realistic samples can recover. In daily premiums of exchange traded funds to net asset value, transient components account for nearly all of the daily variation, the persistent gap corrects far more slowly than the observed gap suggests, the horizon profile out of sample follows the state space description, creations and redemptions respond to the persistent component only, and the transient component of international funds follows the asynchrony of net asset values. Observed circulation is small among funds and currency parity deviations, while latent circulation is not determined.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-12-29T15:59:52Z",
+      "updated": "2026-12-29T15:59:52Z",
+      "abs_url": "https://arxiv.org/abs/2612.46849",
+      "pdf_url": "https://arxiv.org/pdf/2612.46849v1",
+      "comment": "32 Pages, 8 Tables, 4 Figures and 13 Pages of Supplementary material",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "分析未完美觀察之評價落差的隱藏動態，ETF溢價實證具洞察力。",
+      "summary": {
+        "title_zh": "不完美觀測評價缺口的表面可預測性與隱藏動態",
+        "verdict": "揭示不完美觀測的評價缺口會掩蓋真實動態，瞬態成分會誇大可預測性，而 ETF 申贖僅對持久性成分做出反應。",
+        "problem": "當評價缺口被不完美觀測時，使觀測缺口更具可預測性的成分會掩蓋持久缺口的真實動態，導致傳統的可預測性解讀失效。",
+        "method": "利用平穩 Langevin 系統描述缺口向量，分析擴散的概率流、滯後共變異數與離散抽樣性質，並透過模擬與 ETF 對淨資產價值的每日溢價進行實證。",
+        "findings": "在 ETF 的每日溢價中，瞬態成分幾乎占了所有每日變異，持久缺口的修正速度遠比表面觀測到的慢，未報告具體績效數字。",
+        "implication": "在處理帶有雜訊的價差或評價缺口時，不能直接將表面可預測性解讀為真實的均值回歸速度，須分離瞬態與持久成分。",
+        "caveats": "潛在循環在實證中無法被完全確定，且模型假設高度依賴系統的平穩性與離散抽樣頻率。",
+        "practicality": 3,
+        "tags": [
+          "評價缺口",
+          "市場微結構",
+          "ETF 溢價",
+          "隨機微分方程"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.08553",
+      "title": "Generative Adversarial Regression (GAR): Learning Conditional Risk Scenarios",
+      "authors": [
+        "Saeed Asadi",
+        "Jonathan Yu-Meng Li"
+      ],
+      "abstract": "We propose Generative Adversarial Regression (GAR), a framework for learning conditional risk scenarios through generators aligned with downstream risk objectives. GAR builds on a regression characterization of conditional risk for elicitable functionals, including quantiles, expectiles, and jointly elicitable pairs. We extend this principle from point prediction to generative modeling by training generators whose policy-induced risk matches that of real data under the same context. To ensure robustness across all policies, GAR adopts a minimax formulation in which an adversarial policy identifies worst-case discrepancies in risk evaluation while the generator adapts to eliminate them. This structure preserves alignment with the risk functional across a broad class of policies rather than a fixed, pre-specified set. We illustrate GAR through a tail-risk instantiation based on jointly elicitable $(\\mathrm{VaR}, \\mathrm{ES})$ objectives. Experiments on S\\&P 500 data show that GAR produces scenarios that better preserve downstream risk than unconditional, econometric, and direct predictive baselines while remaining stable under adversarially selected policies.",
+      "primary_category": "stat.ML",
+      "categories": [
+        "stat.ML",
+        "cs.LG",
+        "math.OC",
+        "q-fin.PM",
+        "q-fin.RM"
+      ],
+      "published": "2026-03-09T16:16:59Z",
+      "updated": "2026-03-09T16:16:59Z",
+      "abs_url": "https://arxiv.org/abs/2603.08553",
+      "pdf_url": "https://arxiv.org/pdf/2603.08553v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 8,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "提出生成式對抗迴歸學習條件風險情境，S&P 500實證完整。",
+      "summary": {
+        "title_zh": "生成對抗迴歸：學習條件風險情境",
+        "verdict": "提出生成對抗迴歸框架，透過與風險目標對齊的生成器來學習條件風險情境。",
+        "problem": "現有模型難以在條件風險情境的生成中同時保持與下游風險目標的一致性與穩健性。",
+        "method": "結合可引出泛函的迴歸特徵與極大極小值對抗最佳化策略。應用於 S&P 500 資料，聚焦於尾部風險的 VaR 與 ES 聯合目標。",
+        "findings": "實驗顯示 GAR 產生的情境能比無條件、計量經濟及直接預測基準更好地保留下游風險，且在對抗政策下保持穩定，未報告具體績效數字。",
+        "implication": "可用於動態風險管理與壓力測試中的情境生成，前提是需建置對抗訓練架構。",
+        "caveats": "論文未提供扣除交易成本後的具體損益資料。",
+        "practicality": 3,
+        "tags": [
+          "機器學習",
+          "風險管理",
+          "生成模型",
+          "壓力測試"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.45402",
+      "title": "Financial Time-Series Generation: A Systematic Survey of Taxonomy, Evaluation, Datasets, and Open Challenges",
+      "authors": [
+        "Yingxiao Zhang",
+        "Jiaxin Duan",
+        "Yue Zou",
+        "Ke Feng",
+        "Jing Xiao"
+      ],
+      "abstract": "The rapid advancement of generative artificial intelligence has catalyzed a paradigm shift in quantitative finance, transitioning from traditional point forecasting toward comprehensive financial time-series generation (FTSG) across extrapolation, imputation, and full-scale data synthesis. This transition is motivated by the critical need to simulate rare market regimes, reconstruct incomplete historical records, and produce privacy-preserving synthetic environments for stress testing and trading execution. However, empirical financial properties - including heavy tails, volatility clustering, non-stationarity, and regime shifts - pose severe hurdles for generic generative frameworks. In this systematic survey, we review 131 studies from 2021 to early 2026 to bridge the gap between machine learning capabilities and econometric validity. We introduce a two-level taxonomy structuring the domain across task formulations and algorithmic families, establishing a multi-dimensional evaluation protocol encompassing distributional fidelity, stylized facts preservation, and downstream utility. Furthermore, we catalog curated financial databases and benchmark suites while addressing empirical dataset construction pitfalls. Finally, we identify pivotal open challenges in causal representation learning, econometrically bounded modeling, and online adaptation under distribution shifts. This review provides a standardized roadmap for developing robust, domain-aligned financial generative models.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG",
+        "cs.CL"
+      ],
+      "published": "2026-12-27T17:11:58Z",
+      "updated": "2026-12-27T17:11:58Z",
+      "abs_url": "https://arxiv.org/abs/2612.45402",
+      "pdf_url": "https://arxiv.org/pdf/2612.45402v1",
+      "comment": "43 pages, 7 figures. Published in npj Artificial Intelligence (ISSN 3005-1460, Springer Nature)",
+      "journal_ref": "",
+      "keyword_score": 4,
+      "matched_keywords": [
+        "regime",
+        "empirical"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "系統性回顧金融時間序列生成的分類與評估，已刊登於期刊",
+      "summary": {
+        "title_zh": "金融時間序列生成：分類、評估、資料集與開放性挑戰之系統性文獻綜述",
+        "verdict": "本論文系統性梳理 131 篇金融時間序列生成研究，提出雙層分類法與多維度評估協議，為實務界提供模型開發藍圖。",
+        "problem": "傳統點預測已無法滿足需求，急需全面的金融時間序列生成來模擬極端市場體制、重建歷史紀錄及進行壓力測試。然而，金融資料的厚尾、波動率群聚與非平穩性對通用生成框架構成嚴峻挑戰。",
+        "method": "針對 2021 年至 2026 年初的 131 項研究進行系統性綜述，建立跨任務與演算法家族的雙層分類法，並涵蓋多維度評估協議與資料庫清單。",
+        "findings": "論文未報告具體績效數字，但系統性歸納了現有生成模型在分配保真度、風格化事實保留及下游效用上的評估指標與開放性挑戰。",
+        "implication": "可用作開發領域對齊之金融生成模型的標準化參考指南，有助於建立更穩健的壓力測試與交易執行模擬環境。",
+        "caveats": "本研究為文獻綜述，未直接提供可落地的具體演算法程式碼或新模型實證績效。",
+        "practicality": 2,
+        "tags": [
+          "時間序列生成",
+          "生成式人工智慧",
+          "計量經濟學",
+          "壓力測試",
+          "風格化事實"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.16805",
+      "title": "Contagion Effects of Heterogeneous Cyber Risk on Network Security and Systemic Stability",
+      "authors": [
+        "Elisa Botteghi",
+        "Martino S. Centonze",
+        "Davide Pastorello",
+        "Daniele Tantari"
+      ],
+      "abstract": "Understanding how heterogeneous cyber risk shapes security investments and contagion is a key challenge for the resilience of interconnected digital systems. Existing studies on cybersecurity investments and network contagion typically rely on homogeneous assets, uniform attack incentives, or non-strategic threat propagation. We develop a Stackelberg security game that combines contagion dynamics with heterogeneous cyber risk, allowing attackers and defenders to assign different values to network nodes, reflecting differences in asset criticality, information, and objectives. We characterize the equilibrium allocation of cybersecurity investments and derive an analytical approximation for the optimal defense strategy based on endogenous network protection metrics. We show that cyber-risk heterogeneity significantly affects attack incentives and resource allocation, while neglecting it leads to systematic defense misallocation. Our results suggest that cybersecurity policies should leverage both actual and perceived differences in node criticality, as cyber-deception mechanisms can create strategic misperceptions that redirect attacks and enhance systemic resilience.",
+      "primary_category": "cs.CR",
+      "categories": [
+        "cs.CR",
+        "cs.GT",
+        "cs.SI",
+        "q-fin.RM"
+      ],
+      "published": "2026-01-23T14:56:24Z",
+      "updated": "2026-10-05T08:51:48Z",
+      "abs_url": "https://arxiv.org/abs/2601.16805",
+      "pdf_url": "https://arxiv.org/pdf/2601.16805v2",
+      "comment": "Title changed, new sections added",
+      "journal_ref": "Economic Modelling, Volume 165, 2026, 107854, ISSN 0264-9993",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "結合貝氏差別隱私與聯邦生存學習進行信用風險建模，實證完整且已刊登。",
+      "summary": {
+        "title_zh": "異質網路安全風險在系統穩定度與網路安全上的感染效應",
+        "verdict": "開發 Stackelberg 安全賽局模型，探討異質網路風險對防禦資源配置與系統穩定度的影響。",
+        "problem": "現有研究多依賴同質資產或非策略性威脅傳播，忽略了資產關鍵性與資訊差異帶來的異質風險。",
+        "method": "使用 Stackelberg 安全賽局結合感染動態學，分析異質網路風險下的均衡資產配置與最佳防禦策略，並推導基於內生網路保護指標的解析近似解。",
+        "findings": "研究顯示網路風險異質性會顯著影響攻擊誘因與資源配置，忽略此異質性將導致系統性的防禦資源配置錯誤。未報告具體績效數字。",
+        "implication": "資安政策應善用節點關鍵性的實際與感知差異，透過網路欺騙機制重導攻擊並提升系統韌性。",
+        "caveats": "模型建立在理論賽局推導之上，缺乏真實市場或大型網路攻擊資料的實證檢驗。",
+        "practicality": 2,
+        "tags": [
+          "資安風險",
+          "系統穩定度",
+          "賽局理論",
+          "網路安全"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2601.18801",
+      "title": "Design-Robust Event-Study Estimation under Staggered Adoption Diagnostics, Sensitivity, and Orthogonalisation",
+      "authors": [
+        "Craig S Wright"
+      ],
+      "abstract": "This paper develops a design-first econometric framework for event-study and difference-in-differences estimands under staggered adoption with heterogeneous effects, emphasising (i) exact probability limits for conventional two-way fixed effects event-study regressions, (ii) computable design diagnostics that quantify contamination and negative-weight risk, and (iii) sensitivity-robust inference that remains uniformly valid under restricted violations of parallel trends. The approach is accompanied by orthogonal score constructions that reduce bias from high-dimensional nuisance estimation when conditioning on covariates. Theoretical results and Monte Carlo experiments jointly deliver a self-contained methodology paper suitable for finance and econometrics applications where timing variation is intrinsic to policy, regulation, and market-structure changes.",
+      "primary_category": "econ.EM",
+      "categories": [
+        "econ.EM",
+        "econ.GN",
+        "q-fin.CP",
+        "q-fin.GN"
+      ],
+      "published": "2026-01-14T09:04:24Z",
+      "updated": "2026-01-14T09:04:24Z",
+      "abs_url": "https://arxiv.org/abs/2601.18801",
+      "pdf_url": "https://arxiv.org/pdf/2601.18801v1",
+      "comment": "71 pages, 9 figures, 9 tables. arXiv submission: full theoretical development; Monte Carlo evidence (Section 8); replicable empirical application to staggered state banking deregulation (Section 9) comparing TWFE event-studies to heterogeneity-robust estimators with diagnostics (weights, pre-trends, placebo) and calibrated sensitivity analysis over (B,Γ,Δ(\\mathcal{R}))",
+      "journal_ref": "",
+      "keyword_score": 0,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "建立交錯採納下的設計穩健事件研究估計量，計量經濟學方法完整。",
+      "summary": {
+        "title_zh": "錯時採納下的設計穩健事件研究估計：診斷、敏感度與正交化",
+        "verdict": "提出錯時採納事件研究的穩健估計與診斷框架。",
+        "problem": "在異質性效果與錯時採納情境下，傳統雙向固定效果事件研究容易受汙染與負權重風險影響，且平行趨勢假設常遭受違反。",
+        "method": "建立設計優先的計量經濟學框架，涵蓋傳統雙向固定效果迴歸的確切機率極限、可計算的設計診斷，以及敏感度穩健推論。搭配正交分數建構來降低高維度干擾項估計的偏差，並透過蒙地卡羅實驗進行驗證。",
+        "findings": "論文主要提供計量理論推導與蒙地卡羅模擬，未報告具體績效數字。",
+        "implication": "適用於政策、法規與市場結構變遷等具有時間差導入特性的實證研究，能提升事件研究法的穩健性。研究者可藉此量化負權重風險並進行敏感度分析。",
+        "caveats": "本研究主要為計量理論貢獻，缺乏直接應用於交易策略的實證回測。",
+        "practicality": 2,
+        "tags": [
+          "事件研究",
+          "計量經濟學",
+          "錯時採納",
+          "穩健推論"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.19550",
+      "title": "Which Portfolios? The Construction Dependence of Factor Model Performance",
+      "authors": [
+        "Useong Shin"
+      ],
+      "abstract": "Factor-model performance depends not only on the model but also on how test assets are constructed. We form characteristic-unsorted random portfolios from a broad CRSP universe and vary stock selection, initial weighting, holding, and rebalancing. Rankings shift materially: buy-and-hold favors FF5 and FF6, whereas daily constant-weighting favors FF3, the most stable model across designs. Although q5 attains the highest maximum Sharpe ratio in factor-spanning tests, it leaves comparatively large and construction-sensitive pricing errors on random portfolios. These results reflect construction-specific weighting of each model's pricing-error vector. Test-asset construction, including dynamic weight management, is therefore a design choice in model evaluation.",
+      "primary_category": "q-fin.GN",
+      "categories": [
+        "q-fin.GN",
+        "q-fin.PR"
+      ],
+      "published": "2026-06-17T19:45:36Z",
+      "updated": "2026-06-17T19:45:36Z",
+      "abs_url": "https://arxiv.org/abs/2606.19550",
+      "pdf_url": "https://arxiv.org/pdf/2606.19550v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "sharpe ratio",
+        "factor model",
+        "stock"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "探討因子模型績效對測試資產建構方式之高度依賴性，實證完整。",
+      "summary": {
+        "title_zh": "建構哪些投資組合？因子模型績效對測試資產建構的依賴性",
+        "verdict": "測試資產的建構方式會實質扭轉因子模型的表現排名，FF3 模型在不同設計下表現最穩定。",
+        "problem": "現有研究常忽略測試資產的建構方式（如選股、加權與再平衡頻率）如何影響各個因子模型的評估結果。作者探討不同資產建構方式對因子模型績效與定價誤差的影響。",
+        "method": "使用 CRSP 市場資料，建構未按特徵排序的隨機投資組合，並變化其股票選擇、初始加權、持有期與再平衡方式來評估多個因子模型（包含 FF3、FF5、FF6、q5）。",
+        "findings": "買入並持有策略偏好 FF5 與 FF6，而每日固定加權策略則偏好 FF3。雖然 q5 在跨因子spanning 測試中達到最高的最高夏普值，但在隨機投資組合上會產生較大且對建構方式敏感的定價誤差。",
+        "implication": "在評估與比較因子模型時，測試資產的建構方式與動態權重管理是一項關鍵的設計選擇，研究人員不能只依賴單一建構方式。",
+        "caveats": "本研究使用隨機投資組合，其實證結果可能因資產組合範圍的選取而有所不同。",
+        "practicality": 3,
+        "tags": [
+          "因子模型",
+          "投資組合建構",
+          "資產定價",
+          "夏普值"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2603.23300",
+      "title": "Designing Agentic AI-Based Screening for Portfolio Investment",
+      "authors": [
+        "Mehmet Caner",
+        "Agostino Capponi",
+        "Nathan Sun",
+        "Jonathan Y. Tan"
+      ],
+      "abstract": "We introduce a new agentic artificial intelligence (AI) platform for portfolio management. Our architecture consists of three layers. First, two large language model (LLM) agents are assigned specialized tasks: one agent screens for firms with desirable fundamentals, while a sentiment analysis agent screens for firms with desirable news. Second, these agents deliberate to generate and agree upon buy and sell signals from a large portfolio, substantially narrowing the pool of candidate assets. Finally, we apply a high-dimensional precision matrix estimation procedure to determine optimal portfolio weights. We show, through information acquisition theory, that screening with agentic AI can bring utility gains in screening compared with humans. We introduce the concept of \\emph{sensible screening} and establish that, under mild screening errors, the squared Sharpe ratio of the screened portfolio consistently estimates its target. Empirically, our method achieves superior Sharpe ratios relative to an unscreened baseline portfolio and to conventional screening approaches, evaluated on S\\&P~500 data over both short and medium terms.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "cs.AI",
+        "cs.MA",
+        "q-fin.ST"
+      ],
+      "published": "2026-03-24T15:03:40Z",
+      "updated": "2026-08-11T18:39:26Z",
+      "abs_url": "https://arxiv.org/abs/2603.23300",
+      "pdf_url": "https://arxiv.org/pdf/2603.23300v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "sharpe ratio",
+        "llm",
+        "large language model"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "S&P 500 資料實證，具備代理人架構與夏普值最佳化",
+      "summary": {
+        "title_zh": "設計基於具身智慧代理的投資組合篩選機制",
+        "verdict": "結合 LLM 代理與高維精確矩陣估計進行投資組合篩選，在 S&P 500 資料上取得優於傳統方法的夏普值。",
+        "problem": "投資組合管理中需要從龐大資產池有效篩選標的，人類篩選效率受限且缺乏系統性整合基本面與情緒資訊的能力。",
+        "method": "採用三層架構的代理式 AI 平台，包含負責基本面與新聞情緒的兩個 LLM 代理進行協商產生買賣訊號，並應用高維精確矩陣估計決定最佳投資組合權重。使用 S&P 500 資料進行短中期的實證評估。",
+        "findings": "透過資訊取得理論證明代理式 AI 篩選能帶來效用提升，並在實證上相較於未篩選的基準投資組合與傳統篩選方法取得更優異的夏普值。",
+        "implication": "可用於自動化結合另類資料與基本面分析的資產篩選流程，前置過濾大量候選標的以降低後續最佳化難度。",
+        "caveats": "論文未報告具體的夏普值數字與交易成本考量。",
+        "practicality": 3,
+        "tags": [
+          "基礎模型",
+          "投資組合管理",
+          "情緒分析",
+          "Alpha 因子挖掘"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2602.20856",
+      "title": "Stochastic Discount Factors with Cross-Asset Spillovers",
+      "authors": [
+        "Doron Avramov",
+        "Xin He"
+      ],
+      "abstract": "This paper develops a unified framework that links firm-level predictive signals, cross-asset spillovers, and the stochastic discount factor (SDF). Signals and spillovers are jointly estimated by maximizing the Sharpe ratio, yielding an interpretable SDF that both ranks characteristic relevance and uncovers the direction of predictive influence across assets. Out-of-sample, the SDF consistently outperforms self-predictive and expected-return benchmarks across investment universes and market states. The inferred information network highlights large, low-turnover firms as net transmitters. The framework offers a clear, economically grounded view of the informational architecture underlying cross-sectional return dynamics.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP",
+        "econ.EM",
+        "q-fin.PM",
+        "stat.ML"
+      ],
+      "published": "2026-02-24T12:58:01Z",
+      "updated": "2026-02-24T12:58:01Z",
+      "abs_url": "https://arxiv.org/abs/2602.20856",
+      "pdf_url": "https://arxiv.org/pdf/2602.20856v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 24,
+      "matched_keywords": [
+        "sharpe ratio",
+        "out-of-sample",
+        "cross-sectional"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "聯集估計特徵與跨資產溢出，樣本外表現穩定",
+      "summary": {
+        "title_zh": "具跨資產外溢效應的隨機貼現因子",
+        "verdict": "聯合估計信號與外溢效應以建構隨機貼現因子（SDF），樣本外表現持續擊敗基準。",
+        "problem": "現有模型未能妥善結合個股預測信號與跨資產外溢效應，導致資產定價模型缺乏可解釋性。如何建立一個能同時捕捉跨資產資訊傳遞與最佳化夏普值的統一框架。",
+        "method": "透過最大化夏普值聯合估計企業層級信號與跨資產外溢效應，建構隨機貼現因子（SDF）。研究涵蓋多個投資宇宙與市場狀態，未明確列出具體資料頻率與樣本期間。",
+        "findings": "樣本外的隨機貼現因子（SDF）持續優於自我預測與預期報酬基準，推導出的資訊網路顯示大型且低換手率的公司為淨資訊傳輸者。論文未報告具體的績效改善數字。",
+        "implication": "可用於多資產投資組合建構與Alpha因子挖掘，能有效辨識跨資產資訊流向。前提是需要建立穩健的大型資產關聯網路。",
+        "caveats": "論文未提供具體的報酬率數字與交易成本考量。",
+        "practicality": 3,
+        "tags": [
+          "隨機貼現因子",
+          "跨資產外溢",
+          "Alpha因子挖掘",
+          "資產定價"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}
