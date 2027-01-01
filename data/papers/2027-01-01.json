@@ -1,0 +1,489 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:50:47+08:00",
+  "scanned": 2684,
+  "eligible": 1977,
+  "lookback_days": 365,
+  "ranking": "llm",
+  "summary_model": "gemini-3.5-flash-lite",
+  "summary_source": "abstract",
+  "papers": [
+    {
+      "arxiv_id": "2612.49486",
+      "title": "The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs",
+      "authors": [
+        "Ajay Kumar Verma",
+        "Shravya Barkam"
+      ],
+      "abstract": "A pairs trade buys one of two similar assets when it appears undervalued and sells the other. It earns a profit if the gap between their prices closes, a movement known as mean reversion. This paper examines how much of such a recovery an investor can retain after delayed execution and trading costs. We apply one trading rule to more than one hundred pairs of exchange-traded funds and cryptocurrencies between 2008 and 2026. Some prices do recover, but investors receive only a small part of the recovery. Where the recovery was larger than chance can explain, prices covered 87% of the original gap on average, whereas positions that were opened and closed one day after the trading signals captured only 11% of it. Most of the movement took place before a position could be opened or was lost before it could be closed, and even low trading costs eliminated the remaining gain. Recoveries beyond chance occurred only where the price gaps, and with them the potential profits, were small. A high share of profitable trades proved to be weak evidence of a recovery, because random price movements led to a similar share. Longer holding periods did not improve the average result, and market stress indicated larger temporary losses without a reliably higher return. We conclude that a recovery in historical prices is not sufficient evidence of a profit for the investor. The findings are exploratory and suggest four tests for strategies that rely on mean reversion. The tests examine the economic reason for convergence, the evidence of a recovery, the part that an investor can capture and the profit that remains after costs.",
+      "primary_category": "q-fin.RM",
+      "categories": [
+        "q-fin.RM",
+        "q-fin.MF",
+        "q-fin.PM",
+        "q-fin.TR",
+        "stat.AP"
+      ],
+      "published": "2026-12-30T23:31:38Z",
+      "updated": "2026-12-30T23:31:38Z",
+      "abs_url": "https://arxiv.org/abs/2612.49486",
+      "pdf_url": "https://arxiv.org/pdf/2612.49486v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 26,
+      "matched_keywords": [
+        "trading signal",
+        "mean reversion"
+      ],
+      "relevance": 9,
+      "value": 8,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "多年實證檢驗均值回歸策略，扣成本後幾乎無超額報酬。",
+      "summary": {
+        "title_zh": "當均值回歸無法獲利時的等待成本：投資人在交易執行與成本後實際捕獲的報酬",
+        "verdict": "均值回歸策略在計入延遲執行與交易成本後，多數獲利被侵蝕，僅能捕獲微幅價差。",
+        "problem": "投資人能否在均值回歸的價格收斂中實際保留報酬？研究探討當計入延遲執行與交易成本後，配對交易實際能賺取多少利潤。",
+        "method": "應用單一交易規則於 2008 年至 2026 年間超過一百組 ETF 與加密貨幣配對。透過歷史價格分析，檢視延遲執行與交易成本對均值回歸策略的實際影響。",
+        "findings": "價格雖平均覆蓋了原先 87% 的價差，但延後一天開平倉的部位僅能捕獲 11%。即使是低交易成本也會消除剩餘利潤，且較長的持倉期並未改善平均表現。",
+        "implication": "歷史價格的回歸並不代表投資人能實際獲利，設計策略時必須嚴格考量執行延遲與摩擦成本。",
+        "caveats": "研究本質上屬於探索性，且發現顯著的回歸僅發生在價差與潛在利潤極小的情況下。",
+        "practicality": 2,
+        "tags": [
+          "配對交易",
+          "均值回歸",
+          "交易成本",
+          "執行延遲"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.49985",
+      "title": "Asymmetric Zumbach Feedback in Quadratic Hawkes Processes: Stationarity and Crash Barriers",
+      "authors": [
+        "Jan Novotny"
+      ],
+      "abstract": "We study quadratic Hawkes processes in which rising and falling trends feed activity with different coefficients. With this sign split, an eigenvalue replaces the sum of Hawkes mass and quadratic coefficient. For single-exponential kernels, unpredictable unit signs and zero shift, a finite-mean stationary version exists if a principal eigenvalue is negative and only if it is non-positive; necessity uses a shifted, cut-off sub-solution. For unequal coefficients below one, the critical Hawkes mass is unique, lies strictly between those of the symmetric models and depends on the decay-rate ratio, so endogeneity depends on time scales too. For one side of a directional version without linear excitation, the escape-time exponent is the jump-process action; when feedback dominates the baseline at the threshold, the barrier scales inversely with the feedback, with a dilogarithm limit. We give a kink test with the leverage shift free under the null and a week-level test of directional symmetry that stays size-valid under burst-driven variance inflation. In public Dukascopy FX quotes at a half-pip threshold, short memory is a third-of-a-second continuation, fitting better than one- and two-exponential kernels, and a slow quadratic term in recent price activity improves the fit in all 18 GBPUSD and USDJPY weeks compared.",
+      "primary_category": "q-fin.TR",
+      "categories": [
+        "q-fin.TR",
+        "q-fin.MF"
+      ],
+      "published": "2026-12-31T07:37:26Z",
+      "updated": "2026-12-31T07:37:26Z",
+      "abs_url": "https://arxiv.org/abs/2612.49985",
+      "pdf_url": "https://arxiv.org/pdf/2612.49985v1",
+      "comment": "54 pages (30 pages of main text, plus references and appendices), 2 figures, 3 tables; 43-page online supplement as an ancillary file",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [],
+      "relevance": 9,
+      "value": 8,
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究二次 Hawkes 過程並應用於外匯真實資料，實證完整。",
+      "summary": {
+        "title_zh": "二次 Hawkes 行程中的非對稱 Zumbach 反饋：平穩性與崩盤障礙",
+        "verdict": "研究帶有符號分割的二次 Hawkes 行程，發現非對稱反饋會影響內生性與時間尺度，並透過外匯資料驗證模型的擬合優勢。",
+        "problem": "傳統模型未充分探討上升與下降趨勢以不同係數饋送活動時的動態表現，以及平穩性與崩盤障礙的條件。",
+        "method": "使用二次 Hawkes 行程與單指數核心，分析其特徵值、臨界質量與逃逸時間，並使用 Dukascopy 的 GBPUSD 與 USDJPY 公開外匯報價進行實證。",
+        "findings": "當主特徵值為負時存在有限均值的平穩版本；不等係數下的臨界 Hawkes 質量是唯一的且介於對稱模型之間。在 18 個 GBPUSD 與 USDJPY 的週資料中，加入近期價格活動的慢速二次項提升了擬合效果，短記憶呈現三分之一秒的延續。",
+        "implication": "可用於捕捉外匯市場的價格動態與非對稱反饋，在調整短期記憶與二次項後能獲得更好的價格行為擬合。",
+        "caveats": "未報告具體的交易策略績效數字。",
+        "practicality": 3,
+        "tags": [
+          "Hawkes 行程",
+          "市場微結構",
+          "外匯市場",
+          "計量金融"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.01356",
+      "title": "A Formally Verified Library of Mathematical Finance in Lean 4",
+      "authors": [
+        "Raphael Coelho"
+      ],
+      "abstract": "We describe a library of mathematical finance in the Lean 4 proof assistant, built on Mathlib and the BrownianMotion package. Its benchmark records 804 results from the literature, each with a Lean statement, a status, and a published account of what the formalization leaves out: 766 are proved in full, 18 restate an upstream theorem, and 20 are reduced cores that prove less than the result they are named after. The library is about 158,000 lines of Lean, contains no sorry, and a build-time audit pins every library constant that a benchmark proof cites to Lean's three standard axioms. The Itô integral is constructed rather than assumed. On it the library proves Itô's formula for C2 functions of Itô processes as an identity of processes, Lévy's characterisation, martingale representation, Girsanov's theorem for bounded predictable drifts, which yields a Brownian motion for the filtration when the driver's paths are almost surely continuous, and unique L2 solutions of Lipschitz stochastic differential equations on every horizon. These results reach the contracts a user prices. In a contract language that separates payoffs from models, the Black-Scholes call is replicated by its delta hedge up to every date before maturity, and every fixed-dated contract on the physical Black-Scholes asset has, under the Girsanov measure of a horizon containing its dates, its risk-neutral value. An audit of faithfulness makes the logical status of every claim checkable, and its review has caught what mechanical gates cannot see, including a convergence theorem whose hypothesis could never be satisfied. Nearly all of the mathematics is classical, and what a formal base over it produces is certified unification of known results; two contributed developments, by Robert Martin, address problems the library's own survey had listed as open. The contribution is methodological and infrastructural.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF",
+        "q-fin.CP"
+      ],
+      "published": "2026-05-31T17:27:29Z",
+      "updated": "2026-11-07T20:50:38Z",
+      "abs_url": "https://arxiv.org/abs/2606.01356",
+      "pdf_url": "https://arxiv.org/pdf/2606.01356v4",
+      "comment": "15 pages. Lean 4 artifact (Apache-2.0): https://github.com/formal-applied-math/formal-mathfin ; archived at doi:10.5281/zenodo.24043549",
+      "journal_ref": "",
+      "keyword_score": -2,
+      "matched_keywords": [],
+      "relevance": 7,
+      "value": 9,
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance_reason": "在 Lean 4 中形式化驗證數百個數理金融結果，工程與理論貢獻極大。",
+      "summary": {
+        "title_zh": "在 Lean 4 中建立形式化驗證的數理金融庫",
+        "verdict": "使用 Lean 4 證明助理建立包含 804 個文獻結果的數理金融庫，實現 Itô 積分與 Black-Scholes 複製的機器檢驗。",
+        "problem": "傳統金融數學的文獻與推導常存在細微的假設漏洞或未說明的近似，缺乏全面且機器可驗證的形式化基礎。",
+        "method": "利用 Lean 4 證明助理與 Mathlib 建立 15,800 行程式碼的程式庫，建構 Itô 積分並推導相關隨機分析定理。",
+        "findings": "基準測試包含 804 個文獻結果，其中 766 個完全證明，成功建構 Itô 公式、Lévy 定理、微鞅表示法、Girsanov 定理與 Lipschitz SDE 的唯一 $L^2$ 解，未報告具體績效數字。",
+        "implication": "對需要絕對嚴謹定價公式與衍生性商品合約語意推導的量化團隊，提供零漏洞的數學基底，但無法直接產生交易 Alpha。",
+        "caveats": "本研究屬於方法論與基礎建設貢獻，數學推導皆為古典理論，不涉及真實市場資料與交易成本。",
+        "practicality": 2,
+        "tags": [
+          "數理金融",
+          "形式化驗證",
+          "隨機微積分",
+          "衍生性商品"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.50264",
+      "title": "Distill, Then Backtest: Evaluating Time Series Foundation Models on Years They May Have Seen",
+      "authors": [
+        "Zhiyan Wang",
+        "Xinyi Xu"
+      ],
+      "abstract": "A time series foundation model may have seen the years used to evaluate it, yet the short window after its cutoff can give a misleading picture of long-run performance. We learn the model's behavior from its forecasts on that window and on historical contexts read backwards in time. Distill, then backtest trains a student on these answers, backtests it over decades and corrects the estimate by the score gap between model and student in the window. A bound for a fixed student relates evaluation error to imitation error and the student's capacity to fit the record, motivating two students, a network for precision and a linear map for resistance to hindsight. In registered tests with eight pretrained models across three domains, the network reduces the squared error of estimated performance gaps by 74 to 97% relative to a one-year window, with empirical coverage of 94.9 to 100% for nominal 95% intervals. When models are trained or tuned on the test years, their own backtests get up to 90% of comparisons wrong, while the linear student meets the coverage and sign criteria in 9 of 10 registered domain tests.",
+      "primary_category": "cs.LG",
+      "categories": [
+        "cs.LG"
+      ],
+      "published": "2026-12-31T11:20:14Z",
+      "updated": "2026-12-31T11:20:14Z",
+      "abs_url": "https://arxiv.org/abs/2612.50264",
+      "pdf_url": "https://arxiv.org/pdf/2612.50264v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 21,
+      "matched_keywords": [
+        "backtest",
+        "empirical"
+      ],
+      "relevance": 8,
+      "value": 8,
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance_reason": "評估時間序列基礎模型的前視偏誤並提出修正方法，實證扎實。",
+      "summary": {
+        "title_zh": "先蒸餾後回測：評估可能看過測試年份的時間序列基礎模型",
+        "verdict": "提出一種結合蒸餾與回測校正的方法，解決時間序列基礎模型因資料洩漏導致評估失真問題。",
+        "problem": "時間序列基礎模型可能在訓練時已看過評估年份，而短期評估窗無法反映長期表現，直接回測會產生誤導。",
+        "method": "利用預訓練模型在短期視窗與倒序歷史情境的預測來訓練學生模型，並透過分數差距校正回測估計值。涵蓋 8 個預訓練模型與 3 個領域進行實證。",
+        "findings": "類神經網路學生模型將效能差距估計的均方誤差減少 74% 至 97%，經驗覆蓋率達 94.9% 至 100%；線性學生模型在 10 個註冊領域測試中有 9 個符合覆蓋率與正負號標準。",
+        "implication": "可用於防止基礎模型回測時的資料洩漏盲點，線性對應學生模型能有效抵抗後見之明偏差。",
+        "caveats": "當模型在測試年份被訓練或微調時，傳統回測會高達 90% 的比較出錯，依賴蒸餾校正才能修正。",
+        "practicality": 4,
+        "tags": [
+          "時間序列",
+          "基礎模型",
+          "回測",
+          "機器學習"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.48842",
+      "title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
+      "authors": [
+        "Vassilis Polimenis"
+      ],
+      "abstract": "Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance. We study the 1-bit lepto ratio, lepto-variance as a share of total variance, in each of 100 fiscal years of daily U.S. market excess returns, 1926-2026. First, the Gaussian lepto ratio is $1-2/π\\approx 36.34\\%$, the optimal-grouping constant of Cox (1957), and for any distribution, and exactly in any sample, the lepto ratio is bounded above by $1-G^2$, where $G$ is Geary's ratio. Second, the annual lepto ratio is a scale-free measure of tail weight, explained by log-kurtosis ($R^2=0.81$) and better by $1-G^2$ ($R^2=0.93$), but not by volatility, skewness or time. Third, standardizing returns by ex-ante GARCH and GJR-GARCH-$t$ volatility removes only 25-31% of the within-year excess over the Gaussian benchmark, against about 61% of the excess of the pooled 58% ratio: across years the ratio mainly reflects volatility differences, within years fat-tailed, jump-like shocks. The standardized ratios match the fitted Student-$t$ ($ν\\approx 6$) on average but reject it in 22 of 100 years, in both directions: tail shape varies over time.",
+      "primary_category": "q-fin.ST",
+      "categories": [
+        "q-fin.ST",
+        "econ.EM",
+        "q-fin.RM"
+      ],
+      "published": "2026-12-30T16:49:32Z",
+      "updated": "2026-12-30T16:49:32Z",
+      "abs_url": "https://arxiv.org/abs/2612.48842",
+      "pdf_url": "https://arxiv.org/pdf/2612.48842v1",
+      "comment": "[13] pages, 5 figures. Presented at [IBA SBS 5th International Conference, Karachi, Nov 2026]",
+      "journal_ref": "",
+      "keyword_score": 16,
+      "matched_keywords": [
+        "stock"
+      ],
+      "relevance": 7,
+      "value": 8,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "長達一世紀的美國股票資料分析尾部風險比例，結論可信。",
+      "summary": {
+        "title_zh": "超越波動率的尾部權重：美國日頻股票報酬的峰態比（1926-2026）",
+        "verdict": "提出基於 Lepto-regression 的尺度獨立尾部權重指標，發現其與波動率無關且隨時間變動。",
+        "problem": "傳統波動率無法充分捕捉報酬分配的尾部特徵與厚尾結構，需要更精確的指標來衡量市場尾部風險。",
+        "method": "使用 Lepto-regression 與 1 位元峰態比（lepto ratio），分析 1926 年至 2026 年共 100 個財政年度的美國市場日頻超額報酬資料，並以 GARCH 與 GJR-GARCH-t 模型進行波動率標準化檢定。",
+        "findings": "年度峰態比主要由 $1-G^2$（Geary 比例）解釋（$R^2=0.93$），與波動率、偏態或時間無關。以 ex-ante 波動率標準化僅能去除年內超出常態分佈基準的 25-31%，顯示跨年度主要反映波動率差異，年內則為厚尾與跳躍式衝擊，且 100 年中有 22 年拒絕 Student-t 模型假設。",
+        "implication": "交易員在建構風險模型時，不能僅依賴傳統波動率調整，尾部肥尾特性在年內具有獨立且時變的結構。",
+        "caveats": "峰態比雖然提供了無因次的尾部衡量，但對於極端厚尾的動態預測能力仍需進一步實證。",
+        "practicality": 3,
+        "tags": [
+          "尾部風險",
+          "統計模型",
+          "波動率",
+          "市場微結構"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2612.50130",
+      "title": "Continuous-time informed trading with a back-runner: transaction costs restore Nash",
+      "authors": [
+        "Shuoqing Deng",
+        "Xihao He",
+        "Zhichao Luo",
+        "Tianyang Nie"
+      ],
+      "abstract": "We study a Kyle--Back model in which an additional back-runner privately observes a noisy signal of the informed trader's orders, initialized by Yang and Zhu (The Review of Financial Studies, 2020) in the discrete-time context. In Deng et al. (2026), it is shown that straightforward extension to continuous time admits no classical linear-Gaussian equilibrium. In this paper, we prove that when both traders incur quadratic trading costs, the equilibrium can be restored for sufficiently weak private signals. The equilibrium construction leads to a coupled system of forward and backward ordinary differential equations, which admits a regular solution for any positive signal precision and a unique one for sufficiently weak signals. This equilibrium leads to similar and interesting financial interpretations as Yang and Zhu: in a weak-signal regime, greater signal precision slows price discovery at the outset but makes the terminal price more informative. When the precision is small, we can show that a lower trading cost coefficient increases the back-runner's expected net profit but reduces its informational advantage at maturity.",
+      "primary_category": "q-fin.MF",
+      "categories": [
+        "q-fin.MF"
+      ],
+      "published": "2026-12-31T09:39:36Z",
+      "updated": "2026-12-31T09:39:36Z",
+      "abs_url": "https://arxiv.org/abs/2612.50130",
+      "pdf_url": "https://arxiv.org/pdf/2612.50130v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 23,
+      "matched_keywords": [
+        "transaction cost",
+        "regime"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance_reason": "推導具備二次交易成本的 Kyle-Back 模型，理論嚴謹。",
+      "summary": {
+        "title_zh": "具備尾隨交易者的連續時間內線交易：交易成本恢復奈許均衡",
+        "verdict": "證明在引入二次交易成本後，連續時間 Kyle-Back 模型中的尾隨交易者均衡得以恢復。",
+        "problem": "將離散時間的 Kyle-Back 模型直接延伸至連續時間時，無法產生傳統的線性高斯均衡。",
+        "method": "建構包含知情交易者與尾隨交易者的連續時間賽局模型，推導出涉及前向與後向常微分方程組的均衡解。",
+        "findings": "當私人信號足夠微弱且交易者面臨二次交易成本時，模型存在唯一且正規的均衡解。研究指出在微弱信號下，較高的信號精確度會拖慢初期價格發現，但增加終端價格的資訊量。",
+        "implication": "可用於分析市場中存在尾隨者或高頻跟單行為時的價格動態與資訊揭露，前提是模型中的交易成本係數需準確率定。",
+        "caveats": "模型僅證明在信號足夠微弱時存在唯一均衡解，強信號情況下的均衡性質尚未完全確立。",
+        "practicality": 2,
+        "tags": [
+          "內線交易",
+          "市場微結構",
+          "賽局理論",
+          "價格發現"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.37610",
+      "title": "AutoAlphaBench: Can an Agent Find Alpha that Survives the Future?",
+      "authors": [
+        "Kangcheng Deng",
+        "Qixuan Yang",
+        "Hui Cai",
+        "Jiacheng Lu",
+        "Xianwei Li",
+        "Rui Sun",
+        "Beidi Luan",
+        "Jing Li",
+        "Daxin Jiang",
+        "Zuo Bai"
+      ],
+      "abstract": "Quantitative investment research seeks signals that hold up on new marketdata and add distinct sources of return to a portfolio. Language-model agents can implement and backtest a human given hypotheses, yet existing evaluations offer limited evidence on whether they can successfully choose what deserves investigating. We thus introduce AutoAlphaBench to compare four research settings under a common evaluation protocol. Agents investigate a provided hypothesis to test execution capability, select ahypothesis within an assigned research direction in Guided, and choose what to investigate independently in Free or with access to earlier proposals in Cascaded. We assess out-of?sample factor quality, factor diversity and portfolio performance. Experiments show thatmodel rankings shifted under independent hypothesis selection, with Opus 5.5 falling fromfirst in Provided Hypothesis to last in Free. Compared with Guided, Cascaded produced greater factor diversity and lower mean factor quality. Its portfolios had smaller maximum drawdowns in most matched comparisons, with lower annualized excess returns on average.These findings motivate research on how autonomous agents can build on prior proposals to discover more complementary signals while sustaining out-of-sample quality.",
+      "primary_category": "cs.AI",
+      "categories": [
+        "cs.AI"
+      ],
+      "published": "2026-11-27T15:32:12Z",
+      "updated": "2026-12-02T09:41:54Z",
+      "abs_url": "https://arxiv.org/abs/2611.37610",
+      "pdf_url": "https://arxiv.org/pdf/2611.37610v2",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 23,
+      "matched_keywords": [
+        "out-of-sample",
+        "backtest",
+        "drawdown",
+        "alpha"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "評估語言模型代理人在不同研究設定下的 Alpha 挖掘能力，實證設計清晰。",
+      "summary": {
+        "title_zh": "AutoAlphaBench：代理人能找到禁得起未來考驗的 Alpha 因子嗎？",
+        "verdict": "透過 AutoAlphaBench 評估語言模型代理人在不同研究設定下發掘 Alpha 因子的能力，發現獨立選題會翻轉模型排名。",
+        "problem": "現有評估缺乏對語言模型代理人是否能自主選擇值得研究的假設之有效證據。量化投資研究需要尋找能在新市場資料中持續有效並貢獻獨特報酬的訊號。",
+        "method": "引入 AutoAlphaBench 比較四種研究設定（Provided、Guided、Free、Cascaded），評估範疇涵蓋樣本外因子品質、因子多樣性與組合表現。",
+        "findings": "實驗顯示在獨立假設選擇下模型排名發生轉變，例如 Opus 5.5 從給定假設的第 1 名跌至自由選擇的最後 1 名。相較於引導設定，串聯設定產生了較高的因子多樣性與較低的平均因子品質，其投資組合在多數配對比較中最大回撤較小，但平均年化超額報酬較低。",
+        "implication": "此研究對自主代理人如何基於先前提案建構更具互補性的訊號同時維持樣本外品質提供了方向，有助於最佳化量化研究的自動化流程。",
+        "caveats": "模型在獨立選題時的表現可能大幅下滑，顯示目前的自主決策能力仍有明顯瓶頸。",
+        "practicality": 3,
+        "tags": [
+          "自動化量化研究",
+          "語言模型代理人",
+          "Alpha 因子挖掘",
+          "投資組合最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2611.04119",
+      "title": "Multidimensional Views Behind Target-Price Revisions: An LLM-Based Representation of Analyst Outlooks",
+      "authors": [
+        "Kiyoun Kim",
+        "Sung-Yeon Nathan Lim"
+      ],
+      "abstract": "A target price compresses an analyst's multidimensional views into a single number. We propose an LLM-based text representation that extracts these views from research reports as question-based outlook scores with supporting evidence. The questions organize reported views on earnings, valuation, industry conditions, and other investment dimensions into a compact representation of analyst sentiment. In walk-forward evaluation, the scores improve prediction of subsequent target-price revisions beyond current-revision momentum and sector differences. They outperform financial dictionary and FinBERT sentiment measures. These findings suggest that structured questions can capture information about subsequent analyst actions that is not fully reflected in the current numerical revision. By linking each dimension to an explicit investment question and supporting report evidence, the approach makes the extracted outlooks available for inspection and interpretation. It offers a way to complement target-price signals with a multidimensional view of the judgments expressed in analyst narratives.",
+      "primary_category": "q-fin.CP",
+      "categories": [
+        "q-fin.CP"
+      ],
+      "published": "2026-11-03T00:52:39Z",
+      "updated": "2026-11-03T00:52:39Z",
+      "abs_url": "https://arxiv.org/abs/2611.04119",
+      "pdf_url": "https://arxiv.org/pdf/2611.04119v1",
+      "comment": "Accepted at the 3rd AI4F Workshop at ACM ICAIF 2026. 10 pages, 7 figures, 5 tables",
+      "journal_ref": "",
+      "keyword_score": 22,
+      "matched_keywords": [
+        "momentum",
+        "llm"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance_reason": "萃取分析師目標價修訂的多維觀點，實證改善報酬預測，具實務參考價值。",
+      "summary": {
+        "title_zh": "目標價修訂背後的多維度視角：基於 LLM 的分析師展望表徵",
+        "verdict": "利用 LLM 從分析師報告中萃取多維度展望分數，能有效預測未來的目標價修訂。",
+        "problem": "傳統目標價將分析師的多維度觀點壓縮成單一數字，忽略了背後的豐富資訊。如何從報告文本中提取並量化這些結構化觀點是一個挑戰。",
+        "method": "使用 LLM 透過結構化問題從研究報告中提取盈餘、評價與產業狀況等維度的展望分數與佐證依據。進行滾動向前評估（walk-forward evaluation），樣本期間未明確報告。",
+        "findings": "這些分數能提升對後續目標價修訂的預測能力，表現優於財經字典與 FinBERT 情感量測。未報告具體績效數字。",
+        "implication": "可用於輔助目標價訊號，透過多維度視角解析分析師觀點以捕捉後續動態。需建置基於 LLM 的文本萃取管線。",
+        "caveats": "未明確報告扣除交易成本後的實際投資績效與具體數字。",
+        "practicality": 4,
+        "tags": [
+          "LLM",
+          "自然語言處理",
+          "分析師預測",
+          "Alpha 因子"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2606.09025",
+      "title": "Continuous Cash-Overlay Filters for a Static Growth--Defensive Risk Sleeve: Slow-Tail Compensation, V-Shape Crash Brakes, Walk-Forward Validation, and Max-Cash Combination",
+      "authors": [
+        "Zheli Xiong"
+      ],
+      "abstract": "This paper studies a modular cash-overlay rule for allocating between a fixed growth-defensive risky sleeve R and interest-bearing cash C. The risky sleeve is a static 50/50 combination of equal-weight growth/technology and defensive income/value ETF baskets; the target is future R-C return, with the cash leg earning the contemporaneous cash rate. Two independent filters are tested. The slow-tail filter maps continuous compensation, rate-headwind, risk-premium-compression, and rate-path-stress states into a cash weight with a 30% material-trade gate. The V-shape filter is a fast crash brake based on continuous VIX, rate, credit, drawdown, and re-entry states. A fixed max-cash layer then uses the larger cash weight requested by either filter each day. On the 2017-2026 common window, the selected max-cash combination earns an 18.83% CAGR versus 16.62% for 100% R and reduces maximum drawdown from -33.59% to -18.05%. In the main walk-forward OOS window, the expanding combination earns 19.35% versus 17.59% for 100% R, with maximum drawdown of -22.05% versus -33.59%; the rolling version earns 18.50% with the same -22.05% drawdown. Post-2022 tests show lower drawdown but lower CAGR during a strong risky-sleeve rebound. The results support modular cash overlays as drawdown-control tools rather than standalone return-enhancement claims; fully real-time variable re-screening and multiple-testing-adjusted inference remain future work.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM"
+      ],
+      "published": "2026-06-08T04:47:43Z",
+      "updated": "2026-06-14T13:59:39Z",
+      "abs_url": "https://arxiv.org/abs/2606.09025",
+      "pdf_url": "https://arxiv.org/pdf/2606.09025v2",
+      "comment": "dynamic asset allocation; cash overlay; crash protection; VIX; interest rates; credit stress; walk-forward validation; drawdown control",
+      "journal_ref": "",
+      "keyword_score": 12,
+      "matched_keywords": [
+        "drawdown"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance_reason": "研究現金覆蓋模組化規則，透過步進驗證有效降低最大回撤",
+      "summary": {
+        "title_zh": "靜態成長防禦組合的連續現金覆蓋濾波器：慢尾補償、V型崩盤煞車、步進式前瞻驗證與最大現金組合",
+        "verdict": "提出模組化現金覆蓋規則，結合慢尾濾波與V型崩盤煞車，有效降低最大回撤並提升複合年化成長率。",
+        "problem": "投資組合在面臨利率逆風、風險溢酬壓縮及市場崩盤時，需要有效的動態現金配置來控制回撤。",
+        "method": "使用固定 50/50 成長與防禦 ETF 籃子作為風險部位，並透過兩個獨立濾波器（慢尾補償與V型崩盤煞車）動態配置現金，測試期間為 2017 至 2026 年。",
+        "findings": "在 2017-2026 共用視窗中，選定的最大現金組合獲得 18.83% 的 CAGR，相較 100% 風險部位的 16.62% 更佳，且最大回撤從 -33.59% 降至 -18.05%。步進式前瞻樣本外視窗中，擴展組合獲得 19.35% 的 CAGR 與 -22.05% 的最大回撤。",
+        "implication": "模組化現金覆蓋可作為有效的回撤控制工具，適合用於動態資產配置與風險管理。",
+        "caveats": "後 2022 年測試顯示在強勁的風險部位反彈期間，雖然回撤較低但 CAGR 也隨之降低。",
+        "practicality": 4,
+        "tags": [
+          "資產配置",
+          "回撤控制",
+          "動態調整",
+          "風險管理"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    },
+    {
+      "arxiv_id": "2605.21409",
+      "title": "Portfolio Preference Elicitation in Institutional Crossing Markets",
+      "authors": [
+        "Yoontae Hwang"
+      ],
+      "abstract": "Institutional crossing platforms face a hidden-information problem: investors value trades as portfolios, but liquidity discovery is typically organized around individual securities. We model portfolio crossing as limited-communication preference elicitation over signed portfolio trades. The platform first uses price-directed demand queries to search the portfolio space and then verifies selected packages through value queries; an incumbent verification query records the demand-discovered allocation before further exploration. Final allocations are chosen from elicited reports, so the learning model guides queries but does not determine welfare. The analysis shows why search and verification are complementary. Demand queries locate high-value regions of a nonseparable portfolio space, but they provide only conservative welfare evidence unless selected packages are verified. Value queries provide exact welfare comparisons, but they are ineffective when applied to poorly targeted packages. Market-calibrated experiments using equity panels from the United States, Korea, Japan, and Germany show that demand-only and value-only designs recover only about half of full-information welfare under a limited query budget, whereas the hybrid procedure recovers 88\\% and approaches 95\\% as communication expands. We then compare exact security-level packages with factor-completed basket packages within the same allocation rule. Security-level packages are the unadjusted-efficiency mode when exact-securities disclosure is inexpensive. Factor-completed baskets become preferable when pretrade message informativeness is costly. The results characterize portfolio crossing as a selective verification problem and identify disclosure-sensitive package representation as a core design choice for hidden liquidity platforms.",
+      "primary_category": "q-fin.PM",
+      "categories": [
+        "q-fin.PM",
+        "q-fin.CP"
+      ],
+      "published": "2026-05-20T17:08:14Z",
+      "updated": "2026-05-20T17:08:14Z",
+      "abs_url": "https://arxiv.org/abs/2605.21409",
+      "pdf_url": "https://arxiv.org/pdf/2605.21409v1",
+      "comment": "",
+      "journal_ref": "",
+      "keyword_score": 11,
+      "matched_keywords": [
+        "liquidity"
+      ],
+      "relevance": 8,
+      "value": 7,
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance_reason": "機構交叉盤的投資組合偏好引導與機制設計，實證完整",
+      "summary": {
+        "title_zh": "機構交叉市場中的投資組合偏好引出",
+        "verdict": "提出結合需求與價值查詢的混合查詢機制，解決機構交叉盤的隱藏資訊問題，在有限通訊下恢復高達 88% 的福利。",
+        "problem": "機構投資人以投資組合為單位評估交易，但流動性發現機制通常圍繞單一證券進行，導致隱藏資訊問題。",
+        "method": "將投資組合交叉建模為有限通訊偏好引出問題，結合價格導向需求查詢與價值查詢。使用美國、南韓、日本和德國的股票面板資料進行市場校準實驗。",
+        "findings": "在有限查詢預算下，僅用需求或價值查詢的設計只能恢復約一半的全資訊福利，而混合程序可恢復 88%，隨著通訊擴大更可接近 95%。因子完成的籃子封包在預置訊息資訊成本高昂時表現更佳。",
+        "implication": "機構交叉平台設計應採用結合搜尋與驗證的混合查詢機制，並根據揭露成本調整投資組合的封包表示方式。",
+        "caveats": "模型依賴於對投資組合偏好的有限通訊假設與特定市場校準實驗。",
+        "practicality": 4,
+        "tags": [
+          "投資組合",
+          "流動性",
+          "市場微結構",
+          "最佳化"
+        ],
+        "ok": true,
+        "source": "abstract"
+      }
+    }
+  ]
+}

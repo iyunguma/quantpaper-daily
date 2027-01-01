@@ -1,0 +1,327 @@
+{
+  "date": "2027-01-01",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.49486",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "多年實證檢驗均值回歸策略，扣成本後幾乎無超額報酬。"
+    },
+    {
+      "arxiv_id": "2612.50130",
+      "topic": "造市與微結構",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "推導具備二次交易成本的 Kyle-Back 模型，理論嚴謹。"
+    },
+    {
+      "arxiv_id": "2612.50264",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 8,
+      "value": 8,
+      "reason": "評估時間序列基礎模型的前視偏誤並提出修正方法，實證扎實。"
+    },
+    {
+      "arxiv_id": "2612.49985",
+      "topic": "造市與微結構",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "研究二次 Hawkes 過程並應用於外匯真實資料，實證完整。"
+    },
+    {
+      "arxiv_id": "2612.48842",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 8,
+      "reason": "長達一世紀的美國股票資料分析尾部風險比例，結論可信。"
+    },
+    {
+      "arxiv_id": "2612.50212",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "證明獨立同分佈風險衡量指標的凸性，純理論推導。"
+    },
+    {
+      "arxiv_id": "2612.49758",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "於信譽模型中引入模型模糊性，推導魯棒性結果。"
+    },
+    {
+      "arxiv_id": "2612.49610",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "探討槓桿型 ETF 選擇權的波動度拖累效應與標度律。"
+    },
+    {
+      "arxiv_id": "2612.48738",
+      "topic": "Alpha 與因子",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "利用生成式模型建立財務文本標註，並以真實市場報酬驗證。"
+    },
+    {
+      "arxiv_id": "2612.49526",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "建立動態生命週期與年金化模型，僅有數值圖示。"
+    },
+    {
+      "arxiv_id": "2612.49627",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "氣候風險與信用風險壓力測試框架，依賴模擬的颱風風場。"
+    },
+    {
+      "arxiv_id": "2612.49434",
+      "topic": "Alpha 與因子",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "結合表格基礎模型與函數變異數分析，模擬與實證兼具。"
+    },
+    {
+      "arxiv_id": "2612.48816",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 6,
+      "value": 7,
+      "reason": "檢視台灣保證債券官方公允殖利率的定價偏差，實證具體。"
+    },
+    {
+      "arxiv_id": "2612.48777",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "透過高斯過程建模提升梯度提升樹的預測區間可靠度。"
+    },
+    {
+      "arxiv_id": "2601.01642",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "提出 Wasserstein 分布穩健稀有事件模擬方法，僅透過數值驗證。"
+    },
+    {
+      "arxiv_id": "2601.01505",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "以耦合映射模型探討銀行槓桿動態與系統性風險，缺乏真實資料。"
+    },
+    {
+      "arxiv_id": "2601.01189",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "證明部分觀察 Hawkes 過程系統的中央極限定理，純理論推導。"
+    },
+    {
+      "arxiv_id": "2611.22119",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "為最佳確定性等價物建立公理化基礎，數學推導嚴謹。"
+    },
+    {
+      "arxiv_id": "2608.13745",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "研究保險業動態避險與平均場賽局，數值實驗僅為示意。"
+    },
+    {
+      "arxiv_id": "2604.10657",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "引入 Lambda 擴展 Rényi 熵值風險衡量指標，理論完整。"
+    },
+    {
+      "arxiv_id": "2603.22831",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "建立 G 期望下的風險中立選擇權定價框架與數值有限差分法。"
+    },
+    {
+      "arxiv_id": "2603.20580",
+      "topic": "Alpha 與因子",
+      "evidence": "只有模擬資料",
+      "relevance": 8,
+      "value": 6,
+      "reason": "探討主動式投資組合管理的最佳策略，數值範例基於幾何布朗運動。"
+    },
+    {
+      "arxiv_id": "2603.15511",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "提出計算風險預算投資組合的新演算法與不動點理論。"
+    },
+    {
+      "arxiv_id": "2612.19662",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "研究無限期極端市場下的 Epstein-Zin 效用最大化，純理論。"
+    },
+    {
+      "arxiv_id": "2609.26349",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "研究具備整合變異數時鐘的最佳投資與消費問題，偏數學理論。"
+    },
+    {
+      "arxiv_id": "2608.23416",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "提出量化投資系統的公理化框架與規範形式，論述宏大但缺乏實證。"
+    },
+    {
+      "arxiv_id": "2606.01356",
+      "topic": "回測與研究方法",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 9,
+      "reason": "在 Lean 4 中形式化驗證數百個數理金融結果，工程與理論貢獻極大。"
+    },
+    {
+      "arxiv_id": "2605.12547",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 4,
+      "value": 6,
+      "reason": "提出支付異質性指數應用於公共採購監督，實證合理。"
+    },
+    {
+      "arxiv_id": "2603.16720",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "探討金融與保險商品的抗歧視定價框架，數學推導完整。"
+    },
+    {
+      "arxiv_id": "2602.08182",
+      "topic": "回測與研究方法",
+      "evidence": "真實市場資料",
+      "relevance": 7,
+      "value": 7,
+      "reason": "提出 NANSDE-Net 生成具記憶性時間序列，兼具真實與模擬資料驗證。"
+    },
+    {
+      "arxiv_id": "2601.18815",
+      "topic": "Alpha 與因子",
+      "evidence": "看不出來",
+      "relevance": 7,
+      "value": 5,
+      "reason": "將預測市場表述為貝氏反問題，摘要未包含具體實證結果。"
+    },
+    {
+      "arxiv_id": "2611.38845",
+      "topic": "投組與風險",
+      "evidence": "真實市場資料",
+      "relevance": 5,
+      "value": 6,
+      "reason": "探討異質代理人模型的消費與財富尾端分布，多國調查實證。"
+    },
+    {
+      "arxiv_id": "2610.34348",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 6,
+      "reason": "研究最佳股利政策與重置機制，數值模擬輔助理論說明。"
+    },
+    {
+      "arxiv_id": "2610.10046",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 7,
+      "value": 6,
+      "reason": "探討達成財務目標的最佳投資隨機控制問題，以演算法提供數值解。"
+    },
+    {
+      "arxiv_id": "2608.10197",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "探討核能發電廠負載跟隨的最佳切換問題，非直接金融交易應用。"
+    },
+    {
+      "arxiv_id": "2604.16716",
+      "topic": "投組與風險",
+      "evidence": "看不出來",
+      "relevance": 4,
+      "value": 4,
+      "reason": "提供氣候風險壓力測試的地理空間框架指南，缺乏實證資料。"
+    },
+    {
+      "arxiv_id": "2603.22058",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 6,
+      "reason": "發展指數效用下的平均場均衡資產定價模型，偏理論博士論文。"
+    },
+    {
+      "arxiv_id": "2601.01250",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 6,
+      "value": 6,
+      "reason": "研究多重違約市場模型的歐式選擇權 BSDE 解法，純理論。"
+    },
+    {
+      "arxiv_id": "2610.33786",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "提供詹森間隙泛函的公理化特徵與分解原理，數學推導嚴謹。"
+    },
+    {
+      "arxiv_id": "2606.26031",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "將報酬風險衡量指標推廣至一般有序向量空間，純理論研究。"
+    }
+  ]
+}
