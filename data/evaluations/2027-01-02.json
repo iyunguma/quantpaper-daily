@@ -1,0 +1,255 @@
+{
+  "date": "2027-01-02",
+  "rubric": 1,
+  "model": "gemini-3.5-flash-lite",
+  "scores": [
+    {
+      "arxiv_id": "2612.50826",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "推導多玩家最佳執行局面的奈許均衡，理論嚴謹"
+    },
+    {
+      "arxiv_id": "2612.50470",
+      "topic": "Alpha 與因子",
+      "evidence": "理論或工具",
+      "relevance": 7,
+      "value": 7,
+      "reason": "已刊登於學術期刊，推導線性模型時間聚合漸進性質"
+    },
+    {
+      "arxiv_id": "2612.50578",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "證明價格衝擊下鞅最佳運輸定理，純數學推導"
+    },
+    {
+      "arxiv_id": "2612.50312",
+      "topic": "交易執行",
+      "evidence": "真實市場資料",
+      "relevance": 9,
+      "value": 8,
+      "reason": "結合真實交易所資料，分析跨所套利優先費與避險"
+    },
+    {
+      "arxiv_id": "2612.51177",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 1,
+      "value": 4,
+      "reason": "氣候經濟學均衡模型，與交易應用無關"
+    },
+    {
+      "arxiv_id": "2612.51027",
+      "topic": "投組與風險",
+      "evidence": "看不出來",
+      "relevance": 3,
+      "value": 3,
+      "reason": "自然保護投資基準框架，無實證回測"
+    },
+    {
+      "arxiv_id": "2612.50316",
+      "topic": "交易執行",
+      "evidence": "只有模擬資料",
+      "relevance": 6,
+      "value": 5,
+      "reason": "探討解算者競標的後備品質檢定，應用場景較窄"
+    },
+    {
+      "arxiv_id": "2604.15881",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 4,
+      "reason": "建構最佳保險合約選單，數值範例僅為示意"
+    },
+    {
+      "arxiv_id": "2612.09863",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "巴黎選擇權光譜定價法，數值驗證計算效率"
+    },
+    {
+      "arxiv_id": "2608.17363",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "符號最佳運輸的數學框架，經濟學理論"
+    },
+    {
+      "arxiv_id": "2608.09859",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 2,
+      "value": 4,
+      "reason": "P2P保險賽局理論，數值模擬規模影響"
+    },
+    {
+      "arxiv_id": "2612.13783",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "保險索賠與合約定價理論，與交易應用無關"
+    },
+    {
+      "arxiv_id": "2611.17902",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 5,
+      "value": 6,
+      "reason": "半馬丁格爾最佳運輸與模型校準，數學推導嚴謹"
+    },
+    {
+      "arxiv_id": "2610.06504",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "退休規劃與動態控制，偏精算與財管理論"
+    },
+    {
+      "arxiv_id": "2612.22065",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "預期倒向隨機微分方程式的時間離散化，方法論研究"
+    },
+    {
+      "arxiv_id": "2611.10531",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 4,
+      "value": 5,
+      "reason": "對數常態隨機變數和的矩匹配近似，數值實驗驗證"
+    },
+    {
+      "arxiv_id": "2610.01585",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "分布約束最佳停止問題的變分不等式證明"
+    },
+    {
+      "arxiv_id": "2608.29473",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "霍克斯跳躍擴散系統的隨機最佳控制，無實證"
+    },
+    {
+      "arxiv_id": "2607.27019",
+      "topic": "交易執行",
+      "evidence": "理論或工具",
+      "relevance": 8,
+      "value": 7,
+      "reason": "暗池多資產清算與逆向選擇矩陣方程，理論扎實"
+    },
+    {
+      "arxiv_id": "2608.18113",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "系統性風險的最佳損失分配與自由邊界問題"
+    },
+    {
+      "arxiv_id": "2606.23099",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "路徑相依仿射過程與波動率模型延展，純理論"
+    },
+    {
+      "arxiv_id": "2605.30068",
+      "topic": "波動度與衍生品",
+      "evidence": "理論或工具",
+      "relevance": 4,
+      "value": 6,
+      "reason": "隨機沃爾泰拉行程的分部積分公式與粗糙波動率應用"
+    },
+    {
+      "arxiv_id": "2605.24833",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 3,
+      "value": 5,
+      "reason": "具狀態依賴殺戮的均場傳染控制，數值測試示意"
+    },
+    {
+      "arxiv_id": "2604.12114",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "條件式均場控制問題的分解方法，純數學推導"
+    },
+    {
+      "arxiv_id": "2601.12655",
+      "topic": "投組與風險",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 4,
+      "reason": "保險市場動態模型與策略性低報均衡，偏精算"
+    },
+    {
+      "arxiv_id": "2601.11348",
+      "topic": "其他",
+      "evidence": "只有模擬資料",
+      "relevance": 2,
+      "value": 4,
+      "reason": "碳排放減量隨機控制與數值模擬"
+    },
+    {
+      "arxiv_id": "2607.16935",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 3,
+      "value": 5,
+      "reason": "標記點過程轉移率不確定性的強健控制，理論推導"
+    },
+    {
+      "arxiv_id": "2606.25461",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 2,
+      "value": 4,
+      "reason": "異質折扣率下的均衡奇異股利控制，數值範例示意"
+    },
+    {
+      "arxiv_id": "2604.04641",
+      "topic": "投組與風險",
+      "evidence": "只有模擬資料",
+      "relevance": 2,
+      "value": 5,
+      "reason": "克拉默-朗德貝格模型下的股利與資本注入最佳化"
+    },
+    {
+      "arxiv_id": "2602.18078",
+      "topic": "波動度與衍生品",
+      "evidence": "只有模擬資料",
+      "relevance": 5,
+      "value": 5,
+      "reason": "熵正規化懲罰方案與美式選擇權，低維數值驗證"
+    },
+    {
+      "arxiv_id": "2601.13493",
+      "topic": "其他",
+      "evidence": "理論或工具",
+      "relevance": 2,
+      "value": 5,
+      "reason": "無窮維線性平方均場賽局與共同雜訊，純理論"
+    }
+  ]
+}
